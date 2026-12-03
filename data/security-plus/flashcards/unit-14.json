@@ -1,0 +1,622 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-14", "title": "Unit 14.0 Summarize Security Governance Concepts", "reviewed": false, "notes": "Needs revision: written hands-off; Mr. Flauto has not checked it yet. WIP: written without class materials; needs a pass once they are made." },
+  "flashcards": [
+    {
+      "id": "s-u14-f001",
+      "term": "Security governance",
+      "definition": "The processes that direct and control how an organization protects itself, including decision-making and risk management; policies are its outputs, and it keeps the organization within all applicable laws.",
+      "objectives": ["5.1"],
+      "units": ["14.1.1", "14.1.5"],
+      "reference": { "source": "certmaster", "section": "14.1.1", "title": "Policies" }
+    },
+    {
+      "id": "s-u14-f002",
+      "term": "Guidelines",
+      "definition": "Recommendations and best practices that steer actions in a job role or department; unlike mandatory policies, they are flexible and leave room for individual judgment and discretion.",
+      "objectives": ["5.1", "5.1.a"],
+      "units": ["14.1.1"],
+      "reference": { "source": "certmaster", "section": "14.1.1", "title": "Policies" }
+    },
+    {
+      "id": "s-u14-f003",
+      "term": "Policies",
+      "definition": "Mandatory rules that are the outputs of governance; they set what the organization requires and the consequences of noncompliance, and they focus on business practices, while standards focus on implementation.",
+      "objectives": ["5.1", "5.1.b"],
+      "units": ["14.1.1", "14.1.3"],
+      "reference": { "source": "certmaster", "section": "14.1.1", "title": "Policies" }
+    },
+    {
+      "id": "s-u14-f004",
+      "term": "Acceptable use policy (AUP)",
+      "definition": "Rules for how employees may behave on the organization's network and computer systems, with the consequences for breaking them; employees sign it to show they understand its rules.",
+      "objectives": ["5.1", "5.1.b"],
+      "units": ["14.1.1"],
+      "reference": { "source": "certmaster", "section": "14.1.1", "title": "Policies" }
+    },
+    {
+      "id": "s-u14-f005",
+      "term": "Information security policies",
+      "definition": "Rules an organization creates so that every IT user complies with its requirements for protecting the data stored in its environment or anywhere within its sphere of authority.",
+      "objectives": ["5.1", "5.1.b"],
+      "units": ["14.1.1"],
+      "reference": { "source": "certmaster", "section": "14.1.1", "title": "Policies" }
+    },
+    {
+      "id": "s-u14-f006",
+      "term": "Business continuity (policy)",
+      "definition": "A policy on the critical processes that must keep operating during and after a major disruption, instead of on restoring operations once it is over.",
+      "objectives": ["5.1", "5.1.b"],
+      "units": ["14.1.1"],
+      "reference": { "source": "certmaster", "section": "14.1.1", "title": "Policies" }
+    },
+    {
+      "id": "s-u14-f007",
+      "term": "Disaster recovery (policy)",
+      "definition": "A policy detailing the steps to restore operations as quickly and efficiently as possible after a catastrophic event, rather than keeping critical processes running during it.",
+      "objectives": ["5.1", "5.1.b"],
+      "units": ["14.1.1"],
+      "reference": { "source": "certmaster", "section": "14.1.1", "title": "Policies" }
+    },
+    {
+      "id": "s-u14-f008",
+      "term": "Incident response (policy)",
+      "definition": "A policy on what to do after a breach or cyberattack: the steps for identifying, investigating, controlling, and mitigating its impact, and for communicating about it inside and outside the organization.",
+      "objectives": ["5.1", "5.1.b"],
+      "units": ["14.1.1"],
+      "reference": { "source": "certmaster", "section": "14.1.1", "title": "Policies" }
+    },
+    {
+      "id": "s-u14-f009",
+      "term": "Software development lifecycle (SDLC)",
+      "definition": "A policy governing how the organization builds programs, with a structured plan of stages from requirement analysis to maintenance after deployment, so its work meets its efficiency, reliability, and security standards.",
+      "objectives": ["5.1", "5.1.b"],
+      "units": ["14.1.1"],
+      "reference": { "source": "certmaster", "section": "14.1.1", "title": "Policies" }
+    },
+    {
+      "id": "s-u14-f010",
+      "term": "Change management",
+      "definition": "The formal way modifications to IT systems and software are requested, reviewed, approved, put in place, and documented, each with a rollback plan, so they do not hurt security, service availability, or performance.",
+      "objectives": ["5.1", "5.1.b", "5.1.d"],
+      "units": ["14.1.1", "14.1.2", "14.2.1"],
+      "reference": { "source": "certmaster", "section": "14.1.1", "title": "Policies" }
+    },
+    {
+      "id": "s-u14-f011",
+      "term": "Standards",
+      "definition": "Statements that define the expected outcome of a task; they focus on implementation, while policies focus on business practices.",
+      "objectives": ["5.1", "5.1.c"],
+      "units": ["14.1.3"],
+      "reference": { "source": "certmaster", "section": "14.1.3", "title": "Standards" }
+    },
+    {
+      "id": "s-u14-f012",
+      "term": "Password standards",
+      "definition": "Internal technical requirements for how systems store, transmit, and reset sign-in secrets, so every system handles them in the same consistent way.",
+      "objectives": ["5.1", "5.1.c"],
+      "units": ["14.1.3"],
+      "reference": { "source": "certmaster", "section": "14.1.3", "title": "Standards" }
+    },
+    {
+      "id": "s-u14-f013",
+      "term": "Access control standards",
+      "definition": "Internal requirements that make sure only authorized people can reach the systems and data they need to do their jobs, protecting sensitive information and preventing accidental changes.",
+      "objectives": ["5.1", "5.1.c"],
+      "units": ["14.1.3"],
+      "reference": { "source": "certmaster", "section": "14.1.3", "title": "Standards" }
+    },
+    {
+      "id": "s-u14-f014",
+      "term": "Physical security standards",
+      "definition": "Requirements that protect data centers, computer rooms, wiring closets, cabling, hardware, and the people who use them, such as card entry to buildings and server rooms.",
+      "objectives": ["5.1", "5.1.c"],
+      "units": ["14.1.3"],
+      "reference": { "source": "certmaster", "section": "14.1.3", "title": "Standards" }
+    },
+    {
+      "id": "s-u14-f015",
+      "term": "Encryption standards",
+      "definition": "Requirements naming the acceptable cipher suites and algorithms, so data stays protected both at rest and in transit.",
+      "objectives": ["5.1", "5.1.c"],
+      "units": ["14.1.3"],
+      "reference": { "source": "certmaster", "section": "14.1.3", "title": "Standards" }
+    },
+    {
+      "id": "s-u14-f016",
+      "term": "Procedures",
+      "definition": "Step-by-step instructions and checklists that turn policy into action, so a task is completed in a way that complies with policy; onboarding, offboarding, and playbooks are examples.",
+      "objectives": ["5.1", "5.1.d"],
+      "units": ["14.1.2"],
+      "reference": { "source": "certmaster", "section": "14.1.2", "title": "Procedures" }
+    },
+    {
+      "id": "s-u14-f017",
+      "term": "Onboarding",
+      "definition": "Welcoming a new employee, supplier, or contractor, with HR and IT working together to create the account and assign the appropriate privileges so the credentials are known only to that user.",
+      "objectives": ["5.1", "5.1.d"],
+      "units": ["14.1.2"],
+      "reference": { "source": "certmaster", "section": "14.1.2", "title": "Procedures" }
+    },
+    {
+      "id": "s-u14-f018",
+      "term": "Offboarding",
+      "definition": "Making sure a departing employee leaves securely: disabling the user account and privileges, and keeping the company's files that the person encrypted or password-protected accessible.",
+      "objectives": ["5.1", "5.1.d"],
+      "units": ["14.1.2"],
+      "reference": { "source": "certmaster", "section": "14.1.2", "title": "Procedures" }
+    },
+    {
+      "id": "s-u14-f019",
+      "term": "Playbooks",
+      "definition": "A central collection of well-defined, standardized strategies and tactics that keeps work consistent and preserves what the organization knows; most vital in incident response, guiding quick decisions under stress.",
+      "objectives": ["5.1", "5.1.d"],
+      "units": ["14.1.2"],
+      "reference": { "source": "certmaster", "section": "14.1.2", "title": "Procedures" }
+    },
+    {
+      "id": "s-u14-f020",
+      "term": "Regulatory (external considerations)",
+      "definition": "Rules that governments and oversight agencies set to protect the confidentiality, integrity, and availability of data and systems, covering areas like breach notification, with heavy fines or prison for not complying.",
+      "objectives": ["5.1", "5.1.e"],
+      "units": ["14.1.4"],
+      "reference": { "source": "certmaster", "section": "14.1.4", "title": "Legal Environment" }
+    },
+    {
+      "id": "s-u14-f021",
+      "term": "Legal (external considerations)",
+      "definition": "Liability under laws and contracts that governance must turn into operational controls; showing due diligence matters, since negligence can bring criminal and civil penalties.",
+      "objectives": ["5.1", "5.1.e"],
+      "units": ["14.1.4"],
+      "reference": { "source": "certmaster", "section": "14.1.4", "title": "Legal Environment" }
+    },
+    {
+      "id": "s-u14-f022",
+      "term": "Industry (external considerations)",
+      "definition": "Laws and regulations that govern how data is handled and protected within one sector, such as healthcare, financial services, or education.",
+      "objectives": ["5.1", "5.1.e"],
+      "units": ["14.1.4"],
+      "reference": { "source": "certmaster", "section": "14.1.4", "title": "Legal Environment" }
+    },
+    {
+      "id": "s-u14-f023",
+      "term": "Local/regional (external considerations)",
+      "definition": "Laws that apply only within a state, province, or even a city, rather than to a whole country, especially in large countries like the United States.",
+      "objectives": ["5.1", "5.1.e"],
+      "units": ["14.1.4"],
+      "reference": { "source": "certmaster", "section": "14.1.4", "title": "Legal Environment" }
+    },
+    {
+      "id": "s-u14-f024",
+      "term": "National (external considerations)",
+      "definition": "Country-level laws that protect citizens' data; their scope differs from country to country, and an organization must obey them in every country where it operates.",
+      "objectives": ["5.1", "5.1.e"],
+      "units": ["14.1.4"],
+      "reference": { "source": "certmaster", "section": "14.1.4", "title": "Legal Environment" }
+    },
+    {
+      "id": "s-u14-f025",
+      "term": "Global (external considerations)",
+      "definition": "Laws with international reach that protect the privacy of the people they cover no matter where the organization handling their data is based.",
+      "objectives": ["5.1", "5.1.e"],
+      "units": ["14.1.4"],
+      "reference": { "source": "certmaster", "section": "14.1.4", "title": "Legal Environment" }
+    },
+    {
+      "id": "s-u14-f026",
+      "term": "Monitoring and revision",
+      "definition": "A continuous, cyclical governance process of regularly reviewing policies, procedures, standards, and legal compliance practices for effectiveness and updating them, with training to tell staff what changed.",
+      "objectives": ["5.1", "5.1.f"],
+      "units": ["14.1.5"],
+      "reference": { "source": "certmaster", "section": "14.1.5", "title": "Governance and Accountability" }
+    },
+    {
+      "id": "s-u14-f027",
+      "term": "Boards (governance boards)",
+      "definition": "A group of high-level executives and outside stakeholders with the final decision-making authority, who set strategic direction and policies, oversee security controls, and judge how well the program works.",
+      "objectives": ["5.1", "5.1.g"],
+      "units": ["14.1.5"],
+      "reference": { "source": "certmaster", "section": "14.1.5", "title": "Governance and Accountability" }
+    },
+    {
+      "id": "s-u14-f028",
+      "term": "Committees (governance committees)",
+      "definition": "Specialized groups of subject matter experts, operational leaders, and department representatives who give the governance board in-depth analysis and recommendations on specific issues.",
+      "objectives": ["5.1", "5.1.g"],
+      "units": ["14.1.5"],
+      "reference": { "source": "certmaster", "section": "14.1.5", "title": "Governance and Accountability" }
+    },
+    {
+      "id": "s-u14-f029",
+      "term": "Government entities",
+      "definition": "Specialized public agencies that fill the role of governance committees for a country, with security oversight duties that differ between countries and jurisdictions.",
+      "objectives": ["5.1", "5.1.g"],
+      "units": ["14.1.5"],
+      "reference": { "source": "certmaster", "section": "14.1.5", "title": "Governance and Accountability" }
+    },
+    {
+      "id": "s-u14-f030",
+      "term": "Centralized (governance structure)",
+      "definition": "A model where one core group or department holds most decision-making authority, sets policies, and controls budget and staff, keeping practices consistent and uniform across the whole organization.",
+      "objectives": ["5.1", "5.1.g"],
+      "units": ["14.1.5"],
+      "reference": { "source": "certmaster", "section": "14.1.5", "title": "Governance and Accountability" }
+    },
+    {
+      "id": "s-u14-f031",
+      "term": "Decentralized (governance structure)",
+      "definition": "A model that spreads decision-making authority across different groups or departments, each controlling its own resources, so choices fit each unit's needs and priorities.",
+      "objectives": ["5.1", "5.1.g"],
+      "units": ["14.1.5"],
+      "reference": { "source": "certmaster", "section": "14.1.5", "title": "Governance and Accountability" }
+    },
+    {
+      "id": "s-u14-f032",
+      "term": "Owners (data owners)",
+      "definition": "A high-ranking employee, such as a director or vice president, ultimately responsible for protecting the data, who sets its classification, decides who may access it, and chooses its level of protection.",
+      "objectives": ["5.1", "5.1.h"],
+      "units": ["14.1.5"],
+      "reference": { "source": "certmaster", "section": "14.1.5", "title": "Governance and Accountability" }
+    },
+    {
+      "id": "s-u14-f033",
+      "term": "Controllers (data controllers)",
+      "definition": "The role that identifies the purposes, conditions, and means of processing personal data and makes sure that processing meets all legal requirements.",
+      "objectives": ["5.1", "5.1.h"],
+      "units": ["14.1.5"],
+      "reference": { "source": "certmaster", "section": "14.1.5", "title": "Governance and Accountability" }
+    },
+    {
+      "id": "s-u14-f034",
+      "term": "Processors (data processors)",
+      "definition": "The party, often an outside company, that handles personal data on behalf of the controller and follows the rules the owner and controller set for it.",
+      "objectives": ["5.1", "5.1.h"],
+      "units": ["14.1.5"],
+      "reference": { "source": "certmaster", "section": "14.1.5", "title": "Governance and Accountability" }
+    },
+    {
+      "id": "s-u14-f035",
+      "term": "Custodians/stewards",
+      "definition": "The role, usually filled by the IT department, that keeps the data safe in storage and transport, applies business rules, enforces the controls the owner and controller set, and reports signs of an incident.",
+      "objectives": ["5.1", "5.1.h"],
+      "units": ["14.1.5"],
+      "reference": { "source": "certmaster", "section": "14.1.5", "title": "Governance and Accountability" }
+    },
+    {
+      "id": "s-u14-f036",
+      "term": "Approval process",
+      "definition": "The stages a proposed change goes through before work begins: a request for change (RFC) stating its purpose, scope, and impact, review by a change manager or committee, then formal sign-off by stakeholders.",
+      "objectives": ["1.3", "1.3.a"],
+      "units": ["14.2.1"],
+      "reference": { "source": "certmaster", "section": "14.2.1", "title": "Change Management Programs" }
+    },
+    {
+      "id": "s-u14-f037",
+      "term": "Ownership (change management)",
+      "definition": "The person or group mainly responsible for carrying out a specific change and accountable for it going as planned, for managing its risks, and for its communication and training.",
+      "objectives": ["1.3", "1.3.a"],
+      "units": ["14.2.1"],
+      "reference": { "source": "certmaster", "section": "14.2.1", "title": "Change Management Programs" }
+    },
+    {
+      "id": "s-u14-f038",
+      "term": "Stakeholders",
+      "definition": "Everyone affected by or interested in a change; involving them helps find hidden risks and builds acceptance, and keeping them informed helps the change go smoothly.",
+      "objectives": ["1.3", "1.3.a"],
+      "units": ["14.2.1"],
+      "reference": { "source": "certmaster", "section": "14.2.1", "title": "Change Management Programs" }
+    },
+    {
+      "id": "s-u14-f039",
+      "term": "Impact analysis (change management)",
+      "definition": "Identifying and assessing what a proposed change could affect before it is made, including individual users, business processes, and interconnected systems.",
+      "objectives": ["1.3", "1.3.a"],
+      "units": ["14.2.1"],
+      "reference": { "source": "certmaster", "section": "14.2.1", "title": "Change Management Programs" }
+    },
+    {
+      "id": "s-u14-f040",
+      "term": "Test results",
+      "definition": "The findings from trying a change in a separate environment before it goes live: whether it works as intended without causing issues, and how likely it is to succeed, all without disrupting the business.",
+      "objectives": ["1.3", "1.3.a"],
+      "units": ["14.2.1"],
+      "reference": { "source": "certmaster", "section": "14.2.1", "title": "Change Management Programs" }
+    },
+    {
+      "id": "s-u14-f041",
+      "term": "Backout plan",
+      "definition": "A contingency for reversing a change and returning systems and software to their original state if the change fails, which keeps downtime short and lowers the risk of data loss.",
+      "objectives": ["1.3", "1.3.a"],
+      "units": ["14.2.1", "14.1.2"],
+      "reference": { "source": "certmaster", "section": "14.2.1", "title": "Change Management Programs" }
+    },
+    {
+      "id": "s-u14-f042",
+      "term": "Maintenance window",
+      "definition": "A predefined, recurring time frame for putting changes in place, usually scheduled during periods of low activity, when authorized downtime will disrupt the business least.",
+      "objectives": ["1.3", "1.3.a"],
+      "units": ["14.2.1", "14.1.2"],
+      "reference": { "source": "certmaster", "section": "14.2.1", "title": "Change Management Programs" }
+    },
+    {
+      "id": "s-u14-f043",
+      "term": "Standard operating procedure (SOP)",
+      "definition": "In change management, detailed written instructions for routine operations or changes, usually developed during testing, so the staff carrying out a change follow the same steps and make fewer errors.",
+      "objectives": ["1.3", "1.3.a"],
+      "units": ["14.2.1"],
+      "reference": { "source": "certmaster", "section": "14.2.1", "title": "Change Management Programs" }
+    },
+    {
+      "id": "s-u14-f044",
+      "term": "Allow lists (change management)",
+      "definition": "A record of approved software, hardware, and low-risk change types that skip the full change process. As a technical control built on file hashes, it can stop patched programs from running, since a patch changes a program's hash.",
+      "objectives": ["1.3", "1.3.b"],
+      "units": ["14.2.2"],
+      "reference": { "source": "certmaster", "section": "14.2.2", "title": "Allowed and Blocked Changes" }
+    },
+    {
+      "id": "s-u14-f045",
+      "term": "Deny lists (change management)",
+      "definition": "Explicitly blocked software, hardware, and people not authorized to approve changes, plus high-risk changes that must always take the full process; as a technical control, its effects belong in the test plan.",
+      "objectives": ["1.3", "1.3.b"],
+      "units": ["14.2.2"],
+      "reference": { "source": "certmaster", "section": "14.2.2", "title": "Allowed and Blocked Changes" }
+    },
+    {
+      "id": "s-u14-f046",
+      "term": "Restricted activities",
+      "definition": "Actions or changes that need extra scrutiny, strict controls, or a higher level of approval because they could affect critical systems, sensitive data, or regulatory compliance.",
+      "objectives": ["1.3", "1.3.b"],
+      "units": ["14.2.2"],
+      "reference": { "source": "certmaster", "section": "14.2.2", "title": "Allowed and Blocked Changes" }
+    },
+    {
+      "id": "s-u14-f047",
+      "term": "Downtime",
+      "definition": "Time a service or application cannot be used; change management puts planned outages in maintenance windows or off-peak hours and warns stakeholders.",
+      "objectives": ["1.3", "1.3.b"],
+      "units": ["14.2.3"],
+      "reference": { "source": "certmaster", "section": "14.2.3", "title": "Restarts, Dependencies, and Downtime" }
+    },
+    {
+      "id": "s-u14-f048",
+      "term": "Service restart",
+      "definition": "Stopping and starting a background program so configuration changes take effect, during which any programs that depend on it may also go down.",
+      "objectives": ["1.3", "1.3.b"],
+      "units": ["14.2.3"],
+      "reference": { "source": "certmaster", "section": "14.2.3", "title": "Restarts, Dependencies, and Downtime" }
+    },
+    {
+      "id": "s-u14-f049",
+      "term": "Application restart",
+      "definition": "Closing and reopening a program, typically needed after a software upgrade or patch, especially a major version update, so the changes apply and the updated version is fully functional.",
+      "objectives": ["1.3", "1.3.b"],
+      "units": ["14.2.3"],
+      "reference": { "source": "certmaster", "section": "14.2.3", "title": "Restarts, Dependencies, and Downtime" }
+    },
+    {
+      "id": "s-u14-f050",
+      "term": "Legacy applications",
+      "definition": "Business-critical programs built on outdated technology, often poorly documented or heavily customized and usually without vendor support, so new updates may be incompatible and any change needs extensive testing.",
+      "objectives": ["1.3", "1.3.b"],
+      "units": ["14.2.3"],
+      "reference": { "source": "certmaster", "section": "14.2.3", "title": "Restarts, Dependencies, and Downtime" }
+    },
+    {
+      "id": "s-u14-f051",
+      "term": "Dependencies",
+      "definition": "The other software, interfaces, and services that a service or program needs to work, so restarting one, such as a database server, can disrupt everything relying on it and make a change take longer.",
+      "objectives": ["1.3", "1.3.b"],
+      "units": ["14.2.3"],
+      "reference": { "source": "certmaster", "section": "14.2.3", "title": "Restarts, Dependencies, and Downtime" }
+    },
+    {
+      "id": "s-u14-f052",
+      "term": "Documentation (change management)",
+      "definition": "Change management's requirement that every change be recorded and that all records it affects be reviewed and brought up to date as part of the change.",
+      "objectives": ["1.3", "1.3.c"],
+      "units": ["14.2.4"],
+      "reference": { "source": "certmaster", "section": "14.2.4", "title": "Documentation and Version Control" }
+    },
+    {
+      "id": "s-u14-f053",
+      "term": "Updating diagrams",
+      "definition": "Revising the drawings of a system's architecture and process flows whenever a significant change is made to a process, system, or application, so they show its current state.",
+      "objectives": ["1.3", "1.3.c"],
+      "units": ["14.2.4"],
+      "reference": { "source": "certmaster", "section": "14.2.4", "title": "Documentation and Version Control" }
+    },
+    {
+      "id": "s-u14-f054",
+      "term": "Updating policies/procedures",
+      "definition": "A change management step: after a specific change, reviewing the written rules and step-by-step instructions it affects and revising them to match the new processes or controls.",
+      "objectives": ["1.3", "1.3.c"],
+      "units": ["14.2.4"],
+      "reference": { "source": "certmaster", "section": "14.2.4", "title": "Documentation and Version Control" }
+    },
+    {
+      "id": "s-u14-f055",
+      "term": "Version control",
+      "definition": "Tracking and managing changes to documents, code, or other important data: it keeps a history, lets only approved changes in, allows a quick return to an earlier copy, and prevents use of outdated ones.",
+      "objectives": ["1.3", "1.3.d"],
+      "units": ["14.2.4"],
+      "reference": { "source": "certmaster", "section": "14.2.4", "title": "Documentation and Version Control" }
+    },
+    {
+      "id": "s-u14-f056",
+      "term": "Automation",
+      "definition": "Using tools and scripts to carry out tasks such as applying patches across all systems uniformly, which enforces policies consistently, cuts human error and implementation time, and leaves a clear audit trail.",
+      "objectives": ["4.7"],
+      "units": ["14.3.1", "14.3.2"],
+      "reference": { "source": "certmaster", "section": "14.3.1", "title": "Automation and Scripting" }
+    },
+    {
+      "id": "s-u14-f057",
+      "term": "Orchestration",
+      "definition": "Coordinating automated tasks across different systems and software tools into one workflow, such as alerting the team and opening tickets when a threat is detected, without human intervention.",
+      "objectives": ["4.7"],
+      "units": ["14.3.2", "14.3.1"],
+      "reference": { "source": "certmaster", "section": "14.3.2", "title": "Automation and Orchestration Implementation" }
+    },
+    {
+      "id": "s-u14-f058",
+      "term": "User provisioning",
+      "definition": "Creating, modifying, or deleting accounts and access rights across IT systems, a basic task that automation and scripting make faster and more consistent, with fewer errors and better compliance.",
+      "objectives": ["4.7", "4.7.a"],
+      "units": ["14.3.1"],
+      "reference": { "source": "certmaster", "section": "14.3.1", "title": "Automation and Scripting" }
+    },
+    {
+      "id": "s-u14-f059",
+      "term": "Guard rails",
+      "definition": "Automated controls that monitor and enforce compliance with security policies, so risky activities and behavior are prevented or flagged for review.",
+      "objectives": ["4.7", "4.7.a"],
+      "units": ["14.3.1"],
+      "reference": { "source": "certmaster", "section": "14.3.1", "title": "Automation and Scripting" }
+    },
+    {
+      "id": "s-u14-f060",
+      "term": "Security groups",
+      "definition": "Sets that define which resources a user or system can access; managing them with automation is more efficient and cuts the risk of unauthorized access or excessive permissions.",
+      "objectives": ["4.7", "4.7.a"],
+      "units": ["14.3.1"],
+      "reference": { "source": "certmaster", "section": "14.3.1", "title": "Automation and Scripting" }
+    },
+    {
+      "id": "s-u14-f061",
+      "term": "Ticket creation",
+      "definition": "Monitoring systems opening support requests on their own for the incidents they detect, with automation routing each by set criteria to the right team or person to resolve it.",
+      "objectives": ["4.7", "4.7.a"],
+      "units": ["14.3.1"],
+      "reference": { "source": "certmaster", "section": "14.3.1", "title": "Automation and Scripting" }
+    },
+    {
+      "id": "s-u14-f062",
+      "term": "Escalation",
+      "definition": "Automatically raising critical issues, such as incidents that need a specialized team, so they receive immediate attention.",
+      "objectives": ["4.7", "4.7.a"],
+      "units": ["14.3.1"],
+      "reference": { "source": "certmaster", "section": "14.3.1", "title": "Automation and Scripting" }
+    },
+    {
+      "id": "s-u14-f063",
+      "term": "Enabling/disabling services and access",
+      "definition": "Routine work analysts can script: turning system functions on or off and switching existing permissions on or off, which frees time for more strategic analysis.",
+      "objectives": ["4.7", "4.7.a"],
+      "units": ["14.3.1"],
+      "reference": { "source": "certmaster", "section": "14.3.1", "title": "Automation and Scripting" }
+    },
+    {
+      "id": "s-u14-f064",
+      "term": "Continuous integration and testing",
+      "definition": "A practice where developers regularly merge their code into the main branch and each merge is checked automatically to detect and even fix problems from combining code, improving code quality and speeding up development.",
+      "objectives": ["4.7", "4.7.a"],
+      "units": ["14.3.1"],
+      "reference": { "source": "certmaster", "section": "14.3.1", "title": "Automation and Scripting" }
+    },
+    {
+      "id": "s-u14-f065",
+      "term": "Integrations and Application programming interfaces (APIs)",
+      "definition": "Connections that let different software systems communicate and interact; automation can tie these interactions into seamless workflows and build more complex systems on them.",
+      "objectives": ["4.7", "4.7.a"],
+      "units": ["14.3.1"],
+      "reference": { "source": "certmaster", "section": "14.3.1", "title": "Automation and Scripting" }
+    },
+    {
+      "id": "s-u14-f066",
+      "term": "Efficiency/time saving",
+      "definition": "A benefit of automation: repetitive tasks get done quickly and consistently and configurations deploy fast, so routine jobs finish sooner and use fewer resources.",
+      "objectives": ["4.7", "4.7.b"],
+      "units": ["14.3.2"],
+      "reference": { "source": "certmaster", "section": "14.3.2", "title": "Automation and Orchestration Implementation" }
+    },
+    {
+      "id": "s-u14-f067",
+      "term": "Enforcing baselines",
+      "definition": "A benefit of automation: configuration management tools override unauthorized changes to endpoints, holding each to a well-defined set of approved settings.",
+      "objectives": ["4.7", "4.7.b"],
+      "units": ["14.3.2"],
+      "reference": { "source": "certmaster", "section": "14.3.2", "title": "Automation and Orchestration Implementation" }
+    },
+    {
+      "id": "s-u14-f068",
+      "term": "Standard infrastructure configurations",
+      "definition": "A benefit of automation: the same predefined settings deployed across all network hardware and systems, making the setup consistent and accurate and making auditing and change tracking easier.",
+      "objectives": ["4.7", "4.7.b"],
+      "units": ["14.3.2"],
+      "reference": { "source": "certmaster", "section": "14.3.2", "title": "Automation and Orchestration Implementation" }
+    },
+    {
+      "id": "s-u14-f069",
+      "term": "Scaling in a secure manner",
+      "definition": "A benefit of automation: new resources are quick to deploy and set up, and automated settings keep newly added hardware up to date and protected as the network grows.",
+      "objectives": ["4.7", "4.7.b"],
+      "units": ["14.3.2"],
+      "reference": { "source": "certmaster", "section": "14.3.2", "title": "Automation and Orchestration Implementation" }
+    },
+    {
+      "id": "s-u14-f070",
+      "term": "Employee retention",
+      "definition": "A benefit of automation: taking over repetitive tasks eases operator fatigue and frees staff for more rewarding tasks, raising job satisfaction and helping keep them.",
+      "objectives": ["4.7", "4.7.b"],
+      "units": ["14.3.2"],
+      "reference": { "source": "certmaster", "section": "14.3.2", "title": "Automation and Orchestration Implementation" }
+    },
+    {
+      "id": "s-u14-f071",
+      "term": "Reaction time",
+      "definition": "A benefit of orchestration: threats are detected and handled faster, since coordinated automated steps start at once instead of waiting for a person to notice and act.",
+      "objectives": ["4.7", "4.7.b"],
+      "units": ["14.3.2"],
+      "reference": { "source": "certmaster", "section": "14.3.2", "title": "Automation and Orchestration Implementation" }
+    },
+    {
+      "id": "s-u14-f072",
+      "term": "Workforce multiplier",
+      "definition": "A benefit of automation: it takes on repetitive tasks and lightens the team's burden, so the same staff get more done with fewer human errors and can focus on harder problems that need human judgment.",
+      "objectives": ["4.7", "4.7.b"],
+      "units": ["14.3.2"],
+      "reference": { "source": "certmaster", "section": "14.3.2", "title": "Automation and Orchestration Implementation" }
+    },
+    {
+      "id": "s-u14-f073",
+      "term": "Complexity (automation and orchestration)",
+      "definition": "A challenge of automation: it needs a deep understanding of the organization's systems, processes, and interdependencies, and a poorly planned strategy makes systems harder to manage and maintain.",
+      "objectives": ["4.7", "4.7.c"],
+      "units": ["14.3.2"],
+      "reference": { "source": "certmaster", "section": "14.3.2", "title": "Automation and Orchestration Implementation" }
+    },
+    {
+      "id": "s-u14-f074",
+      "term": "Cost (automation and orchestration)",
+      "definition": "A challenge of automation: high up-front spending to buy or build tools, fit them into existing systems, and train staff, plus continuing expense for software maintenance and upgrades.",
+      "objectives": ["4.7", "4.7.c"],
+      "units": ["14.3.2"],
+      "reference": { "source": "certmaster", "section": "14.3.2", "title": "Automation and Orchestration Implementation" }
+    },
+    {
+      "id": "s-u14-f075",
+      "term": "Single point of failure (automation and orchestration)",
+      "definition": "A challenge of automation: if one critical automated system or process breaks down, the problem can reach many areas of the organization, causing widespread trouble.",
+      "objectives": ["4.7", "4.7.c"],
+      "units": ["14.3.2"],
+      "reference": { "source": "certmaster", "section": "14.3.2", "title": "Automation and Orchestration Implementation" }
+    },
+    {
+      "id": "s-u14-f076",
+      "term": "Technical debt",
+      "definition": "A challenge of automation: tools put in place in a hurry leave poorly documented code, brittle integrations, or poor upkeep, which over time cause instability and problems much like those of legacy systems.",
+      "objectives": ["4.7", "4.7.c"],
+      "units": ["14.3.2"],
+      "reference": { "source": "certmaster", "section": "14.3.2", "title": "Automation and Orchestration Implementation" }
+    },
+    {
+      "id": "s-u14-f077",
+      "term": "Ongoing supportability",
+      "definition": "A challenge of automation: automated systems need regular updates, patches, process reviews, and continuing education, or their benefits wear away.",
+      "objectives": ["4.7", "4.7.c"],
+      "units": ["14.3.2"],
+      "reference": { "source": "certmaster", "section": "14.3.2", "title": "Automation and Orchestration Implementation" }
+    }
+  ]
+}
