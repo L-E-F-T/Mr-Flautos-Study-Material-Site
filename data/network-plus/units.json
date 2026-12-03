@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/units.schema.json",
   "courseware": "Network+ CertMaster Learn 9.1",
-  "source": "Mapped from the Network+ CertMaster Learn 9.1 page printouts (Book\\bySubunit, printed 8/14/26 to 9/28/26) for Units 1.0 to 7.0; for Unit 8.0, from its unit and lesson page printouts and 17 section printouts (Book\\bySubunit, printed 2026-11-19) and 16 sections split from its chapter PDF; and from the chapter PDFs (Book\\byUnit) for Units 9.0 to 14.0. Lesson objectives come from each lesson's \"Exam Objectives Covered\" box (the chapter's \"Objectives Covered\" box for Units 9.0 to 14.0), plus every objective whose Lesson Index in B.1.3 names the lesson.",
-  "notes": "Only printed reading sections are listed, so section numbers skip where CertMaster has a video, lab, or activity, or a number it skips (2.4.7 is one). 0.0 Network+ CertMaster Perform (the course introduction), the exam pages B.1.2 and B.1.3, and each unit's last lesson, Additional Resources, are left out because they have no reading. Unit 8.0 also lists 16 sections that are not printed yet (8.1.4, 8.1.7, 8.1.8, 8.2.1 to 8.2.4, 8.3.1, 8.4.1 to 8.4.5, 8.5.3, 8.6.3, and 8.6.4): their text is split from the chapter PDF by section, and their numbers and titles were checked against the CertMaster platform's table of contents (2026-11-19) and CertMaster's course outline. Units 9.0 to 14.0 have their units and lessons from the chapter PDFs, with \"sections\": [] until Mr. Flauto prints those units. Each lesson's objectives are its \"Exam Objectives Covered\" box plus every objective whose B.1.3 Lesson Index names the lesson (Mr. Flauto's decision, 2026-11-14); lesson 13.1 prints no Objectives Covered box in its chapter, so its objectives come from the Lesson Index alone. No unit or lesson is marked notOnExam, because lesson 1.4 teaches objective 5.1 (the troubleshooting methodology).",
+  "source": "Mapped from the Network+ CertMaster Learn 9.1 page printouts (Book\\bySubunit, printed 8/14/26 to 9/28/26) for Units 1.0 to 7.0; for Unit 8.0, from its unit and lesson page printouts and 17 section printouts (Book\\bySubunit, printed 2026-11-19) and 16 sections split from its chapter PDF; for Unit 9.0, from its unit and lesson page printouts and 14 section printouts (Book\\bySubunit, printed 2026-11-19) and 4 sections split from its chapter PDF; and from the chapter PDFs (Book\\byUnit) for Units 10.0 to 14.0. Lesson objectives come from each lesson's \"Exam Objectives Covered\" box (the chapter's \"Objectives Covered\" box for Units 10.0 to 14.0), plus every objective whose Lesson Index in B.1.3 names the lesson.",
+  "notes": "Only printed reading sections are listed, so section numbers skip where CertMaster has a video, lab, or activity, or a number it skips (2.4.7 is one). 0.0 Network+ CertMaster Perform (the course introduction), the exam pages B.1.2 and B.1.3, and each unit's last lesson, Additional Resources, are left out because they have no reading. Unit 8.0 also lists 16 sections that are not printed yet (8.1.4, 8.1.7, 8.1.8, 8.2.1 to 8.2.4, 8.3.1, 8.4.1 to 8.4.5, 8.5.3, 8.6.3, and 8.6.4): their text is split from the chapter PDF by section, and their numbers and titles were checked against the CertMaster platform's table of contents (2026-11-19) and CertMaster's course outline. Unit 9.0 also lists 4 sections that are not printed yet (9.1.1, 9.3.1, 9.5.1, and 9.5.2): their text is split from the chapter PDF by section, and their numbers and titles were checked against CertMaster's course outline (2026-12-03). Units 10.0 to 14.0 have their units and lessons from the chapter PDFs, with \"sections\": [] until Mr. Flauto prints those units. Each lesson's objectives are its \"Exam Objectives Covered\" box plus every objective whose B.1.3 Lesson Index names the lesson (Mr. Flauto's decision, 2026-11-14); lesson 13.1 prints no Objectives Covered box in its chapter, so its objectives come from the Lesson Index alone. No unit or lesson is marked notOnExam, because lesson 1.4 teaches objective 5.1 (the troubleshooting methodology).",
   "units": [
     {
       "id": "1.0",
@@ -600,31 +600,54 @@
           "id": "9.1",
           "title": "Security Concepts",
           "objectives": ["4.1"],
-          "sections": []
+          "sections": [
+            { "id": "9.1.1", "title": "Common Security Terminology" },
+            { "id": "9.1.2", "title": "Security Audits and Assessments" },
+            { "id": "9.1.3", "title": "Regulatory Compliance" },
+            { "id": "9.1.4", "title": "Encryption" },
+            { "id": "9.1.5", "title": "Vulnerability and Exploit Types" },
+            { "id": "9.1.6", "title": "Deception Technologies" }
+          ]
         },
         {
           "id": "9.2",
           "title": "Network Threats and Attacks",
           "objectives": ["4.1", "4.2"],
-          "sections": []
+          "sections": [
+            { "id": "9.2.1", "title": "Threat Types and Assessment" },
+            { "id": "9.2.2", "title": "Attack Types" },
+            { "id": "9.2.3", "title": "Distributed DoS Attacks and Botnets" },
+            { "id": "9.2.4", "title": "Malware Attacks" }
+          ]
         },
         {
           "id": "9.3",
           "title": "Spoofing Attacks",
           "objectives": ["4.1", "4.2", "5.5"],
-          "sections": []
+          "sections": [
+            { "id": "9.3.1", "title": "On-Path Attacks" },
+            { "id": "9.3.4", "title": "MAC Flooding Attack" },
+            { "id": "9.3.6", "title": "VLAN Hopping Attacks" }
+          ]
         },
         {
           "id": "9.4",
           "title": "Rogue System Attacks",
           "objectives": ["4.2", "5.5"],
-          "sections": []
+          "sections": [
+            { "id": "9.4.1", "title": "Rogue Devices and Services" },
+            { "id": "9.4.2", "title": "Rogue DHCP" },
+            { "id": "9.4.4", "title": "DNS Attacks" }
+          ]
         },
         {
           "id": "9.5",
           "title": "Social Engineering",
           "objectives": ["4.2"],
-          "sections": []
+          "sections": [
+            { "id": "9.5.1", "title": "Social Engineering Attacks" },
+            { "id": "9.5.2", "title": "Password Attacks" }
+          ]
         }
       ]
     },

@@ -1,0 +1,2491 @@
+{
+  "$schema": "../../../schemas/question-pack.schema.json",
+  "pack": { "id": "unit-09", "title": "Unit 9.0 Explaining Network Security Concepts", "reviewed": false, "notes": "WIP: written without class materials; needs a pass once they are made." },
+  "questions": [
+    {
+      "id": "n-u09-q001",
+      "stem": "A county's IT manager has found many unpatched vulnerabilities on the servers that hold its tax records, but there is time to patch only a few this month. Which of the following should the manager weigh for each vulnerability to choose which ones to patch?",
+      "choices": [
+        { "id": "a", "text": "Likelihood" },
+        { "id": "b", "text": "Maturity level" },
+        { "id": "c", "text": "Risk posture" },
+        { "id": "d", "text": "Impact" },
+        { "id": "e", "text": "Non-repudiation" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.1",
+        "title": "Common Security Terminology",
+        "quote": "",
+        "find": "likelihood and impact (or consequence)"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q45" }
+    },
+    {
+      "id": "n-u09-q002",
+      "stem": "A water utility's pump control server and its staff newsletter server have the same unpatched flaw, and an attack through that flaw is just as likely on either one. Which of the following is true of the pump control server?",
+      "choices": [
+        { "id": "a", "text": "It has a higher risk than the newsletter server" },
+        { "id": "b", "text": "It faces a greater threat than the newsletter server" },
+        { "id": "c", "text": "It has the same risk as the newsletter server" },
+        { "id": "d", "text": "It has a worse vulnerability than the newsletter server" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.1",
+        "title": "Common Security Terminology",
+        "quote": "",
+        "find": "threat actor exercising a vulnerability"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q46" }
+    },
+    {
+      "id": "n-u09-q003",
+      "stem": "A developer finds that a clinic's scheduling app crashes when a very long name is typed into its search box, whether by a patient's mistake or by an attacker on purpose. Which of the following BEST describes this flaw?",
+      "choices": [
+        { "id": "a", "text": "Exploit" },
+        { "id": "b", "text": "Attack vector" },
+        { "id": "c", "text": "Threat actor" },
+        { "id": "d", "text": "Vulnerability" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.1",
+        "title": "Common Security Terminology",
+        "quote": "",
+        "find": "weakness that could be accidentally triggered"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q87" }
+    },
+    {
+      "id": "n-u09-q004",
+      "stem": "A bakery's website runs an old version of a shopping cart plug-in with a known flaw, and a criminal group has been breaking into other sites that use that version. Which of the following BEST describes the threat in this situation?",
+      "choices": [
+        { "id": "a", "text": "The group's potential to use the flaw and break into the site" },
+        { "id": "b", "text": "The flaw in the old version of the shopping cart plug-in" },
+        { "id": "c", "text": "How likely a break-in is and how much harm it would do" },
+        { "id": "d", "text": "The checkout page that the group would use to get into the site" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.1",
+        "title": "Common Security Terminology",
+        "quote": "",
+        "find": "potential for someone or something"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q55" }
+    },
+    {
+      "id": "n-u09-q005",
+      "stem": "Only a company's payroll staff may see its salary records, so the file server denies access when a sales clerk tries to open them. Which part of the CIA triad does the file server protect?",
+      "choices": [
+        { "id": "a", "text": "Confidentiality" },
+        { "id": "b", "text": "Privacy" },
+        { "id": "c", "text": "Integrity" },
+        { "id": "d", "text": "Availability" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.1",
+        "title": "Common Security Terminology",
+        "quote": "",
+        "find": "certain information should only be known"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 7 Q15" }
+    },
+    {
+      "id": "n-u09-q006",
+      "stem": "Which of the following incidents at a hotel is a loss of confidentiality?",
+      "choices": [
+        { "id": "a", "text": "Malware quietly changes the room rates in the booking system" },
+        { "id": "b", "text": "A power failure takes the booking server offline for a day" },
+        { "id": "c", "text": "A flood of requests makes the hotel's website fail for guests" },
+        { "id": "d", "text": "A sniffer on the guest Wi-Fi captures a password sent in cleartext" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.1",
+        "title": "Common Security Terminology",
+        "quote": "",
+        "find": "Confidentiality means that certain information"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q185" }
+    },
+    {
+      "id": "n-u09-q007",
+      "stem": "A hospital's policy requires that lab results be stored and sent exactly as the lab entered them, and that only approved staff may change a result. Which element of the CIA triad does this policy address?",
+      "choices": [
+        { "id": "a", "text": "Confidentiality" },
+        { "id": "b", "text": "Availability" },
+        { "id": "c", "text": "Non-repudiation" },
+        { "id": "d", "text": "Integrity" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.1",
+        "title": "Common Security Terminology",
+        "quote": "",
+        "find": "intended and that any modification"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q38" }
+    },
+    {
+      "id": "n-u09-q008",
+      "stem": "A school district's IT director says that availability is the top security goal for its online grade book. Which of the following would show that this goal is being met?",
+      "choices": [
+        { "id": "a", "text": "Teachers can reach the grades to view or change them" },
+        { "id": "b", "text": "Students cannot see the grades of other students" },
+        { "id": "c", "text": "Grades can change only with a teacher's approval" },
+        { "id": "d", "text": "Grade data is kept only on servers inside the state" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.1",
+        "title": "Common Security Terminology",
+        "quote": "",
+        "find": "information is accessible to those authorized"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q4" }
+    },
+    {
+      "id": "n-u09-q009",
+      "stem": "A veterinary clinic's IT contractor sets up drive encryption, file hashing, and nightly backups for the clinic's records. Which of the following BEST describes these measures?",
+      "choices": [
+        { "id": "a", "text": "Risk factors" },
+        { "id": "b", "text": "Mission essential functions" },
+        { "id": "c", "text": "Regulatory requirements" },
+        { "id": "d", "text": "Security controls" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.2",
+        "title": "Security Audits and Assessments",
+        "quote": "",
+        "find": "referred to as security controls"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q22" }
+    },
+    {
+      "id": "n-u09-q010",
+      "stem": "A credit union's own IT staff review its systems for risk factors and check that enough controls are in place. Which of the following BEST describes this review?",
+      "choices": [
+        { "id": "a", "text": "A compliance audit by external auditors" },
+        { "id": "b", "text": "An internal security audit" },
+        { "id": "c", "text": "A business impact analysis" },
+        { "id": "d", "text": "A threat assessment" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.e"],
+      "units": ["9.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.3",
+        "title": "Regulatory Compliance",
+        "quote": "",
+        "find": "Internal security audits assess risk factors"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q30" }
+    },
+    {
+      "id": "n-u09-q011",
+      "stem": "A medical billing company's IT manager is listing the security tasks planned for next year. Which of the following tasks is a matter of regulatory compliance?",
+      "choices": [
+        { "id": "a", "text": "Encrypting patient data because a state law requires it" },
+        { "id": "b", "text": "Adding a honeypot to watch for attackers on the network" },
+        { "id": "c", "text": "Following best practices from a framework the company picked" },
+        { "id": "d", "text": "Running a business impact analysis of a possible outage" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.e"],
+      "units": ["9.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.3",
+        "title": "Regulatory Compliance",
+        "quote": "",
+        "find": "Regulatory compliance imposes externally determined"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q24" }
+    },
+    {
+      "id": "n-u09-q012",
+      "stem": "A clothing store's IT manager is checking the store's records for personally identifiable information (PII). Which of the following is PII?",
+      "choices": [
+        { "id": "a", "text": "The main phone number listed for the store" },
+        { "id": "b", "text": "The street address of the store's warehouse" },
+        { "id": "c", "text": "The MAC address of each cash register" },
+        { "id": "d", "text": "The cell phone number of each cashier" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.e"],
+      "units": ["9.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.3",
+        "title": "Regulatory Compliance",
+        "quote": "",
+        "find": "used to identify, contact"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q19" }
+    },
+    {
+      "id": "n-u09-q013",
+      "stem": "A private college turns on a setting in its cloud service that keeps student records stored and processed only in data centers inside the United States. Which of the following BEST describes this setting?",
+      "choices": [
+        { "id": "a", "text": "Data at rest" },
+        { "id": "b", "text": "Data sovereignty" },
+        { "id": "c", "text": "Data in use" },
+        { "id": "d", "text": "Data locality" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.e"],
+      "units": ["9.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.3",
+        "title": "Regulatory Compliance",
+        "quote": "",
+        "find": "boundaries based on national or state"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q10" }
+    },
+    {
+      "id": "n-u09-q014",
+      "stem": "A chain of bike shops in Ohio will stop using a payment service and start processing its customers' credit card transactions itself. Which of the following must the chain do?",
+      "choices": [
+        { "id": "a", "text": "Store each customer's PIN to verify later purchases" },
+        { "id": "b", "text": "Adopt the PCI DSS to protect its cardholder data" },
+        { "id": "c", "text": "Get each customer's informed consent under the GDPR" },
+        { "id": "d", "text": "Keep all of its card data on servers inside Ohio" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.e"],
+      "units": ["9.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.3",
+        "title": "Regulatory Compliance",
+        "quote": "",
+        "find": "must adopt the PCI DSS"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q9" }
+    },
+    {
+      "id": "n-u09-q015",
+      "stem": "An animal shelter in Spain keeps the names, phone numbers, and home addresses of the people who adopt its pets. Which of the following sets the rules for how the shelter collects and processes this personal data?",
+      "choices": [
+        { "id": "a", "text": "General Data Protection Regulation (GDPR)" },
+        { "id": "b", "text": "Enterprise risk management (ERM)" },
+        { "id": "c", "text": "Payment Card Industry Data Security Standard (PCI DSS)" },
+        { "id": "d", "text": "Business impact analysis (BIA)" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.e"],
+      "units": ["9.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.3",
+        "title": "Regulatory Compliance",
+        "quote": "",
+        "find": "European Union's General Data Protection Regulation"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q64" }
+    },
+    {
+      "id": "n-u09-q016",
+      "stem": "A bookstore in France collected its customers' email addresses to send order receipts and now wants to use the addresses to advertise a new loyalty program. Which of the following does the GDPR require before the store sends the ads?",
+      "choices": [
+        { "id": "a", "text": "No new step, since the customers already gave their addresses" },
+        { "id": "b", "text": "Informed consent from each customer for the new purpose" },
+        { "id": "c", "text": "A notice that states the new purpose in legal wording" },
+        { "id": "d", "text": "Encryption of the addresses in place of consent" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.e"],
+      "units": ["9.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.3",
+        "title": "Regulatory Compliance",
+        "quote": "",
+        "find": "only for the stated purpose"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q20" }
+    },
+    {
+      "id": "n-u09-q017",
+      "stem": "A German travel company wants to move its EU customers' records to a data center in a country whose privacy laws are much weaker than the EU's. Under the GDPR, which of the following must the company do?",
+      "choices": [
+        { "id": "a", "text": "Encrypt the records so that the GDPR no longer applies to them" },
+        { "id": "b", "text": "Tell customers about the move but give them no way to refuse it" },
+        { "id": "c", "text": "Give contractual safeguards that extend GDPR rights to the customers" },
+        { "id": "d", "text": "Audit the new data center's security controls before the move" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.e"],
+      "units": ["9.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.3",
+        "title": "Regulatory Compliance",
+        "quote": "",
+        "find": "does not provide adequate privacy regulations"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q39" }
+    },
+    {
+      "id": "n-u09-q018",
+      "stem": "A hospital's security team must choose a cryptographic solution for each data state that patient records can be in. Which of the following data states must the team plan for?",
+      "choices": [
+        { "id": "a", "text": "Data in use" },
+        { "id": "b", "text": "Data locality" },
+        { "id": "c", "text": "Data at rest" },
+        { "id": "d", "text": "Data sovereignty" },
+        { "id": "e", "text": "Data in transit" }
+      ],
+      "answer": ["a", "c", "e"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["9.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.4",
+        "title": "Encryption",
+        "quote": "",
+        "find": "Data can be described as being"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 6 Q8" }
+    },
+    {
+      "id": "n-u09-q019",
+      "stem": "Malware on an accounting server is built to copy customer records out of system RAM while the billing application is working on them. Which of the following states of data is this malware targeting?",
+      "choices": [
+        { "id": "a", "text": "Data at rest" },
+        { "id": "b", "text": "Data in transit" },
+        { "id": "c", "text": "Data in use" },
+        { "id": "d", "text": "Data locality" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["9.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.4",
+        "title": "Encryption",
+        "quote": "",
+        "find": "data is present in volatile memory"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q25" }
+    },
+    {
+      "id": "n-u09-q020",
+      "stem": "Before uploading a payroll spreadsheet to a shared folder, an accountant runs it through an encryption algorithm so that only coworkers who hold the right key can read it. Which of the following does the accountant upload?",
+      "choices": [
+        { "id": "a", "text": "The spreadsheet's plaintext" },
+        { "id": "b", "text": "The spreadsheet's hash" },
+        { "id": "c", "text": "The spreadsheet's ciphertext" },
+        { "id": "d", "text": "The spreadsheet's key" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["9.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.4",
+        "title": "Encryption",
+        "quote": "",
+        "find": "plaintext into a ciphertext"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q12" }
+    },
+    {
+      "id": "n-u09-q021",
+      "stem": "A web developer must protect a database field so that the app can later show the field's original value to authorized staff. Which of the following should the developer use?",
+      "choices": [
+        { "id": "a", "text": "An encryption algorithm, because its ciphertext can be decrypted with the key" },
+        { "id": "b", "text": "A hash algorithm, because its hash can be converted back with the key" },
+        { "id": "c", "text": "A hash algorithm, because its hash has a fixed length" },
+        { "id": "d", "text": "An encryption algorithm, because its ciphertext has a fixed length" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["9.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.4",
+        "title": "Encryption",
+        "quote": "",
+        "find": "decrypted using a key linked"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q73" }
+    },
+    {
+      "id": "n-u09-q022",
+      "stem": "A law firm keeps a cryptographic hash of each signed contract, and months later a new hash of one contract does not match the one on file. Which of the following does this MOST likely show?",
+      "choices": [
+        { "id": "a", "text": "The contract has been opened by an unauthorized user" },
+        { "id": "b", "text": "The contract has been modified at some point" },
+        { "id": "c", "text": "The contract has been decrypted without its key" },
+        { "id": "d", "text": "The contract has been copied to another server" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["9.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.4",
+        "title": "Encryption",
+        "quote": "",
+        "find": "can prove the integrity of data"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q42" }
+    },
+    {
+      "id": "n-u09-q023",
+      "stem": "Each night, a company sends payroll records from its head office to a branch office across a WAN link. Which of the following terms describe the state of the records while they cross the link?",
+      "choices": [
+        { "id": "a", "text": "Data at rest" },
+        { "id": "b", "text": "Data in transit" },
+        { "id": "c", "text": "Data in processing" },
+        { "id": "d", "text": "Data in use" },
+        { "id": "e", "text": "Data in motion" }
+      ],
+      "answer": ["b", "e"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["9.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.4",
+        "title": "Encryption",
+        "quote": "",
+        "find": "data is transmitted over a network"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q24" }
+    },
+    {
+      "id": "n-u09-q024",
+      "stem": "A dental office's imaging software sends X-ray files over the network from each exam room to a server in the back office. Which of the following would BEST protect the files while they are on their way to the server?",
+      "choices": [
+        { "id": "a", "text": "A cryptographic hash of each file" },
+        { "id": "b", "text": "Self-encrypting hard drives" },
+        { "id": "c", "text": "An encrypted file system" },
+        { "id": "d", "text": "TLS encryption" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["9.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.4",
+        "title": "Encryption",
+        "quote": "",
+        "find": "Transport Layer Security (TLS) encryption"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q54" }
+    },
+    {
+      "id": "n-u09-q025",
+      "stem": "A company worries that a thief could steal one of its powered-off laptops and copy the customer files from its solid-state drive. Which of the following BEST describes the state of the files at risk?",
+      "choices": [
+        { "id": "a", "text": "Data in motion" },
+        { "id": "b", "text": "Data in processing" },
+        { "id": "c", "text": "Data at rest" },
+        { "id": "d", "text": "Data sovereignty" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["9.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.4",
+        "title": "Encryption",
+        "quote": "",
+        "find": "sort of persistent storage media"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q26" }
+    },
+    {
+      "id": "n-u09-q026",
+      "stem": "A security bulletin warns that a popular email client has a zero-day vulnerability. Which of the following BEST describes the danger to the client's users?",
+      "choices": [
+        { "id": "a", "text": "Attackers can use the flaw now, and no patch exists yet" },
+        { "id": "b", "text": "The flaw comes from weak settings that admins chose" },
+        { "id": "c", "text": "The vendor no longer makes fixes for this version of the client" },
+        { "id": "d", "text": "A patch exists, but users must still install it" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.5",
+        "title": "Vulnerability and Exploit Types",
+        "quote": "",
+        "find": "or can release a patch"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q44" }
+    },
+    {
+      "id": "n-u09-q027",
+      "stem": "A school district's IT team must choose between installing months of missing OS patches on its servers and researching defenses against zero-day exploits. Which of the following is the BEST reason to install the missing patches first?",
+      "choices": [
+        { "id": "a", "text": "Zero-day exploits do little damage when they do occur" },
+        { "id": "b", "text": "Vendors release zero-day patches within a few hours" },
+        { "id": "c", "text": "Installing the missing patches also fixes zero-days" },
+        { "id": "d", "text": "Zero-days are rare, but unpatched systems are very common" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.5",
+        "title": "Vulnerability and Exploit Types",
+        "quote": "",
+        "find": "large number of unpatched or legacy"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q1" }
+    },
+    {
+      "id": "n-u09-q028",
+      "stem": "A coding mistake in a web server program lets anyone skip its login check, and the vendor, which still supports the program, has seen no attacks that use this mistake. Which of the following types of vulnerability is this?",
+      "choices": [
+        { "id": "a", "text": "A zero-day vulnerability" },
+        { "id": "b", "text": "A legacy system vulnerability" },
+        { "id": "c", "text": "A software vulnerability" },
+        { "id": "d", "text": "A misconfiguration vulnerability" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.5",
+        "title": "Vulnerability and Exploit Types",
+        "quote": "",
+        "find": "software vulnerability is a design flaw"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q53" }
+    },
+    {
+      "id": "n-u09-q029",
+      "stem": "A retail chain's security team runs automated scanners that compare the settings on the servers in its 400 stores with a secure baseline. Which of the following is the team performing?",
+      "choices": [
+        { "id": "a", "text": "A threat assessment" },
+        { "id": "b", "text": "A process assessment" },
+        { "id": "c", "text": "A vulnerability assessment" },
+        { "id": "d", "text": "A business impact analysis" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.5",
+        "title": "Vulnerability and Exploit Types",
+        "quote": "",
+        "find": "matches the ideal configuration"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q34" }
+    },
+    {
+      "id": "n-u09-q030",
+      "stem": "A receptionist opens a PDF attached to an email, and code hidden in the PDF uses a flaw in her PDF reader to install a program that records what she types. Which part of this attack is the exploit?",
+      "choices": [
+        { "id": "a", "text": "The email that carried the PDF" },
+        { "id": "b", "text": "The flaw in her PDF reader" },
+        { "id": "c", "text": "The code hidden in the PDF" },
+        { "id": "d", "text": "The program installed on her PC" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.5",
+        "title": "Vulnerability and Exploit Types",
+        "quote": "",
+        "find": "specific code or method of using"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q43" }
+    },
+    {
+      "id": "n-u09-q031",
+      "stem": "A security researcher reports that a flaw in a school's online grading software would let anyone take control of the server it runs on. Which of the following would a threat actor develop to use this flaw against the school?",
+      "choices": [
+        { "id": "a", "text": "A vulnerability" },
+        { "id": "b", "text": "An exploit" },
+        { "id": "c", "text": "A threat" },
+        { "id": "d", "text": "A risk" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.5",
+        "title": "Vulnerability and Exploit Types",
+        "quote": "",
+        "find": "method of using a vulnerability"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q16" }
+    },
+    {
+      "id": "n-u09-q032",
+      "stem": "Malware spread through a museum's network but infected only the computers that had missed last month's operating system patches. Which of the following BEST explains why the patched computers escaped infection?",
+      "choices": [
+        { "id": "a", "text": "The patches encrypted the data at rest so the malware could not read it" },
+        { "id": "b", "text": "The patches closed the software flaw the malware used to install itself" },
+        { "id": "c", "text": "The patches compared those computers' settings with a secure baseline" },
+        { "id": "d", "text": "The patches removed potentially unwanted programs from those computers" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.l"],
+      "units": ["9.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.5",
+        "title": "Vulnerability and Exploit Types",
+        "quote": "",
+        "find": "could allow the installation of malware"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q100" }
+    },
+    {
+      "id": "n-u09-q033",
+      "stem": "A newly hired analyst notices a server named payroll-old that no employee uses and that holds only made-up records, yet the security team monitors it closely. Which of the following is this server MOST likely?",
+      "choices": [
+        { "id": "a", "text": "A rogue device" },
+        { "id": "b", "text": "A honeypot" },
+        { "id": "c", "text": "A legacy system" },
+        { "id": "d", "text": "A vulnerability scanner" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.c"],
+      "units": ["9.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.6",
+        "title": "Deception Technologies",
+        "quote": "",
+        "find": "A honeypot is a decoy computer"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 6 Q68" }
+    },
+    {
+      "id": "n-u09-q034",
+      "stem": "A security team places a honeypot on a closely monitored segment inside its private network, and the honeypot soon logs repeated login attempts from a PC on the accounting subnet. Which of the following is the BEST interpretation of these attempts?",
+      "choices": [
+        { "id": "a", "text": "Accounting staff are using the honeypot for their daily work" },
+        { "id": "b", "text": "The honeypot has started attacking PCs on the accounting subnet" },
+        { "id": "c", "text": "A threat actor may already be active on the accounting subnet" },
+        { "id": "d", "text": "The attempts failed, so the accounting PC needs no follow-up" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.c"],
+      "units": ["9.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.6",
+        "title": "Deception Technologies",
+        "quote": "",
+        "find": "has been able to penetrate"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q45" }
+    },
+    {
+      "id": "n-u09-q035",
+      "stem": "A hospital already has firewalls at its network edge and is deciding whether to add a honeypot. Which of the following would the honeypot add beyond what the firewalls provide?",
+      "choices": [
+        { "id": "a", "text": "Early warning of attacks and insight into how attackers work" },
+        { "id": "b", "text": "Proof that patient records have not been changed" },
+        { "id": "c", "text": "Encryption of patient records as they cross the network" },
+        { "id": "d", "text": "A list of servers whose settings do not match the baseline" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.c"],
+      "units": ["9.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.6",
+        "title": "Deception Technologies",
+        "quote": "",
+        "find": "honeypots provide early warning of attack"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q15" }
+    },
+    {
+      "id": "n-u09-q036",
+      "stem": "A bank's new security plan calls for adding deception technologies to its network. Which of the following would meet this requirement?",
+      "choices": [
+        { "id": "a", "text": "Hashing and encryption" },
+        { "id": "b", "text": "Honeypots and honeynets" },
+        { "id": "c", "text": "Patches and updates" },
+        { "id": "d", "text": "Audits and assessments" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.c"],
+      "units": ["9.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.6",
+        "title": "Deception Technologies",
+        "quote": "",
+        "find": "honeynet is an entire decoy network"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 7 Q53" }
+    },
+    {
+      "id": "n-u09-q037",
+      "stem": "A university adds several honeypots and a honeynet that imitate its real servers and network. Which of the following BEST describes how these decoys affect attackers?",
+      "choices": [
+        { "id": "a", "text": "Attackers are blocked from reaching any of the real servers" },
+        { "id": "b", "text": "Attackers must spend more effort and resources on each attack" },
+        { "id": "c", "text": "Attackers can no longer scan the network for open ports" },
+        { "id": "d", "text": "Attackers give up, since the decoys hold nothing of value" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.c"],
+      "units": ["9.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.6",
+        "title": "Deception Technologies",
+        "quote": "",
+        "find": "cognitive load and resource expenditure"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q65" }
+    },
+    {
+      "id": "n-u09-q038",
+      "stem": "A research lab wants intruders to find what looks like a complete network of servers, workstations, and switches, all of them decoys running in an emulator. Which of the following should the lab set up?",
+      "choices": [
+        { "id": "a", "text": "A botnet" },
+        { "id": "b", "text": "A honeypot" },
+        { "id": "c", "text": "A VLAN" },
+        { "id": "d", "text": "A honeynet" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.c"],
+      "units": ["9.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.6",
+        "title": "Deception Technologies",
+        "quote": "",
+        "find": "honeynet is an entire decoy network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q57" }
+    },
+    {
+      "id": "n-u09-q039",
+      "stem": "A bookkeeper at a moving company uses her own account on the payroll system to give herself an unapproved raise. Which of the following BEST describes this threat?",
+      "choices": [
+        { "id": "a", "text": "An external threat" },
+        { "id": "b", "text": "A spoofing attack" },
+        { "id": "c", "text": "Shadow IT" },
+        { "id": "d", "text": "An insider threat" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.1",
+        "title": "Threat Types and Assessment",
+        "quote": "",
+        "find": "an internal (or insider) threat actor"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 7 Q30" }
+    },
+    {
+      "id": "n-u09-q040",
+      "stem": "A furniture maker's IT manager is teaching staff about insider threats. Which of the following is an insider threat actor?",
+      "choices": [
+        { "id": "a", "text": "A competitor who sends phishing emails to the company's buyers" },
+        { "id": "b", "text": "An attacker who floods the company's website with requests" },
+        { "id": "c", "text": "A visitor who plugs a laptop into a wall jack in the lobby" },
+        { "id": "d", "text": "A supplier's clerk with an account on the company's order system" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.1",
+        "title": "Threat Types and Assessment",
+        "quote": "",
+        "find": "also arise from contractors and business"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q75" }
+    },
+    {
+      "id": "n-u09-q041",
+      "stem": "A threat actor gets into an architecture firm's network by emailing an office assistant a file that installs malware. Which of the following BEST describes this threat actor?",
+      "choices": [
+        { "id": "a", "text": "An insider threat actor, because their malware now runs inside the network" },
+        { "id": "b", "text": "An insider threat actor, because an office assistant opened the file for them" },
+        { "id": "c", "text": "An external threat actor, because they attacked from off site" },
+        { "id": "d", "text": "An external threat actor, because they were never granted access" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.1",
+        "title": "Threat Types and Assessment",
+        "quote": "",
+        "find": "no account or authorized access"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q76" }
+    },
+    {
+      "id": "n-u09-q042",
+      "stem": "Before a credit union launches online banking, its security team performs a threat assessment. Which of the following will this assessment MOST likely produce?",
+      "choices": [
+        { "id": "a", "text": "A profile of each type of threat actor and its capabilities" },
+        { "id": "b", "text": "A list of each server's settings that differ from its baseline" },
+        { "id": "c", "text": "An estimate of the losses each threat scenario could cause" },
+        { "id": "d", "text": "A report on whether card data is handled as PCI DSS requires" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.1",
+        "title": "Threat Types and Assessment",
+        "quote": "",
+        "find": "process of identifying threat sources"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q146" }
+    },
+    {
+      "id": "n-u09-q043",
+      "stem": "A security vendor's analysts study the tools and methods a ransomware gang uses and publish reports on them for the vendor's customers. Which of the following BEST describes this work?",
+      "choices": [
+        { "id": "a", "text": "Footprinting" },
+        { "id": "b", "text": "Threat research" },
+        { "id": "c", "text": "Vulnerability assessment" },
+        { "id": "d", "text": "Posture assessment" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.1",
+        "title": "Threat Types and Assessment",
+        "quote": "",
+        "find": "is a counterintelligence gathering effort"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q111" }
+    },
+    {
+      "id": "n-u09-q044",
+      "stem": "An analyst is sorting the attacks listed in a retailer's yearly security report. Which of the following should the analyst NOT classify as denial of service (DoS) attacks?",
+      "choices": [
+        { "id": "a", "text": "Cutting the fiber cable that links two of the retailer's stores" },
+        { "id": "b", "text": "Searching the retailer's trash for printed network diagrams" },
+        { "id": "c", "text": "Using spoofed DNS queries to flood the retailer's website with replies" },
+        { "id": "d", "text": "Cracking stolen password hashes with a list of common words" },
+        { "id": "e", "text": "Flooding the web server with SYN requests that are never completed" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["9.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.2",
+        "title": "Attack Types",
+        "quote": "",
+        "find": "at a given host to fail"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q93" }
+    },
+    {
+      "id": "n-u09-q045",
+      "stem": "A ticket agency's web server was attacked in several different ways this year. Which of the following attacks was a resource exhaustion DoS?",
+      "choices": [
+        { "id": "a", "text": "An attacker sent more requests than the server's CPU and memory could handle" },
+        { "id": "b", "text": "An attacker got into the server room and switched off the server's power" },
+        { "id": "c", "text": "An attacker sent crafted input that crashed the server through a design flaw" },
+        { "id": "d", "text": "An attacker sent probes to learn which of the server's ports accept connections" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["9.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.2",
+        "title": "Attack Types",
+        "quote": "",
+        "find": "service by using up CPU"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q115" }
+    },
+    {
+      "id": "n-u09-q046",
+      "stem": "A vandal cuts the network cabling behind a county library, and the library cannot reach the county's servers for the rest of the day. Which of the following BEST describes this attack?",
+      "choices": [
+        { "id": "a", "text": "A reflection or amplification DoS" },
+        { "id": "b", "text": "A blinding attack" },
+        { "id": "c", "text": "A physical DoS" },
+        { "id": "d", "text": "A resource exhaustion DoS" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["9.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.2",
+        "title": "Attack Types",
+        "quote": "",
+        "find": "physical DoS attack might involve cutting"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q83" }
+    },
+    {
+      "id": "n-u09-q047",
+      "stem": "A company's Internet provider filters out flood traffic before it reaches the company's web servers. Which of the following DoS attacks would this filtering NOT prevent?",
+      "choices": [
+        { "id": "a", "text": "A distributed DoS" },
+        { "id": "b", "text": "A SYN flood" },
+        { "id": "c", "text": "A reflection or amplification DoS" },
+        { "id": "d", "text": "A physical DoS" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["9.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.2",
+        "title": "Attack Types",
+        "quote": "",
+        "find": "physical DoS attack might involve cutting"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q71" }
+    },
+    {
+      "id": "n-u09-q048",
+      "stem": "A security report classifies last week's incident as a spoofing attack. Which of the following BEST describes what the attacker did?",
+      "choices": [
+        { "id": "a", "text": "Used up a server's bandwidth so users could not reach it" },
+        { "id": "b", "text": "Disguised their identity so their traffic seemed legitimate" },
+        { "id": "c", "text": "Cracked password hashes by trying every combination" },
+        { "id": "d", "text": "Read a server's banners to learn its software version" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2"],
+      "units": ["9.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.2",
+        "title": "Attack Types",
+        "quote": "",
+        "find": "threat actor disguises their identity"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q87" }
+    },
+    {
+      "id": "n-u09-q049",
+      "stem": "A bank's security team is reviewing last month's attacks. Which of the following was NOT a spoofing attack?",
+      "choices": [
+        { "id": "a", "text": "An attacker set up a website made to look like the bank's real site" },
+        { "id": "b", "text": "An attacker sent packets with a partner bank's IP address as the source" },
+        { "id": "c", "text": "An attacker probed the bank's servers to find which ports were open" },
+        { "id": "d", "text": "An attacker sent ARP replies claiming the default gateway's IP address" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2"],
+      "units": ["9.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.2",
+        "title": "Attack Types",
+        "quote": "",
+        "find": "source of network information is forged"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q112" }
+    },
+    {
+      "id": "n-u09-q050",
+      "stem": "A college's firewall log shows one outside host trying to connect to a server's FTP, SSH, Telnet, SMTP, and hundreds of other services, one right after another. Which of the following attacks is MOST likely taking place?",
+      "choices": [
+        { "id": "a", "text": "A SYN flood" },
+        { "id": "b", "text": "A port scan" },
+        { "id": "c", "text": "A brute force attack" },
+        { "id": "d", "text": "An on-path attack" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2"],
+      "units": ["9.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.2",
+        "title": "Attack Types",
+        "quote": "",
+        "find": "Port scanning specifically aims to enumerate"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q139" }
+    },
+    {
+      "id": "n-u09-q051",
+      "stem": "Customers report that an online bookstore's website has become very slow, and the administrator suspects a DDoS attack. Which of the following findings would BEST support this suspicion?",
+      "choices": [
+        { "id": "a", "text": "Connection attempts to hundreds of the server's ports from one address" },
+        { "id": "b", "text": "A surge of requests arriving from a single address outside the network" },
+        { "id": "c", "text": "A surge of requests arriving at once from thousands of different addresses" },
+        { "id": "d", "text": "Several IP addresses mapped to one MAC address in the server's ARP cache" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["9.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.3",
+        "title": "Distributed DoS Attacks and Botnets",
+        "quote": "",
+        "find": "launched simultaneously by multiple hosts"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q151" }
+    },
+    {
+      "id": "n-u09-q052",
+      "stem": "A company's web server is the target of a SYN flood attack. Which of the following BEST describes what the attacker is doing?",
+      "choices": [
+        { "id": "a", "text": "Flooding a switch with frames until its MAC address table is full" },
+        { "id": "b", "text": "Sending unsolicited ARP replies that claim the web server's IP address" },
+        { "id": "c", "text": "Overloading a logging system with events to hide another attack" },
+        { "id": "d", "text": "Starting TCP handshakes from spoofed addresses and never sending the final ACK" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["9.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.3",
+        "title": "Distributed DoS Attacks and Botnets",
+        "quote": "",
+        "find": "withholding the client's ACK packet"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q104" }
+    },
+    {
+      "id": "n-u09-q053",
+      "stem": "A SYN flood keeps the queue of pending connections on an online store's web server full for an hour. Which of the following will the store's customers MOST likely experience?",
+      "choices": [
+        { "id": "a", "text": "The site does not respond to their requests" },
+        { "id": "b", "text": "Their traffic to the site passes through the attacker's host" },
+        { "id": "c", "text": "The site's name leads them to a rogue copy of the site" },
+        { "id": "d", "text": "Their passwords for the site are read from cleartext traffic" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["9.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.3",
+        "title": "Distributed DoS Attacks and Botnets",
+        "quote": "",
+        "find": "the server is unable to respond"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q128" }
+    },
+    {
+      "id": "n-u09-q054",
+      "stem": "A news site's security team is comparing a DDoS attack with a distributed reflection DoS (DRDoS) attack. Which of the following is true of the DRDoS attack but NOT of the DDoS attack?",
+      "choices": [
+        { "id": "a", "text": "The flood reaches the victim from many different hosts" },
+        { "id": "b", "text": "The victim's address is spoofed in requests to other servers" },
+        { "id": "c", "text": "The flood can use up the victim's network bandwidth" },
+        { "id": "d", "text": "The attack can be launched from a botnet of zombie hosts" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["9.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.3",
+        "title": "Distributed DoS Attacks and Botnets",
+        "quote": "",
+        "find": "spoofs the victim's IP address"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q72" }
+    },
+    {
+      "id": "n-u09-q055",
+      "stem": "A threat actor with one home PC wants to flood a store's website with far more traffic than that PC could send by itself. Which of the following attacks would let the actor do this?",
+      "choices": [
+        { "id": "a", "text": "A blinding attack from the actor's PC" },
+        { "id": "b", "text": "A DDoS attack launched from a botnet" },
+        { "id": "c", "text": "A physical DoS on the store's router" },
+        { "id": "d", "text": "A DRDoS attack that uses DNS servers" },
+        { "id": "e", "text": "A MAC flooding attack on the store's switch" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["9.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.3",
+        "title": "Distributed DoS Attacks and Botnets",
+        "quote": "",
+        "find": "with much more limited resources"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q77" }
+    },
+    {
+      "id": "n-u09-q056",
+      "stem": "A college's internet link is completely used up by DNS responses from hundreds of DNS servers, but no host on campus sent the queries they answer. Which of the following attacks is MOST likely occurring?",
+      "choices": [
+        { "id": "a", "text": "DNS server cache poisoning" },
+        { "id": "b", "text": "Media Access Control (MAC) flooding" },
+        { "id": "c", "text": "Distributed reflection DoS (DRDoS)" },
+        { "id": "d", "text": "Blinding attack" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["9.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.3",
+        "title": "Distributed DoS Attacks and Botnets",
+        "quote": "",
+        "find": "responses to bogus DNS queries"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q121" }
+    },
+    {
+      "id": "n-u09-q057",
+      "stem": "An attacker sends DNS queries that spoof a retailer's IP address to many DNS servers, and the replies overwhelm the retailer's network. Which of the following BEST explains why DNS works so well for this attack?",
+      "choices": [
+        { "id": "a", "text": "Each query fills a DNS server's queue of pending connections" },
+        { "id": "b", "text": "Each reply loads false records into the victim's DNS cache" },
+        { "id": "c", "text": "The DNS servers are bots that the attacker controls" },
+        { "id": "d", "text": "Each reply to the victim is much bigger than the query that caused it" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["9.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.3",
+        "title": "Distributed DoS Attacks and Botnets",
+        "quote": "",
+        "find": "while the request is small"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q127" }
+    },
+    {
+      "id": "n-u09-q058",
+      "stem": "Several of a clinic's PCs start sending floods of traffic to the same outside website at the same second, though no one at the clinic is using them. Which of the following BEST explains this activity?",
+      "choices": [
+        { "id": "a", "text": "The PCs are the victims of an on-path attack" },
+        { "id": "b", "text": "The PCs have been compromised and made part of a botnet" },
+        { "id": "c", "text": "The PCs have poisoned entries in their HOSTS files" },
+        { "id": "d", "text": "The PCs have poisoned entries in their ARP caches" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["9.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.3",
+        "title": "Distributed DoS Attacks and Botnets",
+        "quote": "",
+        "find": "botnet is a group of compromised"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q96" }
+    },
+    {
+      "id": "n-u09-q059",
+      "stem": "Investigators find one server that broke into thousands of PCs, installed bot software on them, and later told them all when to flood a target. Which of the following BEST describes this server?",
+      "choices": [
+        { "id": "a", "text": "A zombie in the botnet" },
+        { "id": "b", "text": "A handler in the botnet" },
+        { "id": "c", "text": "A DNS server used to reflect the flood" },
+        { "id": "d", "text": "A honeypot that logs the attack" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["9.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.3",
+        "title": "Distributed DoS Attacks and Botnets",
+        "quote": "",
+        "find": "compromise hundreds, thousands, or even millions"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q132" }
+    },
+    {
+      "id": "n-u09-q060",
+      "stem": "A customer tells a technician that her home network cannot be part of a botnet because it has no computers, only a smart TV, a web-enabled camera, and a home router. Which of the following should the technician tell her?",
+      "choices": [
+        { "id": "a", "text": "Only the router could become a bot, since it connects to the internet" },
+        { "id": "b", "text": "These devices could be targets of a DDoS, but they cannot be bots" },
+        { "id": "c", "text": "Bots must be computers that can run DDoS tools, so she is right" },
+        { "id": "d", "text": "Any of these devices could be compromised and made into a bot" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["9.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.3",
+        "title": "Distributed DoS Attacks and Botnets",
+        "quote": "",
+        "find": "Any type of Internet-enabled device"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q82" }
+    },
+    {
+      "id": "n-u09-q061",
+      "stem": "During a DDoS investigation, an analyst learns that a dental office's PC was one of the zombies used in the attack. Which of the following BEST describes how the attacker made the PC a zombie?",
+      "choices": [
+        { "id": "a", "text": "Installed malware that opens a remote backdoor on the PC" },
+        { "id": "b", "text": "Spoofed the PC's IP address in queries sent to DNS servers" },
+        { "id": "c", "text": "Flooded the PC with SYN requests until it stopped responding" },
+        { "id": "d", "text": "Poisoned the PC's ARP cache to get between it and the router" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["9.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.3",
+        "title": "Distributed DoS Attacks and Botnets",
+        "quote": "",
+        "find": "opens a backdoor remote connection"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q94" }
+    },
+    {
+      "id": "n-u09-q062",
+      "stem": "A hiring manager's files are suddenly locked, and a message on her PC demands payment to unlock them. Which of the following MOST likely allowed this malware to run on her PC?",
+      "choices": [
+        { "id": "a", "text": "She opened an attachment in an email from an outside sender" },
+        { "id": "b", "text": "Her PC leased its IP settings from a rogue DHCP server" },
+        { "id": "c", "text": "A visitor watched her type her password at her desk" },
+        { "id": "d", "text": "A botnet flooded her PC's network link with traffic" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.l"],
+      "units": ["9.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.4",
+        "title": "Malware Attacks",
+        "quote": "",
+        "find": "running a downloaded script, file attachment"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q129" }
+    },
+    {
+      "id": "n-u09-q063",
+      "stem": "An analyst finds malware on a laptop that lets an outside threat actor run commands on the laptop over the internet at any time. Which of the following BEST describes this malware?",
+      "choices": [
+        { "id": "a", "text": "Worm" },
+        { "id": "b", "text": "Virus" },
+        { "id": "c", "text": "Remote access Trojan (RAT)" },
+        { "id": "d", "text": "Potentially unwanted program (PUP)" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.l"],
+      "units": ["9.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.4",
+        "title": "Malware Attacks",
+        "quote": "",
+        "find": "remote access Trojan (RAT) or backdoor"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q94" }
+    },
+    {
+      "id": "n-u09-q064",
+      "stem": "A free game booster really does speed up games, but its installer also quietly adds code that sends the gamer's saved passwords to an unknown server. Which of the following BEST describes the game booster?",
+      "choices": [
+        { "id": "a", "text": "Trojan" },
+        { "id": "b", "text": "Worm" },
+        { "id": "c", "text": "Potentially unwanted program (PUP)" },
+        { "id": "d", "text": "Fileless malware" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.l"],
+      "units": ["9.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.4",
+        "title": "Malware Attacks",
+        "quote": "",
+        "find": "concealed within an installer package"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q117" }
+    },
+    {
+      "id": "n-u09-q065",
+      "stem": "An analyst finds two malware samples on a company's servers: one has infected program files on disk, and the other has infected processes running in system memory. Which of the following BEST identifies the two samples?",
+      "choices": [
+        { "id": "a", "text": "The first is a worm, and the second is a virus" },
+        { "id": "b", "text": "The first is a virus, and the second is a worm" },
+        { "id": "c", "text": "The first is a Trojan, and the second is a PUP" },
+        { "id": "d", "text": "The first is a virus, and the second is a Trojan" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.l"],
+      "units": ["9.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.4",
+        "title": "Malware Attacks",
+        "quote": "",
+        "find": "worms can infect processes running"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q124" }
+    },
+    {
+      "id": "n-u09-q066",
+      "stem": "A new laptop arrives with a shopping toolbar and a coupon app that were installed without the buyer's consent. Which of the following BEST describes this software?",
+      "choices": [
+        { "id": "a", "text": "Trojan" },
+        { "id": "b", "text": "Remote access Trojan (RAT)" },
+        { "id": "c", "text": "Potentially unwanted program (PUP)" },
+        { "id": "d", "text": "Worm" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.l"],
+      "units": ["9.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.4",
+        "title": "Malware Attacks",
+        "quote": "",
+        "find": "perhaps bundled with a new computer"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q148" }
+    },
+    {
+      "id": "n-u09-q067",
+      "stem": "A piece of malware arrives as an email attachment, spreads to other hosts on the network, sets itself to run after each restart, and deletes files on every host it reaches. Which of the following is the malware's payload?",
+      "choices": [
+        { "id": "a", "text": "Spreading to other hosts on the network" },
+        { "id": "b", "text": "Setting itself to run after each restart" },
+        { "id": "c", "text": "Deleting files on every host it reaches" },
+        { "id": "d", "text": "Arriving as an email attachment" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.l"],
+      "units": ["9.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.4",
+        "title": "Malware Attacks",
+        "quote": "",
+        "find": "other than simply replicating or persisting"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q79" }
+    },
+    {
+      "id": "n-u09-q068",
+      "stem": "An analyst investigates attack code that never writes itself to disk and that is recompiled in obfuscated form to avoid detection by scanners. Which of the following BEST describes this code?",
+      "choices": [
+        { "id": "a", "text": "Fileless malware" },
+        { "id": "b", "text": "Worm" },
+        { "id": "c", "text": "Trojan" },
+        { "id": "d", "text": "Potentially unwanted program (PUP)" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.l"],
+      "units": ["9.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.4",
+        "title": "Malware Attacks",
+        "quote": "",
+        "find": "not write its code to disk"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q108" }
+    },
+    {
+      "id": "n-u09-q069",
+      "stem": "Malware on a hospital's file server uses PowerShell and Windows Management Instrumentation (WMI), which are built into the system, to scan the network and copy data out. Which of the following BEST describes this technique?",
+      "choices": [
+        { "id": "a", "text": "Code obfuscation" },
+        { "id": "b", "text": "Live off the land" },
+        { "id": "c", "text": "Registry persistence" },
+        { "id": "d", "text": "Self-replication" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.l"],
+      "units": ["9.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.4",
+        "title": "Malware Attacks",
+        "quote": "",
+        "find": "uses legitimate system scripting tools"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q107" }
+    },
+    {
+      "id": "n-u09-q070",
+      "stem": "An attacker has poisoned the ARP caches on a dental office's subnet so that the default gateway's IP address maps to the attacker's MAC address. Which of the following is the MOST likely result?",
+      "choices": [
+        { "id": "a", "text": "Traffic between hosts on the subnet is sent to the attacker" },
+        { "id": "b", "text": "The switch floods the hosts' unicast traffic out of all its ports" },
+        { "id": "c", "text": "The hosts get new leases that list the attacker as their gateway" },
+        { "id": "d", "text": "Traffic from the hosts to remote networks is sent to the attacker" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.d"],
+      "units": ["9.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.3.1",
+        "title": "On-Path Attacks",
+        "quote": "",
+        "find": "will be sent to the attacker"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q159" }
+    },
+    {
+      "id": "n-u09-q071",
+      "stem": "Hosts on a law firm's LAN suddenly cannot reach any remote network, even by IP address, and a capture shows their outbound packets going to an unknown PC on the LAN that never forwards them. Which of the following BEST describes this attack?",
+      "choices": [
+        { "id": "a", "text": "On-path attack" },
+        { "id": "b", "text": "Denial of service attack" },
+        { "id": "c", "text": "VLAN hopping attack" },
+        { "id": "d", "text": "DNS poisoning attack" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.d"],
+      "units": ["9.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.3.1",
+        "title": "On-Path Attacks",
+        "quote": "",
+        "find": "could also perform a DoS attack"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q163" }
+    },
+    {
+      "id": "n-u09-q072",
+      "stem": "A technician learns that a PC on a clinic's staff subnet has been sending unsolicited ARP replies that claim the router's IP address. Which of the following devices MOST likely saved the forged mapping in their ARP caches?",
+      "choices": [
+        { "id": "a", "text": "All devices in the same broadcast domain as the sender" },
+        { "id": "b", "text": "Only devices that sent an ARP request for the router" },
+        { "id": "c", "text": "All devices on every subnet that the router connects" },
+        { "id": "d", "text": "Only the router whose IP address the replies claim" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.e"],
+      "units": ["9.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.3.1",
+        "title": "On-Path Attacks",
+        "quote": "",
+        "find": "broadcast domain as the rogue host"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q180" }
+    },
+    {
+      "id": "n-u09-q073",
+      "stem": "A penetration tester is hired to carry out ARP spoofing on a test subnet from a laptop. Which of the following will the laptop send?",
+      "choices": [
+        { "id": "a", "text": "Requests that ask every host on the subnet to reply with its MAC address" },
+        { "id": "b", "text": "False replies that map a web server's name to the laptop's own IP address" },
+        { "id": "c", "text": "Frames with two VLAN tag headers that reach a host in another VLAN" },
+        { "id": "d", "text": "Unsolicited replies that map the router's IP address to the laptop's MAC address" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.e"],
+      "units": ["9.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.3.1",
+        "title": "On-Path Attacks",
+        "quote": "",
+        "find": "unsolicited ARP reply packets"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q168" }
+    },
+    {
+      "id": "n-u09-q074",
+      "stem": "A rogue device broadcast forged ARP replies, and hosts on the subnet then saved the forged IP-to-MAC mappings in their ARP caches. Using each term's technical meaning, which of the following labels these two steps correctly?",
+      "choices": [
+        { "id": "a", "text": "The replies are ARP spoofing, and the saved mappings are ARP poisoning" },
+        { "id": "b", "text": "The replies are ARP poisoning, and the saved mappings are ARP spoofing" },
+        { "id": "c", "text": "The replies and the saved mappings are both ARP spoofing" },
+        { "id": "d", "text": "The replies and the saved mappings are both ARP poisoning" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.d", "4.2.e"],
+      "units": ["9.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.3.1",
+        "title": "On-Path Attacks",
+        "quote": "",
+        "find": "ARP spoofing is the broadcast"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q158" }
+    },
+    {
+      "id": "n-u09-q075",
+      "stem": "An administrator suspects that a device on a branch office subnet is impersonating the default gateway by forging the gateway's IP-to-MAC mapping. Which of the following would BEST confirm this?",
+      "choices": [
+        { "id": "a", "text": "Query the DNS server's cached records with nslookup" },
+        { "id": "b", "text": "Check each PC's HOSTS file for suspect entries" },
+        { "id": "c", "text": "Capture network traffic and examine the ARP packets" },
+        { "id": "d", "text": "Check whether the DHCP scope has run out of leases" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.e"],
+      "units": ["9.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.3.1",
+        "title": "On-Path Attacks",
+        "quote": "",
+        "find": "performing network captures and examining ARP"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q171" }
+    },
+    {
+      "id": "n-u09-q076",
+      "stem": "A clerk's PC at an auto parts store sends an order for 10 batteries to the inventory server, but the order arrives as 100 batteries, and neither computer has malware. Which of the following attacks MOST likely changed the order before it reached the server?",
+      "choices": [
+        { "id": "a", "text": "MAC flooding attack" },
+        { "id": "b", "text": "VLAN hopping attack" },
+        { "id": "c", "text": "On-path attack" },
+        { "id": "d", "text": "Phishing attack" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.j"],
+      "units": ["9.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.3.1",
+        "title": "On-Path Attacks",
+        "quote": "",
+        "find": "opportunity to modify the traffic before"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q114" }
+    },
+    {
+      "id": "n-u09-q077",
+      "stem": "A threat actor on a library's public subnet broadcasts unsolicited ARP replies that pair the default gateway's IP address with the threat actor's own MAC address. Which of the following attacks does this make possible?",
+      "choices": [
+        { "id": "a", "text": "STP manipulation attack" },
+        { "id": "b", "text": "SYN flood attack" },
+        { "id": "c", "text": "DHCP starvation attack" },
+        { "id": "d", "text": "On-path attack" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.j"],
+      "units": ["9.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.3.1",
+        "title": "On-Path Attacks",
+        "quote": "",
+        "find": "means of perpetrating an on-path attack"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 9.3.1 (ARP spoofing leads to an on-path attack)" }
+    },
+    {
+      "id": "n-u09-q078",
+      "stem": "A switch at a small manufacturer uses an access control list that allows traffic only from the MAC addresses of approved devices, yet an intruder's laptop is getting through. Which of the following attacks did the intruder MOST likely use?",
+      "choices": [
+        { "id": "a", "text": "IP spoofing" },
+        { "id": "b", "text": "MAC flooding" },
+        { "id": "c", "text": "MAC spoofing" },
+        { "id": "d", "text": "Brute force" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2"],
+      "units": ["9.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.3.1",
+        "title": "On-Path Attacks",
+        "quote": "",
+        "find": "circumvent an access control list"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q79" }
+    },
+    {
+      "id": "n-u09-q079",
+      "stem": "During an approved lab exercise, a student needs a laptop to send frames that use a lab printer's MAC address, even though the laptop's network card has its own burned-in address. Which of the following lets the student do this?",
+      "choices": [
+        { "id": "a", "text": "Packet crafting software that changes the card's MAC address" },
+        { "id": "b", "text": "Unsolicited ARP replies that claim the printer's IP address" },
+        { "id": "c", "text": "A flood of frames that fills the switch's MAC address table" },
+        { "id": "d", "text": "A replacement card with the printer's address burned in" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2"],
+      "units": ["9.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.3.1",
+        "title": "On-Path Attacks",
+        "quote": "",
+        "find": "arbitrary value using packet crafting software"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q156" }
+    },
+    {
+      "id": "n-u09-q080",
+      "stem": "A security analyst confirms that a MAC flooding attack is under way on a school's network. Which of the following is the attack trying to exhaust?",
+      "choices": [
+        { "id": "a", "text": "The pool of addresses a DHCP server can lease" },
+        { "id": "b", "text": "The queue of pending connections on a web server" },
+        { "id": "c", "text": "The memory a switch uses to store its address table" },
+        { "id": "d", "text": "The bandwidth of the school's internet connection" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.c"],
+      "units": ["9.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.3.4",
+        "title": "MAC Flooding Attack",
+        "quote": "",
+        "find": "exhaust the memory used to store"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q164" }
+    },
+    {
+      "id": "n-u09-q081",
+      "stem": "A threat actor plugs a device into an office switch, overwhelms the switch's MAC address table, and then captures frames sent between other hosts. Which of the following BEST explains why the capture works?",
+      "choices": [
+        { "id": "a", "text": "The switch floods unicast frames out of all its ports, like a hub" },
+        { "id": "b", "text": "The hosts map the gateway's IP address to the device's MAC address" },
+        { "id": "c", "text": "The switch makes the device's port a trunk that gets frames from all VLANs" },
+        { "id": "d", "text": "The device becomes the root bridge of the network's spanning tree" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.c"],
+      "units": ["9.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.3.4",
+        "title": "MAC Flooding Attack",
+        "quote": "",
+        "find": "unicast traffic out of all ports"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q190" }
+    },
+    {
+      "id": "n-u09-q082",
+      "stem": "A hospital keeps its medical devices in VLAN 40 and its visitor kiosks in VLAN 90. If a compromised kiosk launches a VLAN hopping attack, which of the following BEST describes the threat?",
+      "choices": [
+        { "id": "a", "text": "Unicast frames in VLAN 90 are flooded out of every port" },
+        { "id": "b", "text": "Frames from the kiosk reach a medical device in VLAN 40" },
+        { "id": "c", "text": "Hosts in VLAN 90 send their gateway traffic to the kiosk" },
+        { "id": "d", "text": "Hosts in VLAN 90 cannot get leases from the DHCP server" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["9.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.3.6",
+        "title": "VLAN Hopping Attacks",
+        "quote": "",
+        "find": "send traffic to a VLAN"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 7 Q63" }
+    },
+    {
+      "id": "n-u09-q083",
+      "stem": "From a device in the default VLAN, a tester sends a frame with two VLAN tag headers, the second one for VLAN 30. Which of the following happens at the first trunk switch that inspects the frame?",
+      "choices": [
+        { "id": "a", "text": "The switch strips the second header and keeps the frame in the default VLAN" },
+        { "id": "b", "text": "The switch strips the first header and forwards the frame toward VLAN 30" },
+        { "id": "c", "text": "The switch strips both headers and forwards the frame toward VLAN 30" },
+        { "id": "d", "text": "The switch turns the tester's port into a trunk for every VLAN" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["9.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.3.6",
+        "title": "VLAN Hopping Attacks",
+        "quote": "",
+        "find": "the frame strips the first header"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q165" }
+    },
+    {
+      "id": "n-u09-q084",
+      "stem": "A security audit warns that an office's 802.1Q switches are open to a double tagging attack. Which of the following does this attack exploit?",
+      "choices": [
+        { "id": "a", "text": "Trunk port negotiation" },
+        { "id": "b", "text": "The MAC address table" },
+        { "id": "c", "text": "The default VLAN" },
+        { "id": "d", "text": "The spanning tree root bridge" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["9.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.3.6",
+        "title": "VLAN Hopping Attacks",
+        "quote": "",
+        "find": "exploits the default VLAN feature"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q153" }
+    },
+    {
+      "id": "n-u09-q085",
+      "stem": "A threat actor who can plug into one network jack at a warehouse wants a device there to receive traffic from every VLAN. Which of the following would the threat actor MOST likely do?",
+      "choices": [
+        { "id": "a", "text": "Send a frame with two VLAN tags from a device in the default VLAN" },
+        { "id": "b", "text": "Attach a device that spoofs a switch and negotiates a trunk port" },
+        { "id": "c", "text": "Broadcast ARP replies that claim the default gateway's IP address" },
+        { "id": "d", "text": "Send bogus DHCP requests until the server's address pool runs out" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["9.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.3.6",
+        "title": "VLAN Hopping Attacks",
+        "quote": "",
+        "find": "spoofs the operation of a switch"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q177" }
+    },
+    {
+      "id": "n-u09-q086",
+      "stem": "A threat actor in one VLAN uses VLAN hopping to send frames to a database server in another VLAN, but the server's replies never come back. Which of the following could the threat actor still do with this attack?",
+      "choices": [
+        { "id": "a", "text": "Learn which of the server's ports accept connections" },
+        { "id": "b", "text": "Identify the server's operating system from its responses" },
+        { "id": "c", "text": "Change the server's traffic before relaying it onward" },
+        { "id": "d", "text": "Make the server unavailable to its legitimate users" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["9.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.3.6",
+        "title": "VLAN Hopping Attacks",
+        "quote": "",
+        "find": "a DoS attack against a host"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q175" }
+    },
+    {
+      "id": "n-u09-q087",
+      "stem": "After a visitor plugs a small switch into a lobby wall jack at an architecture firm, the firm's switches make it the new root bridge, and a laptop on it starts capturing frames from across the network. Which of the following attacks is MOST likely taking place?",
+      "choices": [
+        { "id": "a", "text": "STP manipulation" },
+        { "id": "b", "text": "VLAN hopping" },
+        { "id": "c", "text": "MAC flooding" },
+        { "id": "d", "text": "Rogue DHCP server" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2"],
+      "units": ["9.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.3.6",
+        "title": "VLAN Hopping Attacks",
+        "quote": "",
+        "find": "inserts their switch into the tree"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q187" }
+    },
+    {
+      "id": "n-u09-q088",
+      "stem": "During an audit, a credit union's network administrator lists every server found on the branch's network. Which of the following should the administrator classify as a rogue?",
+      "choices": [
+        { "id": "a", "text": "A DNS server that a loan officer runs on a desktop PC" },
+        { "id": "b", "text": "A DHCP server that IT set up last week but has not patched yet" },
+        { "id": "c", "text": "A decoy server that the network team runs to attract attackers" },
+        { "id": "d", "text": "An IT-managed file server that failed its last vulnerability scan" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.h"],
+      "units": ["9.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.4.1",
+        "title": "Rogue Devices and Services",
+        "quote": "",
+        "find": "isn't under the administrative control"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q195" }
+    },
+    {
+      "id": "n-u09-q089",
+      "stem": "A hospital's network administrator finds a small computer plugged into a wall port in a waiting room, and no one on the network staff set it up or manages it. Which of the following is the MOST likely purpose of this rogue device?",
+      "choices": [
+        { "id": "a", "text": "To lure attackers away from the real servers" },
+        { "id": "b", "text": "To compare each host's settings to a baseline" },
+        { "id": "c", "text": "To act as a backup server if a main one fails" },
+        { "id": "d", "text": "To capture passwords and other sensitive data" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.h"],
+      "units": ["9.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.4.1",
+        "title": "Rogue Devices and Services",
+        "quote": "",
+        "find": "purpose of stealing sensitive information"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q208" }
+    },
+    {
+      "id": "n-u09-q090",
+      "stem": "After finding several rogue devices and services on its network, a manufacturing company's security team sorts them by how each one got there. Which of the following came from an unintentional source?",
+      "choices": [
+        { "id": "a", "text": "A laptop that a contractor set up to spoof a server's address" },
+        { "id": "b", "text": "A PC that an intruder set up to hand out fake DHCP leases" },
+        { "id": "c", "text": "A file server that a disgruntled employee added to copy records" },
+        { "id": "d", "text": "A printer that an engineer bought and added without IT approval" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.h"],
+      "units": ["9.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.4.1",
+        "title": "Rogue Devices and Services",
+        "quote": "",
+        "find": "example of an unintentional insider threat"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q215" }
+    },
+    {
+      "id": "n-u09-q091",
+      "stem": "While auditing a car dealership's 10.12.40.0/24 network, whose only DHCP server is 10.12.40.5, a technician runs ipconfig /all on a sales PC. Which of the following does the output shown MOST likely indicate?",
+      "exhibit": { "type": "text", "text": "C:\\>ipconfig /all\nDHCP Enabled: Yes\nIPv4 Address:\n  172.16.99.44\nSubnet Mask:\n  255.255.255.0\nDefault Gateway:\n  172.16.99.1\nDHCP Server:\n  172.16.99.1\nDNS Servers:\n  172.16.99.1" },
+      "choices": [
+        { "id": "a", "text": "The PC leased its settings from a rogue DHCP server" },
+        { "id": "b", "text": "An attacker is ARP poisoning the PC's default gateway" },
+        { "id": "c", "text": "The PC has a static IP address set by hand" },
+        { "id": "d", "text": "The dealership's DHCP server has the wrong scope" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.h"],
+      "units": ["9.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.4.2",
+        "title": "Rogue DHCP",
+        "quote": "",
+        "find": "with an incorrect IP configuration"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 5 Q100" }
+    },
+    {
+      "id": "n-u09-q092",
+      "stem": "The DHCP server at a school library shows leases for only half of the library's Windows laptops, and the other half cannot reach the catalog even though none of them has a 169.254.x.x address. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "A switching loop has formed between two wall ports" },
+        { "id": "b", "text": "An attacker is MAC flooding the library's main switch" },
+        { "id": "c", "text": "The other half could not get a lease from any DHCP server" },
+        { "id": "d", "text": "A rogue DHCP server is running on the library network" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.h"],
+      "units": ["9.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.4.2",
+        "title": "Rogue DHCP",
+        "quote": "",
+        "find": "they have obtained a lease"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q214" }
+    },
+    {
+      "id": "n-u09-q093",
+      "stem": "An intruder plugs a laptop into a hotel's guest network and runs a DHCP service on it that lists the laptop as the default gateway in each lease. Which of the following is the MOST likely result?",
+      "choices": [
+        { "id": "a", "text": "Guests' laptops give themselves 169.254.x.x addresses" },
+        { "id": "b", "text": "Guests' Internet traffic flows through the laptop" },
+        { "id": "c", "text": "The hotel's switch floods frames out of every port" },
+        { "id": "d", "text": "The hotel's DHCP server runs out of addresses to lease" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.h"],
+      "units": ["9.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.4.2",
+        "title": "Rogue DHCP",
+        "quote": "",
+        "find": "route communications via their machine"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q194" }
+    },
+    {
+      "id": "n-u09-q094",
+      "stem": "A contractor installs a small router for the video system in a museum's conference room and forgets to turn off the router's built-in DHCP server. Which of the following BEST describes this DHCP server?",
+      "choices": [
+        { "id": "a", "text": "A rogue, since an attacker uses it against the network" },
+        { "id": "b", "text": "Not a rogue, as it was only left running by accident" },
+        { "id": "c", "text": "A rogue, even though it was not set up by an attacker" },
+        { "id": "d", "text": "Not a rogue, because it backs up the main DHCP server" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.h"],
+      "units": ["9.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.4.2",
+        "title": "Rogue DHCP",
+        "quote": "",
+        "find": "may be deployed accidentally"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q222" }
+    },
+    {
+      "id": "n-u09-q095",
+      "stem": "A packet capture at a community college shows one laptop sending a steady stream of bogus DHCP requests until the college's DHCP server has no addresses left to lease. Which of the following does this capture show?",
+      "choices": [
+        { "id": "a", "text": "Rogue DHCP server" },
+        { "id": "b", "text": "MAC flooding" },
+        { "id": "c", "text": "DHCP starvation" },
+        { "id": "d", "text": "SYN flood" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2"],
+      "units": ["9.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.4.2",
+        "title": "Rogue DHCP",
+        "quote": "",
+        "find": "bogus requests to use up leases"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q193" }
+    },
+    {
+      "id": "n-u09-q096",
+      "stem": "A threat actor on the same office network as a manager's PC uses ARP poisoning before sending spoofed DNS replies to that PC. Which of the following BEST describes what the ARP poisoning does in this attack?",
+      "choices": [
+        { "id": "a", "text": "It fills the switch's MAC table so it floods all frames" },
+        { "id": "b", "text": "It changes the DNS server listed in the PC's settings" },
+        { "id": "c", "text": "It adds false records to the DNS server's cache" },
+        { "id": "d", "text": "It puts the attacker in the path of the PC's DNS queries" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.d"],
+      "units": ["9.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.4.4",
+        "title": "DNS Attacks",
+        "quote": "",
+        "find": "attacker can use ARP poisoning"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q230" }
+    },
+    {
+      "id": "n-u09-q097",
+      "stem": "Every customer of one regional ISP who types an online shoe store's correct address reaches a look-alike site, while customers of other ISPs reach the real one. Which of the following attacks would MOST likely cause this?",
+      "choices": [
+        { "id": "a", "text": "DNS amplification" },
+        { "id": "b", "text": "DNS poisoning" },
+        { "id": "c", "text": "Typosquatting" },
+        { "id": "d", "text": "Trojan" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.f"],
+      "units": ["9.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.4.4",
+        "title": "DNS Attacks",
+        "quote": "",
+        "find": "directing victims to rogue websites"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q85" }
+    },
+    {
+      "id": "n-u09-q098",
+      "stem": "After an attack on a city zoo's network, staff can still reach the ticketing server by typing 10.66.3.25, but typing tickets.zoo.example takes them to a different server. Which of the following functions did the attacker MOST likely compromise?",
+      "choices": [
+        { "id": "a", "text": "Name resolution" },
+        { "id": "b", "text": "IP-to-MAC address resolution" },
+        { "id": "c", "text": "DHCP address assignment" },
+        { "id": "d", "text": "Switch frame forwarding" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.f"],
+      "units": ["9.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.4.4",
+        "title": "DNS Attacks",
+        "quote": "",
+        "find": "DNS attacks compromise the process"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q86" }
+    },
+    {
+      "id": "n-u09-q099",
+      "stem": "An attacker sends a university's DNS server a recursive query for a name that the attacker's own name server answers while posing as the authoritative server. Which of the following is the attacker MOST likely trying to change?",
+      "choices": [
+        { "id": "a", "text": "The records in the DNS server's cache" },
+        { "id": "b", "text": "The DNS server address set on each client" },
+        { "id": "c", "text": "The HOSTS file on each client computer" },
+        { "id": "d", "text": "The ARP cache on each client computer" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.f"],
+      "units": ["9.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.4.4",
+        "title": "DNS Attacks",
+        "quote": "",
+        "find": "false domain:IP mappings for other domains"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q201" }
+    },
+    {
+      "id": "n-u09-q100",
+      "stem": "While checking a bank teller's PC, a technician finds a HOSTS file entry that maps the bank's intranet name to an unfamiliar public IP address. Which of the following does this finding MOST likely indicate?",
+      "choices": [
+        { "id": "a", "text": "The DNS server's cache has been poisoned" },
+        { "id": "b", "text": "The PC itself has been compromised by an attacker" },
+        { "id": "c", "text": "A rogue DHCP server gave the PC a false DNS server" },
+        { "id": "d", "text": "An attacker is ARP poisoning the PC's subnet" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.f"],
+      "units": ["9.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.4.4",
+        "title": "DNS Attacks",
+        "quote": "",
+        "find": "the machine has been compromised"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q200" }
+    },
+    {
+      "id": "n-u09-q101",
+      "stem": "A capture on a law firm's network shows a host sending forged answers to a user's name lookups, and the user's correctly typed bank address now loads the attacker's page. Which of the following attacks is taking place?",
+      "choices": [
+        { "id": "a", "text": "Typosquatting" },
+        { "id": "b", "text": "Phishing" },
+        { "id": "c", "text": "DNS spoofing" },
+        { "id": "d", "text": "MAC flooding" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.g"],
+      "units": ["9.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.4.4",
+        "title": "DNS Attacks",
+        "quote": "",
+        "find": "using false DNS requests or replies"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q235" }
+    },
+    {
+      "id": "n-u09-q102",
+      "stem": "A security team lists four findings from a DNS incident. In the strict technical sense, which of the following is DNS poisoning rather than DNS spoofing?",
+      "choices": [
+        { "id": "a", "text": "A laptop that answered users' DNS queries with false replies" },
+        { "id": "b", "text": "A laptop that ran a rogue DNS service on the LAN" },
+        { "id": "c", "text": "False records saved in the DNS server's cache" },
+        { "id": "d", "text": "Forged ARP replies that claim the gateway's IP address" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.f", "4.2.g"],
+      "units": ["9.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.4.4",
+        "title": "DNS Attacks",
+        "quote": "",
+        "find": "poisoning is manipulating cached records"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q197" }
+    },
+    {
+      "id": "n-u09-q103",
+      "stem": "On an airport lounge's guest Wi-Fi, the correct name of an airline's website loads a look-alike sign-in page, but the same name loads the real site over cellular data. Which of the following steps would BEST help the lounge's technician confirm DNS spoofing on the Wi-Fi?",
+      "choices": [
+        { "id": "a", "text": "Check the lounge's switch for signs of MAC flooding" },
+        { "id": "b", "text": "Capture the Wi-Fi's DNS traffic to see which hosts reply" },
+        { "id": "c", "text": "Check whether the Wi-Fi's DHCP scope has run out of leases" },
+        { "id": "d", "text": "Scan the Wi-Fi subnet for a rogue DHCP server" },
+        { "id": "e", "text": "Flush the DNS cache on a guest laptop that shows the fake page" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["4.2", "4.2.g"],
+      "units": ["9.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.4.4",
+        "title": "DNS Attacks",
+        "quote": "",
+        "find": "rogue DHCP could be used"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q231" }
+    },
+    {
+      "id": "n-u09-q104",
+      "stem": "A threat actor on a branch office's network uses DNS spoofing so that the usual name of the company's payroll portal now leads to a server the threat actor controls. Which of the following is the MOST likely impact on employees who visit the portal?",
+      "choices": [
+        { "id": "a", "text": "They type their sign-in details into a fake copy of the site" },
+        { "id": "b", "text": "Their PCs are flooded with traffic until they stop responding" },
+        { "id": "c", "text": "Their frames are sent out of every port on the office switch" },
+        { "id": "d", "text": "Their password hashes are cracked from a stolen password file" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.g"],
+      "units": ["9.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.5.1",
+        "title": "Social Engineering Attacks",
+        "quote": "",
+        "find": "their login credentials are captured"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q220" }
+    },
+    {
+      "id": "n-u09-q105",
+      "stem": "A threat actor phones an accountant, claims to be from the company's IT help desk, and says he needs her password to move her full mailbox to a new server. Which of the following BEST describes this attack?",
+      "choices": [
+        { "id": "a", "text": "ARP spoofing" },
+        { "id": "b", "text": "On-path attack" },
+        { "id": "c", "text": "Brute force attack" },
+        { "id": "d", "text": "Social engineering" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.k"],
+      "units": ["9.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.5.1",
+        "title": "Social Engineering Attacks",
+        "quote": "",
+        "find": "one of the basic social engineering"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q99" }
+    },
+    {
+      "id": "n-u09-q106",
+      "stem": "A hospital's security trainer is listing social engineering attacks for a staff session. Which of the following attacks should NOT be on the list?",
+      "choices": [
+        { "id": "a", "text": "Phishing" },
+        { "id": "b", "text": "MAC flooding" },
+        { "id": "c", "text": "Tailgating" },
+        { "id": "d", "text": "Dumpster diving" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.k"],
+      "units": ["9.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.5.1",
+        "title": "Social Engineering Attacks",
+        "quote": "",
+        "find": "unauthorized access to premises or data"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q101" }
+    },
+    {
+      "id": "n-u09-q107",
+      "stem": "A security consultant hired to test a law firm has been told to use only passive social engineering. Which of the following methods may the consultant use?",
+      "choices": [
+        { "id": "a", "text": "Calling staff with a hoax virus alert to get them to act" },
+        { "id": "b", "text": "Pressuring a receptionist with threats to reveal a door code" },
+        { "id": "c", "text": "Searching the office trash for printed client records" },
+        { "id": "d", "text": "Asking an employee to hold the door while carrying boxes" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.k"],
+      "units": ["9.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.5.1",
+        "title": "Social Engineering Attacks",
+        "quote": "",
+        "find": "takes advantage of the unintentional actions"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q276" }
+    },
+    {
+      "id": "n-u09-q108",
+      "stem": "An email that appears to come from a cloud storage provider warns an employee that her files will be deleted unless she signs in through a link, which opens a page made to look like the provider's sign-in page. Which of the following attacks is this?",
+      "choices": [
+        { "id": "a", "text": "Phishing" },
+        { "id": "b", "text": "On-path attack" },
+        { "id": "c", "text": "Shoulder surfing" },
+        { "id": "d", "text": "Brute force attack" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.k"],
+      "units": ["9.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.5.1",
+        "title": "Social Engineering Attacks",
+        "quote": "",
+        "find": "phishing campaigns use a spoof website"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q91" }
+    },
+    {
+      "id": "n-u09-q109",
+      "stem": "A dental office throws out old USB drives and printed patient schedules without wiping or shredding them. Which of the following attacks does this MOST directly expose the office to?",
+      "choices": [
+        { "id": "a", "text": "Shoulder surfing" },
+        { "id": "b", "text": "Dumpster diving" },
+        { "id": "c", "text": "Tailgating" },
+        { "id": "d", "text": "Phishing" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.k"],
+      "units": ["9.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.5.1",
+        "title": "Social Engineering Attacks",
+        "quote": "",
+        "find": "Dumpster diving refers to combing through"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q250" }
+    },
+    {
+      "id": "n-u09-q110",
+      "stem": "A guard sees a man in a parking garage across the street using binoculars to watch employees type their PINs into the keypad at the building's side door. Which of the following attacks is the man MOST likely attempting?",
+      "choices": [
+        { "id": "a", "text": "Tailgating" },
+        { "id": "b", "text": "Piggybacking" },
+        { "id": "c", "text": "Dumpster diving" },
+        { "id": "d", "text": "Shoulder surfing" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.k"],
+      "units": ["9.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.5.1",
+        "title": "Social Engineering Attacks",
+        "quote": "",
+        "find": "a shoulder surfing attack"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q243" }
+    },
+    {
+      "id": "n-u09-q111",
+      "stem": "At a data center, one intruder slips through a badge door right behind an employee who never notices, and a second intruder dressed as a courier asks another employee to hold the door and is let in. Which of the following BEST describes these two attacks?",
+      "choices": [
+        { "id": "a", "text": "The first is piggybacking, and the second is tailgating" },
+        { "id": "b", "text": "Both are tailgating, since each intruder followed an employee" },
+        { "id": "c", "text": "The first is tailgating, and the second is piggybacking" },
+        { "id": "d", "text": "Both are piggybacking, since each one entered a secure area" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.k"],
+      "units": ["9.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.5.1",
+        "title": "Social Engineering Attacks",
+        "quote": "",
+        "find": "secure area with an employee's permission"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q269" }
+    },
+    {
+      "id": "n-u09-q112",
+      "stem": "An administrator configures IPSec between a company's workstations and servers so that all payload data between them is encrypted. Which of the following threats does this BEST protect against?",
+      "choices": [
+        { "id": "a", "text": "A flood of traffic that makes the servers unavailable" },
+        { "id": "b", "text": "A network sniffer recovering users' password hashes" },
+        { "id": "c", "text": "A caller posing as IT support who asks for a password" },
+        { "id": "d", "text": "Malware hidden in a software installer that a user runs" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["9.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.5.2",
+        "title": "Password Attacks",
+        "quote": "",
+        "find": "cannot even recover the password hashes"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q271" }
+    },
+    {
+      "id": "n-u09-q113",
+      "stem": "An auditor's cracking software can run a dictionary attack or a brute force attack against a password hash copied from a server. Which of the following passwords could the brute force attack crack that the dictionary attack would MOST likely miss?",
+      "choices": [
+        { "id": "a", "text": "The name of the user's company" },
+        { "id": "b", "text": "The user's own last name" },
+        { "id": "c", "text": "An ordinary English word" },
+        { "id": "d", "text": "A random string of seven characters" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2"],
+      "units": ["9.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.5.2",
+        "title": "Password Attacks",
+        "quote": "",
+        "find": "one of every possible combination"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q97" }
+    },
+    {
+      "id": "n-u09-q114",
+      "stem": "A school district raises its minimum password length from 6 to 12 characters and requires a mix of letters, numbers, and symbols. Which of the following BEST explains how this protects against brute force attacks?",
+      "choices": [
+        { "id": "a", "text": "It makes the passwords impossible to crack from a hash" },
+        { "id": "b", "text": "It greatly increases the time a cracking attempt takes" },
+        { "id": "c", "text": "It makes the stored hash of each password much longer" },
+        { "id": "d", "text": "It keeps the passwords from being sent over the network" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2"],
+      "units": ["9.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.5.2",
+        "title": "Password Attacks",
+        "quote": "",
+        "find": "passwords increase the amount of time"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q241" }
+    },
+    {
+      "id": "n-u09-q115",
+      "stem": "After stealing a trucking company's password hash file, a threat actor cracked most staff passwords in under an hour, since most were six lowercase letters. Which of the following would BEST protect against this in the future?",
+      "choices": [
+        { "id": "a", "text": "Set up a honeypot to log the next break-in attempt" },
+        { "id": "b", "text": "Send all sign-in traffic through an IPSec tunnel" },
+        { "id": "c", "text": "Train staff never to give their passwords to callers" },
+        { "id": "d", "text": "Require passwords that are longer and more complex" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2"],
+      "units": ["9.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.5.2",
+        "title": "Password Attacks",
+        "quote": "",
+        "find": "Longer and more complex"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q268" }
+    },
+    {
+      "id": "n-u09-q116",
+      "stem": "A threat actor plans to use cracking software to learn the passwords of a car dealership's employees. Which of the following must the threat actor obtain before the software can start?",
+      "choices": [
+        { "id": "a", "text": "The server's key for decrypting the stored hashes" },
+        { "id": "b", "text": "A botnet to split up the cracking work" },
+        { "id": "c", "text": "A copy of the users' password hashes" },
+        { "id": "d", "text": "Administrator access to every user's PC" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2"],
+      "units": ["9.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.5.2",
+        "title": "Password Attacks",
+        "quote": "",
+        "find": "Password cracking software uses various methods"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q248" }
+    },
+    {
+      "id": "n-u09-q117",
+      "stem": "Cracking software compares a stolen hash with the hashes of every entry in a list of common words, pet names, and sports teams. Which of the following methods is the software using?",
+      "choices": [
+        { "id": "a", "text": "Brute force" },
+        { "id": "b", "text": "Impersonation" },
+        { "id": "c", "text": "Dictionary" },
+        { "id": "d", "text": "Shoulder surfing" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2"],
+      "units": ["9.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.5.2",
+        "title": "Password Attacks",
+        "quote": "",
+        "find": "produced by ordinary words found in"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q270" }
+    },
+    {
+      "id": "n-u09-q118",
+      "stem": "A security analyst sniffing a factory's network finds password hashes in the captured frames. Which of the following MOST likely carried the hashes?",
+      "choices": [
+        { "id": "a", "text": "SMB traffic with no encryption configured" },
+        { "id": "b", "text": "IMAP traffic with no encryption configured" },
+        { "id": "c", "text": "Sign-in traffic that sends passwords in Base64" },
+        { "id": "d", "text": "Traffic encrypted end to end with IPSec" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2"],
+      "units": ["9.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.5.2",
+        "title": "Password Attacks",
+        "quote": "",
+        "find": "such as SMB with no encryption"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q266" }
+    }
+  ]
+}

@@ -1,0 +1,390 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-09", "title": "Unit 9.0 Explaining Network Security Concepts", "reviewed": false, "notes": "WIP: written without class materials; needs a pass once they are made." },
+  "flashcards": [
+    {
+      "id": "n-u09-f001",
+      "term": "Logical security",
+      "definition": "Protection that depends on software components rather than on physical measures such as locks and intruder alarms; encryption is one example.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["9.1.4"],
+      "reference": { "source": "certmaster", "section": "9.1.4", "title": "Encryption" }
+    },
+    {
+      "id": "n-u09-f002",
+      "term": "Encryption",
+      "definition": "Converting readable plaintext into ciphertext that can be read again only with the key linked to it, which keeps data confidential as long as only authorized people have that key.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["9.1.4"],
+      "reference": { "source": "certmaster", "section": "9.1.4", "title": "Encryption" }
+    },
+    {
+      "id": "n-u09-f003",
+      "term": "Data in transit (data in motion)",
+      "definition": "The state of data while it is being transmitted over a network, which TLS encryption can protect.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["9.1.4"],
+      "reference": { "source": "certmaster", "section": "9.1.4", "title": "Encryption" }
+    },
+    {
+      "id": "n-u09-f004",
+      "term": "Data at rest",
+      "definition": "The state of data kept in some sort of persistent storage media, which self-encrypting drives or file system or database encryption can protect.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["9.1.4"],
+      "reference": { "source": "certmaster", "section": "9.1.4", "title": "Encryption" }
+    },
+    {
+      "id": "n-u09-f005",
+      "term": "Data in use (data in processing)",
+      "definition": "The state of data while it is present in volatile memory, such as system RAM or CPU registers and cache.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["9.1.4"],
+      "reference": { "source": "certmaster", "section": "9.1.4", "title": "Encryption" }
+    },
+    {
+      "id": "n-u09-f006",
+      "term": "Honeypot",
+      "definition": "A decoy computer system designed to attract attackers, so studying their strategies and tools gives early warning of attack attempts and insight into their behavior.",
+      "objectives": ["4.1", "4.1.c"],
+      "units": ["9.1.6"],
+      "reference": { "source": "certmaster", "section": "9.1.6", "title": "Deception Technologies" }
+    },
+    {
+      "id": "n-u09-f007",
+      "term": "Honeynet",
+      "definition": "An entire decoy network built to attract attackers, set up as an actual network or simulated with an emulator.",
+      "objectives": ["4.1", "4.1.c"],
+      "units": ["9.1.6"],
+      "reference": { "source": "certmaster", "section": "9.1.6", "title": "Deception Technologies" }
+    },
+    {
+      "id": "n-u09-f008",
+      "term": "Deception technologies",
+      "definition": "Cybersecurity resilience tools, such as honeypots and honeynets, that use decoys to raise an attacker's mental effort and resource costs by forcing them to keep changing their tactics.",
+      "objectives": ["4.1", "4.1.c"],
+      "units": ["9.1.6"],
+      "reference": { "source": "certmaster", "section": "9.1.6", "title": "Deception Technologies" }
+    },
+    {
+      "id": "n-u09-f009",
+      "term": "Risk",
+      "definition": "The likelihood and impact of a threat actor exercising a vulnerability; assessing it shows which vulnerabilities to patch first and what extra security measures to add.",
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.1"],
+      "reference": { "source": "certmaster", "section": "9.1.1", "title": "Common Security Terminology" }
+    },
+    {
+      "id": "n-u09-f010",
+      "term": "Vulnerability",
+      "definition": "A weakness that could be accidentally triggered or intentionally exploited to cause a security breach.",
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.1"],
+      "reference": { "source": "certmaster", "section": "9.1.1", "title": "Common Security Terminology" }
+    },
+    {
+      "id": "n-u09-f011",
+      "term": "Exploit",
+      "definition": "The specific code or method of using a vulnerability to gain control of a system or damage it in some way.",
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.5"],
+      "reference": { "source": "certmaster", "section": "9.1.5", "title": "Vulnerability and Exploit Types" }
+    },
+    {
+      "id": "n-u09-f012",
+      "term": "Threat",
+      "definition": "The potential for someone or something to exploit a vulnerability and breach security, intentionally or not; the person or thing posing it is called the actor or agent.",
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.1"],
+      "reference": { "source": "certmaster", "section": "9.1.1", "title": "Common Security Terminology" }
+    },
+    {
+      "id": "n-u09-f013",
+      "term": "CIA triad (Confidentiality, Integrity, and Availability)",
+      "definition": "One of the foundational principles of computer security: the three properties that systems used to store, transmit, and process data must demonstrate.",
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.1"],
+      "reference": { "source": "certmaster", "section": "9.1.1", "title": "Common Security Terminology" }
+    },
+    {
+      "id": "n-u09-f014",
+      "term": "Confidentiality",
+      "definition": "The CIA triad property that certain information should be known only to certain people, keeping it from anyone unauthorized.",
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.1"],
+      "reference": { "source": "certmaster", "section": "9.1.1", "title": "Common Security Terminology" }
+    },
+    {
+      "id": "n-u09-f015",
+      "term": "Integrity",
+      "definition": "The CIA triad property that data is stored and transferred as intended and that any change to it is authorized.",
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.1"],
+      "reference": { "source": "certmaster", "section": "9.1.1", "title": "Common Security Terminology" }
+    },
+    {
+      "id": "n-u09-f016",
+      "term": "Availability",
+      "definition": "The CIA triad property that information is accessible to those authorized to view or modify it.",
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.1"],
+      "reference": { "source": "certmaster", "section": "9.1.1", "title": "Common Security Terminology" }
+    },
+    {
+      "id": "n-u09-f017",
+      "term": "Zero-day",
+      "definition": "A vulnerability exploited before the developer knows about it or can release a patch; the name can also mean an attack or malware that exploits it.",
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.5"],
+      "reference": { "source": "certmaster", "section": "9.1.5", "title": "Vulnerability and Exploit Types" }
+    },
+    {
+      "id": "n-u09-f018",
+      "term": "Internal threat (insider threat)",
+      "definition": "A threat actor that has been granted permissions on the system, usually an employee but also a contractor or business partner; an external one has no account or authorized access.",
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.2.1"],
+      "reference": { "source": "certmaster", "section": "9.2.1", "title": "Threat Types and Assessment" }
+    },
+    {
+      "id": "n-u09-f019",
+      "term": "Audit (cybersecurity audit)",
+      "definition": "A comprehensive review that checks whether an organization's security posture lines up with established standards and best practices.",
+      "objectives": ["4.1", "4.1.e"],
+      "units": ["9.1.2"],
+      "reference": { "source": "certmaster", "section": "9.1.2", "title": "Security Audits and Assessments" }
+    },
+    {
+      "id": "n-u09-f020",
+      "term": "Regulatory compliance",
+      "definition": "Meeting externally determined requirements imposed on companies in certain industries or that process certain types of data, which can dictate the security controls they must deploy.",
+      "objectives": ["4.1", "4.1.e"],
+      "units": ["9.1.3"],
+      "reference": { "source": "certmaster", "section": "9.1.3", "title": "Regulatory Compliance" }
+    },
+    {
+      "id": "n-u09-f021",
+      "term": "Data locality",
+      "definition": "Establishing storage and processing boundaries based on national or state borders, as data sovereignty (a jurisdiction restricting processing and storage on systems outside it) may require.",
+      "objectives": ["4.1", "4.1.e"],
+      "units": ["9.1.3"],
+      "reference": { "source": "certmaster", "section": "9.1.3", "title": "Regulatory Compliance" }
+    },
+    {
+      "id": "n-u09-f022",
+      "term": "PCI DSS (Payment Card Industry Data Security Standards)",
+      "definition": "The rules that any organization directly processing credit card transactions must adopt to safeguard cardholder data.",
+      "objectives": ["4.1", "4.1.e"],
+      "units": ["9.1.3"],
+      "reference": { "source": "certmaster", "section": "9.1.3", "title": "Regulatory Compliance" }
+    },
+    {
+      "id": "n-u09-f023",
+      "term": "GDPR (General Data Protection Regulation)",
+      "definition": "The European Union's privacy law on collecting and processing PII (personally identifiable information), data that can identify, contact, locate, or describe a person; it usually requires the person's informed consent.",
+      "objectives": ["4.1", "4.1.e"],
+      "units": ["9.1.3"],
+      "reference": { "source": "certmaster", "section": "9.1.3", "title": "Regulatory Compliance" }
+    },
+    {
+      "id": "n-u09-f024",
+      "term": "DoS (denial-of-service) attack",
+      "definition": "An attack that makes a service at a host fail or become unavailable to legitimate users, such as by using up its CPU, RAM, disk space, or network bandwidth.",
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["9.2.2"],
+      "reference": { "source": "certmaster", "section": "9.2.2", "title": "Attack Types" }
+    },
+    {
+      "id": "n-u09-f025",
+      "term": "DDoS (distributed denial-of-service) attack",
+      "definition": "An attack launched simultaneously by multiple hosts, such as a botnet of compromised machines, that uses up the target's network bandwidth or exhausts its CPU cycles and memory.",
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["9.2.3"],
+      "reference": { "source": "certmaster", "section": "9.2.3", "title": "Distributed DoS Attacks and Botnets" }
+    },
+    {
+      "id": "n-u09-f026",
+      "term": "DRDoS (distributed reflection DoS) or amplification attack",
+      "definition": "An attack that sends requests to many servers with the victim's IP address spoofed as the source, so all of their responses, such as SYN/ACKs or large DNS replies, use up the victim's bandwidth.",
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["9.2.3"],
+      "reference": { "source": "certmaster", "section": "9.2.3", "title": "Distributed DoS Attacks and Botnets" }
+    },
+    {
+      "id": "n-u09-f027",
+      "term": "Zombie",
+      "definition": "A host compromised by malware that opens a backdoor remote connection, so the attacker can install DDoS tools on it and trigger it to attack; a group of them is a botnet.",
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["9.2.3"],
+      "reference": { "source": "certmaster", "section": "9.2.3", "title": "Distributed DoS Attacks and Botnets" }
+    },
+    {
+      "id": "n-u09-f028",
+      "term": "VLAN hopping",
+      "definition": "An attack that sends traffic to a VLAN other than the host's own, by crafting a frame with two VLAN tags from a device in the default VLAN, or by posing as a switch to negotiate a trunk port.",
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["9.3.6"],
+      "reference": { "source": "certmaster", "section": "9.3.6", "title": "VLAN Hopping Attacks" }
+    },
+    {
+      "id": "n-u09-f029",
+      "term": "MAC flooding (Media Access Control flooding)",
+      "definition": "An attack aimed at a switch, not at hosts, that exhausts the memory holding its address table, so the switch sends unicast traffic out of all ports like a hub and sniffing gets easier.",
+      "objectives": ["4.2", "4.2.c"],
+      "units": ["9.3.4"],
+      "reference": { "source": "certmaster", "section": "9.3.4", "title": "MAC Flooding Attack" }
+    },
+    {
+      "id": "n-u09-f030",
+      "term": "ARP poisoning (Address Resolution Protocol poisoning)",
+      "definition": "Injecting fake MAC:IP mappings into a victim's ARP cache; technically the corrupted cache itself, not the broadcast of fake replies that causes it.",
+      "objectives": ["4.2", "4.2.d"],
+      "units": ["9.3.1"],
+      "reference": { "source": "certmaster", "section": "9.3.1", "title": "On-Path Attacks" }
+    },
+    {
+      "id": "n-u09-f031",
+      "term": "ARP spoofing",
+      "definition": "Broadcasting unsolicited ARP replies that falsely claim a legitimate host's or router's IP address; technically the sending of the fake replies, not the corrupted cache they cause.",
+      "objectives": ["4.2", "4.2.e"],
+      "units": ["9.3.1"],
+      "reference": { "source": "certmaster", "section": "9.3.1", "title": "On-Path Attacks" }
+    },
+    {
+      "id": "n-u09-f032",
+      "term": "DNS poisoning",
+      "definition": "Manipulating cached name records, such as a false entry in a client's HOSTS file or in a DNS server's cache; technically the tampered records, not false messages or a rogue server.",
+      "objectives": ["4.2", "4.2.f"],
+      "units": ["9.4.4"],
+      "reference": { "source": "certmaster", "section": "9.4.4", "title": "DNS Attacks" }
+    },
+    {
+      "id": "n-u09-f033",
+      "term": "DNS spoofing",
+      "definition": "Using false DNS requests or replies, or running a rogue DNS service, to send clients to the wrong address; technically the false messages or server, not tampered cached records.",
+      "objectives": ["4.2", "4.2.g"],
+      "units": ["9.4.4"],
+      "reference": { "source": "certmaster", "section": "9.4.4", "title": "DNS Attacks" }
+    },
+    {
+      "id": "n-u09-f034",
+      "term": "Rogue devices and services",
+      "definition": "Anything on the network, such as an access point or a DHCP or DNS server, that is not under the network staff's administrative control; often there to steal data such as passwords and credit card numbers.",
+      "objectives": ["4.2", "4.2.h"],
+      "units": ["9.4.1"],
+      "reference": { "source": "certmaster", "section": "9.4.1", "title": "Rogue Devices and Services" }
+    },
+    {
+      "id": "n-u09-f035",
+      "term": "Rogue DHCP server",
+      "definition": "An unauthorized server handing out IP leases on a subnet, deployed by accident or by an attacker, who uses it to change clients' default gateway or DNS resolver and route their traffic through the attacker's machine.",
+      "objectives": ["4.2", "4.2.h"],
+      "units": ["9.4.2"],
+      "reference": { "source": "certmaster", "section": "9.4.2", "title": "Rogue DHCP" }
+    },
+    {
+      "id": "n-u09-f036",
+      "term": "On-path attack",
+      "definition": "An attack in which the attacker compromises the connection between two hosts and intercepts and relays all their communications without them noticing, and may change the traffic before relaying it.",
+      "objectives": ["4.2", "4.2.j"],
+      "units": ["9.3.1"],
+      "reference": { "source": "certmaster", "section": "9.3.1", "title": "On-Path Attacks" }
+    },
+    {
+      "id": "n-u09-f037",
+      "term": "Spoofing",
+      "definition": "Any attack in which the attacker disguises their identity or forges the source of network information to look legitimate, such as faking a valid MAC or IP address to get past an access control list.",
+      "objectives": ["4.2"],
+      "units": ["9.2.2", "9.3.1"],
+      "reference": { "source": "certmaster", "section": "9.2.2", "title": "Attack Types" }
+    },
+    {
+      "id": "n-u09-f038",
+      "term": "Social engineering",
+      "definition": "A collection of techniques and tricks that work on people, by direct contact or through their unintentional actions, to gain unauthorized access to premises or data, such as posing as IT support to get a password.",
+      "objectives": ["4.2", "4.2.k"],
+      "units": ["9.5.1"],
+      "reference": { "source": "certmaster", "section": "9.5.1", "title": "Social Engineering Attacks" }
+    },
+    {
+      "id": "n-u09-f039",
+      "term": "Phishing",
+      "definition": "Tricking a target into interacting with a malicious resource disguised as a trusted one, traditionally by email, such as a fake bank site that captures logins; it combines social engineering and spoofing.",
+      "objectives": ["4.2", "4.2.k"],
+      "units": ["9.5.1"],
+      "reference": { "source": "certmaster", "section": "9.5.1", "title": "Social Engineering Attacks" }
+    },
+    {
+      "id": "n-u09-f040",
+      "term": "Dumpster diving",
+      "definition": "Combing through an organization's or a person's garbage to find useful documents, or even files on discarded removable media.",
+      "objectives": ["4.2", "4.2.k"],
+      "units": ["9.5.1"],
+      "reference": { "source": "certmaster", "section": "9.5.1", "title": "Social Engineering Attacks" }
+    },
+    {
+      "id": "n-u09-f041",
+      "term": "Shoulder surfing",
+      "definition": "Learning a password, PIN, or other secure information by watching the user type it, up close or from far away with binoculars or CCTV.",
+      "objectives": ["4.2", "4.2.k"],
+      "units": ["9.5.1"],
+      "reference": { "source": "certmaster", "section": "9.5.1", "title": "Social Engineering Attacks" }
+    },
+    {
+      "id": "n-u09-f042",
+      "term": "Tailgating",
+      "definition": "Entering a secure area without authorization by following closely behind someone who was allowed through the door or checkpoint; in piggybacking, the attacker gets in with an employee's permission.",
+      "objectives": ["4.2", "4.2.k"],
+      "units": ["9.5.1"],
+      "reference": { "source": "certmaster", "section": "9.5.1", "title": "Social Engineering Attacks" }
+    },
+    {
+      "id": "n-u09-f043",
+      "term": "Malware",
+      "definition": "Software that does something bad from the point of view of the system owner, classified by how it runs and spreads, such as viruses, worms, and Trojans, or by its payload.",
+      "objectives": ["4.2", "4.2.l"],
+      "units": ["9.2.4"],
+      "reference": { "source": "certmaster", "section": "9.2.4", "title": "Malware Attacks" }
+    },
+    {
+      "id": "n-u09-f044",
+      "term": "Virus",
+      "definition": "Malware that infects files, spreading without the user's authorization by hiding in the executable code of another process.",
+      "objectives": ["4.2", "4.2.l"],
+      "units": ["9.2.4"],
+      "reference": { "source": "certmaster", "section": "9.2.4", "title": "Malware Attacks" }
+    },
+    {
+      "id": "n-u09-f045",
+      "term": "Worm",
+      "definition": "One of the first types of malware, it spreads without the user's authorization and can infect processes running in system memory, while a virus infects files.",
+      "objectives": ["4.2", "4.2.l"],
+      "units": ["9.2.4"],
+      "reference": { "source": "certmaster", "section": "9.2.4", "title": "Malware Attacks" }
+    },
+    {
+      "id": "n-u09-f046",
+      "term": "Trojan",
+      "definition": "Malware hidden in an installer package for software that appears legitimate; it never seeks consent to install and is designed to operate secretly.",
+      "objectives": ["4.2", "4.2.l"],
+      "units": ["9.2.4"],
+      "reference": { "source": "certmaster", "section": "9.2.4", "title": "Malware Attacks" }
+    },
+    {
+      "id": "n-u09-f047",
+      "term": "PUP (potentially unwanted program)",
+      "definition": "Software installed alongside a package the user chose, or bundled with a new computer, that is not automatically regarded as malicious, unlike a Trojan; sometimes called grayware.",
+      "objectives": ["4.2", "4.2.l"],
+      "units": ["9.2.4"],
+      "reference": { "source": "certmaster", "section": "9.2.4", "title": "Malware Attacks" }
+    },
+    {
+      "id": "n-u09-f048",
+      "term": "Brute force attack",
+      "definition": "Cracking a password by matching its hash against every possible combination, unlike a dictionary attack, which tries ordinary words and names.",
+      "objectives": ["4.2"],
+      "units": ["9.5.2"],
+      "reference": { "source": "certmaster", "section": "9.5.2", "title": "Password Attacks" }
+    }
+  ]
+}
