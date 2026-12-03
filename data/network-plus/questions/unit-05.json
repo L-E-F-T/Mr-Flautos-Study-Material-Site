@@ -1573,6 +1573,1420 @@
         "find": "physically connected to the correct"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q380" }
+    },
+    {
+      "id": "n-u05-q075",
+      "stem": "A technician is checking how a clinic's router will forward a packet addressed to 172.16.40.25. Based on the routing table entry shown, which of the following will the router do?",
+      "exhibit": { "type": "text", "text": "Network    172.16.40.0/24\nInterface  Gi0/2\nNext hop   10.0.0.6\nSource     Static" },
+      "choices": [
+        { "id": "a", "text": "Send it out Gi0/2 straight to the host at 172.16.40.25" },
+        { "id": "b", "text": "Send it out Gi0/2 to the router at 10.0.0.6" },
+        { "id": "c", "text": "Send it out Gi0/2 to the router at 172.16.40.1" },
+        { "id": "d", "text": "Drop it, since 10.0.0.6 is not in 172.16.40.0/24" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1"],
+      "units": ["5.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.1",
+        "title": "Routing Tables and Path Selection",
+        "quote": "",
+        "find": "next router along the path"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q4" }
+    },
+    {
+      "id": "n-u05-q076",
+      "stem": "A consultant is deciding which client networks should use static routes instead of a dynamic routing protocol. Which of the following networks are the BEST fits for static routes?",
+      "choices": [
+        { "id": "a", "text": "A gift shop whose one router has a single link to its ISP" },
+        { "id": "b", "text": "A campus whose routers must reroute around a failed link by themselves" },
+        { "id": "c", "text": "An office with three routers in a row and links that rarely change" },
+        { "id": "d", "text": "A company whose routers must learn new branch subnets from each other" },
+        { "id": "e", "text": "A training lab whose subnets are rebuilt every week" }
+      ],
+      "answer": ["a", "c"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["5.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.2",
+        "title": "Static and Default Routes",
+        "quote": "",
+        "find": "static routing entries can be useful"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 2 Q9" }
+    },
+    {
+      "id": "n-u05-q077",
+      "stem": "After a power cut restarted an office router overnight, a route a technician added by hand yesterday for a vendor's test subnet is gone from the routing table, though its next hop still answers pings. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "It was added as a persistent static route" },
+        { "id": "b", "text": "It was added as a non-persistent static route" },
+        { "id": "c", "text": "It was disabled because its next hop was unreachable" },
+        { "id": "d", "text": "It was static, and restarts clear all static routes" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["5.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.2",
+        "title": "Static and Default Routes",
+        "quote": "",
+        "find": "removed from the routing table if"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q214" }
+    },
+    {
+      "id": "n-u05-q078",
+      "stem": "A laptop at a branch office sends a packet to a server at the head office, and the packet arrives at the branch router. Which of the following does the router look up in its routing table to decide where to forward the packet?",
+      "choices": [
+        { "id": "a", "text": "The laptop's default gateway address" },
+        { "id": "b", "text": "The packet's source IP address" },
+        { "id": "c", "text": "The packet's destination IP address" },
+        { "id": "d", "text": "The next hop address in the packet's header" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["5.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.4",
+        "title": "Packet Forwarding",
+        "quote": "",
+        "find": "it reads the destination address"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q19" }
+    },
+    {
+      "id": "n-u05-q079",
+      "stem": "A campus core router forwards a packet for a server in the library building to its next hop, the library building's router, over an Ethernet link. Which of the following does the core router put in the destination address field of the new frame?",
+      "choices": [
+        { "id": "a", "text": "The core router's own MAC address" },
+        { "id": "b", "text": "The server's MAC address" },
+        { "id": "c", "text": "The server's IP address" },
+        { "id": "d", "text": "The library router's MAC address" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["5.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.4",
+        "title": "Packet Forwarding",
+        "quote": "",
+        "find": "MAC address as the destination address"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q78" }
+    },
+    {
+      "id": "n-u05-q080",
+      "stem": "A farm's weather station sends readings to a cloud server 8 routers away, but none arrive, and a capture shows each packet leaves the station with a TTL of 4. Which of the following would BEST fix this?",
+      "choices": [
+        { "id": "a", "text": "Add a route to the cloud server on the farm's router" },
+        { "id": "b", "text": "Raise the TTL that the cloud server sets on its replies" },
+        { "id": "c", "text": "Raise the TTL that the station sets on its packets" },
+        { "id": "d", "text": "Set the station to wait more than 4 seconds for replies" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["5.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.4",
+        "title": "Packet Forwarding",
+        "quote": "",
+        "find": "When the TTL is 0"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q22" }
+    },
+    {
+      "id": "n-u05-q081",
+      "stem": "A host on 10.5.1.0/24 sends a packet to 192.0.2.80, and the packet reaches R1. Based on the routing tables shown, which of the following will happen to the packet?",
+      "exhibit": { "type": "text", "text": "R1 routing table\n10.5.1.0/24  G0\n10.5.2.0/24  G1\ndefault      G1 (to R2)\n\nR2 routing table\n10.5.2.0/24  G0\n10.5.3.0/24  G1" },
+      "choices": [
+        { "id": "a", "text": "R1 drops it, since no entry matches 192.0.2.80" },
+        { "id": "b", "text": "R1 forwards it to R2, and R2 drops it" },
+        { "id": "c", "text": "R1 forwards it to R2, and R2 sends it back to R1" },
+        { "id": "d", "text": "R1 forwards it to R2, and R2 sends it out G1" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["5.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.4",
+        "title": "Packet Forwarding",
+        "quote": "",
+        "find": "default route or dropped"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q97" }
+    },
+    {
+      "id": "n-u05-q082",
+      "stem": "A packet capture on a file server shows that a few IP packets from one client arrived out of order and one arrived twice. Which of the following BEST explains why IP allows this?",
+      "choices": [
+        { "id": "a", "text": "IP lowers each packet's TTL at every router" },
+        { "id": "b", "text": "IP sets up a connection and resends lost packets" },
+        { "id": "c", "text": "IP splits every packet to fit the link's MTU" },
+        { "id": "d", "text": "IP gives best-effort, connectionless delivery" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.1", "1.1.c"],
+      "units": ["5.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.5",
+        "title": "Fragmentation",
+        "quote": "",
+        "find": "unreliable and connectionless nature"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q26" }
+    },
+    {
+      "id": "n-u05-q083",
+      "stem": "A router joins a lab subnet whose MTU is set to 1,600 bytes to an office LAN that uses the standard Ethernet MTU. If hosts on both networks send the largest IPv4 packets their MTU allows, which of the following will the router have to fragment?",
+      "choices": [
+        { "id": "a", "text": "The packets sent both ways, since the MTUs differ" },
+        { "id": "b", "text": "Only the packets sent from the office to the lab" },
+        { "id": "c", "text": "Only the packets sent from the lab to the office" },
+        { "id": "d", "text": "No packets, since both networks use Ethernet" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.d"],
+      "units": ["5.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.5",
+        "title": "Fragmentation",
+        "quote": "",
+        "find": "IP datagram larger than 1,500 bytes"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q50" }
+    },
+    {
+      "id": "n-u05-q084",
+      "stem": "A technician finds that each 1,500-byte IPv4 packet a law firm's server sends to a partner's network arrives there as two smaller packets. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "They looped between two routers before they arrived" },
+        { "id": "b", "text": "The server split them using path MTU discovery" },
+        { "id": "c", "text": "The server resent them after the first copies were lost" },
+        { "id": "d", "text": "A router on the path fragmented them to fit a lower MTU" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.d"],
+      "units": ["5.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.5",
+        "title": "Fragmentation",
+        "quote": "",
+        "find": "IP may fragment the packet"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q53" }
+    },
+    {
+      "id": "n-u05-q085",
+      "stem": "An office network has three staff subnets, an edge router/firewall, and a separate internal router, and the IT team is adding a fourth subnet for a new training room. Which of the following is the BEST place to connect the new subnet?",
+      "choices": [
+        { "id": "a", "text": "The ISP's provider edge router" },
+        { "id": "b", "text": "The edge router/firewall" },
+        { "id": "c", "text": "The internal router" },
+        { "id": "d", "text": "A switch on one of the staff subnets" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["5.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.6",
+        "title": "Router Configuration",
+        "quote": "",
+        "find": "controlled by a separate internal router"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q72" }
+    },
+    {
+      "id": "n-u05-q086",
+      "stem": "A technician has cabled a new warehouse router, opened a management session, and given each of its interfaces an IP address. Which of the following must the technician still configure so the router can reach the company's other sites?",
+      "choices": [
+        { "id": "a", "text": "ARP entries for the hosts at the other sites" },
+        { "id": "b", "text": "A loopback interface with its own IP address" },
+        { "id": "c", "text": "Routes to each of its directly connected subnets" },
+        { "id": "d", "text": "Static routes or a dynamic routing protocol" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["5.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.6",
+        "title": "Router Configuration",
+        "quote": "",
+        "find": "Configure one or more routing protocols"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q61" }
+    },
+    {
+      "id": "n-u05-q087",
+      "stem": "A technician signed in to a Linux web server needs to see which gateway the server uses to reach other networks. Which of the following commands should the technician run?",
+      "choices": [
+        { "id": "a", "text": "ip route show" },
+        { "id": "b", "text": "ip addr show" },
+        { "id": "c", "text": "route print" },
+        { "id": "d", "text": "show ip route" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["5.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.7",
+        "title": "Routing Table Tools",
+        "quote": "",
+        "find": "You can use ip route"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q293" }
+    },
+    {
+      "id": "n-u05-q088",
+      "stem": "A Linux database server lost its default route after a network change, and it has only the current networking tools installed, not the older, deprecated package. Which of the following commands should a technician use to put the default route back?",
+      "choices": [
+        { "id": "a", "text": "ip route add" },
+        { "id": "b", "text": "route add" },
+        { "id": "c", "text": "ip route show" },
+        { "id": "d", "text": "ip addr add" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["5.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.7",
+        "title": "Routing Table Tools",
+        "quote": "",
+        "find": "ip route add to achieve"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q46" }
+    },
+    {
+      "id": "n-u05-q089",
+      "stem": "A technician suspects that two devices on a school's staff subnet were given the same IP address and wants to check from the school's router. Which of the following commands would BEST help confirm this?",
+      "choices": [
+        { "id": "a", "text": "show route" },
+        { "id": "b", "text": "show arp" },
+        { "id": "c", "text": "show interface" },
+        { "id": "d", "text": "traceroute" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.5", "5.5.c"],
+      "units": ["5.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.7",
+        "title": "Routing Table Tools",
+        "quote": "",
+        "find": "duplicate IP addresses, IP misconfigurations"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q8" }
+    },
+    {
+      "id": "n-u05-q090",
+      "stem": "A traceroute from a warehouse PC to a supplier's web server listed 6 hops last month, but since one of the warehouse's two ISP links failed, the same trace lists 9 hops. Which of the following does this MOST likely show?",
+      "choices": [
+        { "id": "a", "text": "Traffic to the server now crosses more routers on its path" },
+        { "id": "b", "text": "Traffic to the server now crosses more switches on its path" },
+        { "id": "c", "text": "The web server now takes longer to answer each probe" },
+        { "id": "d", "text": "Three routers on the path now drop probes silently" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["5.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.8",
+        "title": "tracert and traceroute",
+        "quote": "",
+        "find": "output shows the number of hops"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q440" }
+    },
+    {
+      "id": "n-u05-q091",
+      "stem": "A technician runs tracert on a Windows laptop to trace the path to a file server four routers away. Which of the following does the first router send back in reply to the first probe?",
+      "choices": [
+        { "id": "a", "text": "An ICMP Time Exceeded message" },
+        { "id": "b", "text": "An ICMP Port Unreachable message" },
+        { "id": "c", "text": "An ICMP Echo Reply message" },
+        { "id": "d", "text": "No reply, as it forwards the probe onward" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["5.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.8",
+        "title": "tracert and traceroute",
+        "quote": "",
+        "find": "with a Time Exceeded response"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q107" }
+    },
+    {
+      "id": "n-u05-q092",
+      "stem": "A partner's firewall drops the UDP probes that traceroute sends by default, so a technician on a Linux server must trace the path to 203.0.113.60 with ICMP Echo Requests instead. Which of the following commands should the technician run?",
+      "choices": [
+        { "id": "a", "text": "traceroute -I 203.0.113.60" },
+        { "id": "b", "text": "traceroute -6 203.0.113.60" },
+        { "id": "c", "text": "tracert 203.0.113.60" },
+        { "id": "d", "text": "traceroute 203.0.113.60" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["5.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.8",
+        "title": "tracert and traceroute",
+        "quote": "",
+        "find": "configured to send ICMP Echo Request"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q90" }
+    },
+    {
+      "id": "n-u05-q093",
+      "stem": "After a company links its five offices, an administrator enables a dynamic routing protocol on every office router. Which of the following BEST describes what the protocol does on each router?",
+      "choices": [
+        { "id": "a", "text": "Use only the routes that an administrator enters manually" },
+        { "id": "b", "text": "Translate private addresses into addresses from a public pool" },
+        { "id": "c", "text": "Build and update a route database, using metrics to rank paths" },
+        { "id": "d", "text": "Look up the MAC address of the next hop for each packet" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["5.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.1",
+        "title": "Dynamic Routing Protocols",
+        "quote": "",
+        "find": "build and maintain a routing information"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q176" }
+    },
+    {
+      "id": "n-u05-q094",
+      "stem": "A store's router connects two local subnets and has a WAN link to the regional office's router. Which of the following entries in the store router's routing table is a learned route?",
+      "choices": [
+        { "id": "a", "text": "The route to a local subnet on one of its own interfaces" },
+        { "id": "b", "text": "The route to a regional office subnet that an administrator typed in" },
+        { "id": "c", "text": "The default route that an administrator pointed at the regional office" },
+        { "id": "d", "text": "The route to a regional office subnet that the regional office router advertised" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["5.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.1",
+        "title": "Dynamic Routing Protocols",
+        "quote": "",
+        "find": "communicated to a router by another"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q165" }
+    },
+    {
+      "id": "n-u05-q095",
+      "stem": "A network engineer wants the routers at a county's emergency dispatch center to converge as quickly as possible after any change in the network. Which of the following problems is the engineer MOST likely trying to limit?",
+      "choices": [
+        { "id": "a", "text": "Packets that are dropped or caught in routing loops" },
+        { "id": "b", "text": "Paths that are chosen by hop count instead of link speed" },
+        { "id": "c", "text": "Static routes that must be changed by hand on each router" },
+        { "id": "d", "text": "Packets that are too large for the MTU of a link" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["5.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.1",
+        "title": "Dynamic Routing Protocols",
+        "quote": "",
+        "find": "quickly to avoid sinkholes and loops"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q181" }
+    },
+    {
+      "id": "n-u05-q096",
+      "stem": "A network engineer's notes describe OSPF as both a link state protocol and an Interior Gateway Protocol (IGP). Which of the following does the IGP label tell the engineer about OSPF?",
+      "choices": [
+        { "id": "a", "text": "It is used for routing within one autonomous system" },
+        { "id": "b", "text": "It keeps a database of the whole network topology" },
+        { "id": "c", "text": "It shares routes only among the routers in one area" },
+        { "id": "d", "text": "It advertises routes between autonomous systems" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["5.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.1",
+        "title": "Dynamic Routing Protocols",
+        "quote": "",
+        "find": "identifies routes within an AS"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q64" }
+    },
+    {
+      "id": "n-u05-q097",
+      "stem": "Four routers running RIP are cabled in a chain, R1 to R2 to R3 to R4, and the network 172.20.30.0/24 is attached only to R4. After the routers exchange updates, which of the following entries will R1 have for 172.20.30.0/24?",
+      "choices": [
+        { "id": "a", "text": "Next hop R2, 2 hops" },
+        { "id": "b", "text": "Next hop R2, 3 hops" },
+        { "id": "c", "text": "Next hop R2, 4 hops" },
+        { "id": "d", "text": "Next hop R4, 3 hops" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["5.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.2",
+        "title": "Routing Information Protocol",
+        "quote": "",
+        "find": "increases the hop count by one"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q125" }
+    },
+    {
+      "id": "n-u05-q098",
+      "stem": "A manufacturer's network will soon have paths that cross more routers than RIP allows, so the network team chose EIGRP instead. Which of the following does EIGRP use to prevent routing loops while allowing these longer paths?",
+      "choices": [
+        { "id": "a", "text": "A topology table" },
+        { "id": "b", "text": "Regular hello messages" },
+        { "id": "c", "text": "A bandwidth and delay metric" },
+        { "id": "d", "text": "Areas joined by a backbone" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["5.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.3",
+        "title": "Enhanced Interior Gateway Routing Protocol",
+        "quote": "",
+        "find": "table is used to prevent loops"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q127" }
+    },
+    {
+      "id": "n-u05-q099",
+      "stem": "OSPF will run on a university network with hundreds of routers and many redundant paths between buildings. Which of the following BEST describes how OSPF will organize the university's routers?",
+      "choices": [
+        { "id": "a", "text": "A flat system with every router on one level" },
+        { "id": "b", "text": "A hierarchy of areas within one autonomous system" },
+        { "id": "c", "text": "A three-tier design of access, distribution, and core layers" },
+        { "id": "d", "text": "A mesh of autonomous systems that exchange AS paths" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["5.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.4",
+        "title": "Open Shortest Path First",
+        "quote": "",
+        "find": "flat routing system, OSPF is hierarchical"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q116" }
+    },
+    {
+      "id": "n-u05-q100",
+      "stem": "After an administrator connects a new subnet for the shipping office to one router in an OSPF area, every other router in the area soon has a route to that subnet. Which of the following carried news of the new subnet to those routers?",
+      "choices": [
+        { "id": "a", "text": "Hello messages from their neighbors" },
+        { "id": "b", "text": "Shortest path first (SPF) results" },
+        { "id": "c", "text": "Full routing tables every 30 seconds" },
+        { "id": "d", "text": "Link State Advertisement (LSA) updates" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["5.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.4",
+        "title": "Open Shortest Path First",
+        "quote": "",
+        "find": "build a consistent link state database"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q146" }
+    },
+    {
+      "id": "n-u05-q101",
+      "stem": "Each autonomous system's edge routers use BGP to share only the AS path with other autonomous systems, not every network and host inside their own. Which of the following BEST explains this design?",
+      "choices": [
+        { "id": "a", "text": "Public IPv4 addresses would otherwise run out much faster" },
+        { "id": "b", "text": "Some routes would otherwise go past the limit of 15 hops" },
+        { "id": "c", "text": "Each network would otherwise need an AS number of its own" },
+        { "id": "d", "text": "Internet routing tables would otherwise grow too large to process" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["5.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.5",
+        "title": "Border Gateway Protocol",
+        "quote": "",
+        "find": "routing tables would become too large"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q129" }
+    },
+    {
+      "id": "n-u05-q102",
+      "stem": "An accounting firm wants its head office and three branch offices joined into one private network over the Internet connections each office already has. Which of the following edge router features meets this need?",
+      "choices": [
+        { "id": "a", "text": "Plug-in cards that add WAN interfaces" },
+        { "id": "b", "text": "Framing that converts LAN frames for the WAN" },
+        { "id": "c", "text": "Connectivity over Carrier Ethernet networks" },
+        { "id": "d", "text": "Support for site-to-site VPNs" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["5.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.3.1",
+        "title": "Edge Routers",
+        "quote": "",
+        "find": "configuring site-to-site virtual private networks"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q194" }
+    },
+    {
+      "id": "n-u05-q103",
+      "stem": "A city's parks department is moving its reservation server from a public IPv4 address to a private address behind its firewall, and residents must keep reaching the server at the old public address. Which of the following should the administrator configure on the firewall?",
+      "choices": [
+        { "id": "a", "text": "A static route to the reservation server" },
+        { "id": "b", "text": "Static NAT for the reservation server" },
+        { "id": "c", "text": "PAT on the firewall's own public address" },
+        { "id": "d", "text": "Dynamic NAT from a pool of public addresses" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.d"],
+      "units": ["5.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.3.2",
+        "title": "Network Address Translation Types",
+        "quote": "",
+        "find": "an inbound connection to a host"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q200" }
+    },
+    {
+      "id": "n-u05-q104",
+      "stem": "Customers can open a print shop's website, which runs on a server at 192.168.60.20 behind the shop's router and its single public IPv4 address, but the owner cannot reach that server with SSH from home. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "The router maps every port on its public address to the server" },
+        { "id": "b", "text": "The router's PAT drops each connection that starts outside" },
+        { "id": "c", "text": "The router forwards only selected ports to the server" },
+        { "id": "d", "text": "The server's default gateway is set to the wrong address" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.1", "2.1.d"],
+      "units": ["5.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.3.2",
+        "title": "Network Address Translation Types",
+        "quote": "",
+        "find": "performs forwarding over selected ports only"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q195" }
+    },
+    {
+      "id": "n-u05-q105",
+      "stem": "A school's 300 student laptops reach the Internet through dynamic NAT from the school's only 16 public IPv4 addresses, and whenever 16 laptops are browsing at once, the rest cannot connect. Which of the following should the administrator configure so that every laptop can connect?",
+      "choices": [
+        { "id": "a", "text": "Dynamic NAT with a larger private address pool" },
+        { "id": "b", "text": "Port forwarding on each public address" },
+        { "id": "c", "text": "PAT on the existing public addresses" },
+        { "id": "d", "text": "Dynamic NAT with a shorter session timeout" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.1", "2.1.d"],
+      "units": ["5.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.3.3",
+        "title": "Port Address Translation",
+        "quote": "",
+        "find": "provided by Port Address Translation (PAT)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q206" }
+    },
+    {
+      "id": "n-u05-q106",
+      "stem": "Based on the PAT state table shown, which of the following will the router do with a reply from the Internet that arrives on public port 61202?",
+      "exhibit": { "type": "text", "text": "Public IP: 203.0.113.9\nPort   Inside host:port\n61201  10.44.0.21:50432\n61202  10.44.0.35:50432\n61203  10.44.0.35:50518" },
+      "choices": [
+        { "id": "a", "text": "Send it to 10.44.0.35 on port 61202" },
+        { "id": "b", "text": "Send it to 10.44.0.21 on port 50432" },
+        { "id": "c", "text": "Send it to 10.44.0.35 on port 50518" },
+        { "id": "d", "text": "Send it to 10.44.0.35 on port 50432" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.1", "2.1.d"],
+      "units": ["5.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.3.3",
+        "title": "Port Address Translation",
+        "quote": "",
+        "find": "a reverse mapping on any traffic"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q184" }
+    },
+    {
+      "id": "n-u05-q107",
+      "stem": "A small office's PCs all plug into one switch, which is cabled to the router that links the office to the Internet. Which of the following is the BEST place for a new network firewall that must filter all traffic between the PCs and the Internet?",
+      "choices": [
+        { "id": "a", "text": "On a spare port of the switch" },
+        { "id": "b", "text": "Inline between one PC and the switch" },
+        { "id": "c", "text": "Inline between the switch and the router" },
+        { "id": "d", "text": "On a spare port of the router" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["5.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.4.1",
+        "title": "Firewall Uses and Types",
+        "quote": "",
+        "find": "placed inline in the network"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 7 Q1" }
+    },
+    {
+      "id": "n-u05-q108",
+      "stem": "A school wants its packet filtering firewall to block any web page that contains certain words, but the technician says the firewall cannot do that. Which of the following BEST explains why?",
+      "choices": [
+        { "id": "a", "text": "It inspects only the headers of each packet" },
+        { "id": "b", "text": "It inspects only the IP addresses in each packet" },
+        { "id": "c", "text": "It filters only the traffic leaving the network" },
+        { "id": "d", "text": "It inspects only the first packet of each session" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["5.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.4.1",
+        "title": "Firewall Uses and Types",
+        "quote": "",
+        "find": "headers of IP packets"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q221" }
+    },
+    {
+      "id": "n-u05-q109",
+      "stem": "A firewall log shows that a backdoor on several office PCs keeps opening connections to a server on the Internet. Which of the following would BEST stop these connections at the firewall?",
+      "choices": [
+        { "id": "a", "text": "An ingress filtering rule" },
+        { "id": "b", "text": "A static NAT rule" },
+        { "id": "c", "text": "A port address translation rule" },
+        { "id": "d", "text": "An egress filtering rule" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["5.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.4.1",
+        "title": "Firewall Uses and Types",
+        "quote": "",
+        "find": "Controlling outbound traffic is useful"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q233" }
+    },
+    {
+      "id": "n-u05-q110",
+      "stem": "A company's edge router filters traffic with firewall features built into its firmware, but the security team wants a separate unit whose only job is filtering. Which of the following should the team install?",
+      "choices": [
+        { "id": "a", "text": "A router firewall" },
+        { "id": "b", "text": "An appliance firewall" },
+        { "id": "c", "text": "A host-based firewall" },
+        { "id": "d", "text": "A layer 3 switch" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["5.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.4.2",
+        "title": "Firewall Selection and Placement",
+        "quote": "",
+        "find": "only the function of a firewall"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q219" }
+    },
+    {
+      "id": "n-u05-q111",
+      "stem": "A college wants its four main routers to keep passing traffic if any one link between them fails, and wants each lab's PCs connected with as few cables as possible. Which of the following designs BEST meets these needs?",
+      "choices": [
+        { "id": "a", "text": "Main routers in a star, and each lab's PCs in a mesh" },
+        { "id": "b", "text": "Main routers in a star, and each lab's PCs in a star" },
+        { "id": "c", "text": "Main routers in a mesh, and each lab's PCs in a star" },
+        { "id": "d", "text": "Main routers in a mesh, and each lab's PCs in a mesh" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.b"],
+      "units": ["5.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.5.1",
+        "title": "Hybrid Topology",
+        "quote": "",
+        "find": "partial or full mesh for redundancy"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q260" }
+    },
+    {
+      "id": "n-u05-q112",
+      "stem": "A school district links each school to the district office over a WAN link of its own, with no links between schools, and the PCs at each site are cabled to that site's switch. Which of the following has the district built?",
+      "choices": [
+        { "id": "a", "text": "A hierarchical star-mesh" },
+        { "id": "b", "text": "A full mesh" },
+        { "id": "c", "text": "A hub and spoke" },
+        { "id": "d", "text": "A collapsed core" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.c"],
+      "units": ["5.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.5.1",
+        "title": "Hybrid Topology",
+        "quote": "",
+        "find": "configured as a hub and spoke"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q254" }
+    },
+    {
+      "id": "n-u05-q113",
+      "stem": "A user's PC in a company's three-tiered network sends a request to a website on the Internet. Which of the following shows the order in which the request passes through the network's tiers?",
+      "choices": [
+        { "id": "a", "text": "Access, then distribution, then core" },
+        { "id": "b", "text": "Core, then distribution, then access" },
+        { "id": "c", "text": "Access, then core, then distribution" },
+        { "id": "d", "text": "Distribution, then core, then access" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6", "1.6.f"],
+      "units": ["5.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.5.2",
+        "title": "Three-Tiered Network Hierarchy",
+        "quote": "",
+        "find": "The flow of traffic moves"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q221" }
+    },
+    {
+      "id": "n-u05-q114",
+      "stem": "A technician sees free ports on one of a company's core switches and wants to plug a new file server straight into one. Which of the following BEST explains why the network designer rejects this plan?",
+      "choices": [
+        { "id": "a", "text": "The core applies the network's filtering and QoS policies" },
+        { "id": "b", "text": "The core cannot route traffic between different subnets" },
+        { "id": "c", "text": "The core links only to the WAN routers above it" },
+        { "id": "d", "text": "The core should only provide a highly available backbone" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6", "1.6.f"],
+      "units": ["5.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.5.2",
+        "title": "Three-Tiered Network Hierarchy",
+        "quote": "",
+        "find": "provides a highly available network backbone"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q250" }
+    },
+    {
+      "id": "n-u05-q115",
+      "stem": "Each access switch in an airport's three-tiered network has two uplinks, so its users stay connected if either uplink is cut. Which of the following do these uplinks MOST likely connect to?",
+      "choices": [
+        { "id": "a", "text": "Two other access switches" },
+        { "id": "b", "text": "Two distribution switches" },
+        { "id": "c", "text": "Two core switches" },
+        { "id": "d", "text": "Two WAN routers" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6", "1.6.f"],
+      "units": ["5.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.5.2",
+        "title": "Three-Tiered Network Hierarchy",
+        "quote": "",
+        "find": "Each access switch has full"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q243" }
+    },
+    {
+      "id": "n-u05-q116",
+      "stem": "One of the access layer switches in a school's three-tiered network fails. Which of the following is the MOST likely result?",
+      "choices": [
+        { "id": "a", "text": "The network loses a backbone path between distribution blocks" },
+        { "id": "b", "text": "The PCs and printers cabled to it lose their connection" },
+        { "id": "c", "text": "Traffic policies such as QoS stop being applied between subnets" },
+        { "id": "d", "text": "The building loses its WAN connection to the Internet provider" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6", "1.6.f"],
+      "units": ["5.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.5.2",
+        "title": "Three-Tiered Network Hierarchy",
+        "quote": "",
+        "find": "edge layer allows end user devices"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q262" }
+    },
+    {
+      "id": "n-u05-q117",
+      "stem": "An engineering firm's collapsed core works well with its four core switches, but the firm expects to need many more core switches within a few years. Which of the following problems will the firm MOST likely face if it keeps this design?",
+      "choices": [
+        { "id": "a", "text": "The full mesh among the core switches will become impractical" },
+        { "id": "b", "text": "Traffic between access switches will cross more core switches" },
+        { "id": "c", "text": "The distribution switches will lose their links to the core" },
+        { "id": "d", "text": "The core switches will have fewer redundant paths between them" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6", "1.6.g"],
+      "units": ["5.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.5.2",
+        "title": "Three-Tiered Network Hierarchy",
+        "quote": "",
+        "find": "large numbers of core switches"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q244" }
+    },
+    {
+      "id": "n-u05-q118",
+      "stem": "An engineer must choose a device at a retailer's main office to route traffic over WAN links to its stores. Which of the following should the engineer choose, and why?",
+      "choices": [
+        { "id": "a", "text": "A layer 3 switch, since it can be far faster than a router" },
+        { "id": "b", "text": "A router, since layer 3 switches cannot route between subnets" },
+        { "id": "c", "text": "A layer 3 switch, since routers usually cannot do WAN routing" },
+        { "id": "d", "text": "A router, since layer 3 switches usually cannot do WAN routing" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["5.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.5.2",
+        "title": "Three-Tiered Network Hierarchy",
+        "quote": "",
+        "find": "cannot usually perform WAN routing"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q242" }
+    },
+    {
+      "id": "n-u05-q119",
+      "stem": "A company's new switches route the first packet sent to each destination, then switch the rest of that traffic without another routing lookup. Which of the following OSI layers do these switches operate at?",
+      "choices": [
+        { "id": "a", "text": "Layer 1 (Physical)" },
+        { "id": "b", "text": "Layer 2 (Data link)" },
+        { "id": "c", "text": "Layer 3 (Network)" },
+        { "id": "d", "text": "Layer 5 (Session)" },
+        { "id": "e", "text": "Layer 6 (Presentation)" }
+      ],
+      "answer": ["b", "c"],
+      "objectives": ["1.1", "1.1.b", "1.1.c"],
+      "units": ["5.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.5.2",
+        "title": "Three-Tiered Network Hierarchy",
+        "quote": "",
+        "find": "route once, switch many"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q9" }
+    },
+    {
+      "id": "n-u05-q120",
+      "stem": "A hotel put its door lock controllers in a VLAN of their own, yet a guest's laptop in the guest VLAN can still reach them. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "The router between the VLANs does not filter that traffic" },
+        { "id": "b", "text": "The two VLANs share the same switches and cabling" },
+        { "id": "c", "text": "The two VLANs form a single broadcast domain" },
+        { "id": "d", "text": "The lock controllers' switch ports are access ports" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.a"],
+      "units": ["5.6.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.6.1",
+        "title": "Virtual LANs and Subnets",
+        "quote": "",
+        "find": "filtered at the router"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q325" }
+    },
+    {
+      "id": "n-u05-q121",
+      "stem": "A museum's two switches are joined by a trunk, and each switch has staff PCs in VLAN 10 and visitor kiosks in VLAN 20. Which of the following connections must be routed?",
+      "choices": [
+        { "id": "a", "text": "A staff PC to a kiosk on the same switch" },
+        { "id": "b", "text": "A staff PC to a staff PC on the same switch" },
+        { "id": "c", "text": "A kiosk to a kiosk on the other switch" },
+        { "id": "d", "text": "A kiosk to a staff PC on the other switch" },
+        { "id": "e", "text": "A staff PC to a staff PC on the other switch" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["2.2", "2.2.a"],
+      "units": ["5.6.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.6.2",
+        "title": "Virtual LAN IDs and Membership",
+        "quote": "",
+        "find": "Communications between VLANs must go through"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 2 Q54" }
+    },
+    {
+      "id": "n-u05-q122",
+      "stem": "A small office with one router wants a VLAN for its guest PCs, but its switches are unmanaged, with no management interface. Which of the following BEST explains why the switches must be replaced?",
+      "choices": [
+        { "id": "a", "text": "They cannot assign VLAN IDs to ports" },
+        { "id": "b", "text": "They cannot give VoIP traffic priority" },
+        { "id": "c", "text": "They cannot route traffic between VLANs" },
+        { "id": "d", "text": "They cannot be set up remotely over SSH" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.a"],
+      "units": ["5.6.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.6.2",
+        "title": "Virtual LAN IDs and Membership",
+        "quote": "",
+        "find": "port interface on the switch"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 2 Q50" }
+    },
+    {
+      "id": "n-u05-q123",
+      "stem": "A technician must create VLAN 35, named Payroll, on an access switch from global configuration mode. Which of the following should the technician enter?",
+      "choices": [
+        { "id": "a", "text": "vlan 35, then name Payroll" },
+        { "id": "b", "text": "interface vlan 35, then name Payroll" },
+        { "id": "c", "text": "no vlan 35, then name Payroll" },
+        { "id": "d", "text": "switchport access vlan 35, then name Payroll" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.a"],
+      "units": ["5.6.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.6.2",
+        "title": "Virtual LAN IDs and Membership",
+        "quote": "",
+        "find": "A VLAN is created using"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q334" }
+    },
+    {
+      "id": "n-u05-q124",
+      "stem": "A technician documenting an access switch needs a list of its VLANs and the ports assigned to each. Which of the following commands should the technician run?",
+      "choices": [
+        { "id": "a", "text": "show interface vlan 80" },
+        { "id": "b", "text": "show vlan" },
+        { "id": "c", "text": "switchport mode access" },
+        { "id": "d", "text": "switchport access vlan 80" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.5", "5.5.c"],
+      "units": ["5.6.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.6.2",
+        "title": "Virtual LAN IDs and Membership",
+        "quote": "",
+        "find": "show vlan command reports the VLAN"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q289" }
+    },
+    {
+      "id": "n-u05-q125",
+      "stem": "A university's switches must give lecture video priority over other traffic on the trunks between buildings. Which of the following parts of each frame holds the priority value the switches use?",
+      "choices": [
+        { "id": "a", "text": "The EtherType field" },
+        { "id": "b", "text": "The frame check sequence" },
+        { "id": "c", "text": "The source address field" },
+        { "id": "d", "text": "The 802.1Q tag" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.b"],
+      "units": ["5.6.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.6.3",
+        "title": "Trunking and IEEE 802.1Q",
+        "quote": "",
+        "find": "tag contains information about the VID"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q337" }
+    },
+    {
+      "id": "n-u05-q126",
+      "stem": "A camera on an access port in VLAN 70 on a warehouse switch streams video to a recorder in VLAN 70 on the office switch, over the trunk between the two switches. Which of the following does the warehouse switch do with each of the camera's frames?",
+      "choices": [
+        { "id": "a", "text": "Sends it as is, since the camera already tagged it for VLAN 70" },
+        { "id": "b", "text": "Tags it with VLAN ID 70, then sends it over the trunk" },
+        { "id": "c", "text": "Routes it, since the recorder is on a different switch" },
+        { "id": "d", "text": "Drops it, since an access port's frames cannot cross a trunk" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.b"],
+      "units": ["5.6.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.6.4",
+        "title": "Tagged and Untagged Ports",
+        "quote": "",
+        "find": "the switch adds the relevant 802.1Q"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q359" }
+    },
+    {
+      "id": "n-u05-q127",
+      "stem": "A technician is setting up the switch ports in a small tax office. Which of the following ports should be configured as an access port?",
+      "choices": [
+        { "id": "a", "text": "The uplink port to the second floor's switch" },
+        { "id": "b", "text": "The port that links to the router on a stick" },
+        { "id": "c", "text": "The port for the front desk's network printer" },
+        { "id": "d", "text": "The port for a server whose VMs use two VLANs" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.b"],
+      "units": ["5.6.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.6.4",
+        "title": "Tagged and Untagged Ports",
+        "quote": "",
+        "find": "only ever participate in a single"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q297" }
+    },
+    {
+      "id": "n-u05-q128",
+      "stem": "All of a server's virtual machines (VMs) share one network adapter, and the VMs in VLAN 20 work, but the VMs in VLAN 30 cannot reach even the PCs in VLAN 30. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "Nothing routes traffic between VLAN 20 and VLAN 30" },
+        { "id": "b", "text": "The VLAN 30 VMs have the wrong default gateway" },
+        { "id": "c", "text": "The server's switch port is an access port" },
+        { "id": "d", "text": "The server's switch port is a trunk port" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.b"],
+      "units": ["5.6.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.6.4",
+        "title": "Tagged and Untagged Ports",
+        "quote": "",
+        "find": "be attached to a trunk port"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q363" }
+    },
+    {
+      "id": "n-u05-q129",
+      "stem": "A real estate office's new VoIP handsets sit between each PC and its wall jack, and every switch port already has a voice VLAN set. Which of the following should a technician do so each handset learns its voice VLAN ID without being set up by hand?",
+      "choices": [
+        { "id": "a", "text": "Change each handset's switch port to a trunk port" },
+        { "id": "b", "text": "Enable CDP on the switch and on the handsets" },
+        { "id": "c", "text": "Make the voice VLAN the native VLAN on each port" },
+        { "id": "d", "text": "Enable 802.1Q tagging on each PC's network adapter" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.b"],
+      "units": ["5.6.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.6.5",
+        "title": "Voice VLANs",
+        "quote": "",
+        "find": "such as Cisco Discovery Protocol (CDP)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q282" }
+    },
+    {
+      "id": "n-u05-q130",
+      "stem": "A technician assigns ports 1 to 8 of a new managed switch to VLAN 10 and changes nothing else. Which of the following is true of ports 9 to 24?",
+      "choices": [
+        { "id": "a", "text": "They are in VLAN 10" },
+        { "id": "b", "text": "They are in VLAN 0" },
+        { "id": "c", "text": "They are in VLAN 1" },
+        { "id": "d", "text": "They are in no VLAN yet" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.a"],
+      "units": ["5.6.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.6.6",
+        "title": "Default VLAN and Native VLAN",
+        "quote": "",
+        "find": "default to being in VLAN 1"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q307" }
+    },
+    {
+      "id": "n-u05-q131",
+      "stem": "A dental office routes between its five VLANs with a router on a stick. Which of the following do the PCs in VLAN 30 use as their default gateway?",
+      "choices": [
+        { "id": "a", "text": "The IP address of the router's physical interface" },
+        { "id": "b", "text": "The IP address of an SVI for VLAN 30 on the switch" },
+        { "id": "c", "text": "The IP address of the switch's trunk port" },
+        { "id": "d", "text": "The IP address of the router's subinterface for VLAN 30" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.1", "2.1.g"],
+      "units": ["5.6.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.6.7",
+        "title": "VLAN Routing",
+        "quote": "",
+        "find": "subinterface acts as the default gateway"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q273" }
+    },
+    {
+      "id": "n-u05-q132",
+      "stem": "A failed router on a stick is swapped for a new one, and an administrator must rebuild its subinterface for VLAN 45 on G0. In which of the following orders should the administrator enter the commands?",
+      "choices": [
+        { "id": "a", "text": "interface G0.45, the IP address, then encapsulation dot1Q 45" },
+        { "id": "b", "text": "interface G0.45, encapsulation dot1Q 45, then the IP address" },
+        { "id": "c", "text": "interface G0, encapsulation dot1Q 45, then the IP address" },
+        { "id": "d", "text": "vlan 45, interface G0.45, then the IP address" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.g"],
+      "units": ["5.6.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.6.7",
+        "title": "VLAN Routing",
+        "quote": "",
+        "find": "configure a subinterface for VLAN16"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q27" }
+    },
+    {
+      "id": "n-u05-q133",
+      "stem": "A library kiosk in VLAN 30 can ping a server in VLAN 40, and the kiosk's default gateway is an SVI on the switch that both devices plug into. Which of the following is that switch?",
+      "choices": [
+        { "id": "a", "text": "A managed layer 2 switch" },
+        { "id": "b", "text": "A layer 2 switch trunked to a router" },
+        { "id": "c", "text": "An unmanaged switch" },
+        { "id": "d", "text": "A layer 3 switch" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.a"],
+      "units": ["5.6.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.6.7",
+        "title": "VLAN Routing",
+        "quote": "",
+        "find": "With layer 3 switches, each VLAN"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 6 Q7" }
+    },
+    {
+      "id": "n-u05-q134",
+      "stem": "A network engineer needs port G0/24 on a layer 3 switch, now an access port in VLAN 10, to work as a routed port for a link to the edge router. Which of the following commands should the engineer enter on that port?",
+      "choices": [
+        { "id": "a", "text": "switchport mode access" },
+        { "id": "b", "text": "no shutdown" },
+        { "id": "c", "text": "no switchport" },
+        { "id": "d", "text": "no vlan 10" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.b"],
+      "units": ["5.6.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.6.7",
+        "title": "VLAN Routing",
+        "quote": "",
+        "find": "using the no switchport command"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q60" }
+    },
+    {
+      "id": "n-u05-q135",
+      "stem": "No PC on one floor of a hospital can reach any other network, and from one of them a technician can ping the default gateway but no remote host, even by IP address. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The PCs' DNS server address is set wrong" },
+        { "id": "b", "text": "A router past the default gateway is offline" },
+        { "id": "c", "text": "The floor switch's uplink cable is unplugged" },
+        { "id": "d", "text": "The default gateway's interface for the floor is down" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.3", "5.3.b"],
+      "units": ["5.7.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.7.1",
+        "title": "Routing Table Issues",
+        "quote": "",
+        "find": "a router has gone offline"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q372" }
+    },
+    {
+      "id": "n-u05-q136",
+      "stem": "PCs at a sales office cannot reach any server at headquarters, even by IP address, though every router on the path is powered on, cabled, and has its interfaces up with correct addresses. Which of the following should a technician check NEXT?",
+      "choices": [
+        { "id": "a", "text": "The routing protocol's authentication settings" },
+        { "id": "b", "text": "The routing table on each router" },
+        { "id": "c", "text": "Overlapping routes from different sources" },
+        { "id": "d", "text": "The DNS server setting on each PC" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.3", "5.3.b"],
+      "units": ["5.7.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.7.1",
+        "title": "Routing Table Issues",
+        "quote": "",
+        "find": "next investigate the routing topology"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q407" }
+    },
+    {
+      "id": "n-u05-q137",
+      "stem": "After the default gateway address for the 10.82.14.0/24 subnet changes, a technician needs to confirm that a file server on that subnet, which has static IP settings, now uses the new address. Which of the following entries in the server's routing table should show the new address?",
+      "choices": [
+        { "id": "a", "text": "The 0.0.0.0/0 entry" },
+        { "id": "b", "text": "The 10.82.14.0/24 entry" },
+        { "id": "c", "text": "The 127.0.0.0/8 entry" },
+        { "id": "d", "text": "The 224.0.0.0/4 entry" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.3", "5.3.b"],
+      "units": ["5.7.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.7.2",
+        "title": "Default Route and Routing Loop Issues",
+        "quote": "",
+        "find": "routing table should contain an entry"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q108" }
+    },
+    {
+      "id": "n-u05-q138",
+      "stem": "A technician's tracert from a PC never reaches a server at a branch office, and part of the output is shown. Which of the following does the output MOST likely indicate?",
+      "exhibit": { "type": "text", "text": "1  <1 ms  <1 ms  <1 ms\n   10.8.0.1\n2   2 ms   2 ms   3 ms\n   172.16.1.2\n3   4 ms   4 ms   5 ms\n   172.16.2.2\n4   6 ms   6 ms   7 ms\n   172.16.2.1\n5   8 ms   9 ms   8 ms\n   172.16.2.2\n6  10 ms  11 ms  10 ms\n   172.16.2.1" },
+      "choices": [
+        { "id": "a", "text": "A sinkhole that discards the probes" },
+        { "id": "b", "text": "A switching loop between two switches" },
+        { "id": "c", "text": "A routing loop between two routers" },
+        { "id": "d", "text": "A wrong default gateway on the PC" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["5.7.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.7.2",
+        "title": "Default Route and Routing Loop Issues",
+        "quote": "",
+        "find": "IP addresses that appear multiple"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q400" }
+    },
+    {
+      "id": "n-u05-q139",
+      "stem": "A technician moves a network printer's switch port into VLAN 30, whose subnet is 10.30.0.0/24, but the printer still has static IP settings from 10.20.0.0/24. Which of the following should the technician do so that the printer works in VLAN 30?",
+      "choices": [
+        { "id": "a", "text": "Change the printer's switch port from an access port to a trunk" },
+        { "id": "b", "text": "Keep the printer's settings, since a router joins the two subnets" },
+        { "id": "c", "text": "Change only the printer's mask to one that no other VLAN uses" },
+        { "id": "d", "text": "Set the printer's address, mask, and gateway to fit its new subnet" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.a"],
+      "units": ["5.7.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.7.3",
+        "title": "VLAN Assignment Issues",
+        "quote": "",
+        "find": "appropriate IP configuration for that subnet"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q387" }
+    },
+    {
+      "id": "n-u05-q140",
+      "stem": "A new PC at an empty sales desk keeps getting an address in the guest VLAN's subnet from DHCP, while the PC at the next desk gets a sales VLAN address. Which of the following will MOST likely fix the problem?",
+      "choices": [
+        { "id": "a", "text": "Add more addresses to the sales VLAN's DHCP scope" },
+        { "id": "b", "text": "Enter the sales VLAN's gateway address on the new PC" },
+        { "id": "c", "text": "Assign the new PC's switch port to the sales VLAN" },
+        { "id": "d", "text": "Release and renew the new PC's DHCP lease" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.3", "5.3.a"],
+      "units": ["5.7.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.7.3",
+        "title": "VLAN Assignment Issues",
+        "quote": "",
+        "find": "configured with the appropriate VLAN ID"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q402" }
+    },
+    {
+      "id": "n-u05-q141",
+      "stem": "After a PC's switch port is moved into a new VLAN, the PC cannot reach any other host, although the port's VLAN settings look correct. In which of the following orders should a technician run ping tests from the PC?",
+      "choices": [
+        { "id": "a", "text": "Loopback and own address, then the gateway, then a remote host" },
+        { "id": "b", "text": "The gateway, then loopback and own address, then a remote host" },
+        { "id": "c", "text": "A remote host, then the gateway, then loopback and own address" },
+        { "id": "d", "text": "Loopback and own address, then a remote host, then the gateway" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.3", "5.3.a"],
+      "units": ["5.7.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.7.3",
+        "title": "VLAN Assignment Issues",
+        "quote": "",
+        "find": "Ping the loopback address, then the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q369" }
     }
   ]
 }
