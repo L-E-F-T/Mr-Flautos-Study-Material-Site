@@ -551,6 +551,217 @@
         "find": "controlled environment that allows the safe"
       },
       "origin": { "kind": "original", "basedOn": "Reading 11.2.3 (sandbox detonation)" }
+    },
+    {
+      "id": "s-u11-q027",
+      "stem": "Engineers at a toy maker must select the protocols, ports, and transport methods for three new internal services. Which of the following should they do FIRST?",
+      "choices": [
+        { "id": "a", "text": "Evaluate the type and sensitivity of each service's data" },
+        { "id": "b", "text": "Assign each service the standard port for its protocol" },
+        { "id": "c", "text": "Decide whether each service will use TCP or UDP" },
+        { "id": "d", "text": "Compare what each protocol would cost to run and maintain" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.5", "4.5.e"],
+      "units": ["11.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.1",
+        "title": "Secure Protocols",
+        "quote": "",
+        "find": "The first step requires evaluating"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q1" }
+    },
+    {
+      "id": "s-u11-q028",
+      "stem": "A law school's firewall protects its servers, including the directory server at 10.4.0.10. Based on the rules shown, which of the following connections to the directory server will the firewall block?",
+      "exhibit": { "type": "text", "text": "#  Dest      Port Action\n1  10.4.0.10 389  Allow\n2  10.4.0.30 443  Allow\n3  Any       Any  Deny" },
+      "choices": [
+        { "id": "a", "text": "A help desk tool reading user details over LDAP" },
+        { "id": "b", "text": "A laptop using a SASL bind with the STARTTLS command" },
+        { "id": "c", "text": "A copier using a simple bind with its DN and password" },
+        { "id": "d", "text": "A web portal checking passwords over LDAPS" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.5", "4.5.e"],
+      "units": ["11.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.3",
+        "title": "Secure Directory Services",
+        "quote": "",
+        "find": "LDAPS uses port 636"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 11.1.3 (LDAPS port 636)" }
+    },
+    {
+      "id": "s-u11-q029",
+      "stem": "An administrator manages a ski resort's booking server from home over SSH, the only kind of connection that the resort's firewall lets in. Which of the following should the administrator use to upload a new price list to the server?",
+      "choices": [
+        { "id": "a", "text": "FTPS" },
+        { "id": "b", "text": "FTPES" },
+        { "id": "c", "text": "SFTP" },
+        { "id": "d", "text": "HTTPS" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.5", "4.5.e"],
+      "units": ["11.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.5",
+        "title": "File Transfer Services",
+        "quote": "",
+        "find": "server using Secure Shell (SSH)"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 11.1.5 (SFTP when only SSH is allowed)" }
+    },
+    {
+      "id": "s-u11-q030",
+      "stem": "A security analyst at a bakery chain is reviewing new firewall rules before they go live. Which of the following rules will NOT allow its service to work?",
+      "choices": [
+        { "id": "a", "text": "Allow TCP port 443 to the web server for HTTPS" },
+        { "id": "b", "text": "Allow UDP port 161 to the switches for SNMP queries" },
+        { "id": "c", "text": "Allow UDP port 993 to the mail server for IMAPS" },
+        { "id": "d", "text": "Allow TCP port 995 to the mail server for POP3S" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.5", "4.5.e"],
+      "units": ["11.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.6",
+        "title": "Email Services",
+        "quote": "",
+        "find": "IMAPS is TCP port 993"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 11.1.6 (IMAPS over TCP)" }
+    },
+    {
+      "id": "s-u11-q031",
+      "stem": "A florist's email system cannot add digital signatures to the messages it sends. Which of the following can the florist still use so that other companies' mail servers can spot email that fakes the florist's address?",
+      "choices": [
+        { "id": "a", "text": "S/MIME" },
+        { "id": "b", "text": "SPF" },
+        { "id": "c", "text": "DKIM" },
+        { "id": "d", "text": "Email gateway" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.5", "4.5.g"],
+      "units": ["11.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.7",
+        "title": "Email Security",
+        "quote": "",
+        "find": "SPF works by verifying"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q747" }
+    },
+    {
+      "id": "s-u11-q032",
+      "stem": "A payroll processor will accept emails from a roofing contractor only if the processor's mail server can verify that each message came from the contractor's domain and was not altered. Which of the following should the contractor's email administrator do?",
+      "choices": [
+        { "id": "a", "text": "Publish an SPF record that lists the contractor's mail servers" },
+        { "id": "b", "text": "Sign outgoing mail with DKIM and publish its record in DNS" },
+        { "id": "c", "text": "Publish a DMARC policy for the contractor's domain" },
+        { "id": "d", "text": "Apply DLP rules to all of the contractor's outgoing mail" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.5", "4.5.g"],
+      "units": ["11.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.7",
+        "title": "Email Security",
+        "quote": "",
+        "find": "allowing the sender to sign emails"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q745" }
+    },
+    {
+      "id": "s-u11-q033",
+      "stem": "An online furniture store publishes SPF and DKIM records, yet forged emails using the store's address fail both checks and still reach its customers' inboxes. Which of the following should the store's administrator do?",
+      "choices": [
+        { "id": "a", "text": "Add more IP addresses to the store's SPF record" },
+        { "id": "b", "text": "Publish a new DKIM record in the store's DNS" },
+        { "id": "c", "text": "Sign the store's DNS records with DNSSEC" },
+        { "id": "d", "text": "Publish a DMARC policy for the store's domain" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.5", "4.5.g"],
+      "units": ["11.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.7",
+        "title": "Email Security",
+        "quote": "",
+        "find": "(DMARC) uses the results"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q746" }
+    },
+    {
+      "id": "s-u11-q034",
+      "stem": "An online gradebook company used to design its apps only around features, performance, and cost, but now it builds protection against attacks into its work on every new feature. This new approach is an example of which of the following?",
+      "choices": [
+        { "id": "a", "text": "Security development lifecycle" },
+        { "id": "b", "text": "Change management" },
+        { "id": "c", "text": "Penetration testing" },
+        { "id": "d", "text": "Secure baseline" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.1",
+        "title": "Secure Coding Techniques",
+        "quote": "",
+        "find": "development lifecycle running in parallel"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q1134" }
+    },
+    {
+      "id": "s-u11-q035",
+      "stem": "A free game installed on an employee's Android phone tries to read files that the phone's banking app has saved. Which of the following will the phone MOST likely do?",
+      "choices": [
+        { "id": "a", "text": "Allow the access because both apps belong to the same user" },
+        { "id": "b", "text": "Block the access only if the game's code signature is not valid" },
+        { "id": "c", "text": "Allow the access only after scanning the files for malware" },
+        { "id": "d", "text": "Block the access unless it is explicitly permitted" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.g"],
+      "units": ["11.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.3",
+        "title": "Software Sandboxing",
+        "quote": "",
+        "find": "cannot access other app data"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q631" }
+    },
+    {
+      "id": "s-u11-q036",
+      "stem": "Developers at a company that makes weather apps expect their unfinished code to crash or misbehave when they try it out, and these failures must not affect their computers or the other programs on them. Which of the following BEST meets this requirement?",
+      "choices": [
+        { "id": "a", "text": "Check the code with static analysis" },
+        { "id": "b", "text": "Run the code inside a sandbox" },
+        { "id": "c", "text": "Sign the code with a certificate" },
+        { "id": "d", "text": "Add real-time alerts to the code" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.g"],
+      "units": ["11.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.3",
+        "title": "Software Sandboxing",
+        "quote": "",
+        "find": "used in software development and operation"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 11.2.3 (sandboxing in development)" }
     }
   ]
 }
