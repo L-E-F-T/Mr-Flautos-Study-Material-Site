@@ -484,6 +484,388 @@
         "find": "MDM helps centralize and enforce"
       },
       "origin": { "kind": "messer-variation", "basedOn": "Messer A30" }
+    },
+    {
+      "id": "s-u10-q024",
+      "stem": "An animation studio must encrypt everything on its artists' workstation disks, but a trial showed that rendering slows down too much when the operating system does the encryption. Which of the following BEST meets these requirements?",
+      "choices": [
+        { "id": "a", "text": "Self-encrypting drives" },
+        { "id": "b", "text": "Trusted Platform Module chips" },
+        { "id": "c", "text": "BitLocker full disk encryption" },
+        { "id": "d", "text": "Removable media encryption" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.5", "2.5.f"],
+      "units": ["10.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.2",
+        "title": "Endpoint Protection",
+        "quote": "",
+        "find": "issue is mitigated by self-encrypting drives"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q377" }
+    },
+    {
+      "id": "s-u10-q025",
+      "stem": "After a breach, a lumber supplier learns that the intruder reached its payroll server within minutes of breaking in, long before the security team noticed. Which of the following would BEST slow future intruders enough to give the team time to detect and respond?",
+      "choices": [
+        { "id": "a", "text": "Isolate any device that shows signs of compromise" },
+        { "id": "b", "text": "Harden the settings on each server" },
+        { "id": "c", "text": "Install patches on a regular schedule" },
+        { "id": "d", "text": "Divide the network into separate segments" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["10.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.2",
+        "title": "Endpoint Protection",
+        "quote": "",
+        "find": "an organization more time to detect"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q365" }
+    },
+    {
+      "id": "s-u10-q026",
+      "stem": "A music streaming service's account servers face attacks that come over the network and from harmful programs running on the servers themselves, and the security team wants these attacks stopped without waiting for an administrator to act. Which of the following should the team install on each server?",
+      "choices": [
+        { "id": "a", "text": "Host-based firewall" },
+        { "id": "b", "text": "Host-based IPS" },
+        { "id": "c", "text": "Antivirus software" },
+        { "id": "d", "text": "Host-based IDS" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.5", "2.5.k"],
+      "units": ["10.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.3",
+        "title": "Advanced Endpoint Protection",
+        "quote": "",
+        "find": "detect and actively respond to threats"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q389" }
+    },
+    {
+      "id": "s-u10-q027",
+      "stem": "After removing malware from the front desk PCs at a chain of hair salons, the security team learns that the malware got in through a flaw in the booking software that the vendor has not fixed yet. Which of the following BEST mitigates this attack vector?",
+      "choices": [
+        { "id": "a", "text": "Give the front desk staff security awareness training" },
+        { "id": "b", "text": "Reapply the baseline configuration to the PCs" },
+        { "id": "c", "text": "Isolate the PCs until a patch can be installed" },
+        { "id": "d", "text": "Revise the configuration template with stricter settings" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.5", "2.5.d", "2.5.e"],
+      "units": ["10.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.4",
+        "title": "Endpoint Configuration",
+        "quote": "",
+        "find": "install the patch or isolate"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q298" }
+    },
+    {
+      "id": "s-u10-q028",
+      "stem": "A yearly access review at a chain of clothing stores finds that a store manager who moved to the marketing office can still approve refunds at every store. Which of the following should IT do to apply least privilege?",
+      "choices": [
+        { "id": "a", "text": "Turn on user behavior analytics for the manager's account" },
+        { "id": "b", "text": "Remove the refund approval rights from the manager's account" },
+        { "id": "c", "text": "Log every refund approval made by the manager's account" },
+        { "id": "d", "text": "Apply a stricter password policy to the manager's account" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.5", "2.5.h"],
+      "units": ["10.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.4",
+        "title": "Endpoint Configuration",
+        "quote": "",
+        "find": "permissions can be adjusted to adopt"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q370" }
+    },
+    {
+      "id": "s-u10-q029",
+      "stem": "A biotech company plans to give each of its 40 research teams a private folder on one file server, with an ACL controlling access to each folder. Which of the following should IT do to keep mistakes out of these ACLs as the number of entries grows?",
+      "choices": [
+        { "id": "a", "text": "Plan the ACL entries before setting up the folders" },
+        { "id": "b", "text": "Add a separate entry for each scientist to every ACL" },
+        { "id": "c", "text": "Review every folder's ACL on a regular schedule" },
+        { "id": "d", "text": "Let each team lead edit the team's folder ACL" },
+        { "id": "e", "text": "Base each ACL on best practice configurations" }
+      ],
+      "answer": ["a", "c", "e"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["10.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.4",
+        "title": "Endpoint Configuration",
+        "quote": "",
+        "find": "Therefore, proper planning, periodic reviews"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q368" }
+    },
+    {
+      "id": "s-u10-q030",
+      "stem": "An audit finds that a seaport's cargo-tracking web servers accept connections from anywhere on the internet, not just from approved shipping agents' networks, and that they send their data unencrypted. Which of the following should the security team do to address these findings?",
+      "choices": [
+        { "id": "a", "text": "Turn on full disk encryption for each server" },
+        { "id": "b", "text": "Enable a host-based firewall on each server" },
+        { "id": "c", "text": "Install port control software on each server" },
+        { "id": "d", "text": "Require HTTPS for all server traffic" },
+        { "id": "e", "text": "Set up an application allow list on each server" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["2.5", "2.5.k"],
+      "units": ["10.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.5",
+        "title": "Hardening Techniques",
+        "quote": "",
+        "find": "based on parameters like IP addresses"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B57" }
+    },
+    {
+      "id": "s-u10-q031",
+      "stem": "A paper mill is replacing the multifunction printers in its offices, and the old printers store copies of scanned payroll forms. Which of the following should IT do LAST when decommissioning the old printers?",
+      "choices": [
+        { "id": "a", "text": "Wipe the stored scans and print jobs from each printer" },
+        { "id": "b", "text": "Perform a full factory reset on each printer" },
+        { "id": "c", "text": "Mark each printer as retired in the asset inventory" },
+        { "id": "d", "text": "Destroy the internal storage drive in each printer" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.5", "2.5.j"],
+      "units": ["10.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.5",
+        "title": "Hardening Techniques",
+        "quote": "",
+        "find": "final step in the decommissioning process"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q371" }
+    },
+    {
+      "id": "s-u10-q032",
+      "stem": "A shoe company learns that a designer uploaded confidential sneaker designs to a personal cloud account while the work laptop was using the cellular data of the designer's own phone. Which of the following would MOST likely show the laptop's connections to that account?",
+      "choices": [
+        { "id": "a", "text": "The office network's IPS logs" },
+        { "id": "b", "text": "The laptop's host-based firewall logs" },
+        { "id": "c", "text": "The laptop's antivirus scan history" },
+        { "id": "d", "text": "The office network's web content filter logs" },
+        { "id": "e", "text": "The laptop's HIPS logs" }
+      ],
+      "answer": ["b", "e"],
+      "objectives": ["2.5", "2.5.k"],
+      "units": ["10.1.5", "10.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.5",
+        "title": "Hardening Techniques",
+        "quote": "",
+        "find": "The logs generated by host-based firewalls"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B72" }
+    },
+    {
+      "id": "s-u10-q033",
+      "stem": "A home care agency lets its nurses read patient messages on their own phones, and IT finds that some of these phones have no screen lock or run an outdated operating system. Which of the following would BEST keep those phones from reaching the messages until they meet the agency's security rules?",
+      "choices": [
+        { "id": "a", "text": "Use MDM to quarantine phones that fail its checks" },
+        { "id": "b", "text": "Turn on full device encryption on each phone" },
+        { "id": "c", "text": "Move the agency to a COBO deployment model" },
+        { "id": "d", "text": "Have each nurse sign an acceptable use policy" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["10.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.1",
+        "title": "Mobile Hardening Techniques",
+        "quote": "",
+        "find": "quarantine or remove devices that"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q601" }
+    },
+    {
+      "id": "s-u10-q034",
+      "stem": "A law firm is weighing a BYOD program that would let its attorneys use their own phones for work. Which of the following is the MOST likely drawback of this program?",
+      "choices": [
+        { "id": "a", "text": "The firm will spend more on phone equipment" },
+        { "id": "b", "text": "Attorneys will have less flexibility in their work" },
+        { "id": "c", "text": "The firm will be unable to manage the phones with MDM" },
+        { "id": "d", "text": "Client files will be mixed with personal data" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["10.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.1",
+        "title": "Mobile Hardening Techniques",
+        "quote": "",
+        "find": "security challenges caused by mixing"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q615" }
+    },
+    {
+      "id": "s-u10-q035",
+      "stem": "Inspectors at a state elevator safety office keep inspection records in the built-in storage of their tablets, which are often lost or stolen on job sites. Which of the following would BEST protect the records on a tablet that is stolen?",
+      "choices": [
+        { "id": "a", "text": "Full device encryption" },
+        { "id": "b", "text": "Storage card encryption" },
+        { "id": "c", "text": "Host-based firewall" },
+        { "id": "d", "text": "Device location tracking" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["10.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.2",
+        "title": "Full Device Encryption and External Media",
+        "quote": "",
+        "find": "smartphones and tablets provide full device"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 10.2.2 (full device encryption on a tablet)" }
+    },
+    {
+      "id": "s-u10-q036",
+      "stem": "A home health agency's new policy requires its nurses to keep location services turned on at all times on their work phones, even on their days off. Which of the following is the MOST significant concern with this policy?",
+      "choices": [
+        { "id": "a", "text": "GPS spoofing" },
+        { "id": "b", "text": "User privacy" },
+        { "id": "c", "text": "GPS jamming" },
+        { "id": "d", "text": "Indoor location errors" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["10.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.3",
+        "title": "Location Services",
+        "quote": "",
+        "find": "location services is one of privacy"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q18" }
+    },
+    {
+      "id": "s-u10-q037",
+      "stem": "Engineers who build a secret prototype car in an automaker's unmarked building must not let their phones reveal where the building is. Which of the following should the engineers do on their phones?",
+      "choices": [
+        { "id": "a", "text": "Stop the camera app from adding GPS tags to photos" },
+        { "id": "b", "text": "Switch from GPS to indoor positioning" },
+        { "id": "c", "text": "Remove location access from apps that do not need it" },
+        { "id": "d", "text": "Turn on Assisted GPS for faster location fixes" },
+        { "id": "e", "text": "Turn off location services while at work" }
+      ],
+      "answer": ["a", "c", "e"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["10.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.3",
+        "title": "Location Services",
+        "quote": "",
+        "find": "GPS tagged pictures uploaded to social"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q375" }
+    },
+    {
+      "id": "s-u10-q038",
+      "stem": "A toy company wants the cameras and microphones on employees' phones to turn off automatically whenever the phones are inside its design studio. Which of the following BEST meets this requirement?",
+      "choices": [
+        { "id": "a", "text": "Context-aware authentication" },
+        { "id": "b", "text": "Indoor positioning system" },
+        { "id": "c", "text": "Geofencing" },
+        { "id": "d", "text": "GPS tagging" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["10.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.3",
+        "title": "Location Services",
+        "quote": "",
+        "find": "controlling the use of camera"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q2" }
+    },
+    {
+      "id": "s-u10-q039",
+      "stem": "At a trade show, an attacker standing nearby uses a Bluetooth flaw to copy the contact list and calendar from an exhibitor's phone. Which of the following BEST describes this attack?",
+      "choices": [
+        { "id": "a", "text": "Bluejacking" },
+        { "id": "b", "text": "BlueBorne exploit" },
+        { "id": "c", "text": "Malicious peripheral" },
+        { "id": "d", "text": "Bluesnarfing" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["10.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.6",
+        "title": "Bluetooth Connection Methods",
+        "quote": "",
+        "find": "exploit in Bluetooth to steal information"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q4" }
+    },
+    {
+      "id": "s-u10-q040",
+      "stem": "A pest control company's technicians carry tablets that pair with Bluetooth receipt printers in their trucks and sync service reports over Wi-Fi at the office. Which of the following risks do these connection methods MOST raise?",
+      "choices": [
+        { "id": "a", "text": "Physical loss and theft of devices" },
+        { "id": "b", "text": "Unencrypted removable storage cards" },
+        { "id": "c", "text": "Eavesdropping and unauthorized access" },
+        { "id": "d", "text": "Apps that request excessive permissions" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["10.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.6",
+        "title": "Bluetooth Connection Methods",
+        "quote": "",
+        "find": "resistance against eavesdropping, on-path attacks"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q606" }
+    },
+    {
+      "id": "s-u10-q041",
+      "stem": "A coworking space's app unlocks the front door when a member taps a phone on an NFC reader, passing the member's account number to the reader. Which of the following would BEST keep nearby attackers from capturing these account numbers?",
+      "choices": [
+        { "id": "a", "text": "Depend on NFC's short range to stop eavesdropping" },
+        { "id": "b", "text": "Encrypt the data in software before sending it" },
+        { "id": "c", "text": "Turn on Bluetooth Secure Connections on the phones" },
+        { "id": "d", "text": "Block the phones from opening links in NFC tags" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["10.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.7",
+        "title": "Near-Field Communications and Mobile Payment Services",
+        "quote": "",
+        "find": "NFC does not provide encryption"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q5" }
     }
   ]
 }
