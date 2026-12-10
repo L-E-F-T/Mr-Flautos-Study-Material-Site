@@ -85,3 +85,38 @@ jobs:
           path: _site
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # GitHub sometimes fails the deploy step with 'No artifacts named "github-pages" were found for
+  # this workflow run', though the upload step just made it. Re-running the failed job does not help:
+  # it uploads a second artifact and fails on the pair. A fresh run does, so this job starts one, only
+  # for that error and only for a push's first attempt. The fresh run is a workflow_dispatch, which
+  # never starts another (one retry per push, no loop), and it checks the content again before it
+  # deploys.
+  retry:
+    name: Start a fresh run
+    needs: [check, deploy]
+    if: failure() && github.event_name == 'push' && github.run_attempt == '1' && needs.check.result == 'success' && needs.deploy.result == 'failure'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+      checks: read
+    steps:
+      - name: Start one fresh run if the deploy found no artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          job=$(gh api "repos/$REPO/actions/runs/$RUN_ID/jobs" --jq '.jobs[] | select(.name == "Deploy") | .id' || true)
+          found=no
+          for i in 1 2 3; do
+            msgs=$(gh api "repos/$REPO/check-runs/$job/annotations" --jq '.[].message' || true)
+            case "$msgs" in *'No artifacts named "github-pages"'*) found=yes; break ;; esac
+            sleep 20
+          done
+          if [ "$found" != yes ]; then
+            echo "The deploy failed for another reason, so no fresh run."
+            exit 0
+          fi
+          gh api -X POST "repos/$REPO/actions/workflows/pages.yml/dispatches" -f ref=main
+          echo "::notice::The deploy found no artifact, so a fresh run of this workflow was started on main."
