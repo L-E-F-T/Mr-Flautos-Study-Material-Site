@@ -19,16 +19,18 @@
  *   2 never    an empty line; help, the question mark, or a command's own help (Help); cls on
  *              Windows and clear on Linux (Clear screen); exit. A help line for a word that is no
  *              command of the system reads Not recognized.
- *   3 read     the line the way its system does (readLine).
+ *   3 read     the line the way its system does (readLine). On Linux, an nmap or tcpdump line is
+ *              read the way getopt reads it, so its options may sit anywhere (LINUX_ROWS).
  *   4 compare  stored lines are read the same way; equal keys mean accepted; the first group wins.
  *   5 free     Not counted: an alsoWorks line, or on a router or switch a short form of each word.
- *   6 name     a given address or host name typed wrong or left off; an extra period; a switch
- *              one letter off (Windows); another system's command; the right command with wrong
- *              details; a command the tool asks elsewhere; a real command with no item; anything else.
+ *   6 name     a given address, host name, subnet, or interface typed wrong or left off; an extra
+ *              period; a switch one letter off (Windows); another system's command; the right
+ *              command with wrong details; a command the tool asks elsewhere; a real command with
+ *              no item; anything else.
  */
 
 /** tools/command-cases.json carries the same number. Change the two together. */
-export const MATCHER_VERSION = 3;
+export const MATCHER_VERSION = 4;
 
 export const SYSTEMS = ['windows', 'linux', 'router', 'switch'];
 
@@ -127,6 +129,29 @@ const WINDOWS_SWITCHES = {
 const NSLOOKUP_TYPES = ['a', 'aaaa', 'a+aaaa', 'any', 'cname', 'gid', 'hinfo', 'mb', 'mg', 'minfo', 'mr', 'mx', 'ns', 'ptr',
   'soa', 'srv', 'txt', 'uid', 'uinfo', 'wks'];
 
+// Linux nmap and tcpdump (matcher 4), from each tool's own documentation and source. Both read
+// their options with getopt (nmap.cc calls getopt_long_only, tcpdump.c getopt_long), which takes an
+// option wherever it sits on the line, takes a value joined to its option or as the next word, and
+// ends the options at -- (getopt(3)). No Linux line can be run here.
+// The letters nmap.cc reads one by one after -s, each a scan type, so -sSU is -sS -sU.
+const NMAP_SCAN_LETTERS = 'PnABCFLMNORSTUVWXYZ';
+// nmap's options that take a value: the letters with a colon in nmap.cc's option string, and the
+// names the reference guide's options summary prints with a value after them.
+const NMAP_VALUE_LETTERS = 'bDegiMmopST';
+const NMAP_VALUE_ONE_HYPHEN = ['iL', 'iR', 'sI', 'oN', 'oX', 'oS', 'oG', 'oA'];
+const NMAP_VALUE_LONG = ['exclude', 'excludefile', 'dns-servers', 'scanflags', 'exclude-ports', 'top-ports', 'port-ratio',
+  'version-intensity', 'script', 'script-args', 'script-args-file', 'script-help', 'min-hostgroup', 'max-hostgroup',
+  'min-parallelism', 'max-parallelism', 'min-rtt-timeout', 'max-rtt-timeout', 'initial-rtt-timeout', 'max-retries',
+  'host-timeout', 'scan-delay', 'max-scan-delay', 'min-rate', 'max-rate', 'mtu', 'source-port', 'proxies', 'data',
+  'data-string', 'data-length', 'ip-options', 'ttl', 'spoof-mac', 'resume', 'stylesheet', 'datadir'];
+// tcpdump's options that take a value: the letters with a colon in tcpdump.c's SHORTOPTS.
+const TCPDUMP_VALUE_LETTERS = 'BcCEFGijmMQrsTVwWyzZ';
+// The tools whose -h, as the last word, prints their own help (nmap's options summary, tcpdump(1)).
+// On other commands -h is a switch (tracert -h 5) or nothing, so it is no help word there.
+const H_HELP_TOOLS = ['nmap', 'tcpdump'];
+// A subnet in CIDR form: a target of an nmap or tcpdump line.
+const SUBNET = /^\d{1,3}(\.\d{1,3}){3}\/\d{1,2}$/;
+
 /* ---------- small helpers ---------- */
 
 function own(obj, key) { return Object.prototype.hasOwnProperty.call(obj, key); }
@@ -199,7 +224,13 @@ function looseName(token) {
   return /^[A-Za-z0-9][A-Za-z0-9-]*$/.test(body);
 }
 
+// The word a label uses for a kind: a host name, or else an address (an IPv4 address, a subnet, a
+// MAC address, or an interface, since VERDICTS has no label of its own for an interface).
 function labelKind(kind) { return kind === 'name' ? 'name' : 'address'; }
+
+// Two values of one kind are the same value: an interface name with its case (Linux names are case
+// sensitive), any other value in any case.
+function sameValue(kind, a, b) { return kind === 'iface' ? a === b : a.toLowerCase() === b.toLowerCase(); }
 
 /* ---------- step 3: read a cleaned line the way its system does ---------- */
 
@@ -281,6 +312,140 @@ const WINDOWS_ROWS = {
   },
 };
 
+// A word that is not an option on an nmap or tcpdump line: a subnet in CIDR form is a target
+// there, like an address.
+function operand(token) {
+  if (SUBNET.test(token)) return { k: 't', v: token, kind: 'ip4', sig: '' };
+  return plain(token, false);
+}
+
+function everyIn(text, letters) {
+  for (let i = 0; i < text.length; i++) if (letters.indexOf(text.charAt(i)) < 0) return false;
+  return true;
+}
+
+// The words a Linux shell passes to a command: the quotes come off, and a space inside single or
+// double quotes stays in its word. null when a quote is left open (the shell would wait for more).
+function shellWords(text) {
+  const out = [];
+  let cur = '';
+  let open = '';
+  let started = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text.charAt(i);
+    if (open) {
+      if (c === open) open = '';
+      else cur += c;
+    } else if (c === "'" || c === '"') {
+      open = c;
+      started = true;
+    } else if (c === ' ') {
+      if (started) out.push(cur);
+      cur = '';
+      started = false;
+    } else {
+      cur += c;
+      started = true;
+    }
+  }
+  if (open) return null;
+  if (started) out.push(cur);
+  return out;
+}
+
+// The words after the command, read the way getopt reads them. A word that starts with a hyphen is
+// an option wherever it sits; unitsOf(word, next) reads it as { units, used }, where each unit is
+// the tokens of one option with its value, and used says it took the next word as its value. After
+// -- every word is an operand. The units are sorted, since their order does not change what the
+// tool does, and the operands follow in the order typed, each read by readOperand into tokens.
+// null when a word after -- starts with a hyphen: such a line is read as typed.
+function getoptReading(words, unitsOf, readOperand) {
+  const units = [];
+  const operands = [];
+  for (let i = 0; i < words.length; i++) {
+    const w = words[i];
+    if (w === '--') {
+      for (i++; i < words.length; i++) {
+        if (words[i].charAt(0) === '-') return null;
+        operands.push(words[i]);
+      }
+      break;
+    }
+    if (w.length > 1 && w.charAt(0) === '-') {
+      const r = unitsOf(w, i + 1 < words.length ? words[i + 1] : null);
+      for (const unit of r.units) units.push({ key: unit.map(function (t) { return t.v; }).join(' '), toks: unit });
+      if (r.used) i++;
+    } else operands.push(w);
+  }
+  units.sort(function (a, b) { return a.key < b.key ? -1 : (a.key > b.key ? 1 : 0); });
+  const toks = [];
+  for (const unit of units) for (const t of unit.toks) toks.push(t);
+  for (const w of operands) for (const t of readOperand(w)) toks.push(t);
+  return toks;
+}
+
+// One nmap option word. A long option is read as typed (-traceroute is not --traceroute, and
+// --top-ports=25 is not --top-ports 25); a value option takes its value with it, joined
+// (-p1-65535 is -p 1-65535) or the next word; each letter after -s is a scan type of its own.
+function nmapUnits(w, next) {
+  if (w.charAt(1) === '-') {
+    if (next !== null && NMAP_VALUE_LONG.indexOf(w.substring(2)) >= 0) return { units: [[sw(w + ' ' + next)]], used: true };
+    return { units: [[sw(w)]], used: false };
+  }
+  const body = w.substring(1);
+  if (NMAP_VALUE_ONE_HYPHEN.indexOf(body) >= 0) return next !== null ? { units: [[sw(w + ' ' + next)]], used: true } : { units: [[sw(w)]], used: false };
+  if (body.length > 1 && body.charAt(0) === 's' && everyIn(body.substring(1), NMAP_SCAN_LETTERS)) {
+    const units = [];
+    for (let k = 1; k < body.length; k++) units.push([sw('-s' + body.charAt(k))]);
+    return { units: units, used: false };
+  }
+  if (NMAP_VALUE_LETTERS.indexOf(body.charAt(0)) >= 0) {
+    if (body.length > 1) return { units: [[sw('-' + body.charAt(0) + ' ' + body.substring(1))]], used: false };
+    if (next !== null) return { units: [[sw(w + ' ' + next)]], used: true };
+  }
+  return { units: [[sw(w)]], used: false };
+}
+
+// One tcpdump option word. A value option takes its value with it, joined (-ieth1 is -i eth1) or
+// the next word. The interface after -i is a target of its own. A long option is read as typed
+// (--interface=eth1 is not -i eth1).
+function tcpdumpUnits(w, next) {
+  const letter = w.charAt(1);
+  if (letter !== '-' && TCPDUMP_VALUE_LETTERS.indexOf(letter) >= 0) {
+    const joined = w.substring(2);
+    const value = joined !== '' ? joined : next;
+    if (value !== null) {
+      const unit = letter === 'i' ? [sw('-i'), { k: 't', v: value, kind: 'iface', sig: '' }] : [sw('-' + letter + ' ' + value)];
+      return { units: [unit], used: joined === '' };
+    }
+  }
+  return { units: [[sw(w)]], used: false };
+}
+
+// tcpdump joins the words of its filter with spaces (tcpdump(1)), so a quoted filter is read word
+// by word, the same as the words typed apart.
+function tcpdumpOperand(w) {
+  const out = [];
+  for (const part of w.split(' ')) if (part !== '') out.push(operand(part));
+  return out;
+}
+
+// One row of rules for each Linux command whose words are read the way getopt reads them. A row
+// takes the words after the command and returns their tokens, or null to read the line as typed.
+const LINUX_ROWS = {
+  'nmap': function (rest) {
+    // Everything that is not an option or an option's value is a target (Nmap reference guide,
+    // Target Specification), so options may come before or after the targets, in any order.
+    return getoptReading(rest, nmapUnits, function (w) { return [operand(w)]; });
+  },
+  'tcpdump': function (rest) {
+    // The shell takes the quotes off: "arp", 'arp', and arp are one filter. Options may come after
+    // the filter (tcpdump(1) accepts the filter first).
+    const words = shellWords(rest.join(' '));
+    return words ? getoptReading(words, tcpdumpUnits, tcpdumpOperand) : null;
+  },
+};
+
 /**
  * Step 3. Reads a cleaned line the way its system does.
  * Returns { system, first, name, toks, key }: first is the command word as typed (what a
@@ -321,7 +486,9 @@ export function readLine(text, system) {
       rest = at.concat(other);
     }
     toks = [word(parts[0])];
-    for (const token of rest) toks.push(token.charAt(0) === '-' && token.length > 1 ? sw(token) : plain(token, false));
+    const row = own(LINUX_ROWS, parts[0]) ? LINUX_ROWS[parts[0]](rest) : null;
+    if (row) toks = toks.concat(row);
+    else for (const token of rest) toks.push(token.charAt(0) === '-' && token.length > 1 ? sw(token) : plain(token, false));
   } else {
     // Router and switch: any case. sh, sho, and show are show. Every other word as typed.
     out.first = parts[0];
@@ -341,13 +508,16 @@ export function readLine(text, system) {
 /* ---------- which targets the task gave ---------- */
 
 /**
- * The addresses and host names of the stored lines that the task prints as whole words. A
- * wrong value of the same kind in the same place then costs no try. The task is split at
- * spaces. A period, comma, question mark, exclamation mark, semicolon, colon, or closing bracket
- * at the end of a word is dropped, and case does not matter. An @ in front of a server in a line
- * is dropped. 127.0.0.1 and localhost are never given.
+ * The addresses and host names of the stored lines that the task prints as whole words. With the
+ * system 'linux', also a subnet in CIDR form on an nmap or tcpdump line and the interface after
+ * tcpdump's -i, as readLine reads them (matcher 4). A wrong value of the same kind in the same place
+ * then costs no try. The task is split at spaces. A period, comma, question mark, exclamation
+ * mark, semicolon, colon, or closing bracket at the end of a word is dropped, and case does not
+ * matter. An @ in front of a server in a line is dropped. 127.0.0.1 and localhost are never given.
+ * specFromItem passes the system. The content check also calls this without one, for what a task
+ * and an output must print: there a subnet or an interface is not asked for.
  */
-export function givenTargets(task, lines) {
+export function givenTargets(task, lines, system) {
   const words = [];
   for (const w of String(task === undefined || task === null ? '' : task).split(/\s+/)) {
     const bare = w.replace(/[.,!;:)\]}?]+$/, '').toLowerCase();
@@ -357,9 +527,17 @@ export function givenTargets(task, lines) {
   const seen = [];
   for (const line of Array.isArray(lines) ? lines : []) {
     if (typeof line !== 'string') continue;
+    const values = [];
     for (const part of line.split(' ')) {
       const body = part.charAt(0) === '@' ? part.substring(1) : part;
-      if (!body || !targetOf(body)) continue;
+      if (body && targetOf(body)) values.push(body);
+    }
+    if (system === 'linux') {
+      for (const tok of readLine(cleanLine(line, system), system).toks) {
+        if (tok.k === 't' && (tok.kind === 'iface' || SUBNET.test(tok.v))) values.push(tok.v);
+      }
+    }
+    for (const body of values) {
       const low = body.toLowerCase();
       if (NEVER_GIVEN.indexOf(low) >= 0 || seen.indexOf(low) >= 0) continue;
       if (words.indexOf(low) >= 0) { seen.push(low); out.push(body); }
@@ -456,7 +634,7 @@ function targetSlip(stored, typed, given) {
           const sigS = S[j].v.charAt(0) === '@' ? '@' : '';
           const sigT = T[j].v.charAt(0) === '@' ? '@' : '';
           if (gotKind !== want || sigS !== sigT) ok = false;
-          else if (T[j].v.toLowerCase() !== S[j].v.toLowerCase() && differs === null) differs = want;
+          else if (!sameValue(want, T[j].v, S[j].v) && differs === null) differs = want;
         } else if (T[j].v !== S[j].v) ok = false;
       }
       if (ok && differs !== null) return { code: 'wrong-' + labelKind(differs), line: s.line };
@@ -554,8 +732,9 @@ function stripPeriods(text) {
  *   help, ?, or /? alone lists the commands of the system (help-list).
  *   A command's own help (help-command) is asked the way its system asks it: ?, /?, -?, or --help
  *   as the last word; help or man in front; on Windows /? against the name (ipconfig/?, since cmd
- *   splits the name at a slash); on Linux an ip line that ends in help (ip help, ip addr help); on a
- *   router or switch ? against the last word (show?, show ip?). Its word is the command as the
+ *   splits the name at a slash); on Linux an ip line that ends in help (ip help, ip addr help), and
+ *   an nmap or tcpdump line that ends in -h (nmap -h); on a router or switch ? against the last
+ *   word (show?, show ip?). Its word is the command as the
  *   system reads it (ipconfig, ip, show). When that is no command of the system, the line reads
  *   Not recognized with the word as typed (ifconfig /? on Windows).
  *   cls on Windows and clear on Linux clear the box (clear-screen). exit is ignored-word.
@@ -574,6 +753,7 @@ function neverCounted(text, system) {
   if (parts.length > 1 && HELP_LAST_WORDS.indexOf(last.toLowerCase()) >= 0) asked = parts.slice(0, -1);
   else if (parts.length > 1 && HELP_FIRST_WORDS.indexOf(parts[0].toLowerCase()) >= 0) asked = parts.slice(1);
   else if (system === 'linux' && parts.length > 1 && last === 'help' && readLine(text, system).name === 'ip') asked = parts.slice(0, -1);
+  else if (system === 'linux' && parts.length > 1 && last === '-h' && H_HELP_TOOLS.indexOf(readLine(text, system).name) >= 0) asked = parts.slice(0, -1);
   else if (device && last.length > 1 && last.charAt(last.length - 1) === '?') asked = parts.slice(0, -1).concat([last.substring(0, last.length - 1)]);
   if (asked) {
     const read = readLine(asked.join(' '), system);
@@ -695,7 +875,7 @@ export function specFromItem(item) {
   return {
     system: it.system,
     groups: groups,
-    given: givenTargets(it.task, lines),
+    given: givenTargets(it.task, lines, it.system),
     alsoWorks: Array.isArray(it.alsoWorks) ? it.alsoWorks.filter(function (l) { return typeof l === 'string'; }) : [],
   };
 }
