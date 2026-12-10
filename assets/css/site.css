@@ -520,13 +520,14 @@ label.inline { display: inline-flex; align-items: center; gap: 0.45rem; cursor: 
 
 .flashcard-stage { perspective: 1400px; }
 .flashcard {
-  position: relative; width: 100%; min-height: 300px;
+  position: relative; display: grid; width: 100%; min-height: 300px;
   border: 0; padding: 0; background: transparent; color: inherit; font: inherit; text-align: center;
   cursor: pointer; transform-style: preserve-3d; transition: transform 420ms cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 .flashcard.is-flipped { transform: rotateY(180deg); }
+/* Both faces share one grid cell, so the card is as tall as its longer face. */
 .card-face {
-  position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.75rem;
+  position: relative; grid-area: 1 / 1; min-height: inherit; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.75rem;
   padding: 2rem 1.5rem; border-radius: var(--radius-lg);
   background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow-lg);
   backface-visibility: hidden; -webkit-backface-visibility: hidden;
@@ -534,6 +535,11 @@ label.inline { display: inline-flex; align-items: center; gap: 0.45rem; cursor: 
 .card-face.back { transform: rotateY(180deg); background: var(--surface); border-color: var(--accent); }
 .card-side-label { position: absolute; top: 0.85rem; left: 1rem; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-faint); }
 .card-tags { position: absolute; top: 0.7rem; right: 0.9rem; display: flex; gap: 0.3rem; flex-wrap: wrap; justify-content: flex-end; max-width: 60%; }
+/* On the front the chips take a row of their own at the top, so a long front never runs under
+   them. The empty ::after balances that row, so a short front sits where it always did. */
+.card-face.front { padding-top: 0.7rem; }
+.card-face.front .card-tags { position: static; align-self: flex-end; min-height: 1.5rem; max-width: calc(60% + 1.8rem); margin: 0 -0.6rem auto 0; }
+.card-face.front::after { content: ''; margin-top: auto; }
 .card-text { font-size: clamp(1.25rem, 1rem + 1.4vw, 2rem); font-weight: 700; line-height: 1.25; max-width: 32ch; overflow-wrap: anywhere; }
 .card-face.back .card-text { font-size: clamp(1.05rem, 0.95rem + 0.6vw, 1.3rem); font-weight: 500; max-width: 60ch; }
 .card-ref { font-size: 0.85rem; color: var(--text-muted); max-width: 60ch; }
@@ -904,6 +910,7 @@ details.disclosure[open] > summary { margin-bottom: 0.5rem; }
 
   .flashcard { min-height: 250px; }
   .card-face { padding: 2.25rem 1rem 2rem; }
+  .card-face.front .card-tags { max-width: calc(60% + 1.2rem); margin-right: -0.1rem; }
   .deck-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .deck-tools { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .deck-tools > * { width: 100%; min-width: 0; }
