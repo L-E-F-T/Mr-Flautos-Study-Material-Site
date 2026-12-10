@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/command-pack.schema.json",
-  "pack": { "id": "unit-08", "title": "Unit 8.0 Supporting Network Management", "reviewed": false, "lastCommand": 8, "lastVersion": 8 },
+  "pack": { "id": "unit-08", "title": "Unit 8.0 Supporting Network Management", "reviewed": false, "lastCommand": 9, "lastVersion": 9 },
   "commands": [
     {
       "id": "n-u08-c001",
@@ -91,6 +91,7 @@
       "accept": [
         { "lines": ["nmap -p 1-65535 192.168.12.40"] }
       ],
+      "alsoWorks": ["nmap -p- 192.168.12.40"],
       "versions": [
         {
           "id": "n-u08-v004",
@@ -188,6 +189,32 @@
         "title": "tcpdump",
         "quote": "",
         "find": "Filter by a named protocol"
+      }
+    },
+    {
+      "id": "n-u08-c009",
+      "typedFormOf": ["n-u08-q148", "n-u08-q150"],
+      "system": "linux",
+      "task": "A technician is troubleshooting dropped connections on a school's guest Wi-Fi, which connects to the staff network through a Linux server acting as a firewall. Which command will capture and display every packet on only the server's guest interface, ens192, in the default level of detail?",
+      "accept": [
+        { "lines": ["tcpdump -i ens192"] }
+      ],
+      "versions": [
+        {
+          "id": "n-u08-v009",
+          "outputs": [
+            { "text": "listening on ens192,\n  link-type EN10MB\n  (Ethernet), snapshot\n  length 262144 bytes\n09:41:16.502187 IP\n  10.44.6.1 > 10.44.6.20:\n  ICMP echo request,\n  id 9, seq 1, length 64\n09:41:16.502231 IP\n  10.44.6.20 > 10.44.6.1:\n  ICMP echo reply,\n  id 9, seq 1, length 64" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["8.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.5.2",
+        "title": "tcpdump",
+        "quote": "",
+        "find": "The basic syntax of the command"
       }
     }
   ]
