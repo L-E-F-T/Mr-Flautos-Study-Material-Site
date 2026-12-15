@@ -1164,6 +1164,451 @@
         "find": "LAN without being physically installed"
       },
       "origin": { "kind": "messer-variation", "basedOn": "Messer B76" }
+    },
+    {
+      "id": "c1-u06-q056",
+      "stem": "A payroll program sends large reports across a busy network, and the program fails if even one packet is missing or damaged. Which protocol should the program use to send the reports?",
+      "choices": [
+        { "id": "a", "text": "ARP" },
+        { "id": "b", "text": "TFTP" },
+        { "id": "c", "text": "UDP" },
+        { "id": "d", "text": "TCP" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["6.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.3.2",
+        "title": "Transmission Control Protocol",
+        "quote": "",
+        "find": "used when the application protocol cannot"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 168" }
+    },
+    {
+      "id": "c1-u06-q057",
+      "stem": "When the network is busy, files sent with a company's homemade transfer tool often arrive with pieces missing, though the tool reports that every file was sent. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "It opens each session with a handshake" },
+        { "id": "b", "text": "It sends its data over UDP" },
+        { "id": "c", "text": "It waits for each packet to be acknowledged" },
+        { "id": "d", "text": "It gives each packet a sequence number" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["6.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.3.4",
+        "title": "User Datagram Protocol",
+        "quote": "",
+        "find": "There is no guarantee regarding the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q20" }
+    },
+    {
+      "id": "c1-u06-q058",
+      "stem": "When email arrives from a supplier, a factory's mail server checks it with a public key that the supplier publishes in its DNS records. Which of the following is the factory's mail server using?",
+      "choices": [
+        { "id": "a", "text": "DKIM" },
+        { "id": "b", "text": "MX" },
+        { "id": "c", "text": "AAAA" },
+        { "id": "d", "text": "SPF" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["6.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.4.5",
+        "title": "DNS Spam Management Records",
+        "quote": "",
+        "find": "encryption key as a TXT record"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 321" }
+    },
+    {
+      "id": "c1-u06-q059",
+      "stem": "A company has already set up SPF and DKIM for its email domain. Which of the following should it add to tell other mail servers whether to flag, quarantine, or reject messages that fail those checks?",
+      "choices": [
+        { "id": "a", "text": "An AAAA record" },
+        { "id": "b", "text": "A second MX record" },
+        { "id": "c", "text": "A DMARC policy" },
+        { "id": "d", "text": "A second SPF record" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["6.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.4.5",
+        "title": "DNS Spam Management Records",
+        "quote": "",
+        "find": "specify how DMARC authentication failures should"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 319" }
+    },
+    {
+      "id": "c1-u06-q060",
+      "stem": "A DHCP server hands out only the addresses from 10.20.5.50 to 10.20.5.89, and new laptops cannot get an address because all 40 are in use. Which of the following should a technician change on the server?",
+      "choices": [
+        { "id": "a", "text": "Make the scope larger" },
+        { "id": "b", "text": "Add an exclusion for each laptop" },
+        { "id": "c", "text": "Make the leases longer" },
+        { "id": "d", "text": "Add a reservation for each laptop" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["6.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.4.1",
+        "title": "DHCP Functions",
+        "quote": "",
+        "find": "is the range of IP addresses"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 325" }
+    },
+    {
+      "id": "c1-u06-q061",
+      "stem": "A sales manager connects to the company's VPN before opening work files over an airport's public Wi-Fi. Which of the following BEST describes what the VPN does?",
+      "choices": [
+        { "id": "a", "text": "It sends the data through an encrypted tunnel" },
+        { "id": "b", "text": "It puts the laptop in its own VLAN at the airport" },
+        { "id": "c", "text": "It gives the laptop a faster Internet connection" },
+        { "id": "d", "text": "It hides the airport's network name from the laptop" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["6.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.4.7",
+        "title": "Virtual Private Networks",
+        "quote": "",
+        "find": "encryption technology to ensure that the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q64" }
+    },
+    {
+      "id": "c1-u06-q062",
+      "stem": "Every PC at a small company has an address that starts with 172.16, yet all of the PCs can open websites on the Internet. Which of the following could make this possible?",
+      "choices": [
+        { "id": "a", "text": "A DNS server with more A records" },
+        { "id": "b", "text": "A proxy server that gets the pages for them" },
+        { "id": "c", "text": "A router that uses NAT" },
+        { "id": "d", "text": "A DHCP server with a larger scope" },
+        { "id": "e", "text": "A switch that puts them in one VLAN" }
+      ],
+      "answer": ["b", "c"],
+      "objectives": ["2.6", "2.6.a"],
+      "units": ["6.2.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.10",
+        "title": "Public and Private Addressing",
+        "quote": "",
+        "find": "convert between private and public addresses"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 418" }
+    },
+    {
+      "id": "c1-u06-q063",
+      "stem": "A laptop's Wi-Fi adapter has both an IPv4 address and an IPv6 address, and the laptop uses whichever one a server supports. Which term describes this setup?",
+      "choices": [
+        { "id": "a", "text": "Dual band" },
+        { "id": "b", "text": "Link-local" },
+        { "id": "c", "text": "Dual stack" },
+        { "id": "d", "text": "Dual channel" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.6", "2.6.a"],
+      "units": ["6.2.15"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.15",
+        "title": "IPv6 Addressing",
+        "quote": "",
+        "find": "operate both IPv4 and IPv6 at"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 398" }
+    },
+    {
+      "id": "c1-u06-q064",
+      "stem": "A trainee asks a technician how the two versions of IP addresses differ. Which of the following describe an IPv6 address but NOT an IPv4 address?",
+      "choices": [
+        { "id": "a", "text": "It is written in hexadecimal" },
+        { "id": "b", "text": "It is entered with a subnet mask" },
+        { "id": "c", "text": "It includes a network ID" },
+        { "id": "d", "text": "It is 128 bits long" },
+        { "id": "e", "text": "It is written as four decimal numbers" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["2.6", "2.6.a"],
+      "units": ["6.2.15"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.15",
+        "title": "IPv6 Addressing",
+        "quote": "",
+        "find": "An IPv6 address is a 128-bit"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 415" }
+    },
+    {
+      "id": "c1-u06-q065",
+      "stem": "One PC with a static IP address can print to a printer on its own network but cannot reach any Internet server, even by IP address, while the other PCs work normally. Which setting is MOST likely missing on this PC?",
+      "choices": [
+        { "id": "a", "text": "The subnet mask" },
+        { "id": "b", "text": "The preferred DNS server" },
+        { "id": "c", "text": "The default gateway" },
+        { "id": "d", "text": "The alternate DNS server" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.6", "2.6.a"],
+      "units": ["6.2.11", "6.2.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.11",
+        "title": "IPv4 Host Address Configuration",
+        "quote": "",
+        "find": "failure to enter a gateway would"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 401" }
+    },
+    {
+      "id": "c1-u06-q066",
+      "stem": "Since ADSL service was set up at a flower shop, customers who call the shop hear loud static on the line. Which of the following is MOST likely missing?",
+      "choices": [
+        { "id": "a", "text": "A proxy server for the phone's calls" },
+        { "id": "b", "text": "A coax cable from the modem to the phone" },
+        { "id": "c", "text": "A filter at the phone's wall socket" },
+        { "id": "d", "text": "An ONT at the phone's wall socket" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.5", "2.5.h"],
+      "units": ["6.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.2",
+        "title": "Digital Subscriber Line Modems",
+        "quote": "",
+        "find": "must be installed in each phone"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q12" }
+    },
+    {
+      "id": "c1-u06-q067",
+      "stem": "The fiber line into a bakery ends at a small box on the wall, and a copper patch cord runs from the box to the bakery's router. Which of the following BEST describes the job of this box?",
+      "choices": [
+        { "id": "a", "text": "It blocks unwanted connections from the Internet" },
+        { "id": "b", "text": "It changes electrical signals into radio signals" },
+        { "id": "c", "text": "It splits one fiber line among several customers" },
+        { "id": "d", "text": "It changes light signals into electrical signals" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.5", "2.5.i"],
+      "units": ["6.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.5",
+        "title": "Fiber to the Curb and Fiber to the Premises",
+        "quote": "",
+        "find": "The ONT converts the optical signal"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 384" }
+    },
+    {
+      "id": "c1-u06-q068",
+      "stem": "An Internet provider's website says that it uses fiber for its main lines and coax for the last stretch to each home. Which type of Internet connection does this provider offer?",
+      "choices": [
+        { "id": "a", "text": "Cable" },
+        { "id": "b", "text": "WISP" },
+        { "id": "c", "text": "DSL" },
+        { "id": "d", "text": "FTTP" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.7", "2.7.a"],
+      "units": ["6.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.3",
+        "title": "Cable Modems",
+        "quote": "",
+        "find": "as a hybrid fiber coax (HFC)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 453" }
+    },
+    {
+      "id": "c1-u06-q069",
+      "stem": "A branch office sends as much data over its telephone line as it receives, so the manager wants a service that is equally fast in both directions. Which of the following BEST meets this need?",
+      "choices": [
+        { "id": "a", "text": "Geostationary satellite" },
+        { "id": "b", "text": "Symmetric DSL" },
+        { "id": "c", "text": "Cable broadband" },
+        { "id": "d", "text": "Asymmetric DSL" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.7", "2.7.a"],
+      "units": ["6.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.2",
+        "title": "Digital Subscriber Line Modems",
+        "quote": "",
+        "find": "DSL offer the same uplink and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 442" }
+    },
+    {
+      "id": "c1-u06-q070",
+      "stem": "No phone, cable, or fiber lines reach an island clinic, and it needs an Internet connection with little delay for live video visits. Which of the following BEST meets this need?",
+      "choices": [
+        { "id": "a", "text": "FTTP" },
+        { "id": "b", "text": "Asymmetric DSL" },
+        { "id": "c", "text": "Geostationary satellite" },
+        { "id": "d", "text": "LEO satellite" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.7", "2.7.a"],
+      "units": ["6.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.7",
+        "title": "Fixed Wireless Internet Access",
+        "quote": "",
+        "find": "and have lower latency"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 448" }
+    },
+    {
+      "id": "c1-u06-q071",
+      "stem": "When a laptop joins an office network, a DHCP server leases it an IP address. Which of the following can the server send the laptop along with that address?",
+      "choices": [
+        { "id": "a", "text": "The address of the default gateway" },
+        { "id": "b", "text": "A driver for the network adapter" },
+        { "id": "c", "text": "The address of a DNS server" },
+        { "id": "d", "text": "A MAC address for the network adapter" },
+        { "id": "e", "text": "A password for the file server" }
+      ],
+      "answer": ["a", "c"],
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["6.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.4.1",
+        "title": "DHCP Functions",
+        "quote": "",
+        "find": "such as default gateway and DNS"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 1301" }
+    },
+    {
+      "id": "c1-u06-q072",
+      "stem": "IPv4 addresses such as 192.168.0.1 are written as four decimal numbers so that people can read them. How long is the whole address in its raw form?",
+      "choices": [
+        { "id": "a", "text": "8 bits" },
+        { "id": "b", "text": "32 bits" },
+        { "id": "c", "text": "48 bits" },
+        { "id": "d", "text": "128 bits" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.6", "2.6.a"],
+      "units": ["6.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.6",
+        "title": "IPv4 Addressing",
+        "quote": "",
+        "find": "An IPv4 address is 32 bits"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 1302" }
+    },
+    {
+      "id": "c1-u06-q073",
+      "stem": "An old network diagram shows a PC at 200.15.6.30 and says that every network uses its default subnet mask. Which of the following are true of this PC's network?",
+      "choices": [
+        { "id": "a", "text": "It is a Class B network" },
+        { "id": "b", "text": "Its subnet mask is 255.255.0.0" },
+        { "id": "c", "text": "Its subnet mask is 255.255.255.0" },
+        { "id": "d", "text": "It is a Class C network" },
+        { "id": "e", "text": "Its addresses are private" }
+      ],
+      "answer": ["c", "d"],
+      "objectives": ["2.6", "2.6.a"],
+      "units": ["6.2.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.10",
+        "title": "Public and Private Addressing",
+        "quote": "",
+        "find": "Address Classes and Default Subnet Masks"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 1304" }
+    },
+    {
+      "id": "c1-u06-q074",
+      "stem": "A food truck's card reader gets its Internet connection from a mobile router, and the router's screen shows LTE. Which generation of cellular service is the router using?",
+      "choices": [
+        { "id": "a", "text": "2G" },
+        { "id": "b", "text": "3G" },
+        { "id": "c", "text": "4G" },
+        { "id": "d", "text": "5G" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.7", "2.7.a"],
+      "units": ["6.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.8",
+        "title": "Cellular Radio Internet Connections",
+        "quote": "",
+        "find": "a series of converged 4G standards"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 1305" }
+    },
+    {
+      "id": "c1-u06-q075",
+      "stem": "The DSL modem for a home office has one RJ11 port and one RJ45 port. Which of the following should a technician plug into the RJ45 port?",
+      "choices": [
+        { "id": "a", "text": "A cord from the phone jack" },
+        { "id": "b", "text": "A cord from a desk telephone" },
+        { "id": "c", "text": "A coax cable from the wall" },
+        { "id": "d", "text": "A patch cord from the router" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.5", "2.5.h"],
+      "units": ["6.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.2",
+        "title": "Digital Subscriber Line Modems",
+        "quote": "",
+        "find": "RJ11 WAN port on the modem"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 1306" }
+    },
+    {
+      "id": "c1-u06-q076",
+      "stem": "A family with fiber to the home moves its router to another room, and the old cable no longer reaches the ONT. Which of the following should the family buy?",
+      "choices": [
+        { "id": "a", "text": "A longer coax cable with F-type plugs" },
+        { "id": "b", "text": "A longer copper cord with RJ45 plugs" },
+        { "id": "c", "text": "A longer phone cord with RJ11 plugs" },
+        { "id": "d", "text": "A longer fiber cord with LC plugs" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.5", "2.5.i"],
+      "units": ["6.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.5",
+        "title": "Fiber to the Curb and Fiber to the Premises",
+        "quote": "",
+        "find": "router using an RJ45 copper wire"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 1320" }
     }
   ]
 }

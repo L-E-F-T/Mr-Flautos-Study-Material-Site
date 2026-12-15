@@ -820,6 +820,322 @@
         "find": "connection via a status update page"
       },
       "origin": { "kind": "messer-variation", "basedOn": "Messer C50" }
+    },
+    {
+      "id": "c1-u07-q040",
+      "stem": "An online shop tracks its orders in spreadsheets, but the files have grown so large that staff can no longer sort the orders or run reports on them. Which of the following would BEST solve this problem?",
+      "choices": [
+        { "id": "a", "text": "A database server" },
+        { "id": "b", "text": "A file share" },
+        { "id": "c", "text": "A syslog server" },
+        { "id": "d", "text": "A mailbox server" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["7.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.2",
+        "title": "Database Servers",
+        "quote": "",
+        "find": "store large amounts of structured and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 250" }
+    },
+    {
+      "id": "c1-u07-q041",
+      "stem": "A customer asks a technician about the parts of the web address https://www.example.com/faq. Which of the following does this address contain?",
+      "choices": [
+        { "id": "a", "text": "A port number" },
+        { "id": "b", "text": "A protocol" },
+        { "id": "c", "text": "A file path" },
+        { "id": "d", "text": "An IP address" },
+        { "id": "e", "text": "A fully qualified domain name" }
+      ],
+      "answer": ["b", "c", "e"],
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["7.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.3",
+        "title": "Web Servers",
+        "quote": "",
+        "find": "The file path specifies the directory"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q7" }
+    },
+    {
+      "id": "c1-u07-q042",
+      "stem": "An office uses AAA on its wired network, and a new employee plugs a laptop into a wall port and enters a user name and password. Which term describes the laptop's role in this AAA setup?",
+      "choices": [
+        { "id": "a", "text": "Supplicant" },
+        { "id": "b", "text": "AAA server" },
+        { "id": "c", "text": "Certificate authority" },
+        { "id": "d", "text": "AAA client" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["7.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.8",
+        "title": "Directory and Authentication Servers",
+        "quote": "",
+        "find": "The device requesting access, such as"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 246" }
+    },
+    {
+      "id": "c1-u07-q043",
+      "stem": "A college uses AAA to check logins on its 80 access points, and one student's Wi-Fi password must be reset. Where should a technician make the change?",
+      "choices": [
+        { "id": "a", "text": "On each access point" },
+        { "id": "b", "text": "On the student's laptop" },
+        { "id": "c", "text": "On the DHCP server" },
+        { "id": "d", "text": "On the AAA server" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["7.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.8",
+        "title": "Directory and Authentication Servers",
+        "quote": "",
+        "find": "do not have to store any"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 235" }
+    },
+    {
+      "id": "c1-u07-q044",
+      "stem": "A town library wants its public PCs to open most websites but to block gambling sites and limit how long each visitor can browse. Which of the following BEST meets this need?",
+      "choices": [
+        { "id": "a", "text": "A syslog server" },
+        { "id": "b", "text": "A spam gateway" },
+        { "id": "c", "text": "A proxy server" },
+        { "id": "d", "text": "A load balancer" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.3", "2.3.b"],
+      "units": ["7.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.1",
+        "title": "Proxy Servers",
+        "quote": "",
+        "find": "security function by acting as a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 286" }
+    },
+    {
+      "id": "c1-u07-q045",
+      "stem": "A hotel wants its guests' web traffic to pass through a proxy server, but its staff cannot change the settings on the guests' phones and laptops. Which type of proxy should the hotel use?",
+      "choices": [
+        { "id": "a", "text": "Port forwarding" },
+        { "id": "b", "text": "Transparent" },
+        { "id": "c", "text": "Nontransparent" },
+        { "id": "d", "text": "Load balancing" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.3", "2.3.b"],
+      "units": ["7.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.1",
+        "title": "Proxy Servers",
+        "quote": "",
+        "find": "a transparent service, in which case"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q16" }
+    },
+    {
+      "id": "c1-u07-q046",
+      "stem": "A network security device noticed a known attack pattern last night and sent the administrator a warning, but it let the traffic through. Which type of device is this?",
+      "choices": [
+        { "id": "a", "text": "Spam gateway" },
+        { "id": "b", "text": "DLP" },
+        { "id": "c", "text": "IPS" },
+        { "id": "d", "text": "IDS" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.3", "2.3.b"],
+      "units": ["7.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.3",
+        "title": "Spam Gateways and Unified Threat Management",
+        "quote": "",
+        "find": "An IDS can raise an alert"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 288" }
+    },
+    {
+      "id": "c1-u07-q047",
+      "stem": "A print shop's cutting machine works only with a PC whose operating system no longer gets security updates, and the shop cannot replace the machine this year. Which of the following is the BEST way to lower the risk?",
+      "choices": [
+        { "id": "a", "text": "Move the PC's files to the main file server" },
+        { "id": "b", "text": "Give the PC a static IP address" },
+        { "id": "c", "text": "Isolate the PC from the rest of the network" },
+        { "id": "d", "text": "Set the PC to install updates automatically" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.3", "2.3.c"],
+      "units": ["7.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.5",
+        "title": "Legacy Systems",
+        "quote": "",
+        "find": "It is important to isolate them"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 303" }
+    },
+    {
+      "id": "c1-u07-q048",
+      "stem": "A dental lab still depends on an ordering program whose maker went out of business years ago. Which of the following BEST describes this program?",
+      "choices": [
+        { "id": "a", "text": "A legacy system" },
+        { "id": "b", "text": "An IoT device" },
+        { "id": "c", "text": "A SCADA system" },
+        { "id": "d", "text": "An embedded system" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.3", "2.3.c"],
+      "units": ["7.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.5",
+        "title": "Legacy Systems",
+        "quote": "",
+        "find": "one that is no longer directly"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 243" }
+    },
+    {
+      "id": "c1-u07-q049",
+      "stem": "A technician is making a list of the embedded systems at a hospital. Which of the following belongs on this list?",
+      "choices": [
+        { "id": "a", "text": "The server that stores patient files" },
+        { "id": "b", "text": "The controller inside an IV drip monitor" },
+        { "id": "c", "text": "The tablet that visitors use to check in" },
+        { "id": "d", "text": "The laptop at the nurses' station" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.3", "2.3.c"],
+      "units": ["7.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.6",
+        "title": "Embedded Systems and SCADA",
+        "quote": "",
+        "find": "designed to perform a specific, dedicated"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 307" }
+    },
+    {
+      "id": "c1-u07-q050",
+      "stem": "A water company's SCADA server must collect readings from controllers on pumps in valleys up to 60 miles away. Which of the following will MOST likely connect the server to these controllers?",
+      "choices": [
+        { "id": "a", "text": "A Cat 6 cable" },
+        { "id": "b", "text": "A cellular link" },
+        { "id": "c", "text": "A Bluetooth link" },
+        { "id": "d", "text": "A Wi-Fi access point" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.3", "2.3.c"],
+      "units": ["7.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.6",
+        "title": "Embedded Systems and SCADA",
+        "quote": "",
+        "find": "communications, such as cellular or satellite"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q19" }
+    },
+    {
+      "id": "c1-u07-q051",
+      "stem": "A homeowner buys smart bulbs and door locks that use Z-Wave, but the homeowner's phone has no Z-Wave radio. Which of the following will let the phone control these devices?",
+      "choices": [
+        { "id": "a", "text": "A load balancer" },
+        { "id": "b", "text": "A patch panel" },
+        { "id": "c", "text": "A proxy server" },
+        { "id": "d", "text": "An IoT hub" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.3", "2.3.d"],
+      "units": ["7.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.7",
+        "title": "Internet of Things Devices",
+        "quote": "",
+        "find": "communications hub to facilitate wireless"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 236" }
+    },
+    {
+      "id": "c1-u07-q052",
+      "stem": "A switch's log shows that one of its ports has changed between up and down dozens of times since noon. Which of the following BEST describes this problem?",
+      "choices": [
+        { "id": "a", "text": "High latency" },
+        { "id": "b", "text": "Jitter" },
+        { "id": "c", "text": "Port flapping" },
+        { "id": "d", "text": "Crosstalk" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["7.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.3.1",
+        "title": "Troubleshoot Wired Connectivity",
+        "quote": "",
+        "find": "transitions continually between up and down"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 1182" }
+    },
+    {
+      "id": "c1-u07-q053",
+      "stem": "A visitor sitting next to a clinic's access point does not see the clinic's network in the phone's Wi-Fi list, though staff phones are using that network. Which of the following should a technician do?",
+      "choices": [
+        { "id": "a", "text": "Enter the network's name on the phone by hand" },
+        { "id": "b", "text": "Set a static IP address on the phone" },
+        { "id": "c", "text": "Move the phone closer to the access point" },
+        { "id": "d", "text": "Raise the access point's transmit power" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["7.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.3.4",
+        "title": "Troubleshoot Wireless Issues",
+        "quote": "",
+        "find": "the connection to the network name"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 1176" }
+    },
+    {
+      "id": "c1-u07-q054",
+      "stem": "After the mail app on a realtor's laptop gets new messages, the realtor can no longer find them on the email provider's website. Which protocol is the app MOST likely using to get the mail?",
+      "choices": [
+        { "id": "a", "text": "IMAP" },
+        { "id": "b", "text": "SMTP" },
+        { "id": "c", "text": "POP3" },
+        { "id": "d", "text": "HTTPS" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["7.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.6",
+        "title": "Mailbox Servers",
+        "quote": "",
+        "find": "typically deleted from the mailbox server"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 237" }
     }
   ]
 }

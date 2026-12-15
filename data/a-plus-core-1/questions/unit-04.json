@@ -1519,6 +1519,195 @@
         "find": "the backlight may have failed,"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q93" }
+    },
+    {
+      "id": "c1-u04-q073",
+      "stem": "A technician installs a specialty operating system on a new PC, but the UEFI firmware will not run it because its boot loader is not signed by a trusted vendor. Which of the following firmware changes would MOST likely let the PC start the new system?",
+      "choices": [
+        { "id": "a", "text": "Turn off Secure Boot" },
+        { "id": "b", "text": "Turn on the TPM" },
+        { "id": "c", "text": "Set a supervisor password" },
+        { "id": "d", "text": "Switch on USB booting" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.5", "3.5.d"],
+      "units": ["4.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.6",
+        "title": "Boot Passwords and Secure Boot",
+        "quote": "",
+        "find": "Secure boot can also be disabled"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 697" }
+    },
+    {
+      "id": "c1-u04-q074",
+      "stem": "Besides storing encryption keys, a chip on a laptop's motherboard checks at each startup whether the firmware or the OS kernel has been changed. Which of the following is this chip?",
+      "choices": [
+        { "id": "a", "text": "NVRAM" },
+        { "id": "b", "text": "TPM" },
+        { "id": "c", "text": "HSM" },
+        { "id": "d", "text": "RTC" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.5", "3.5.d"],
+      "units": ["4.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.8",
+        "title": "Trusted Platform Modules",
+        "quote": "",
+        "find": "compares hashes of key system data"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q10" }
+    },
+    {
+      "id": "c1-u04-q075",
+      "stem": "A technician must set up 40 new lab PCs that will each load the operating system's setup files from a server, with no discs or flash drives. Which boot option should the technician select in each PC's firmware?",
+      "choices": [
+        { "id": "a", "text": "PXE" },
+        { "id": "b", "text": "NVMe" },
+        { "id": "c", "text": "SATA" },
+        { "id": "d", "text": "USB" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.5", "3.5.d"],
+      "units": ["4.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.3",
+        "title": "Boot and Device Options",
+        "quote": "",
+        "find": "Boots via the network adapter by"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 775" }
+    },
+    {
+      "id": "c1-u04-q076",
+      "stem": "A technician plugs a USB installer into an office PC, but the PC keeps starting its old operating system, even though the same USB drive starts other PCs. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The PC's firmware clock is set to the wrong date" },
+        { "id": "b", "text": "The PC's internal drive has a damaged boot record" },
+        { "id": "c", "text": "The PC's internal drive comes first in the boot order" },
+        { "id": "d", "text": "The PC's TPM is turned off in the firmware" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.5", "3.5.d"],
+      "units": ["4.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.3",
+        "title": "Boot and Device Options",
+        "quote": "",
+        "find": "in which the system firmware searches"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q7" }
+    },
+    {
+      "id": "c1-u04-q077",
+      "stem": "A podcaster opens the PC's firmware setup and changes the fan mode from Balanced to Quiet. Which of the following should the podcaster expect?",
+      "choices": [
+        { "id": "a", "text": "The PC will start more slowly" },
+        { "id": "b", "text": "The parts will run warmer" },
+        { "id": "c", "text": "The fans will never turn on" },
+        { "id": "d", "text": "The PC will use more power" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.5", "3.5.d"],
+      "units": ["4.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.5",
+        "title": "Fan Considerations",
+        "quote": "",
+        "find": "Reduces fan speed, allowing for higher"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q2" }
+    },
+    {
+      "id": "c1-u04-q078",
+      "stem": "One dot on a cashier's monitor stays bright green no matter what the screen is showing. Which of the following should a technician try FIRST?",
+      "choices": [
+        { "id": "a", "text": "Calibrate the monitor with a color profile" },
+        { "id": "b", "text": "Replace the cable between the PC and monitor" },
+        { "id": "c", "text": "Set the monitor to its native resolution" },
+        { "id": "d", "text": "Run pixel cycling software on the monitor" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.3", "5.3.a"],
+      "units": ["4.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.7",
+        "title": "Troubleshoot Video Quality Issues",
+        "quote": "",
+        "find": "pixels may be fixed using pixel"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 1103" }
+    },
+    {
+      "id": "c1-u04-q079",
+      "stem": "A PC in a shared equipment room runs only monitoring software, and nothing on it may load until someone types a password. Which of the following should a technician set?",
+      "choices": [
+        { "id": "a", "text": "A Windows account password" },
+        { "id": "b", "text": "A user/system password" },
+        { "id": "c", "text": "Secure Boot" },
+        { "id": "d", "text": "A supervisor password" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.5", "3.5.d"],
+      "units": ["4.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.6",
+        "title": "Boot Passwords and Secure Boot",
+        "quote": "",
+        "find": "Locks the entire system until authentication"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 1335" }
+    },
+    {
+      "id": "c1-u04-q080",
+      "stem": "A PC does not detect its hard drive at startup, though the drive can be heard spinning and a technician has already tried a new data cable. Which of the following should the technician check NEXT?",
+      "choices": [
+        { "id": "a", "text": "Whether Windows has changed the drive's letter" },
+        { "id": "b", "text": "Whether the drive is running out of free space" },
+        { "id": "c", "text": "Whether the files on the drive are fragmented" },
+        { "id": "d", "text": "Whether the UEFI settings have the drive turned off" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["4.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.5",
+        "title": "Troubleshoot Boot Issues",
+        "quote": "",
+        "find": "Confirm the drive is enabled in"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 1359" }
+    },
+    {
+      "id": "c1-u04-q081",
+      "stem": "A user knelt on a carpet to add memory to a PC, and now the PC will not start with either the old or the new memory. Which of the following MOST likely damaged the PC?",
+      "choices": [
+        { "id": "a", "text": "Chip creep" },
+        { "id": "b", "text": "Overheating" },
+        { "id": "c", "text": "Electrostatic discharge" },
+        { "id": "d", "text": "Capacitor swelling" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.1", "5.1.a"],
+      "units": ["4.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.3",
+        "title": "Physical Damage",
+        "quote": "",
+        "find": "Electrostatic Discharge (ESD), Electrical Spikes, or"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q72" }
     }
   ]
 }

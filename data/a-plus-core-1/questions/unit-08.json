@@ -675,6 +675,197 @@
         "find": "automated file syncing, allowing multiple users"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q30" }
+    },
+    {
+      "id": "c1-u08-q033",
+      "stem": "A professor wants to show a class what a real computer worm does to Windows, but the worm must not reach the host PC or the school's network. Which use of virtualization BEST meets this need?",
+      "choices": [
+        { "id": "a", "text": "Application virtualization" },
+        { "id": "b", "text": "Cross-platform virtualization" },
+        { "id": "c", "text": "Sandboxing" },
+        { "id": "d", "text": "Virtual desktop infrastructure (VDI)" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["8.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.1.2",
+        "title": "Uses for Virtualization",
+        "quote": "",
+        "find": "environment, or sandbox, to analyze malware"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 896" }
+    },
+    {
+      "id": "c1-u08-q034",
+      "stem": "A researcher runs a suspicious file in a sandboxed VM, and the file turns out to be a virus. Which of the following BEST describes what the sandbox does?",
+      "choices": [
+        { "id": "a", "text": "It sends the file to the host to be scanned" },
+        { "id": "b", "text": "It blocks the file before it can run" },
+        { "id": "c", "text": "It keeps the virus inside the guest OS" },
+        { "id": "d", "text": "It removes the virus from the file" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["8.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.1.2",
+        "title": "Uses for Virtualization",
+        "quote": "",
+        "find": "malware within the guest OS prevents"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 933" }
+    },
+    {
+      "id": "c1-u08-q035",
+      "stem": "A programmer has only one workstation and wants to try unfinished versions of an app on a clean copy of Windows without risking the files on the workstation. Which of the following BEST meets this need?",
+      "choices": [
+        { "id": "a", "text": "Replace the workstation with a thin client" },
+        { "id": "b", "text": "Install Windows in a VM on the workstation" },
+        { "id": "c", "text": "Upgrade the workstation to a newer Windows version" },
+        { "id": "d", "text": "Stream the app to the workstation from a server" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["8.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.1.2",
+        "title": "Uses for Virtualization",
+        "quote": "",
+        "find": "are commonly used for testing and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 922" }
+    },
+    {
+      "id": "c1-u08-q036",
+      "stem": "A dental office is moving to new Windows 11 PCs, but its X-ray program runs only on Windows 7. Which of the following would BEST let the staff keep using the program on the new PCs?",
+      "choices": [
+        { "id": "a", "text": "Run the program in a Windows 7 VM" },
+        { "id": "b", "text": "Run the program in a container" },
+        { "id": "c", "text": "Add more memory to each new PC" },
+        { "id": "d", "text": "Stream the program from a Windows 11 server" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["8.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.1.2",
+        "title": "Uses for Virtualization",
+        "quote": "",
+        "find": "The old OS can be installed"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 895" }
+    },
+    {
+      "id": "c1-u08-q037",
+      "stem": "A hospital runs eight server VMs on one host. Which of the following should its IT team do to keep this setup secure and running?",
+      "choices": [
+        { "id": "a", "text": "Plug the host into a UPS" },
+        { "id": "b", "text": "Count on the host's antivirus to protect the VMs" },
+        { "id": "c", "text": "Let each department add VMs without approval" },
+        { "id": "d", "text": "Install updates in each VM's guest OS" },
+        { "id": "e", "text": "Install updates for the hypervisor" }
+      ],
+      "answer": ["a", "d", "e"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["8.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.1.5",
+        "title": "Virtualization Security Requirements",
+        "quote": "",
+        "find": "guest OS requires regular patching and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 935" }
+    },
+    {
+      "id": "c1-u08-q038",
+      "stem": "A technician builds a VM on an office PC, but the VM's virtual network adapter is not connected to anything. Which of the following should the technician connect it to so the VM can reach the office network?",
+      "choices": [
+        { "id": "a", "text": "A virtual disk" },
+        { "id": "b", "text": "A VPN gateway" },
+        { "id": "c", "text": "A patch panel" },
+        { "id": "d", "text": "A virtual switch" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["8.1.5", "8.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.1.5",
+        "title": "Virtualization Security Requirements",
+        "quote": "",
+        "find": "network adapter to a virtual switch"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q5" }
+    },
+    {
+      "id": "c1-u08-q039",
+      "stem": "A developer is choosing between a container and a VM for a small web app. Which of the following are true of the container but NOT of the VM?",
+      "choices": [
+        { "id": "a", "text": "It can run Windows on a Linux host" },
+        { "id": "b", "text": "It can be rolled back with a snapshot" },
+        { "id": "c", "text": "It needs no hypervisor" },
+        { "id": "d", "text": "It has its own guest OS" },
+        { "id": "e", "text": "It uses the host OS kernel" }
+      ],
+      "answer": ["c", "e"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["8.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.1.2",
+        "title": "Uses for Virtualization",
+        "quote": "",
+        "find": "eliminates the need for a hypervisor"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q8" }
+    },
+    {
+      "id": "c1-u08-q040",
+      "stem": "A cloud provider runs its payroll service for hundreds of small businesses at once, and they all use the same servers. Which term BEST describes this arrangement?",
+      "choices": [
+        { "id": "a", "text": "File synchronization" },
+        { "id": "b", "text": "Metered utilization" },
+        { "id": "c", "text": "High availability" },
+        { "id": "d", "text": "Multitenancy" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["8.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.2.3",
+        "title": "Common Cloud Deployment Models",
+        "quote": "",
+        "find": "Public (Multitenancy): Offered over the Internet"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 962" }
+    },
+    {
+      "id": "c1-u08-q041",
+      "stem": "A travel website slows down as it gains users, so its owner has the cloud provider add three more servers that share the work with the first one. Which term describes this change?",
+      "choices": [
+        { "id": "a", "text": "Multitenancy" },
+        { "id": "b", "text": "Horizontal scaling" },
+        { "id": "c", "text": "Metered utilization" },
+        { "id": "d", "text": "Vertical scaling" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["8.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.2.1",
+        "title": "Cloud Characteristics",
+        "quote": "",
+        "find": "by adding nodes (horizontal/scaling out) or"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 967" }
     }
   ]
 }
