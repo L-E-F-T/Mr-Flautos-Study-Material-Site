@@ -3576,6 +3576,345 @@
         "find": "include standard DNS query metadata"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q397" }
+    },
+    {
+      "id": "n-u06-q170",
+      "stem": "After a branch office replaced its firewall, other mail servers can no longer deliver messages to the office's mail server by unencrypted SMTP, and staff can no longer download their mail from it by unencrypted POP3. Which of the following ports does the new firewall MOST likely block?",
+      "choices": [
+        { "id": "a", "text": "25" },
+        { "id": "b", "text": "110" },
+        { "id": "c", "text": "587" },
+        { "id": "d", "text": "993" },
+        { "id": "e", "text": "995" }
+      ],
+      "answer": ["a", "b"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["6.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.6",
+        "title": "Common TCP and UDP Ports",
+        "quote": "",
+        "find": "Post Office Protocol"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q53" }
+    },
+    {
+      "id": "n-u06-q171",
+      "stem": "A new tablet joins a library's Wi-Fi network, and the DHCP server answers the tablet's DHCPDISCOVER with a DHCPOFFER. Which of the following happens next as the tablet gets its lease?",
+      "choices": [
+        { "id": "a", "text": "The tablet starts using the offered address" },
+        { "id": "b", "text": "The tablet broadcasts a DHCPREQUEST" },
+        { "id": "c", "text": "The server sends the tablet a DHCPACK" },
+        { "id": "d", "text": "The tablet broadcasts an ARP message" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["6.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.1",
+        "title": "DHCP Process",
+        "quote": "",
+        "find": "accept the offer using a DHCPREQUEST"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q97" }
+    },
+    {
+      "id": "n-u06-q172",
+      "stem": "A Windows laptop at a public library got no reply to its DHCP requests, so it fell back to APIPA. Which of the following settings will the laptop be missing?",
+      "choices": [
+        { "id": "a", "text": "Subnet mask" },
+        { "id": "b", "text": "Default gateway" },
+        { "id": "c", "text": "DNS server address" },
+        { "id": "d", "text": "Link local address" },
+        { "id": "e", "text": "MAC address" }
+      ],
+      "answer": ["b", "c"],
+      "objectives": ["1.7", "1.7.a"],
+      "units": ["6.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.3.1",
+        "title": "Automatic Private IP Addressing",
+        "quote": "",
+        "find": "no mechanism for assigning default gateway"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q155" }
+    },
+    {
+      "id": "n-u06-q173",
+      "stem": "A new IPv6 printer at a design studio found that another device already had the link local address the printer had just generated, so it did not use that address. Which of the following messages did the printer send to find this out?",
+      "choices": [
+        { "id": "a", "text": "A neighbor solicitation (NS)" },
+        { "id": "b", "text": "A router solicitation (RS)" },
+        { "id": "c", "text": "An ARP request" },
+        { "id": "d", "text": "An ICMPv6 echo request" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["6.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.3.2",
+        "title": "IPv6 Interface Autoconfiguration and Testing",
+        "quote": "",
+        "find": "detect whether an address is already"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q167" }
+    },
+    {
+      "id": "n-u06-q174",
+      "stem": "A Windows tablet in a warehouse gave itself the address 169.254.77.3 after its DHCP requests went unanswered. Which of the following subnet masks did the tablet set along with that address?",
+      "choices": [
+        { "id": "a", "text": "255.0.0.0" },
+        { "id": "b", "text": "255.240.0.0" },
+        { "id": "c", "text": "255.255.0.0" },
+        { "id": "d", "text": "255.255.255.0" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.7", "1.7.a"],
+      "units": ["6.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.4.2",
+        "title": "DHCP Issues",
+        "quote": "",
+        "find": "select an address in the 169.254.0.0/16"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q156" }
+    },
+    {
+      "id": "n-u06-q175",
+      "stem": "A county office's router uses 10.60.30.1/24 on a new client subnet and 10.60.1.1/24 on the server subnet, where the DHCP server is 10.60.1.15. Which of the following commands should an administrator enter on the router's interface for the new subnet so its PCs can get leases?",
+      "choices": [
+        { "id": "a", "text": "ip helper-address 10.60.1.15" },
+        { "id": "b", "text": "ip helper-address 10.60.1.1" },
+        { "id": "c", "text": "ip helper-address 10.60.30.1" },
+        { "id": "d", "text": "ip helper-address 10.60.30.255" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["6.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.4.1",
+        "title": "DHCP Relay and IP Helper",
+        "quote": "",
+        "find": "commands to enable forwarding of DHCP"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q184" }
+    },
+    {
+      "id": "n-u06-q176",
+      "stem": "A warehouse's time clocks find their NTP server by broadcast, and the server is moving to an office subnet that a router separates from the warehouse's subnet. Which of the following will let the clocks keep synchronizing with the server after the move?",
+      "choices": [
+        { "id": "a", "text": "DHCP relay agent" },
+        { "id": "b", "text": "Zone transfer" },
+        { "id": "c", "text": "DNS forwarder" },
+        { "id": "d", "text": "UDP forwarding" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["6.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.4.1",
+        "title": "DHCP Relay and IP Helper",
+        "quote": "",
+        "find": "Network Time Protocol (NTP) and other"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q208" }
+    },
+    {
+      "id": "n-u06-q177",
+      "stem": "Before moving a ticket site to a new server, an administrator cut its A record's TTL from one hour to five minutes, and the old address is no longer cached anywhere. Which of the following is the BEST reason to set the TTL back to one hour now?",
+      "choices": [
+        { "id": "a", "text": "A short TTL keeps secondary servers from getting zone transfers" },
+        { "id": "b", "text": "A short TTL adds load on the server and delay for clients" },
+        { "id": "c", "text": "A short TTL marks the record's answers as non-authoritative" },
+        { "id": "d", "text": "A short TTL stops resolvers from caching the record at all" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["6.5.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.5.8",
+        "title": "DNS Server Configuration",
+        "quote": "",
+        "find": "increases load on the server"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q290" }
+    },
+    {
+      "id": "n-u06-q178",
+      "stem": "A technician is adding a PTR record so that reverse lookups of a web server's IPv6 address return its host name. Which of the following describes how the record's name is formed?",
+      "choices": [
+        { "id": "a", "text": "Each hex digit in reverse order, followed by ip6.arpa" },
+        { "id": "b", "text": "Each hex digit in reverse order, followed by in-addr.arpa" },
+        { "id": "c", "text": "Each four-digit group in reverse order, followed by in-addr.arpa" },
+        { "id": "d", "text": "Each four-digit group in reverse order, followed by ip6.arpa" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["6.5.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.5.7",
+        "title": "Pointer Records",
+        "quote": "",
+        "find": "IPv6 uses the ip6.arpa domain"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q323" }
+    },
+    {
+      "id": "n-u06-q179",
+      "stem": "A company plans to switch its clients' encrypted DNS lookups from DNS over TLS (DoT) to DNS over HTTPS (DoH). Which of the following is the MOST likely result of this change?",
+      "choices": [
+        { "id": "a", "text": "The firewall will need to allow TCP port 853" },
+        { "id": "b", "text": "Lookups will cross the network as plain text" },
+        { "id": "c", "text": "Each lookup will use more bytes on the network" },
+        { "id": "d", "text": "Clients will stop checking the resolver's certificate" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["6.5.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.5.10",
+        "title": "DNS Security",
+        "quote": "",
+        "find": "additional HTTP headers add overhead"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q281" }
+    },
+    {
+      "id": "n-u06-q180",
+      "stem": "Two new name servers will host labs.vertex.example, a new domain that no server has a zone for yet, and the second server must keep a copy of the first server's records. Which of the following should an administrator set up FIRST?",
+      "choices": [
+        { "id": "a", "text": "A secondary zone for the domain on the second server" },
+        { "id": "b", "text": "Zone transfers for the domain from the first server" },
+        { "id": "c", "text": "A conditional forwarder for the domain on both servers" },
+        { "id": "d", "text": "A primary zone for the domain on the first server" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["6.5.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.5.8",
+        "title": "DNS Server Configuration",
+        "quote": "",
+        "find": "a zone transfer from a primary"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q332" }
+    },
+    {
+      "id": "n-u06-q181",
+      "stem": "A technician gives a new office PC a static IP configuration, and the PC can then ping a file server on another subnet by IP address but cannot reach any host by name. Which of the following will MOST likely fix the problem?",
+      "choices": [
+        { "id": "a", "text": "Correct the default gateway in the PC's settings" },
+        { "id": "b", "text": "Clear the PC's DNS cache with ipconfig /flushdns" },
+        { "id": "c", "text": "Correct the DNS server addresses in the PC's settings" },
+        { "id": "d", "text": "Add the file server's name to the PC's HOSTS file" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["6.6.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.6.1",
+        "title": "Client DNS Issues",
+        "quote": "",
+        "find": "the correct name server addresses"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q383" }
+    },
+    {
+      "id": "n-u06-q182",
+      "stem": "A technician runs dig on a Linux workstation while troubleshooting slow name lookups. Based on the output shown, which of the following is true?",
+      "exhibit": { "type": "text", "text": ";; QUESTION SECTION:\n;files.lakeside.example.\n\n;; ANSWER SECTION:\nfiles.lakeside.example.\n  3600 IN A 172.20.4.15\n\n;; Query time: 42 msec\n;; SERVER: 10.0.5.2#53\n;; MSG SIZE  rcvd: 67" },
+      "choices": [
+        { "id": "a", "text": "The DNS server at 10.0.5.2 answered the query" },
+        { "id": "b", "text": "The host files.lakeside.example is at 10.0.5.2" },
+        { "id": "c", "text": "The DNS server at 172.20.4.15 answered the query" },
+        { "id": "d", "text": "The answer took 3600 milliseconds to arrive" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["6.6.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.6.4",
+        "title": "dig",
+        "quote": "",
+        "find": "Server used: 127.0.0.53 (localhost)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q395" }
+    },
+    {
+      "id": "n-u06-q183",
+      "stem": "A script on a Linux server runs dig with +nocomments added to the end of the command. Which of the following BEST describes what this option does?",
+      "choices": [
+        { "id": "a", "text": "It lists every resource record for the domain" },
+        { "id": "b", "text": "It asks only for the domain's mail records" },
+        { "id": "c", "text": "It sends the query to the DNS root zone" },
+        { "id": "d", "text": "It shortens the output shown for the query" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["6.6.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.6.4",
+        "title": "dig",
+        "quote": "",
+        "find": "which will reduce the output"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q424" }
+    },
+    {
+      "id": "n-u06-q184",
+      "stem": "A technician needs the IP address of the server that receives email for harborview.example, and the domain's MX record names that server as mx1.mailhost.example. Which of the following commands should the technician run to get the address?",
+      "choices": [
+        { "id": "a", "text": "nslookup harborview.example" },
+        { "id": "b", "text": "nslookup mx1.mailhost.example" },
+        { "id": "c", "text": "nslookup -type=ns harborview.example" },
+        { "id": "d", "text": "nslookup -type=mx mx1.mailhost.example" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["6.6.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.6.3",
+        "title": "nslookup",
+        "quote": "",
+        "find": "Host can be either a host"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q400" }
+    },
+    {
+      "id": "n-u06-q185",
+      "stem": "After a library moved its email to a new provider, a technician ran nslookup -type=mx lakeshorelib.example 8.8.8.8, and the answer still listed the old provider's mail servers. Which of the following has the technician confirmed?",
+      "choices": [
+        { "id": "a", "text": "The PC's default DNS server still returns the old MX records" },
+        { "id": "b", "text": "The library's own name server still holds the old MX records" },
+        { "id": "c", "text": "The DNS server at 8.8.8.8 still returns the old MX records" },
+        { "id": "d", "text": "The DNS server at 8.8.8.8 still returns the old NS records" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["6.6.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.6.3",
+        "title": "nslookup",
+        "quote": "",
+        "find": "command queries Google's public DNS"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q421" }
     }
   ]
 }
