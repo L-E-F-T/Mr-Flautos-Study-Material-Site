@@ -1136,6 +1136,90 @@
         "find": "typically deleted from the mailbox server"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 237" }
+    },
+    {
+      "id": "c1-u07-q055",
+      "stem": "Dispatchers at a moving company say their VoIP calls sound choppy, and a technician's tests show high jitter on the office network. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "Long distances between the callers" },
+        { "id": "b", "text": "Congestion at the routers and switches" },
+        { "id": "c", "text": "Crosstalk in the phones' patch cords" },
+        { "id": "d", "text": "A duplex mismatch on the phones' ports" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["7.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.3.5",
+        "title": "Troubleshoot VoIP Issues",
+        "quote": "",
+        "find": "typically caused by network congestion"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q48" }
+    },
+    {
+      "id": "c1-u07-q056",
+      "stem": "The switch port for a bakery's checkout PC keeps flapping, even after a technician replaced both of the PC's patch cords with new ones that test good. Which of the following should the technician do NEXT?",
+      "choices": [
+        { "id": "a", "text": "Connect a known working PC to the same wall port" },
+        { "id": "b", "text": "Test the in-wall cable with a certifier" },
+        { "id": "c", "text": "Set the NIC and switch port to a fixed speed" },
+        { "id": "d", "text": "Replace the new patch cords with shielded ones" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["7.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.3.1",
+        "title": "Troubleshoot Wired Connectivity",
+        "quote": "",
+        "find": "substitute known working hosts"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q44" }
+    },
+    {
+      "id": "c1-u07-q057",
+      "stem": "Right after a loan officer's PC was moved to a new desk, it began showing limited connectivity and a 169.254 address, while every other PC at the bank still works normally. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "A duplex mismatch on its new switch port" },
+        { "id": "b", "text": "A mistyped DNS server address on the PC" },
+        { "id": "c", "text": "A wrong VLAN ID on its new switch port" },
+        { "id": "d", "text": "A missing proxy setting in its browser" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["7.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.3.6",
+        "title": "Troubleshoot Limited Connectivity",
+        "quote": "",
+        "find": "configured with the correct VLAN ID"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1775" }
+    },
+    {
+      "id": "c1-u07-q058",
+      "stem": "A travel app's data mixes hotel reviews, trip plans, and photo captions, each with its own set of details, and it grows by millions of records a month. Which of the following would BEST store this data?",
+      "choices": [
+        { "id": "a", "text": "A data historian" },
+        { "id": "b", "text": "An LDAP directory server" },
+        { "id": "c", "text": "A relational database" },
+        { "id": "d", "text": "A non-relational database" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["7.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.2",
+        "title": "Database Servers",
+        "quote": "",
+        "find": "store data in a flexible manner"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1776" }
     }
   ]
 }
