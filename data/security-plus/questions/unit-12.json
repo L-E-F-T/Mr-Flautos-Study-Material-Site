@@ -869,6 +869,90 @@
         "find": "allows compatible scanners to determine"
       },
       "origin": { "kind": "messer-variation", "basedOn": "Messer A76" }
+    },
+    {
+      "id": "s-u12-q042",
+      "stem": "While a water park's ticketing servers stay on an isolated VLAN, a responder deletes a backdoor the attackers installed and reverses the changes they made to the servers' security settings. Which phase of the incident response process includes this work?",
+      "choices": [
+        { "id": "a", "text": "Containment" },
+        { "id": "b", "text": "Eradication" },
+        { "id": "c", "text": "Recovery" },
+        { "id": "d", "text": "Preparation" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["12.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.6",
+        "title": "Eradication and Recovery",
+        "quote": "",
+        "find": "eradication process applies mitigation techniques"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q894" }
+    },
+    {
+      "id": "s-u12-q043",
+      "stem": "A phishing email with a malicious attachment reached every inbox at a tutoring company, and a security analyst needs to know on which laptops the installed antimalware software caught the attachment. Which of the following data sources would BEST provide this information?",
+      "choices": [
+        { "id": "a", "text": "IPS/IDS logs" },
+        { "id": "b", "text": "OS-specific security logs" },
+        { "id": "c", "text": "Endpoint logs" },
+        { "id": "d", "text": "Network logs" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["12.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.4",
+        "title": "Application and Endpoint Logs",
+        "quote": "",
+        "find": "events monitored by security software running"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q925" }
+    },
+    {
+      "id": "s-u12-q044",
+      "stem": "A technician added a rule at the edge of a marina's network that blocks all outgoing traffic from the dock office PC to TCP port 445. Which of the following data sources would BEST confirm whether the rule has stopped any of the PC's connection attempts?",
+      "choices": [
+        { "id": "a", "text": "IPS/IDS logs" },
+        { "id": "b", "text": "OS-specific security logs" },
+        { "id": "c", "text": "Endpoint logs" },
+        { "id": "d", "text": "Firewall logs" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["12.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.5",
+        "title": "Network Data Sources",
+        "quote": "",
+        "find": "logging will be used when testing"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q923" }
+    },
+    {
+      "id": "s-u12-q045",
+      "stem": "After a confidential memo leaked from a law office, an investigator needs to learn whether the copy on the file server was marked hidden and who is listed as its author. Which of the following should the investigator examine?",
+      "choices": [
+        { "id": "a", "text": "The attributes the file system keeps for the memo" },
+        { "id": "b", "text": "The file server's application log" },
+        { "id": "c", "text": "The Internet header of an email that carried the memo" },
+        { "id": "d", "text": "The headers a web server sent along with the memo" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["12.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.7",
+        "title": "Metadata",
+        "quote": "",
+        "find": "File metadata is stored as attributes"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q706" }
     }
   ]
 }
