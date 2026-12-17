@@ -823,6 +823,90 @@
         "find": "score websites based on their observed"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q757" }
+    },
+    {
+      "id": "s-u09-q040",
+      "stem": "An insurance company's security team wants to apply the same secure settings to its Linux web servers and Windows file servers automatically, and to put those settings back if anyone changes them later. Which of the following should the team use?",
+      "choices": [
+        { "id": "a", "text": "SCAP Compliance Checker" },
+        { "id": "b", "text": "CIS Benchmarks" },
+        { "id": "c", "text": "Ansible" },
+        { "id": "d", "text": "CIS-CAT Pro" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["9.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.1",
+        "title": "Benchmarks and Secure Configuration Guides",
+        "quote": "",
+        "find": "such as Puppet, Chef, Ansible"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q13" }
+    },
+    {
+      "id": "s-u09-q041",
+      "stem": "A threat report lists 40 phishing pages that attackers put online yesterday to target a credit union's employees. Which of the following should the security team configure on the web proxy to block the pages on that list?",
+      "choices": [
+        { "id": "a", "text": "Content categorization" },
+        { "id": "b", "text": "URL scanning" },
+        { "id": "c", "text": "Agent-based filtering" },
+        { "id": "d", "text": "Reputation-based filtering" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.5", "4.5.c"],
+      "units": ["9.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.4",
+        "title": "Web Filtering",
+        "quote": "",
+        "find": "specific URLs known to host malicious"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q761" }
+    },
+    {
+      "id": "s-u09-q042",
+      "stem": "While planning a vacation, an employee at a car dealership ran a harmful program from a well-known hotel booking site. Which of the following web proxy rules would BEST stop programs like this, whatever site they come from?",
+      "choices": [
+        { "id": "a", "text": "Block the URL of the hotel booking site" },
+        { "id": "b", "text": "Block all sites with poor reputation scores" },
+        { "id": "c", "text": "Block the travel category of websites" },
+        { "id": "d", "text": "Block all downloads of files ending in .exe" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.5", "4.5.c"],
+      "units": ["9.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.4",
+        "title": "Web Filtering",
+        "quote": "",
+        "find": "could block all .exe downloads"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q763" }
+    },
+    {
+      "id": "s-u09-q043",
+      "stem": "Before a school district turns on web filtering for its staff, the IT team lists the problems it should expect. Which of the following is NOT a common problem with web filters?",
+      "choices": [
+        { "id": "a", "text": "IP addresses that the filter cannot block" },
+        { "id": "b", "text": "Harmful sites that the filter lets through" },
+        { "id": "c", "text": "HTTPS traffic that the filter is not set up to inspect" },
+        { "id": "d", "text": "Web activity logs that raise privacy concerns" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.5", "4.5.c"],
+      "units": ["9.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.4",
+        "title": "Web Filtering",
+        "quote": "",
+        "find": "URL, IP address, content category"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q755" }
     }
   ]
 }
