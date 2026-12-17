@@ -1609,6 +1609,49 @@
         "find": "router using an RJ45 copper wire"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "Custom Set row 1320" }
+    },
+    {
+      "id": "c1-u06-q077",
+      "stem": "A technician sets each lab PC's subnet mask to the default mask for the class of the PC's IPv4 address. Which of the following PC addresses will use the mask 255.255.0.0?",
+      "choices": [
+        { "id": "a", "text": "150.12.88.4" },
+        { "id": "b", "text": "128.40.7.9" },
+        { "id": "c", "text": "192.20.6.11" },
+        { "id": "d", "text": "191.200.3.15" },
+        { "id": "e", "text": "126.9.40.2" }
+      ],
+      "answer": ["a", "b", "d"],
+      "objectives": ["2.6", "2.6.a"],
+      "units": ["6.2.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.10",
+        "title": "Public and Private Addressing",
+        "quote": "",
+        "find": "11111111 11111111 00000000"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1389" }
+    },
+    {
+      "id": "c1-u06-q078",
+      "stem": "A trainee is drawing the DNS hierarchy for the name www.sales.example.com. Which of the following belongs at the very top of the drawing?",
+      "choices": [
+        { "id": "a", "text": "The top-level domain" },
+        { "id": "b", "text": "The domain name" },
+        { "id": "c", "text": "The root" },
+        { "id": "d", "text": "The host name" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["6.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.4.2",
+        "title": "Domain Name System",
+        "quote": "",
+        "find": "DNS hierarchy is the root"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q46" }
     }
   ]
 }
