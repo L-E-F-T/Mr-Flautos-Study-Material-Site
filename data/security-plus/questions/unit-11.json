@@ -762,6 +762,28 @@
         "find": "used in software development and operation"
       },
       "origin": { "kind": "original", "basedOn": "Reading 11.2.3 (sandboxing in development)" }
+    },
+    {
+      "id": "s-u11-q037",
+      "stem": "A summer camp is launching a web portal where parents log in to upload their children's medical forms. Which of the following should the portal's developers implement to keep eavesdroppers on the network from capturing the forms or the session cookies?",
+      "choices": [
+        { "id": "a", "text": "The HttpOnly attribute on each cookie" },
+        { "id": "b", "text": "A TLS certificate on the portal's server" },
+        { "id": "c", "text": "A code signing certificate for the portal" },
+        { "id": "d", "text": "The Secure attribute on each cookie" },
+        { "id": "e", "text": "The SameSite attribute on each cookie" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.1", "11.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.1",
+        "title": "Secure Coding Techniques",
+        "quote": "",
+        "find": "protected from interception via eavesdropping"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q628" }
     }
   ]
 }
