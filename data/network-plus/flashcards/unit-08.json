@@ -13,7 +13,7 @@
     {
       "id": "n-u08-f002",
       "term": "Logical network diagram",
-      "definition": "A simplified schematic, not drawn to scale, that shows how the network is organized into zones and subnets instead of where its devices and cables sit.",
+      "definition": "A simplified schematic, not drawn to scale, that shows how the network is organized into zones and subnets instead of exactly where its devices and cables sit.",
       "objectives": ["3.1", "3.1.a"],
       "units": ["8.1.8"],
       "reference": { "source": "certmaster", "section": "8.1.8", "title": "Logical Network Diagrams" }
@@ -429,7 +429,7 @@
     {
       "id": "n-u08-f054",
       "term": "Availability monitoring",
-      "definition": "Probing a host or service for a non-error response, and raising an alert or alarm if it suffers an outage or other unscheduled downtime.",
+      "definition": "Probing a host or service for a non-error response, and raising an alert or alarm if it suffers an outage or other unscheduled downtime. The tools that do this are also called heartbeat or uptime monitors.",
       "objectives": ["3.2", "3.2.b"],
       "units": ["8.2.6"],
       "reference": { "source": "certmaster", "section": "8.2.6", "title": "Availability Monitoring" }
@@ -509,7 +509,7 @@
     {
       "id": "n-u08-f064",
       "term": "QoS (quality of service)",
-      "definition": "A system that identifies the traffic of a specific application, such as VoIP, and prioritizes it over others, such as file transfer, instead of forwarding packets in arrival order.",
+      "definition": "A system that identifies the traffic of a specific application, such as VoIP, and prioritizes it over others, such as file transfer, instead of forwarding packets first-in, first-out (FIFO).",
       "objectives": ["1.2", "1.2.c"],
       "units": ["8.6.5", "8.6.6"],
       "reference": { "source": "certmaster", "section": "8.6.5", "title": "Bandwidth Management" }
@@ -557,7 +557,7 @@
     {
       "id": "n-u08-f070",
       "term": "Nmap",
-      "definition": "The open-source security scanner used for auditing and penetration testing: given a subnet or address, by default it finds which hosts are up, then port scans each one for its services.",
+      "definition": "The open-source IP scanner used for auditing and penetration testing: given a subnet or address, by default it finds which hosts are up, then port scans each one for its services.",
       "objectives": ["5.5", "5.5.a"],
       "units": ["8.2.2", "8.2.3"],
       "reference": { "source": "certmaster", "section": "8.2.2", "title": "Nmap" }
