@@ -1296,6 +1296,1229 @@
         "find": "to verify TCP/IP is installed"
       },
       "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 7 Q31" }
+    },
+    {
+      "id": "n-u04-q062",
+      "stem": "A technician at a branch office clears a PC's ARP cache and then pings a server at headquarters, on a remote network. Which of the following entries will the PC's ARP cache MOST likely hold afterward?",
+      "choices": [
+        { "id": "a", "text": "The server's IP address mapped to the server's MAC address" },
+        { "id": "b", "text": "The server's IP address mapped to the branch router's MAC address" },
+        { "id": "c", "text": "The branch router's IP address mapped to that router's MAC address" },
+        { "id": "d", "text": "The headquarters router's IP address mapped to that router's MAC address" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4"],
+      "units": ["4.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.3",
+        "title": "Address Resolution Protocol",
+        "quote": "",
+        "find": "it must determine the MAC address"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q30" }
+    },
+    {
+      "id": "n-u04-q063",
+      "stem": "A security camera sends its video stream to the IP address of one recording server on its subnet. Which of the following BEST explains why the other hosts on that subnet do NOT process the stream?",
+      "choices": [
+        { "id": "a", "text": "The stream uses TCP, so only hosts in the session accept it" },
+        { "id": "b", "text": "The stream is unicast, so only its destination host accepts it" },
+        { "id": "c", "text": "The router drops the stream before the other hosts get it" },
+        { "id": "d", "text": "The stream is multicast, so only group members accept it" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["4.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.4",
+        "title": "Unicast and Broadcast Addressing",
+        "quote": "",
+        "find": "it uses a unicast packet"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q60" }
+    },
+    {
+      "id": "n-u04-q064",
+      "stem": "A technician sets a capture filter to keep only frames that carry IPv4 multicast traffic. Which of the following destination MAC addresses will the filter keep?",
+      "choices": [
+        { "id": "a", "text": "3c-52-82-0a-14-1e" },
+        { "id": "b", "text": "ff-ff-ff-ff-ff-ff" },
+        { "id": "c", "text": "01-00-5e-0a-14-1e" },
+        { "id": "d", "text": "00-1b-54-c2-7a-10" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["4.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.5",
+        "title": "Multicast and Anycast Addressing",
+        "quote": "",
+        "find": "multicasts are delivered using a special"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q57" }
+    },
+    {
+      "id": "n-u04-q065",
+      "stem": "A school's network team is deciding which of its traffic should use multicast. Which of the following is the BEST fit for multicast?",
+      "choices": [
+        { "id": "a", "text": "A file copy from a teacher's PC to one file server" },
+        { "id": "b", "text": "An ARP request looking for a printer's MAC address" },
+        { "id": "c", "text": "Queries sent to the closest of several servers sharing one address" },
+        { "id": "d", "text": "An audio stream played only on the PCs that tune in to it" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["4.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.5",
+        "title": "Multicast and Anycast Addressing",
+        "quote": "",
+        "find": "identified themselves as interested in receiving"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q13" }
+    },
+    {
+      "id": "n-u04-q066",
+      "stem": "A router on a lab subnet starts receiving IGMP messages from several PCs. Which of the following are the PCs MOST likely doing?",
+      "choices": [
+        { "id": "a", "text": "Reporting that a packet could not be delivered" },
+        { "id": "b", "text": "Asking the router for its MAC address" },
+        { "id": "c", "text": "Joining a group to receive a multicast stream" },
+        { "id": "d", "text": "Requesting an IP address lease from a server" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["4.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.5",
+        "title": "Multicast and Anycast Addressing",
+        "quote": "",
+        "find": "used to configure group memberships"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q24" }
+    },
+    {
+      "id": "n-u04-q067",
+      "stem": "A company gives its DNS servers in Chicago, Dallas, and Denver the same IP address. Which of the following BEST describes how a client's query reaches one of these servers?",
+      "choices": [
+        { "id": "a", "text": "Routers send the query to the closest server" },
+        { "id": "b", "text": "Every server receives its own copy of the query" },
+        { "id": "c", "text": "The servers take turns, one query at a time" },
+        { "id": "d", "text": "The client finds a server with an ARP request" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["4.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.5",
+        "title": "Multicast and Anycast Addressing",
+        "quote": "",
+        "find": "uses a prioritization algorithm and metrics"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q38" }
+    },
+    {
+      "id": "n-u04-q068",
+      "stem": "While reviewing a packet capture, a technician finds a frame addressed to the MAC address ff:ff:ff:ff:ff:ff. Which of the following will process this frame?",
+      "choices": [
+        { "id": "a", "text": "Only the default gateway of the sender's subnet" },
+        { "id": "b", "text": "Only hosts that joined a multicast group" },
+        { "id": "c", "text": "Every host on every subnet the router connects" },
+        { "id": "d", "text": "Every host in the sender's broadcast domain" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["4.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.4",
+        "title": "Unicast and Broadcast Addressing",
+        "quote": "",
+        "find": "delivered using the group MAC address"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q18" }
+    },
+    {
+      "id": "n-u04-q069",
+      "stem": "A PC must send a print job to a printer on the same subnet, but its ARP cache has no entry for the printer's IP address. Which of the following will the PC send FIRST?",
+      "choices": [
+        { "id": "a", "text": "An ARP request broadcast to all local hosts" },
+        { "id": "b", "text": "An ARP request sent only to the printer" },
+        { "id": "c", "text": "A query to the switch for its MAC address table" },
+        { "id": "d", "text": "A request to the default gateway for the printer's MAC" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["4.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.3",
+        "title": "Address Resolution Protocol",
+        "quote": "",
+        "find": "broadcasts an ARP request packet"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q35" }
+    },
+    {
+      "id": "n-u04-q070",
+      "stem": "A new technician is placing the protocols used on a school's wired network into the layers of the OSI model. Where should the technician place Ethernet?",
+      "choices": [
+        { "id": "a", "text": "At the Physical layer only" },
+        { "id": "b", "text": "At the Physical and Data Link layers" },
+        { "id": "c", "text": "At the Data Link and Network layers" },
+        { "id": "d", "text": "At the Network and Transport layers" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.1", "1.1.a", "1.1.b"],
+      "units": ["4.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.1",
+        "title": "IPv4 Datagram Header",
+        "quote": "",
+        "find": "Physical and Data Link layers"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q32" }
+    },
+    {
+      "id": "n-u04-q071",
+      "stem": "A technician is documenting the subnet of a lab server that has the address 172.25.141.77/20. Which address should the technician record as the subnet's broadcast address?",
+      "choices": [
+        { "id": "a", "text": "172.25.141.255" },
+        { "id": "b", "text": "172.25.143.255" },
+        { "id": "c", "text": "172.25.159.255" },
+        { "id": "d", "text": "172.25.255.255" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.7", "1.7.b"],
+      "units": ["4.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.6",
+        "title": "Broadcast Addresses",
+        "quote": "",
+        "find": "broadcast address is the last address"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q81" }
+    },
+    {
+      "id": "n-u04-q072",
+      "stem": "A router has one interface in each /26 subnet of 192.168.40.0/24, at 192.168.40.1, .65, .129, and .193. Which default gateway should a technician set on a PC with the static address 192.168.40.150/26?",
+      "choices": [
+        { "id": "a", "text": "192.168.40.1" },
+        { "id": "b", "text": "192.168.40.65" },
+        { "id": "c", "text": "192.168.40.129" },
+        { "id": "d", "text": "192.168.40.193" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.7", "1.7.b"],
+      "units": ["4.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.7",
+        "title": "IP Interface Configuration in Windows",
+        "quote": "",
+        "find": "default gateway (router) for its network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q107" }
+    },
+    {
+      "id": "n-u04-q073",
+      "stem": "A technician gives a library kiosk a static IPv4 address and subnet mask, and patrons must be able to open websites by name from it. Which of the following must the technician also configure on the kiosk?",
+      "choices": [
+        { "id": "a", "text": "MAC address" },
+        { "id": "b", "text": "Default gateway" },
+        { "id": "c", "text": "Loopback address" },
+        { "id": "d", "text": "DNS server address" },
+        { "id": "e", "text": "Broadcast address" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["5.3", "5.3.d"],
+      "units": ["4.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.7",
+        "title": "IP Interface Configuration in Windows",
+        "quote": "",
+        "find": "plus the IP address of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1168" }
+    },
+    {
+      "id": "n-u04-q074",
+      "stem": "To work out which subnet a host is on, a technician writes its IPv4 address, 172.16.45.9, in binary. Which of the following is correct?",
+      "choices": [
+        { "id": "a", "text": "10101010.00010000.00101101.00001001" },
+        { "id": "b", "text": "10101100.00001000.00101101.00001001" },
+        { "id": "c", "text": "10101100.00010000.00101101.10010000" },
+        { "id": "d", "text": "10101100.00010000.00101101.00001001" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.7", "1.7.b"],
+      "units": ["4.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.1",
+        "title": "IPv4 Address Format",
+        "quote": "",
+        "find": "convert from decimal to binary"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q126" }
+    },
+    {
+      "id": "n-u04-q075",
+      "stem": "A technician types 192.168.256.10 as a network printer's static IPv4 address, and the printer rejects it. Which of the following BEST explains why?",
+      "choices": [
+        { "id": "a", "text": "Its first two octets mark it as a private address" },
+        { "id": "b", "text": "It falls in the range reserved for multicast" },
+        { "id": "c", "text": "Its third octet is higher than an octet can be" },
+        { "id": "d", "text": "It is the broadcast address of its subnet" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.7"],
+      "units": ["4.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.1",
+        "title": "IPv4 Address Format",
+        "quote": "",
+        "find": "the number obtained is 255"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q83" }
+    },
+    {
+      "id": "n-u04-q076",
+      "stem": "To decide whether a server is local, a PC with the address 10.45.150.37 and the mask 255.255.255.224 works out its own network ID. Which network ID does it get?",
+      "choices": [
+        { "id": "a", "text": "10.45.150.0" },
+        { "id": "b", "text": "10.45.150.32" },
+        { "id": "c", "text": "10.45.150.36" },
+        { "id": "d", "text": "10.45.150.64" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.7", "1.7.b"],
+      "units": ["4.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.2",
+        "title": "Network Masks",
+        "quote": "",
+        "find": "network ID portion of an IP"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q129" }
+    },
+    {
+      "id": "n-u04-q077",
+      "stem": "An administrator is checking the masks proposed in a new addressing plan. Which of the following masks is valid?",
+      "choices": [
+        { "id": "a", "text": "255.255.240.0" },
+        { "id": "b", "text": "255.255.250.0" },
+        { "id": "c", "text": "255.255.0.255" },
+        { "id": "d", "text": "255.255.255.160" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.7", "1.7.b"],
+      "units": ["4.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.2",
+        "title": "Network Masks",
+        "quote": "",
+        "find": "1s in the mask are always"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q147" }
+    },
+    {
+      "id": "n-u04-q078",
+      "stem": "All 900 PCs at a school are on one flat network, and broadcast traffic now slows every PC. Which of the following BEST addresses this problem?",
+      "choices": [
+        { "id": "a", "text": "Divide the network into several smaller subnets" },
+        { "id": "b", "text": "Summarize the network into one larger CIDR block" },
+        { "id": "c", "text": "Give every PC a public IP address" },
+        { "id": "d", "text": "Move the PCs to APIPA addresses" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.7", "1.7.b"],
+      "units": ["4.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.4",
+        "title": "Host Address Ranges",
+        "quote": "",
+        "find": "create layer 3 broadcast domain segments"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q90" }
+    },
+    {
+      "id": "n-u04-q079",
+      "stem": "A router's interface uses one address on the office subnet 10.6.1.0/27, and on the 10.6.1.252/30 link between that router and a second router, each router's interface uses one address. How many addresses are left to assign to hosts on each subnet?",
+      "choices": [
+        { "id": "a", "text": "29 on the office subnet and 0 on the link" },
+        { "id": "b", "text": "29 on the office subnet and 2 on the link" },
+        { "id": "c", "text": "30 on the office subnet and 2 on the link" },
+        { "id": "d", "text": "32 on the office subnet and 4 on the link" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.7", "1.7.b"],
+      "units": ["4.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.4",
+        "title": "IPv4 Address Scheme Design",
+        "quote": "",
+        "find": "network address and broadcast address cannot"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1228" }
+    },
+    {
+      "id": "n-u04-q080",
+      "stem": "A consultant finds that three client companies all use 10.0.0.0/8 addresses on their internal networks. Which of the following BEST explains why these matching addresses do NOT conflict?",
+      "choices": [
+        { "id": "a", "text": "The range is not routed over the Internet" },
+        { "id": "b", "text": "IANA assigned the range to each company separately" },
+        { "id": "c", "text": "CIDR summarizes each company's range as one route" },
+        { "id": "d", "text": "Each company was given its own Class A network" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.7", "1.7.a"],
+      "units": ["4.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.2",
+        "title": "Public vs Private Addressing",
+        "quote": "",
+        "find": "defined in RFC 1918 as"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q187" }
+    },
+    {
+      "id": "n-u04-q081",
+      "stem": "A technician pings 127.18.40.2 on a Linux server whose network cable is unplugged, and every request gets a reply. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "The address is in the link local reserved range" },
+        { "id": "b", "text": "The address is in the range used for multicasting" },
+        { "id": "c", "text": "The address is in the range reserved for loopback" },
+        { "id": "d", "text": "The address is in the range reserved for experimental use" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.7", "1.7.a"],
+      "units": ["4.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.3",
+        "title": "Other Reserved Address Ranges",
+        "quote": "",
+        "find": "used to configure a loopback address"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q231" }
+    },
+    {
+      "id": "n-u04-q082",
+      "stem": "An administrator is starting to plan how to divide 172.18.0.0/16 into equal-size subnets for a company. Which of the following should the administrator do FIRST?",
+      "choices": [
+        { "id": "a", "text": "Count the hosts that each subnet will need to support" },
+        { "id": "b", "text": "List the first and last usable address in each subnet" },
+        { "id": "c", "text": "Count the subnets needed now, plus room for growth" },
+        { "id": "d", "text": "Calculate each subnet ID from 256 minus the mask octet" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.7", "1.7.b"],
+      "units": ["4.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.4",
+        "title": "IPv4 Address Scheme Design",
+        "quote": "",
+        "find": "remembering to allow for future growth"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q216" }
+    },
+    {
+      "id": "n-u04-q083",
+      "stem": "An administrator uses VLSM to split 192.168.80.0/24 into the smallest subnets that fit a warehouse with 60 hosts, an office with 27 hosts, and a lab with 10 hosts. Which of the following sets of prefixes should these subnets get, in that order?",
+      "choices": [
+        { "id": "a", "text": "/25, /26, and /27" },
+        { "id": "b", "text": "/26, /28, and /28" },
+        { "id": "c", "text": "/27, /27, and /28" },
+        { "id": "d", "text": "/26, /27, and /28" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.7", "1.7.b"],
+      "units": ["4.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.6",
+        "title": "Variable Length Subnet Masks",
+        "quote": "",
+        "find": "match the predicted need for numbers"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q199" }
+    },
+    {
+      "id": "n-u04-q084",
+      "stem": "A headquarters router needs one route that covers a branch office's eight networks, 172.20.16.0/24 through 172.20.23.0/24, and no others. Which of the following summary routes should it use?",
+      "choices": [
+        { "id": "a", "text": "172.20.16.0/20" },
+        { "id": "b", "text": "172.20.16.0/21" },
+        { "id": "c", "text": "172.20.16.0/22" },
+        { "id": "d", "text": "172.20.16.0/23" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.7", "1.7.b"],
+      "units": ["4.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.5",
+        "title": "Classless Inter-Domain Routing",
+        "quote": "",
+        "find": "allocate two bits from the network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q198" }
+    },
+    {
+      "id": "n-u04-q085",
+      "stem": "A school is building a lab network that will never connect to the Internet, and its addresses must come from a range set aside for private networks. Which of the following ranges should the lab use?",
+      "choices": [
+        { "id": "a", "text": "127.0.0.0/8" },
+        { "id": "b", "text": "192.0.2.0/24" },
+        { "id": "c", "text": "198.18.0.0/15" },
+        { "id": "d", "text": "10.0.0.0/8" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.7", "1.7.a"],
+      "units": ["4.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.2",
+        "title": "Public vs Private Addressing",
+        "quote": "",
+        "find": "Class A private address range"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q211" }
+    },
+    {
+      "id": "n-u04-q086",
+      "stem": "Each branch office gets its own subnet of 172.21.0.0/16, and every branch subnet uses the mask 255.255.248.0. Which of the following could be network IDs of branch subnets?",
+      "choices": [
+        { "id": "a", "text": "172.21.20.0" },
+        { "id": "b", "text": "172.21.40.0" },
+        { "id": "c", "text": "172.21.44.0" },
+        { "id": "d", "text": "172.21.72.0" },
+        { "id": "e", "text": "172.21.84.0" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["1.7", "1.7.b"],
+      "units": ["4.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.4",
+        "title": "IPv4 Address Scheme Design",
+        "quote": "",
+        "find": "deduct the least significant octet"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q183" }
+    },
+    {
+      "id": "n-u04-q087",
+      "stem": "Under classful addressing, a school district needed one network ID that could hold 1,500 hosts. Which of the following was the smallest class of network that met this need?",
+      "choices": [
+        { "id": "a", "text": "Class A" },
+        { "id": "b", "text": "Class B" },
+        { "id": "c", "text": "Class C" },
+        { "id": "d", "text": "Class D" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.7", "1.7.c"],
+      "units": ["4.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.1",
+        "title": "Classful Addressing",
+        "quote": "",
+        "find": "each containing up to about 65,000"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q217" }
+    },
+    {
+      "id": "n-u04-q088",
+      "stem": "A warehouse printer at 10.20.1.15 has the MAC address 00:1a:2b:3c:4d:5e printed on its label. Which of the following commands will add the printer to a Windows PC's ARP cache as a static entry?",
+      "choices": [
+        { "id": "a", "text": "arp -s 10.20.1.15 00:1a:2b:3c:4d:5e" },
+        { "id": "b", "text": "arp -s 10.20.1.15 00-1a-2b-3c-4d-5e" },
+        { "id": "c", "text": "arp -s 00-1a-2b-3c-4d-5e 10.20.1.15" },
+        { "id": "d", "text": "arp -a 10.20.1.15 00-1a-2b-3c-4d-5e" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["4.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.4.3",
+        "title": "arp",
+        "quote": "",
+        "find": "entered with hyphens between each"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q283" }
+    },
+    {
+      "id": "n-u04-q089",
+      "stem": "On a Linux server, a technician wants to list the IPv4 addresses on the local subnet that the server has recently matched to MAC addresses. Which of the following commands should the technician run?",
+      "choices": [
+        { "id": "a", "text": "ip addr show" },
+        { "id": "b", "text": "ip neigh show" },
+        { "id": "c", "text": "ip route show" },
+        { "id": "d", "text": "ip -s link show" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["4.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.4.3",
+        "title": "arp",
+        "quote": "",
+        "find": "ip neigh command shows entries"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q276" }
+    },
+    {
+      "id": "n-u04-q090",
+      "stem": "A protocol analyzer shows a PC broadcasting a request for its default gateway's MAC address only once every few minutes, even though the PC sends traffic through the gateway all day. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "The PC has a static entry for the gateway's MAC address" },
+        { "id": "b", "text": "The PC finds the gateway's MAC address in its DNS cache" },
+        { "id": "c", "text": "The PC got the gateway's MAC address with its DHCP lease" },
+        { "id": "d", "text": "The PC holds the gateway's MAC address in its ARP cache" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["4.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.4.3",
+        "title": "arp",
+        "quote": "",
+        "find": "an ARP broadcast are cached"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q244" }
+    },
+    {
+      "id": "n-u04-q091",
+      "stem": "A technician needs to find which port in a wiring closet a network printer is plugged into, without tracing its cable. Which of the following should the technician check?",
+      "choices": [
+        { "id": "a", "text": "The ARP cache on the router" },
+        { "id": "b", "text": "The routing table on the router" },
+        { "id": "c", "text": "The MAC address table on the switch" },
+        { "id": "d", "text": "The ARP cache on the printer" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.5", "5.5.c"],
+      "units": ["4.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.4.3",
+        "title": "arp",
+        "quote": "",
+        "find": "seen on each of its ports"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q242" }
+    },
+    {
+      "id": "n-u04-q092",
+      "stem": "While a switch is being replaced, a technician must disable the eth1 interface on a Linux server for a few minutes without unplugging its cable. Which of the following commands should the technician run?",
+      "choices": [
+        { "id": "a", "text": "ip link show eth1" },
+        { "id": "b", "text": "ip link set eth1 down" },
+        { "id": "c", "text": "ip addr del 10.20.0.5/24 dev eth1" },
+        { "id": "d", "text": "ip -s link show eth1" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["4.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.4.2",
+        "title": "ifconfig and ip",
+        "quote": "",
+        "find": "to enable or disable an interface"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q288" }
+    },
+    {
+      "id": "n-u04-q093",
+      "stem": "Users report slow file copies to a Linux server, and a technician wants to see whether its eth0 interface has been dropping packets or receiving errors. Which of the following commands will show this?",
+      "choices": [
+        { "id": "a", "text": "ip addr show dev eth0" },
+        { "id": "b", "text": "ip neigh show dev eth0" },
+        { "id": "c", "text": "ip -s link show eth0" },
+        { "id": "d", "text": "ip route show dev eth0" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["4.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.4.2",
+        "title": "ifconfig and ip",
+        "quote": "",
+        "find": "ip -s link reports interface statistics"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q241" }
+    },
+    {
+      "id": "n-u04-q094",
+      "stem": "To test a new subnet, a technician gave a Linux server a second IPv4 address with ip addr add, but the address was gone after the server restarted. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "The ip command is part of the legacy net-tools package" },
+        { "id": "b", "text": "The server's DHCP lease for the address ran out at restart" },
+        { "id": "c", "text": "The address was saved only in the server's ARP cache" },
+        { "id": "d", "text": "The ip command changes only the running configuration" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["4.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.4.2",
+        "title": "ifconfig and ip",
+        "quote": "",
+        "find": "These changes are not persistent"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q295" }
+    },
+    {
+      "id": "n-u04-q095",
+      "stem": "A technician giving a new Windows PC a static IP configuration wants to copy the default gateway from a working PC at the next desk. Which of the following commands shows that setting on the working PC?",
+      "choices": [
+        { "id": "a", "text": "arp -d *" },
+        { "id": "b", "text": "ping 127.0.0.1" },
+        { "id": "c", "text": "ipconfig" },
+        { "id": "d", "text": "ipconfig /flushdns" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["4.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.4.1",
+        "title": "ipconfig",
+        "quote": "",
+        "find": "subnet mask, and default gateway"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q298" }
+    },
+    {
+      "id": "n-u04-q096",
+      "stem": "A technician runs ping -4 files.corp.example from a Windows PC to test a server that has addresses of both IP versions. Which of the following does the -4 switch do?",
+      "choices": [
+        { "id": "a", "text": "It makes ping use the server's IPv4 address" },
+        { "id": "b", "text": "It makes ping send exactly four echo requests" },
+        { "id": "c", "text": "It makes ping keep going until it is stopped" },
+        { "id": "d", "text": "It makes ping use the server's IPv6 address" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["4.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.4.4",
+        "title": "ping",
+        "quote": "",
+        "find": "use -4 or -6 to force"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q237" }
+    },
+    {
+      "id": "n-u04-q097",
+      "stem": "During video calls that freeze for a few seconds at a time, a continuous ping from a user's PC to the call server shows an occasional \"Request timed out\" line among many replies. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "Congestion is delaying some packets" },
+        { "id": "b", "text": "The PC has an incorrect default gateway" },
+        { "id": "c", "text": "The call server is not answering ICMP" },
+        { "id": "d", "text": "The PC's TCP/IP stack is not working" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["4.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.4.4",
+        "title": "ping",
+        "quote": "",
+        "find": "when congestion causes delays"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q252" }
+    },
+    {
+      "id": "n-u04-q098",
+      "stem": "Users say an app on a server at 10.8.4.20 has become slow, though the server usually answers pings in under 20 ms. Based on the output shown, which of the following is the MOST likely problem?",
+      "exhibit": { "type": "text", "text": "Reply from 10.8.4.20:\n  bytes=32 time=312ms\nReply from 10.8.4.20:\n  bytes=32 time=298ms\nReply from 10.8.4.20:\n  bytes=32 time=305ms\nReply from 10.8.4.20:\n  bytes=32 time=320ms" },
+      "choices": [
+        { "id": "a", "text": "High latency on the path to the server" },
+        { "id": "b", "text": "Packet loss on the path to the server" },
+        { "id": "c", "text": "An incorrect default gateway on the PC" },
+        { "id": "d", "text": "A stopped service on the server" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["4.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.4.4",
+        "title": "ping",
+        "quote": "",
+        "find": "can be used to diagnose latency"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q296" }
+    },
+    {
+      "id": "n-u04-q099",
+      "stem": "A Linux server stopped answering on its second network port after a technician moved that port's cable to a new switch. Which of the following commands should the technician run to check whether the eth1 interface is up?",
+      "choices": [
+        { "id": "a", "text": "ip neigh show dev eth1" },
+        { "id": "b", "text": "ping -c 4 127.0.0.1" },
+        { "id": "c", "text": "ip route show dev eth1" },
+        { "id": "d", "text": "ip link show eth1" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["4.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.4.2",
+        "title": "ifconfig and ip",
+        "quote": "",
+        "find": "ip link command shows the status"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q279" }
+    },
+    {
+      "id": "n-u04-q100",
+      "stem": "Two branch offices must send both IPv4 and IPv6 traffic between their routers across a provider network that carries only IPv4. Which of the following BEST meets this need?",
+      "choices": [
+        { "id": "a", "text": "6to4" },
+        { "id": "b", "text": "Teredo" },
+        { "id": "c", "text": "GRE" },
+        { "id": "d", "text": "Dual stack" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["4.5.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.5.7",
+        "title": "IPv4 and IPv6 Transition Mechanisms",
+        "quote": "",
+        "find": "carry both v4 and v6 packets"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q377" }
+    },
+    {
+      "id": "n-u04-q101",
+      "stem": "A company's new web server needs an IPv6 address that clients anywhere on the Internet can reach. Which of the following addresses should an administrator assign to it?",
+      "choices": [
+        { "id": "a", "text": "fe80::1c4:9aff:fe20:51d7" },
+        { "id": "b", "text": "ff02::1:ff20:51d7" },
+        { "id": "c", "text": "fe80::2a03:7b40:15:e2" },
+        { "id": "d", "text": "2a03:7b40:15:e2::51d7" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["4.5.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.5.4",
+        "title": "IPv6 Unicast Addressing",
+        "quote": "",
+        "find": "globally scoped unicast addresses will start"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q335" }
+    },
+    {
+      "id": "n-u04-q102",
+      "stem": "A technician is filtering a packet capture to find IPv6 packets that were sent to multicast groups. Which of the following destination addresses are multicast addresses?",
+      "choices": [
+        { "id": "a", "text": "fe80::2ff:fe3a:9c01" },
+        { "id": "b", "text": "ff02::1:2" },
+        { "id": "c", "text": "2001:db8:ff00::9c01" },
+        { "id": "d", "text": "fe80::ff02:1" },
+        { "id": "e", "text": "ff02::1:ff3a:9c01" }
+      ],
+      "answer": ["b", "e"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["4.5.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.5.6",
+        "title": "IPv6 Multicast and Anycast Addressing",
+        "quote": "",
+        "find": "address is within the multicast scope"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q367" }
+    },
+    {
+      "id": "n-u04-q103",
+      "stem": "A firewall log lists the source address 2001:db8:0:0:a10::e30. Which of the following are valid ways to write this same address?",
+      "choices": [
+        { "id": "a", "text": "2001:0db8:0000:0a10:0000:0000:0000:0e30" },
+        { "id": "b", "text": "2001:db8::a10::e30" },
+        { "id": "c", "text": "2001:db8::a10:0:0:e30" },
+        { "id": "d", "text": "2001:0db8:0000:0000:0a10:0000:0000:0e30" },
+        { "id": "e", "text": "2001:db8:a10::e30" }
+      ],
+      "answer": ["c", "d"],
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["4.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.5.2",
+        "title": "IPv6 Address Format",
+        "quote": "",
+        "find": "only use double colon compression once"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q320" }
+    },
+    {
+      "id": "n-u04-q104",
+      "stem": "A Windows PC got a global IPv6 address from its network, yet ipconfig also lists a second IPv6 address for the same adapter that begins with fe80. Which of the following BEST explains the fe80 address?",
+      "choices": [
+        { "id": "a", "text": "It is a link local address that every IPv6 interface keeps" },
+        { "id": "b", "text": "It is a fallback address used because no server answered" },
+        { "id": "c", "text": "It is a temporary address that replaces the global address" },
+        { "id": "d", "text": "It is a router-assigned address for reaching the Internet" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["4.5.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.5.5",
+        "title": "IPv6 Link Local Addressing",
+        "quote": "",
+        "find": "host is always configured with link"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q379" }
+    },
+    {
+      "id": "n-u04-q105",
+      "stem": "A technician on one subnet pings a file server at fe80::a3:7bff:fe12:4c9e and gets no reply, though hosts on the server's own subnet can ping that address. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "It is a link local address, which routers do not forward" },
+        { "id": "b", "text": "It is a multicast address, which the router has not joined" },
+        { "id": "c", "text": "It is missing a zone index, which remote hosts need to reach it" },
+        { "id": "d", "text": "It is an anycast address, which only nearby hosts can reach" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["4.5.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.5.5",
+        "title": "IPv6 Link Local Addressing",
+        "quote": "",
+        "find": "addresses span a single subnet"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q318" }
+    },
+    {
+      "id": "n-u04-q106",
+      "stem": "A regional ISP can no longer get new public IPv4 addresses for its customers and plans to offer IPv6 instead. Which of the following BEST explains why IPv6 solves this problem?",
+      "choices": [
+        { "id": "a", "text": "IPv6 addresses are 64 bits long, twice the length of IPv4 addresses" },
+        { "id": "b", "text": "IPv6 addresses are 128 bits long, giving room for far more addresses" },
+        { "id": "c", "text": "IPv6 hosts can reach the Internet with link local addresses alone" },
+        { "id": "d", "text": "IPv6 addresses need no registry, so each ISP makes up its own" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["4.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.5.1",
+        "title": "IPv4 vs IPv6",
+        "quote": "",
+        "find": "designed to mitigate address exhaustion"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q346" }
+    },
+    {
+      "id": "n-u04-q107",
+      "stem": "An IPv6-only laptop at a branch office must reach an IPv4-only server through the office's NAT64 gateway. Which of the following destination addresses does the laptop use?",
+      "choices": [
+        { "id": "a", "text": "The ff02::/16 prefix followed by the server's IPv4 address" },
+        { "id": "b", "text": "The 2002::/16 prefix followed by the server's IPv4 address" },
+        { "id": "c", "text": "The fe80::/10 prefix followed by the server's IPv4 address" },
+        { "id": "d", "text": "The 64:ff9b::/96 prefix followed by the server's IPv4 address" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["4.5.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.5.7",
+        "title": "IPv4 and IPv6 Transition Mechanisms",
+        "quote": "",
+        "find": "IPv4 host using the prefix"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q339" }
+    },
+    {
+      "id": "n-u04-q108",
+      "stem": "Two campuses exchange IPv6 traffic through a tunnel across a carrier's IPv4 network. Which of the following BEST describes how the carrier's routers forward that traffic?",
+      "choices": [
+        { "id": "a", "text": "They read the IPv6 header inside each packet" },
+        { "id": "b", "text": "They read the IPv4 header around each packet" },
+        { "id": "c", "text": "They translate each IPv6 header into IPv4" },
+        { "id": "d", "text": "They remove the IPv4 header at every hop" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["4.5.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.5.7",
+        "title": "IPv4 and IPv6 Transition Mechanisms",
+        "quote": "",
+        "find": "based on the IPv4 address"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q329" }
+    },
+    {
+      "id": "n-u04-q109",
+      "stem": "A company carries IPv6 traffic between its offices in 6to4 tunnels across its IPv4 WAN, and the extra protocol overhead is slowing the WAN links. Which of the following changes would BEST reduce this overhead?",
+      "choices": [
+        { "id": "a", "text": "Replace the 6to4 tunnels with GRE tunnels" },
+        { "id": "b", "text": "Replace the 6to4 tunnels with Teredo tunnels" },
+        { "id": "c", "text": "Make the offices' hosts and routers dual stack" },
+        { "id": "d", "text": "Translate the IPv6 traffic to IPv4 with NAT64" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["4.5.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.5.7",
+        "title": "IPv4 and IPv6 Transition Mechanisms",
+        "quote": "",
+        "find": "carries a high protocol overhead"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q385" }
+    },
+    {
+      "id": "n-u04-q110",
+      "stem": "A college was assigned the IPv6 prefix 2001:db8:5e2a::/48 and gives each of its subnets a /64 prefix. How many bits can the college use to number its subnets?",
+      "choices": [
+        { "id": "a", "text": "8" },
+        { "id": "b", "text": "16" },
+        { "id": "c", "text": "48" },
+        { "id": "d", "text": "64" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["4.5.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.5.3",
+        "title": "IPv6 Network Prefixes",
+        "quote": "",
+        "find": "16 bits left in the network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q341" }
+    },
+    {
+      "id": "n-u04-q111",
+      "stem": "A printer is configured with the IPv6 address 2001:db8:c0:14:5a1:2ff:fe3d:91c7/64. Which of the following is the printer's interface ID?",
+      "choices": [
+        { "id": "a", "text": "2001:db8:c0:14" },
+        { "id": "b", "text": "fe3d:91c7" },
+        { "id": "c", "text": "14:5a1:2ff:fe3d:91c7" },
+        { "id": "d", "text": "5a1:2ff:fe3d:91c7" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["4.5.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.5.3",
+        "title": "IPv6 Network Prefixes",
+        "quote": "",
+        "find": "interface identifier is always the last"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q350" }
+    },
+    {
+      "id": "n-u04-q112",
+      "stem": "A Windows PC gets replies when it pings its loopback address and its own IP address, but a ping to another PC on the same switch returns Destination host unreachable. Which of the following should the technician check NEXT?",
+      "choices": [
+        { "id": "a", "text": "The PC's IP address and subnet mask" },
+        { "id": "b", "text": "The switch port's security settings" },
+        { "id": "c", "text": "The PC's default gateway address" },
+        { "id": "d", "text": "The PC's network adapter driver" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.3", "5.3.e"],
+      "units": ["4.6.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.6.3",
+        "title": "IP Forwarding Issues",
+        "quote": "",
+        "find": "an incorrect IP address or netmask"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q390" }
+    },
+    {
+      "id": "n-u04-q113",
+      "stem": "A technician suspects that two devices on a branch office LAN are both using the IP address 10.14.2.60. From a Windows PC on the same subnet, which of the following should the technician run to see which MAC address answers for that IP address?",
+      "choices": [
+        { "id": "a", "text": "ping 10.14.2.60, then ipconfig /all" },
+        { "id": "b", "text": "arp -d *, then ipconfig /all" },
+        { "id": "c", "text": "ipconfig /release, then ipconfig /renew" },
+        { "id": "d", "text": "ping 10.14.2.60, then arp -a" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.3", "5.3.e"],
+      "units": ["4.6.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.6.2",
+        "title": "Duplicate IP and MAC Address Issues",
+        "quote": "",
+        "find": "using ping and then arp"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q409" }
+    },
+    {
+      "id": "n-u04-q114",
+      "stem": "Two Linux file servers were given the same static IP address by mistake. Which of the following is the MOST likely result?",
+      "choices": [
+        { "id": "a", "text": "Both servers show a warning and disable the address" },
+        { "id": "b", "text": "The first server keeps the address, and the second disables it" },
+        { "id": "c", "text": "The switch shuts down the ports that both servers use" },
+        { "id": "d", "text": "Traffic for that address goes to either server unpredictably" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.3", "5.3.e"],
+      "units": ["4.6.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.6.2",
+        "title": "Duplicate IP and MAC Address Issues",
+        "quote": "",
+        "find": "race condition will determine which receives"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q420" }
+    },
+    {
+      "id": "n-u04-q115",
+      "stem": "A PC at 172.20.6.30 was given the mask 255.255.0.0 by mistake, while every other host and the router use 255.255.255.0. Which of the following pings from the PC will MOST likely fail?",
+      "choices": [
+        { "id": "a", "text": "A ping to its default gateway at 172.20.6.1" },
+        { "id": "b", "text": "A ping to a print server at 172.20.9.15" },
+        { "id": "c", "text": "A ping to a web server at 198.51.100.20" },
+        { "id": "d", "text": "A ping to a file server at 172.20.6.40" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.3", "5.3.f"],
+      "units": ["4.6.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.6.1",
+        "title": "IP Configuration Issues",
+        "quote": "",
+        "find": "on the same local network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q421" }
+    },
+    {
+      "id": "n-u04-q116",
+      "stem": "A technician suspects that a new IP camera was set up with the same IPv4 address as a network printer. If the technician is right, which of the following will a protocol analyzer MOST likely show?",
+      "choices": [
+        { "id": "a", "text": "ARP replies for one IP address from two MAC addresses" },
+        { "id": "b", "text": "ARP replies for two IP addresses from one MAC address" },
+        { "id": "c", "text": "ARP requests for the printer's address that get no reply" },
+        { "id": "d", "text": "ICMP redirect messages sent by the default gateway" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["4.6.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.6.2",
+        "title": "Duplicate IP and MAC Address Issues",
+        "quote": "",
+        "find": "MAC addresses of both interfaces"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q394" }
+    },
+    {
+      "id": "n-u04-q117",
+      "stem": "From a Windows laptop, a technician can open a partner company's website, but pings to the same web server's IP address get no replies. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "The laptop's default gateway is set wrong" },
+        { "id": "b", "text": "A firewall is blocking ICMP traffic" },
+        { "id": "c", "text": "The laptop cannot resolve the server's name" },
+        { "id": "d", "text": "The server's TCP/IP stack is not loaded" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["4.6.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.6.3",
+        "title": "IP Forwarding Issues",
+        "quote": "",
+        "find": "could be blocked by a firewall"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q388" }
+    },
+    {
+      "id": "n-u04-q118",
+      "stem": "On a Windows PC that cannot reach any host, every ping to 127.0.0.1 fails. Which of the following should the technician do?",
+      "choices": [
+        { "id": "a", "text": "Replace the PC's network patch cable" },
+        { "id": "b", "text": "Correct the PC's default gateway address" },
+        { "id": "c", "text": "Reinstall the PC's network protocol stack" },
+        { "id": "d", "text": "Release and renew the PC's IP address" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["4.6.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.6.3",
+        "title": "IP Forwarding Issues",
+        "quote": "",
+        "find": "reinstall the network protocol stack"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q444" }
+    },
+    {
+      "id": "n-u04-q119",
+      "stem": "A new clinic PC with the static settings 192.168.4.18, 255.255.255.0, and gateway 192.168.40.1 cannot reach any other host, while working PCs use addresses such as 192.168.40.25 with the same mask and gateway. Which of the following changes will fix the problem?",
+      "choices": [
+        { "id": "a", "text": "Set the PC's gateway to 192.168.4.1 to match its address" },
+        { "id": "b", "text": "Release and renew the PC's IP address with ipconfig" },
+        { "id": "c", "text": "Set the PC's address to an unused 192.168.40.x address" },
+        { "id": "d", "text": "Clear the PC's ARP cache with the command arp -d *" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.3", "5.3.e"],
+      "units": ["4.6.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.6.1",
+        "title": "IP Configuration Issues",
+        "quote": "",
+        "find": "an address in a different subnet"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q429" }
     }
   ]
 }
