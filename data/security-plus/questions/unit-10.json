@@ -866,6 +866,154 @@
         "find": "NFC does not provide encryption"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q5" }
+    },
+    {
+      "id": "s-u10-q042",
+      "stem": "A county courthouse adopts one approach for managing which workers may enter its evidence room, open sealed court records, and use its cloud scheduling app, while keeping everyone else out. Which of the following mitigation techniques does this approach BEST represent?",
+      "choices": [
+        { "id": "a", "text": "Segmentation" },
+        { "id": "b", "text": "Access control" },
+        { "id": "c", "text": "Configuration enforcement" },
+        { "id": "d", "text": "Access control list" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["10.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.4",
+        "title": "Endpoint Configuration",
+        "quote": "",
+        "find": "Access control concepts apply to networks"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q372" }
+    },
+    {
+      "id": "s-u10-q043",
+      "stem": "A bakery chain's new network storage devices arrive with an admin login that appears in the maker's online manual and with a built-in media app the chain has no use for. Which of the following should IT do while setting up the devices?",
+      "choices": [
+        { "id": "a", "text": "Replace each device's default password" },
+        { "id": "b", "text": "Install endpoint protection on each device" },
+        { "id": "c", "text": "Use HTTPS for each device's admin page" },
+        { "id": "d", "text": "Uninstall each device's unneeded programs" },
+        { "id": "e", "text": "Monitor each device for setting changes" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["2.5", "2.5.k"],
+      "units": ["10.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.5",
+        "title": "Hardening Techniques",
+        "quote": "",
+        "find": "Changing default passwords and removing unnecessary"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q386" }
+    },
+    {
+      "id": "s-u10-q044",
+      "stem": "To secure a public radio station's new music server, a technician disabled every USB, HDMI, and serial port that the server would not use, yet attackers broke in over the network within a week. Which of the following would have BEST protected the server from this attack?",
+      "choices": [
+        { "id": "a", "text": "Install port control software on the server" },
+        { "id": "b", "text": "Encrypt the server's entire hard drive" },
+        { "id": "c", "text": "Require a password to boot from USB drives" },
+        { "id": "d", "text": "Close the server's unneeded logical ports" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.5", "2.5.k"],
+      "units": ["10.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.5",
+        "title": "Hardening Techniques",
+        "quote": "",
+        "find": "Protect logical ports by implementing measures"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q391" }
+    },
+    {
+      "id": "s-u10-q045",
+      "stem": "A county parks department gives iPhones to its rangers, Android tablets to its trail crews, and Windows laptops to its office staff. Which of the following would BEST let IT manage all of these devices and make sure only approved devices reach the department's work apps?",
+      "choices": [
+        { "id": "a", "text": "Platform-agnostic MDM" },
+        { "id": "b", "text": "Apple's built-in MDM" },
+        { "id": "c", "text": "Google's Android Enterprise" },
+        { "id": "d", "text": "Active Directory Group Policy" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["10.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.1",
+        "title": "Mobile Hardening Techniques",
+        "quote": "",
+        "find": "Platform-agnostic solutions include platforms"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q412" }
+    },
+    {
+      "id": "s-u10-q046",
+      "stem": "An intruder opened valves on a natural gas pipeline after signing in to its supervisory control and data acquisition (SCADA) system with an operator's password stolen through a phishing email. Which of the following would BEST make sure only the pipeline's own operators can sign in to the system?",
+      "choices": [
+        { "id": "a", "text": "Add an intrusion detection system" },
+        { "id": "b", "text": "Require multifactor authentication" },
+        { "id": "c", "text": "Run penetration tests on a schedule" },
+        { "id": "d", "text": "Encrypt all sign-in traffic with TLS" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["10.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.6",
+        "title": "Hardening Specialized Devices",
+        "quote": "",
+        "find": "robust authentication and authorization processes"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q604" }
+    },
+    {
+      "id": "s-u10-q047",
+      "stem": "Any office PC at a dairy's milk processing plant can connect to the industrial control system (ICS) that runs the production line, and leaders want malware on an office PC to have no path to the ICS. Which of the following would BEST accomplish this?",
+      "choices": [
+        { "id": "a", "text": "Frequent patching of ICS devices" },
+        { "id": "b", "text": "Secure boot on ICS devices" },
+        { "id": "c", "text": "Encryption with TLS and SSH" },
+        { "id": "d", "text": "Strict network segmentation" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["10.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.6",
+        "title": "Hardening Specialized Devices",
+        "quote": "",
+        "find": "strict network segmentation to isolate"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q16" }
+    },
+    {
+      "id": "s-u10-q048",
+      "stem": "An online concert ticket seller wants its Linux web servers to stop every running program, even one an attacker has taken over, from reaching any file or resource the program does not need. Which of the following BEST meets this requirement?",
+      "choices": [
+        { "id": "a", "text": "Manage the servers with Group Policy" },
+        { "id": "b", "text": "Keep the Linux kernel fully patched" },
+        { "id": "c", "text": "Enable SELinux on the servers" },
+        { "id": "d", "text": "Set up an application allow list" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.5", "4.5.d"],
+      "units": ["10.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.4",
+        "title": "Endpoint Configuration",
+        "quote": "",
+        "find": "does not need resource access"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q10" }
     }
   ]
 }
