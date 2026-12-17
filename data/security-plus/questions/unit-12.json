@@ -953,6 +953,555 @@
         "find": "File metadata is stored as attributes"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q706" }
+    },
+    {
+      "id": "s-u12-q046",
+      "stem": "A newly formed toll road authority is finishing its preparation phase, and the CIRT is gathering the procedures, contacts, and resources that responders will use for each category of attack into one formal document. Which of the following is the CIRT producing?",
+      "choices": [
+        { "id": "a", "text": "A playbook for analysts" },
+        { "id": "b", "text": "An incident response plan" },
+        { "id": "c", "text": "A lessons learned report" },
+        { "id": "d", "text": "A communication plan" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["12.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.2",
+        "title": "Preparation",
+        "quote": "",
+        "find": "a formal incident response plan"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q878" }
+    },
+    {
+      "id": "s-u12-q047",
+      "stem": "At a pet food maker, the SIEM matches entries in the firewall, web proxy, and database server logs to a known pattern of data theft and sends an alert to the CIRT. Which phase of the incident response process does this alert belong to?",
+      "choices": [
+        { "id": "a", "text": "Analysis" },
+        { "id": "b", "text": "Preparation" },
+        { "id": "c", "text": "Containment" },
+        { "id": "d", "text": "Detection" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["12.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.3",
+        "title": "Detection",
+        "quote": "",
+        "find": "Detection is the process of correlating"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q883" }
+    },
+    {
+      "id": "s-u12-q048",
+      "stem": "At a county water district, the IT, legal, and public relations staff each trained only on their own part of the response plan, and during a real breach the groups clashed and slowed the work. Which of the following would BEST help these groups work together during the next incident?",
+      "choices": [
+        { "id": "a", "text": "More training for each group on its own duties" },
+        { "id": "b", "text": "Cross-departmental training for all staff" },
+        { "id": "c", "text": "Advanced technical training for the IT staff" },
+        { "id": "d", "text": "Security awareness training on spotting phishing" },
+        { "id": "e", "text": "Training that builds teamwork and communication" }
+      ],
+      "answer": ["b", "e"],
+      "objectives": ["4.8", "4.8.b"],
+      "units": ["12.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.8",
+        "title": "Testing and Training",
+        "quote": "",
+        "find": "so cross-departmental training is essential"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q895" }
+    },
+    {
+      "id": "s-u12-q049",
+      "stem": "A sawmill wants to test its updated incident response plan by having responders show their actions on sandboxed copies of their real tools rather than only talk them through, without paying for red, blue, and white teams. Which of the following BEST meets these goals?",
+      "choices": [
+        { "id": "a", "text": "A tabletop exercise" },
+        { "id": "b", "text": "A simulation" },
+        { "id": "c", "text": "A training course" },
+        { "id": "d", "text": "A walkthrough" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.8", "4.8.c"],
+      "units": ["12.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.8",
+        "title": "Testing and Training",
+        "quote": "",
+        "find": "incident responders demonstrate what actions"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q896" }
+    },
+    {
+      "id": "s-u12-q050",
+      "stem": "A state lottery commission hires an outside firm to try to break into its network while the commission's own analysts work to detect and stop the intrusion, and a third group referees and scores both sides. Which of the following BEST describes this exercise?",
+      "choices": [
+        { "id": "a", "text": "A simulation" },
+        { "id": "b", "text": "A walkthrough" },
+        { "id": "c", "text": "A threat hunt" },
+        { "id": "d", "text": "A tabletop exercise" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.8", "4.8.c"],
+      "units": ["12.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.8",
+        "title": "Testing and Training",
+        "quote": "",
+        "find": "simulation is a team-based exercise"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q897" }
+    },
+    {
+      "id": "s-u12-q051",
+      "stem": "While investigating signs of a live intruder on a vineyard's network, a threat hunter uses only passive discovery so the intruder gets no hint of being found until the team has a containment, eradication, and recovery plan. Which of the following BEST describes this approach?",
+      "choices": [
+        { "id": "a", "text": "Intelligence fusion" },
+        { "id": "b", "text": "Advisories and bulletins" },
+        { "id": "c", "text": "Defensive maneuver" },
+        { "id": "d", "text": "Segmentation-based containment" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.8", "4.8.e"],
+      "units": ["12.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.9",
+        "title": "Threat Hunting",
+        "quote": "",
+        "find": "might use passive discovery techniques"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q893" }
+    },
+    {
+      "id": "s-u12-q052",
+      "stem": "After police seize a tablet in an embezzlement case, a forensic examiner uses an imaging tool to get a forensically clean copy of all the data stored on it. Which of the following digital forensics activities is the examiner performing?",
+      "choices": [
+        { "id": "a", "text": "Acquisition" },
+        { "id": "b", "text": "E-discovery" },
+        { "id": "c", "text": "Preservation" },
+        { "id": "d", "text": "Chain of custody" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.8", "4.8.f"],
+      "units": ["12.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.2",
+        "title": "Acquisition",
+        "quote": "",
+        "find": "obtaining a forensically clean copy"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q885" }
+    },
+    {
+      "id": "s-u12-q053",
+      "stem": "A state wildlife agency's forensic team records every step on video as it images the drives seized from a suspected poacher's home office. Which of the following BEST explains the purpose of this recording?",
+      "choices": [
+        { "id": "a", "text": "To prove each image is a bit-for-bit match of its drive" },
+        { "id": "b", "text": "To keep any data from being written to the drives" },
+        { "id": "c", "text": "To show the evidence came straight from the crime scene" },
+        { "id": "d", "text": "To log who handles the drives after they leave the house" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.8", "4.8.f"],
+      "units": ["12.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.5",
+        "title": "Preservation",
+        "quote": "",
+        "find": "establishes the provenance of the evidence"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q908" }
+    },
+    {
+      "id": "s-u12-q054",
+      "stem": "An intern at a sheriff's crime lab leaves a seized laptop drive on a break room table overnight, and the next morning the lead examiner warns that a court may now reject the drive as evidence. Which of the following BEST explain why?",
+      "choices": [
+        { "id": "a", "text": "Its chain of custody has been broken" },
+        { "id": "b", "text": "Its data was not put under a legal hold" },
+        { "id": "c", "text": "Its capture broke the order of volatility" },
+        { "id": "d", "text": "Its provenance can no longer be shown" },
+        { "id": "e", "text": "Its imaging used no write blocker" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["4.8", "4.8.f"],
+      "units": ["12.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.5",
+        "title": "Preservation",
+        "quote": "",
+        "find": "chain of custody protects an organization"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q901" }
+    },
+    {
+      "id": "s-u12-q055",
+      "stem": "During a payroll fraud investigation, an examiner turns on the de-duplication feature of an e-discovery suite before reviewing the data copied from a seized file server. Which of the following BEST describes the benefit of this feature?",
+      "choices": [
+        { "id": "a", "text": "It lets the examiner find files of interest by keyword" },
+        { "id": "b", "text": "It reduces the amount of data that must be analyzed" },
+        { "id": "c", "text": "It labels files to show their relevance to the case" },
+        { "id": "d", "text": "It proves the evidence was stored without tampering" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.8", "4.8.f"],
+      "units": ["12.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.6",
+        "title": "Reporting",
+        "quote": "",
+        "find": "files, reducing the volume"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q909" }
+    },
+    {
+      "id": "s-u12-q056",
+      "stem": "At the start of each shift, an incident handler at a chocolate maker opens a SIEM screen that lists the uncategorized events assigned to her account next to graphs of key status metrics, and she works her cases from it. Which of the following is she using?",
+      "choices": [
+        { "id": "a", "text": "A status report" },
+        { "id": "b", "text": "A playbook" },
+        { "id": "c", "text": "A dashboard" },
+        { "id": "d", "text": "A correlation rule" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.9", "4.9.b"],
+      "units": ["12.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.1",
+        "title": "Data Sources, Dashboards, and Reports",
+        "quote": "",
+        "find": "contain uncategorized events that have been"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q929" }
+    },
+    {
+      "id": "s-u12-q057",
+      "stem": "The manager of a recording studio wants to know which engineers were refused when they tried to open files in the unreleased songs folder on the studio's file server. Which of the following would record these refused attempts?",
+      "choices": [
+        { "id": "a", "text": "Edge firewall logs" },
+        { "id": "b", "text": "OS-specific security logs" },
+        { "id": "c", "text": "Switch and router logs" },
+        { "id": "d", "text": "Metadata of the song files" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["12.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.3",
+        "title": "Host Operating System Logs",
+        "quote": "",
+        "find": "File system events record whether"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q926" }
+    },
+    {
+      "id": "s-u12-q058",
+      "stem": "A chain of dry cleaners suspects a clerk of voiding paid orders in its point-of-sale program, which records each void with the clerk's user name and the time in files it keeps in its own folder. Which of the following should an investigator review?",
+      "choices": [
+        { "id": "a", "text": "OS-specific security logs" },
+        { "id": "b", "text": "Endpoint logs" },
+        { "id": "c", "text": "File metadata" },
+        { "id": "d", "text": "Application logs" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["12.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.4",
+        "title": "Application and Endpoint Logs",
+        "quote": "",
+        "find": "managed by an application rather than"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q921" }
+    },
+    {
+      "id": "s-u12-q059",
+      "stem": "Handheld package scanners at a courier company's sorting hub keep getting knocked off the wireless network, and the IT team suspects that someone nearby is sending forged disassociation frames. Which of the following would MOST likely record evidence of this attack?",
+      "choices": [
+        { "id": "a", "text": "The access points' logs" },
+        { "id": "b", "text": "The core switches' logs" },
+        { "id": "c", "text": "The edge firewall's logs" },
+        { "id": "d", "text": "NetFlow records from the routers" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["12.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.5",
+        "title": "Network Data Sources",
+        "quote": "",
+        "find": "access point log could record disassociation"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q922" }
+    },
+    {
+      "id": "s-u12-q060",
+      "stem": "A file server at a bottling plant suddenly sent a large amount of data to an unfamiliar outside address, and an analyst needs to see exactly what data left and which attack tool the intruder used. Which of the following would BEST show the analyst both?",
+      "choices": [
+        { "id": "a", "text": "Packet captures" },
+        { "id": "b", "text": "NetFlow records" },
+        { "id": "c", "text": "Firewall logs" },
+        { "id": "d", "text": "OS-specific security logs" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.9", "4.9.b"],
+      "units": ["12.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.6",
+        "title": "Packet Captures",
+        "quote": "",
+        "find": "identify data exfiltration attempts"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q931" }
+    },
+    {
+      "id": "s-u12-q061",
+      "stem": "A steel mill's new SIEM receives events from an agent installed on each of its Windows and Linux servers, and the security team now wants to add the logs from the mill's routers, switches, and firewalls. Which of the following will the team MOST likely use to bring in these devices' logs?",
+      "choices": [
+        { "id": "a", "text": "Agent-based collection" },
+        { "id": "b", "text": "Listener/collector" },
+        { "id": "c", "text": "Log aggregation" },
+        { "id": "d", "text": "Sensor-based collection" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.4", "4.4.c"],
+      "units": ["12.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.1",
+        "title": "Security Information and Event Management",
+        "quote": "",
+        "find": "these are unlikely to support agents"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q708" }
+    },
+    {
+      "id": "s-u12-q062",
+      "stem": "A payroll service's SIEM takes in events from Windows servers, Linux servers, and two brands of firewall, but each source names fields such as the user and the source address differently, so one search cannot follow a user across all of them. Which of the following should the security team improve?",
+      "choices": [
+        { "id": "a", "text": "Correlation rules" },
+        { "id": "b", "text": "Dashboards" },
+        { "id": "c", "text": "Archiving" },
+        { "id": "d", "text": "Log aggregation" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.4", "4.4.b"],
+      "units": ["12.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.1",
+        "title": "Security Information and Event Management",
+        "quote": "",
+        "find": "log aggregation refers to normalizing data"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q715" }
+    },
+    {
+      "id": "s-u12-q063",
+      "stem": "Someone has been trying one password after another against member accounts on a chain of yoga studios' website, and the security team wants the SIEM to alert an analyst when an attack like this is happening. Which of the following would BEST meet this goal?",
+      "choices": [
+        { "id": "a", "text": "Alert if one account has more than three failed sign-ins in an hour" },
+        { "id": "b", "text": "Alert every time any member account fails to sign in, even if only once" },
+        { "id": "c", "text": "Archive every sign-in event for a full year under a retention policy" },
+        { "id": "d", "text": "Send managers a monthly report that lists every failed sign-in attempt" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.4", "4.4.b"],
+      "units": ["12.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.2",
+        "title": "Alerting and Monitoring Activities",
+        "quote": "",
+        "find": "login failures for the same account"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q717" }
+    },
+    {
+      "id": "s-u12-q064",
+      "stem": "Analysts at an online auction house close hundreds of minor SIEM alerts each shift after only a quick glance, and last week they closed an alert about ransomware on a payment server. Which of the following BEST describes this problem?",
+      "choices": [
+        { "id": "a", "text": "False negative" },
+        { "id": "b", "text": "False positive" },
+        { "id": "c", "text": "Alert fatigue" },
+        { "id": "d", "text": "Alert validation" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.4", "4.4.b"],
+      "units": ["12.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.3",
+        "title": "Alert Tuning",
+        "quote": "",
+        "find": "dismissing numerous low-priority alerts"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q707" }
+    },
+    {
+      "id": "s-u12-q065",
+      "stem": "A regional ambulance service's SIEM raises far more false positive alerts than real ones, and its analysts are falling behind. Which of the following are alert tuning techniques that would help the security manager cut down these false positives?",
+      "choices": [
+        { "id": "a", "text": "Send a sudden flood of alerts from one rule to a dedicated team" },
+        { "id": "b", "text": "Quarantine the hosts and files that set off the most alerts each day" },
+        { "id": "c", "text": "Route alerts caused by misconfigured devices to the infrastructure team" },
+        { "id": "d", "text": "Validate each alert by hand before an analyst is allowed to close it" },
+        { "id": "e", "text": "Track alert volume and use analyst feedback to adjust the rules" }
+      ],
+      "answer": ["a", "c", "e"],
+      "objectives": ["4.4", "4.4.b"],
+      "units": ["12.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.3",
+        "title": "Alert Tuning",
+        "quote": "",
+        "find": "techniques used to manage alert tuning"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q713" }
+    },
+    {
+      "id": "s-u12-q066",
+      "stem": "A SIEM rule at a TV station raises a dashboard alert every time an editor sends a large video file, and the editors send dozens of these harmless files each day. Which of the following is the BEST way for the security team to handle this rule?",
+      "choices": [
+        { "id": "a", "text": "Delete the rule from the SIEM so that it stops producing alerts" },
+        { "id": "b", "text": "Tell analysts to close the rule's alerts without reviewing each one" },
+        { "id": "c", "text": "Add correlation factors to the rule or mute it to log-only status" },
+        { "id": "d", "text": "Raise the rule's level so that every match is sent as an alarm" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.4", "4.4.b"],
+      "units": ["12.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.3",
+        "title": "Alert Tuning",
+        "quote": "",
+        "find": "can be muted to log-only status"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q723" }
+    },
+    {
+      "id": "s-u12-q067",
+      "stem": "A science center's internet link fills up every evening, and the network team wants to know which hosts, applications, and ports are generating that traffic and where it is going. Which of the following should the team deploy?",
+      "choices": [
+        { "id": "a", "text": "A network monitor" },
+        { "id": "b", "text": "SNMP traps" },
+        { "id": "c", "text": "A system monitor" },
+        { "id": "d", "text": "A flow collector" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.4", "4.4.c"],
+      "units": ["12.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.4",
+        "title": "Monitoring Infrastructure",
+        "quote": "",
+        "find": "trends and patterns in traffic"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q724" }
+    },
+    {
+      "id": "s-u12-q068",
+      "stem": "A convention center's network team wants each core switch to alert the management server on its own whenever a port goes down, the chassis gets too hot, or CPU use passes a limit the team sets. Which of the following should the team configure on the switches?",
+      "choices": [
+        { "id": "a", "text": "Port mirroring to a sensor" },
+        { "id": "b", "text": "NetFlow export" },
+        { "id": "c", "text": "SNMP traps" },
+        { "id": "d", "text": "Heartbeat messages" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.4", "4.4.c"],
+      "units": ["12.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.4",
+        "title": "Monitoring Infrastructure",
+        "quote": "",
+        "find": "SNMP trap informs the management system"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q732" }
+    },
+    {
+      "id": "s-u12-q069",
+      "stem": "A rental car company's online reservation system sometimes stops answering customers even though the server it runs on stays up. Which of the following would BEST check that the reservation system itself is responding and track its sessions, requests, and errors?",
+      "choices": [
+        { "id": "a", "text": "A system monitor" },
+        { "id": "b", "text": "An application monitor" },
+        { "id": "c", "text": "A vulnerability scanner" },
+        { "id": "d", "text": "SNMP traps from the server" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.4", "4.4.a"],
+      "units": ["12.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.5",
+        "title": "Monitoring Systems and Applications",
+        "quote": "",
+        "find": "basic heartbeat test to verify that"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q727" }
+    },
+    {
+      "id": "s-u12-q070",
+      "stem": "Six months after a records-handling class, a hospice's privacy officer wants to see whether staff now try less often to copy tagged patient files to USB drives or send them to personal email. Which of the following would BEST show this trend?",
+      "choices": [
+        { "id": "a", "text": "Antivirus detection statistics" },
+        { "id": "b", "text": "DLP policy-violation statistics" },
+        { "id": "c", "text": "NetFlow traffic volume statistics" },
+        { "id": "d", "text": "SCAP compliance scan results" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.4", "4.4.c"],
+      "units": ["12.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.5",
+        "title": "Monitoring Systems and Applications",
+        "quote": "",
+        "find": "monitoring statistics for DLP policy violations"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q731" }
+    },
+    {
+      "id": "s-u12-q071",
+      "stem": "A public works department wants to turn the hardening guide that its administrators now apply by hand into a machine-readable list of best-practice settings and rules that compatible scanners can audit. Which of the following formats should the department use to write this list?",
+      "choices": [
+        { "id": "a", "text": "XCCDF" },
+        { "id": "b", "text": "OVAL" },
+        { "id": "c", "text": "SCAP" },
+        { "id": "d", "text": "Syslog" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.4", "4.4.c"],
+      "units": ["12.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.6",
+        "title": "Benchmarks",
+        "quote": "",
+        "find": "XCCDF provides a machine-readable format"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q728" }
     }
   ]
 }
