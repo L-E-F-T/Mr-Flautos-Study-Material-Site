@@ -1708,6 +1708,111 @@
         "find": "Electrostatic Discharge (ESD), Electrical Spikes, or"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q72" }
+    },
+    {
+      "id": "c1-u04-q082",
+      "stem": "A library has disabled every USB port in the firmware of its public PCs so patrons cannot use flash drives, but each PC now needs a USB receipt printer on one port. Which of the following firmware changes BEST meets both needs?",
+      "choices": [
+        { "id": "a", "text": "Enable only the USB port the printer uses" },
+        { "id": "b", "text": "Turn off Secure Boot so the printer is trusted" },
+        { "id": "c", "text": "Enable every USB port and set a BIOS password" },
+        { "id": "d", "text": "Set a user/system password on each PC" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.5", "3.5.d"],
+      "units": ["4.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.4",
+        "title": "USB Permissions",
+        "quote": "",
+        "find": "individual or all USB ports"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1403" }
+    },
+    {
+      "id": "c1-u04-q083",
+      "stem": "A firm's simulation PC runs all night in an empty office, and the manager wants its fans to run faster than the standard setting allows, without entering each fan's speed by hand. Which fan setting should the technician choose in the firmware setup?",
+      "choices": [
+        { "id": "a", "text": "Quiet" },
+        { "id": "b", "text": "Custom" },
+        { "id": "c", "text": "Cool" },
+        { "id": "d", "text": "Balanced" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.5", "3.5.d"],
+      "units": ["4.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.5",
+        "title": "Fan Considerations",
+        "quote": "",
+        "find": "Runs fans at higher speeds"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1404" }
+    },
+    {
+      "id": "c1-u04-q084",
+      "stem": "A pharmacist can no longer reach the files on her PC's second hard drive, and that drive's activity light stays dark while the first drive's light blinks as usual. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The second drive has a few bad sectors" },
+        { "id": "b", "text": "The PC has too little system RAM" },
+        { "id": "c", "text": "The second drive is not getting power" },
+        { "id": "d", "text": "The second drive is badly fragmented" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["4.2.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.9",
+        "title": "Troubleshoot Drive Availability",
+        "quote": "",
+        "find": "If disk activity lights are off"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1419" }
+    },
+    {
+      "id": "c1-u04-q085",
+      "stem": "A loan officer's monitor dims at about the same time every evening and is bright again by the next morning, with no other change to the picture. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "A backlight that is starting to fail" },
+        { "id": "b", "text": "A video cable that is loose at the monitor" },
+        { "id": "c", "text": "A resolution that does not match the monitor" },
+        { "id": "d", "text": "An eye-saving mode in the display settings" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.3", "5.3.a"],
+      "units": ["4.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.7",
+        "title": "Troubleshoot Video Quality Issues",
+        "quote": "",
+        "find": "adaptive brightness or eye-saving mode"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q88" }
+    },
+    {
+      "id": "c1-u04-q086",
+      "stem": "A gym's lobby display shows a PC's workout video over an HDMI cable, and the picture looks normal, but no sound comes from the display's built-in speakers. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The HDMI cable carries no audio signal" },
+        { "id": "b", "text": "The display's volume is muted" },
+        { "id": "c", "text": "The PC's output resolution is too high" },
+        { "id": "d", "text": "The display's input source is set wrong" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.3", "5.3.a"],
+      "units": ["4.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.7",
+        "title": "Troubleshoot Video Quality Issues",
+        "quote": "",
+        "find": "check power, connections, and volume"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q99" }
     }
   ]
 }
