@@ -2486,6 +2486,155 @@
         "find": "such as SMB with no encryption"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q266" }
+    },
+    {
+      "id": "n-u09-q119",
+      "stem": "An online store encrypts its order database and runs it on servers that have self-encrypting drives. Which of the following do these measures NOT protect?",
+      "choices": [
+        { "id": "a", "text": "Order records as they sit in the database's tables" },
+        { "id": "b", "text": "Backup copies as they are kept on the same servers" },
+        { "id": "c", "text": "Payment data as the web server sends it to a bank" },
+        { "id": "d", "text": "Log files as they are saved to the servers' drives" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["9.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.4",
+        "title": "Encryption",
+        "quote": "",
+        "find": "Data at rest can be protected"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q68" }
+    },
+    {
+      "id": "n-u09-q120",
+      "stem": "Volunteers at a public library may view its catalog records but not edit them, yet a permissions error lets one volunteer change a book's listed shelf location. Which of the following BEST describes this security problem?",
+      "choices": [
+        { "id": "a", "text": "Confidentiality, since a volunteer used a feature meant for librarians" },
+        { "id": "b", "text": "Integrity, since a volunteer modified data without being authorized to" },
+        { "id": "c", "text": "Availability, since librarians no longer control who edits the records" },
+        { "id": "d", "text": "Confidentiality, since a volunteer could see where each book is shelved" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.1",
+        "title": "Common Security Terminology",
+        "quote": "",
+        "find": "Integrity means that the data"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q3" }
+    },
+    {
+      "id": "n-u09-q121",
+      "stem": "A customer in Spain asks a fitness app's maker to delete all the data it holds about her, though she agreed to its privacy terms when she signed up. Which of the following BEST describes how the company should respond?",
+      "choices": [
+        { "id": "a", "text": "Keep her data, since the consent she gave at sign-up still applies" },
+        { "id": "b", "text": "Delete her data, since the PCI DSS gives every customer a right to erasure" },
+        { "id": "c", "text": "Keep her data, since the GDPR lets her inspect and amend it but not erase it" },
+        { "id": "d", "text": "Delete her data, since the GDPR lets her withdraw consent and have it erased" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.e"],
+      "units": ["9.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.3",
+        "title": "Regulatory Compliance",
+        "quote": "",
+        "find": "the right to withdraw consent"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q58" }
+    },
+    {
+      "id": "n-u09-q122",
+      "stem": "Without telling the IT staff, a sales team plugs its own wireless access point into an office wall jack so its tablets can get online. Which of the following BEST describes the risk this creates?",
+      "choices": [
+        { "id": "a", "text": "It gives attackers a way in that no one monitors" },
+        { "id": "b", "text": "It makes the switch flood frames out of every port" },
+        { "id": "c", "text": "It lets the tablets send frames into every VLAN" },
+        { "id": "d", "text": "It causes PCs to send gateway traffic to the tablets" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.h"],
+      "units": ["9.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.4.1",
+        "title": "Rogue Devices and Services",
+        "quote": "",
+        "find": "creates a new unmonitored attack surface"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q196" }
+    },
+    {
+      "id": "n-u09-q123",
+      "stem": "When a workstation at a print shop requests an IP lease, two DHCP servers answer, and the shop's router is 10.40.8.1. Based on the capture shown, which of the following is MOST likely the rogue DHCP server?",
+      "exhibit": { "type": "text", "text": "Offer from 10.40.8.2\n  IP: 10.40.8.57\n  Gateway: 10.40.8.1\nOffer from 10.40.8.66\n  IP: 10.40.8.91\n  Gateway: 10.40.8.66" },
+      "choices": [
+        { "id": "a", "text": "10.40.8.1" },
+        { "id": "b", "text": "10.40.8.2" },
+        { "id": "c", "text": "10.40.8.66" },
+        { "id": "d", "text": "10.40.8.91" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.h"],
+      "units": ["9.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.4.2",
+        "title": "Rogue DHCP",
+        "quote": "",
+        "find": "to change the default gateway"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q209" }
+    },
+    {
+      "id": "n-u09-q124",
+      "stem": "A packet capture shows that a school's grading app sends each teacher's password as a Base64 string, and the school also worries about password cracking software. Which of the following would BEST keep these passwords safe from network sniffers?",
+      "choices": [
+        { "id": "a", "text": "Have the app send a hash of each password" },
+        { "id": "b", "text": "Require longer and more complex passwords" },
+        { "id": "c", "text": "Move the app's server onto its own VLAN" },
+        { "id": "d", "text": "Encrypt the app's traffic end to end with TLS" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["9.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.5.2",
+        "title": "Password Attacks",
+        "quote": "",
+        "find": "it is more secure to use"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q273" }
+    },
+    {
+      "id": "n-u09-q125",
+      "stem": "Which of the following are ways a threat actor might carry out social engineering?",
+      "choices": [
+        { "id": "a", "text": "Forging ARP replies that claim the router's IP address" },
+        { "id": "b", "text": "Watching a teller type a password from across the lobby" },
+        { "id": "c", "text": "Emailing staff a fake link to reset their passwords" },
+        { "id": "d", "text": "Sending bogus DHCP requests until no leases are left" },
+        { "id": "e", "text": "Searching a company's recycling bins for old invoices" }
+      ],
+      "answer": ["b", "c", "e"],
+      "objectives": ["4.2", "4.2.k"],
+      "units": ["9.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.5.1",
+        "title": "Social Engineering Attacks",
+        "quote": "",
+        "find": "refers to a collection of techniques"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 3206" }
     }
   ]
 }
