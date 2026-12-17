@@ -349,7 +349,7 @@
     {
       "id": "s-u08-f044",
       "term": "False positive",
-      "definition": "A scan result that reports a weakness that is not actually there, wasting time on research. Too many lead people to ignore scans, and intrusive scans reduce them.",
+      "definition": "A scan result that reports a weakness that is not actually there, or an IDS alert on legitimate behavior, wasting time on research. Too many lead people to ignore scans, and intrusive scans reduce them.",
       "objectives": ["4.3", "4.3.b"],
       "units": ["8.4.2", "9.2.3"],
       "reference": { "source": "certmaster", "section": "8.4.2", "title": "False Positives, False Negatives, and Log Review" }
@@ -357,7 +357,7 @@
     {
       "id": "s-u08-f045",
       "term": "False negative",
-      "definition": "A real weakness the scan failed to detect, giving a false sense of security. Repeat scans and scanners from different vendors help catch them.",
+      "definition": "A real weakness the scan failed to detect, or malicious activity an IDS did not alert on, giving a false sense of security. Repeat scans and scanners from different vendors help catch them.",
       "objectives": ["4.3", "4.3.b"],
       "units": ["8.4.2", "9.2.3"],
       "reference": { "source": "certmaster", "section": "8.4.2", "title": "False Positives, False Negatives, and Log Review" }

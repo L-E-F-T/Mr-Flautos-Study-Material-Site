@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/question-pack.schema.json",
-  "pack": { "id": "unit-09", "title": "Unit 9.0 Evaluate Network Security Capabilities", "reviewed": false, "notes": "Needs revision: written hands-off; Mr. Flauto has not checked it yet. WIP: written with only the lesson 9.1 deck; needs a pass once more class materials are made." },
+  "pack": { "id": "unit-09", "title": "Unit 9.0 Evaluate Network Security Capabilities", "reviewed": false, "notes": "Needs revision: written hands-off; Mr. Flauto has not checked it yet." },
   "questions": [
     {
       "id": "s-u09-q001",
@@ -381,6 +381,448 @@
         "find": "database of attack patterns or signatures"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q11" }
+    },
+    {
+      "id": "s-u09-q019",
+      "stem": "An outdoor gear retailer is setting up new servers for its online store, and the IT manager is choosing how to configure and maintain them. Which of the following plans would BEST protect the servers?",
+      "choices": [
+        { "id": "a", "text": "Keep the vendor's default settings and install every patch automatically" },
+        { "id": "b", "text": "Apply a secure baseline at setup, then block updates so the settings stay the same" },
+        { "id": "c", "text": "Apply a secure baseline at setup and patch the servers on a regular schedule" },
+        { "id": "d", "text": "Keep the vendor's default settings behind a firewall and an IDS" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["9.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.1",
+        "title": "Benchmarks and Secure Configuration Guides",
+        "quote": "",
+        "find": "Secure Configuration of servers should use"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q594" }
+    },
+    {
+      "id": "s-u09-q020",
+      "stem": "A regional theater is about to start using a new router for its ticket website. Which of the following is the BEST hardening step to take before the router goes live?",
+      "choices": [
+        { "id": "a", "text": "Add a second router that takes over if the first one fails" },
+        { "id": "b", "text": "Place an IDS behind the router to alert on attacks" },
+        { "id": "c", "text": "Check the router against a secure baseline with OpenSCAP" },
+        { "id": "d", "text": "Disable the services and interfaces the router does not need" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["9.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.1",
+        "title": "Benchmarks and Secure Configuration Guides",
+        "quote": "",
+        "find": "Disable Unnecessary Services and Interfaces"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q478" }
+    },
+    {
+      "id": "s-u09-q021",
+      "stem": "A robotics startup is writing the security settings for its Linux servers, Cisco switches, and employees' web browsers, and it wants them to follow recognized best practices. Which of the following should the team use as the source of these settings?",
+      "choices": [
+        { "id": "a", "text": "Puppet" },
+        { "id": "b", "text": "OpenSCAP" },
+        { "id": "c", "text": "CIS Benchmarks" },
+        { "id": "d", "text": "Vendor default settings" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["9.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.1",
+        "title": "Benchmarks and Secure Configuration Guides",
+        "quote": "",
+        "find": "Benchmarks are an important resource"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q616" }
+    },
+    {
+      "id": "s-u09-q022",
+      "stem": "A plumbing supply company set up its file server so every employee account can change any file or setting on it. Which of the following changes would BEST reduce the harm an attacker could do with one employee's stolen password?",
+      "choices": [
+        { "id": "a", "text": "Require longer passwords for every employee account" },
+        { "id": "b", "text": "Give each account only the access its user's job needs" },
+        { "id": "c", "text": "Change the default credentials that came with the server" },
+        { "id": "d", "text": "Install antimalware software that scans the server daily" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["9.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.1",
+        "title": "Benchmarks and Secure Configuration Guides",
+        "quote": "",
+        "find": "limits each user to the least"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q633" }
+    },
+    {
+      "id": "s-u09-q023",
+      "stem": "After visitors plugged their own laptops into classroom wall jacks at a community college, the IT team wants each jack to pass only sign-in traffic until a central server approves the person's college account. Which of the following BEST meets this goal?",
+      "choices": [
+        { "id": "a", "text": "802.1X authentication on the classroom switch ports" },
+        { "id": "b", "text": "Port security that allows one MAC address per port" },
+        { "id": "c", "text": "An ACL that allows only instructors' IP addresses" },
+        { "id": "d", "text": "A separate VLAN for all of the classroom jacks" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.5", "4.5.j"],
+      "units": ["9.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.4",
+        "title": "Wi-Fi Authentication Methods",
+        "quote": "",
+        "find": "port-based network access control framework"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q9" }
+    },
+    {
+      "id": "s-u09-q024",
+      "stem": "At a research institute, the Wi-Fi access points, the wired switches, and the VPN gateway each keep their own list of user accounts, so a departing employee must be removed in three places. Which of the following should the network team implement so every sign-in is checked in one place?",
+      "choices": [
+        { "id": "a", "text": "A SIEM that collects every device's sign-in logs" },
+        { "id": "b", "text": "An AAA server that uses RADIUS" },
+        { "id": "c", "text": "Ansible to copy one account list to every device" },
+        { "id": "d", "text": "Port security on every switch port" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.e"],
+      "units": ["9.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.4",
+        "title": "Wi-Fi Authentication Methods",
+        "quote": "",
+        "find": "which verifies the credentials of users"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B25" }
+    },
+    {
+      "id": "s-u09-q025",
+      "stem": "A county library's access points pass each staff member's Wi-Fi sign-in to a RADIUS server. Based on the server settings shown, which of the following changes would BEST keep the staff's credentials secure?",
+      "exhibit": { "type": "text", "text": "RADIUS policy: Staff\nClients: library APs\nSign-in methods:\n  PAP    On\n  CHAP   On\n  PEAP   Off" },
+      "choices": [
+        { "id": "a", "text": "Turn on PEAP and turn off PAP and CHAP" },
+        { "id": "b", "text": "Turn on PEAP and leave PAP and CHAP on as backups" },
+        { "id": "c", "text": "Turn off PAP and keep CHAP as the only method" },
+        { "id": "d", "text": "Turn off CHAP and keep PAP as the only method" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.e"],
+      "units": ["9.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.4",
+        "title": "Wi-Fi Authentication Methods",
+        "quote": "",
+        "find": "Most implementations now use EAP"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q625" }
+    },
+    {
+      "id": "s-u09-q026",
+      "stem": "A biotech company's Wi-Fi uses WPA3-Enterprise with PEAP, and an attacker nearby sets up an access point that uses the company's network name to collect employees' passwords. Which of the following lets the employees' laptops tell that the attacker's access point is fake?",
+      "choices": [
+        { "id": "a", "text": "The RADIUS shared secret" },
+        { "id": "b", "text": "The access point's channel" },
+        { "id": "c", "text": "The access point's MAC address" },
+        { "id": "d", "text": "The server-side certificate" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.e"],
+      "units": ["9.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.4",
+        "title": "Wi-Fi Authentication Methods",
+        "quote": "",
+        "find": "legitimacy of the access point"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 9.1.4 (server-side certificate)" }
+    },
+    {
+      "id": "s-u09-q027",
+      "stem": "A payment processor's server at 198.51.100.14 must connect to a bakery chain's order server at 10.12.3.25 on TCP port 443. Which of the following firewall rules allows this traffic and nothing more?",
+      "choices": [
+        { "id": "a", "text": "Allow TCP port 443 from 198.51.100.14 to 10.12.3.25" },
+        { "id": "b", "text": "Allow TCP port 443 from any to 10.12.3.25" },
+        { "id": "c", "text": "Allow TCP port 443 from 10.12.3.25 to 198.51.100.14" },
+        { "id": "d", "text": "Allow TCP port 443 from 198.51.100.14 to any" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.5", "4.5.a"],
+      "units": ["9.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.1",
+        "title": "Access Control Lists",
+        "quote": "",
+        "find": "the tuples include Protocol, Source"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 9.2.1 (writing a firewall rule from its tuples)" }
+    },
+    {
+      "id": "s-u09-q028",
+      "stem": "A theater chain's new servers will do nothing but host its ticket website. Which of the following firewall policies would BEST limit both what can reach the servers and what a compromised server could send out?",
+      "choices": [
+        { "id": "a", "text": "Allow only web traffic in and only needed traffic out" },
+        { "id": "b", "text": "Allow all traffic in and only needed traffic out" },
+        { "id": "c", "text": "Allow only web traffic in and all traffic out" },
+        { "id": "d", "text": "Allow only web traffic in and block only port 25 out" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.5", "4.5.a"],
+      "units": ["9.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.1",
+        "title": "Access Control Lists",
+        "quote": "",
+        "find": "firewall rules to restrict outgoing traffic"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q749" }
+    },
+    {
+      "id": "s-u09-q029",
+      "stem": "A public radio station is adding a web server so donors can give online, and an attacker who breaks into that server must not gain a path to the station's internal systems. Which of the following BEST meets these needs?",
+      "choices": [
+        { "id": "a", "text": "Put the server on the internal network and allow HTTP and HTTPS to it" },
+        { "id": "b", "text": "Put the server in a screened subnet and block all traffic to it" },
+        { "id": "c", "text": "Put the server on the internal network and allow all traffic to it" },
+        { "id": "d", "text": "Put the server in a screened subnet and allow HTTP and HTTPS to it" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.5", "4.5.a"],
+      "units": ["9.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.1",
+        "title": "Access Control Lists",
+        "quote": "",
+        "find": "placing these servers in the screened"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q740" }
+    },
+    {
+      "id": "s-u09-q030",
+      "stem": "A toy company's IDS logs a suspicious kind of packet every time it appears but never raises an alert, and the security team wants the IDS to alert on it from now on. Which of the following should the team change?",
+      "choices": [
+        { "id": "a", "text": "The placement of the IDS sensor" },
+        { "id": "b", "text": "The rules that drive the analysis engine" },
+        { "id": "c", "text": "The schedule for signature feed downloads" },
+        { "id": "d", "text": "The SIEM filters on the analysts' dashboard" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.5", "4.5.b"],
+      "units": ["9.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.3",
+        "title": "IDS and IPS Detection Methods",
+        "quote": "",
+        "find": "programmed rules drives the analysis"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q13" }
+    },
+    {
+      "id": "s-u09-q031",
+      "stem": "A dairy cooperative's IPS still blocks attacks on flaws that are years old, but last week an attack on a flaw announced a month ago passed through it unblocked. Which of the following would BEST help the IPS stop attacks like this in the future?",
+      "choices": [
+        { "id": "a", "text": "Block the attacker's IP address at the firewall" },
+        { "id": "b", "text": "Run trend analysis on the IPS's past alerts" },
+        { "id": "c", "text": "Schedule regular signature updates from the vendor" },
+        { "id": "d", "text": "Add signatures that users post on public forums" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.5", "4.5.b"],
+      "units": ["9.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.3",
+        "title": "IDS and IPS Detection Methods",
+        "quote": "",
+        "find": "be updated regularly to provide protection"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q751" }
+    },
+    {
+      "id": "s-u09-q032",
+      "stem": "A winery's point-of-sale terminals normally talk only to its payment server during business hours, and the security team wants an IDS that alerts whenever a terminal's traffic falls outside that normal pattern. Which of the following detection methods should the team use?",
+      "choices": [
+        { "id": "a", "text": "Signature-based detection" },
+        { "id": "b", "text": "Trend analysis" },
+        { "id": "c", "text": "Behavioral-based detection" },
+        { "id": "d", "text": "File integrity monitoring" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.5", "4.5.b"],
+      "units": ["9.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.3",
+        "title": "IDS and IPS Detection Methods",
+        "quote": "",
+        "find": "engine is trained to recognize baseline"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q12" }
+    },
+    {
+      "id": "s-u09-q033",
+      "stem": "Analysts at a regional airport plan to tune down the IPS alerts that keep firing on harmless traffic, but they do not yet know which alerts those are. Which of the following would BEST help them find those alerts?",
+      "choices": [
+        { "id": "a", "text": "Reviewing each alert's packet capture as it fires" },
+        { "id": "b", "text": "Reviewing the firewall's logs of blocked traffic" },
+        { "id": "c", "text": "Switching the IPS to behavioral-based detection" },
+        { "id": "d", "text": "Running trend analysis on IPS events" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.5", "4.5.b"],
+      "units": ["9.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.3",
+        "title": "IDS and IPS Detection Methods",
+        "quote": "",
+        "find": "Trending can also help in tuning"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q742" }
+    },
+    {
+      "id": "s-u09-q034",
+      "stem": "Every night, a parcel delivery company's IPS drops the database queries from its reporting server because a signature written to catch SQL injection matches them. Which of the following should the security team do to BEST fix this?",
+      "choices": [
+        { "id": "a", "text": "Disable the signature that matches the queries" },
+        { "id": "b", "text": "Run the IPS in detection-only mode" },
+        { "id": "c", "text": "Tune the signature to stop matching the queries" },
+        { "id": "d", "text": "Run trend analysis on the signature's alerts" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.5", "4.5.b"],
+      "units": ["9.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.3",
+        "title": "IDS and IPS Detection Methods",
+        "quote": "",
+        "find": "These alerts can be tuned down"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C8" }
+    },
+    {
+      "id": "s-u09-q035",
+      "stem": "A clerk at a lumber yard downloaded a free invoice template from an unfamiliar website, and the file turned out to be ransomware. Which of the following would BEST prevent this from happening again?",
+      "choices": [
+        { "id": "a", "text": "An IDS that alerts on visits to malicious websites" },
+        { "id": "b", "text": "An ACL that blocks incoming FTP and SSH traffic" },
+        { "id": "c", "text": "A NAC policy that checks each PC's patch level" },
+        { "id": "d", "text": "A web filter that blocks malicious websites" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.5", "4.5.c"],
+      "units": ["9.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.4",
+        "title": "Web Filtering",
+        "quote": "",
+        "find": "key benefits of web filtering"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q14" }
+    },
+    {
+      "id": "s-u09-q036",
+      "stem": "A home health agency filters web traffic through a proxy at its office, but its nurses work from patients' homes on company laptops that connect through the patients' own Wi-Fi. Which of the following would BEST keep the agency's filtering rules in force on these laptops?",
+      "choices": [
+        { "id": "a", "text": "Stricter block rules on the office proxy" },
+        { "id": "b", "text": "Agent-based filtering on each laptop" },
+        { "id": "c", "text": "NAC agent software on each laptop" },
+        { "id": "d", "text": "Reputation-based filtering on the office proxy" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.5", "4.5.c"],
+      "units": ["9.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.4",
+        "title": "Web Filtering",
+        "quote": "",
+        "find": "filtering policies remain in effect"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q744" }
+    },
+    {
+      "id": "s-u09-q037",
+      "stem": "A public library wants to filter and log web browsing on its guest Wi-Fi, where most devices are visitors' own phones that the library cannot install software on. Which of the following BEST meets this need?",
+      "choices": [
+        { "id": "a", "text": "Agent-based filtering" },
+        { "id": "b", "text": "802.1X authentication" },
+        { "id": "c", "text": "Centralized proxy server" },
+        { "id": "d", "text": "Intrusion detection system" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.5", "4.5.c"],
+      "units": ["9.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.4",
+        "title": "Web Filtering",
+        "quote": "",
+        "find": "effectively control and monitor all inbound"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q760" }
+    },
+    {
+      "id": "s-u09-q038",
+      "stem": "An engineering firm's new policy bans social networking sites at work, and more sites of that kind appear every month. Which of the following should the security team configure to BEST enforce this policy?",
+      "choices": [
+        { "id": "a", "text": "A URL block list that the team updates by hand" },
+        { "id": "b", "text": "A firewall ACL that blocks each site's IP address" },
+        { "id": "c", "text": "A DNS filter that blocks known malicious domains" },
+        { "id": "d", "text": "A web filter rule that blocks the whole category" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.5", "4.5.c"],
+      "units": ["9.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.4",
+        "title": "Web Filtering",
+        "quote": "",
+        "find": "deny access based on these categories"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C35" }
+    },
+    {
+      "id": "s-u09-q039",
+      "stem": "A marketing agency's web proxy blocked an online poker site with no history of malware, phishing, or spam, and it also blocked a site in the allowed news category that was caught spreading malware last week. Which of the following proxy features blocked each site?",
+      "choices": [
+        { "id": "a", "text": "Poker site: reputation-based filtering; news site: content categorization" },
+        { "id": "b", "text": "Poker site: content categorization; news site: reputation-based filtering" },
+        { "id": "c", "text": "Both sites: reputation-based filtering" },
+        { "id": "d", "text": "Both sites: content categorization" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.5", "4.5.c"],
+      "units": ["9.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.4",
+        "title": "Web Filtering",
+        "quote": "",
+        "find": "score websites based on their observed"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q757" }
     }
   ]
 }
