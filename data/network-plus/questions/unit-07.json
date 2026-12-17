@@ -1372,6 +1372,300 @@
         "find": "subsystems and continue to provide"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q271" }
+    },
+    {
+      "id": "n-u07-q066",
+      "stem": "A technician is drawing the layers that carry a browser's HTTPS request, using the OSI model. Which of the following shows where TLS belongs in the drawing?",
+      "choices": [
+        { "id": "a", "text": "Above HTTP, at the Application layer" },
+        { "id": "b", "text": "Between HTTP and TCP, at the Session layer" },
+        { "id": "c", "text": "Between HTTP and TCP, at the Transport layer" },
+        { "id": "d", "text": "Below TCP, at the Network layer" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.1", "1.1.e"],
+      "units": ["7.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.1",
+        "title": "Transport Layer Security",
+        "quote": "",
+        "find": "can sit at the Session"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q40" }
+    },
+    {
+      "id": "n-u07-q067",
+      "stem": "An attacker recorded the TLS traffic between an online pharmacy's website and its customers and also copied the public key from the site's certificate. Which of the following BEST explains why the attacker still cannot read the recorded traffic?",
+      "choices": [
+        { "id": "a", "text": "The public key works only in browsers that trust the CA" },
+        { "id": "b", "text": "Each packet is encrypted with the CA's own private key" },
+        { "id": "c", "text": "Decrypting the tunnel needs the private key only the server knows" },
+        { "id": "d", "text": "The cipher suite blocks anyone holding a copied public key" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["7.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.1",
+        "title": "Transport Layer Security",
+        "quote": "",
+        "find": "without obtaining the server's private key"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q29" }
+    },
+    {
+      "id": "n-u07-q068",
+      "stem": "A company's servers get the time from an internet time source, and the network team worries that an attacker could pose as that source or change its time data. Which of the following should the team add to protect the servers' NTP traffic?",
+      "choices": [
+        { "id": "a", "text": "SNTP" },
+        { "id": "b", "text": "SSH" },
+        { "id": "c", "text": "PTP" },
+        { "id": "d", "text": "NTS" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.4", "3.4.c"],
+      "units": ["7.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.2",
+        "title": "Network Time Protocol",
+        "quote": "",
+        "find": "Network Time Security (NTS) works over"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q38" }
+    },
+    {
+      "id": "n-u07-q069",
+      "stem": "A technician filters a capture of a plain FTP session to show only the traffic on TCP port 21 at the server. Which of the following will the filtered capture show?",
+      "choices": [
+        { "id": "a", "text": "Commands and file contents in one connection" },
+        { "id": "b", "text": "File contents, with no commands or status replies" },
+        { "id": "c", "text": "Commands and file contents encrypted by SSH" },
+        { "id": "d", "text": "Commands and status replies, with no file contents" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["7.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.3",
+        "title": "File Transfer Protocol",
+        "quote": "",
+        "find": "used to transfer commands and status"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q121" }
+    },
+    {
+      "id": "n-u07-q070",
+      "stem": "A web designer is adding an SFTP connection to a file transfer client to upload site files to the company's web server. Which port number should the designer enter if the server uses the default?",
+      "choices": [
+        { "id": "a", "text": "21" },
+        { "id": "b", "text": "22" },
+        { "id": "c", "text": "69" },
+        { "id": "d", "text": "990" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["7.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.4",
+        "title": "Secure File Transfer Protocol",
+        "quote": "",
+        "find": "(SSH) over TCP port 22"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q100" }
+    },
+    {
+      "id": "n-u07-q071",
+      "stem": "Staff at a design firm use SMB file shares on the office network, but a scan shows that the shares can also be reached from the internet. Which of the following should the administrator do to fix this?",
+      "choices": [
+        { "id": "a", "text": "Block ports 137 to 139 and 445 on each file server's firewall" },
+        { "id": "b", "text": "Turn on SMB 3 encryption for every share on the file servers" },
+        { "id": "c", "text": "Block ports 137 to 139 and 445 at the perimeter firewall" },
+        { "id": "d", "text": "Turn off NetBIOS so that SMB runs only over port 445" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["7.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.5",
+        "title": "Server Message Block",
+        "quote": "",
+        "find": "be blocked by a perimeter firewall"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q87" }
+    },
+    {
+      "id": "n-u07-q072",
+      "stem": "A technician copies a router's configuration file to a server with TFTP and the copy succeeds, but the technician cannot list the server's files or delete an older copy. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "TFTP supports only reading and writing files" },
+        { "id": "b", "text": "The server's firewall is blocking UDP port 69" },
+        { "id": "c", "text": "The technician has not logged in to the TFTP server" },
+        { "id": "d", "text": "TFTP can list and delete files only in passive mode" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["7.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.3",
+        "title": "File Transfer Protocol",
+        "quote": "",
+        "find": "only supports reading (GET) and writing"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q65" }
+    },
+    {
+      "id": "n-u07-q073",
+      "stem": "A technician is adding a VoIP handset with LAN and PC ports to a florist's front counter, where the counter's computer already uses the only wall jack. Which of the following connections should the technician make so that both devices share the jack?",
+      "choices": [
+        { "id": "a", "text": "The wall jack to the handset's PC port, and the computer to the handset's LAN port" },
+        { "id": "b", "text": "The wall jack to the handset's LAN port, and the computer to the handset's PC port" },
+        { "id": "c", "text": "The wall jack to the computer, and the computer to the handset's LAN port" },
+        { "id": "d", "text": "The wall jack to the computer, and the computer to the handset's PC port" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.b"],
+      "units": ["7.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.3.5",
+        "title": "VoIP Phones",
+        "quote": "",
+        "find": "LAN port on the handset"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q166" }
+    },
+    {
+      "id": "n-u07-q074",
+      "stem": "Two routers on a hospital's staff subnet are set up as an HSRP standby group. Which of the following should a technician enter as the default gateway on the staff PCs?",
+      "choices": [
+        { "id": "a", "text": "The active router's own interface IP address" },
+        { "id": "b", "text": "Each router's own IP address on half of the PCs" },
+        { "id": "c", "text": "The virtual IP address that the two routers share" },
+        { "id": "d", "text": "Both routers' own IP addresses as two gateways" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.1", "2.1.e"],
+      "units": ["7.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.4.7",
+        "title": "First Hop Redundancy",
+        "quote": "",
+        "find": "share a common virtual IP address"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q279" }
+    },
+    {
+      "id": "n-u07-q075",
+      "stem": "A school district's IT director is writing a disaster recovery plan (DRP) for the district's data center. Which of the following tasks should the DRP be built around?",
+      "choices": [
+        { "id": "a", "text": "Finding the district's essential functions and the risks of losing them" },
+        { "id": "b", "text": "Keeping normal operations going through any kind of adverse event" },
+        { "id": "c", "text": "Making sure resilient IT systems support every essential function" },
+        { "id": "d", "text": "Failing services over to standby systems and restoring data from backups" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.3"],
+      "units": ["7.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.4.1",
+        "title": "Disaster Recovery Concepts",
+        "quote": "",
+        "find": "switching services to failover systems"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q196" }
+    },
+    {
+      "id": "n-u07-q076",
+      "stem": "A clinic's scheduling server has a six-hour recovery time objective (RTO), and its last backup finished at 9:00 PM. If the server crashes at 11:00 PM, a technician notices at 2:00 AM, and the restore starts at 3:00 AM, by what time must the server be back online?",
+      "choices": [
+        { "id": "a", "text": "3:00 AM" },
+        { "id": "b", "text": "5:00 AM" },
+        { "id": "c", "text": "8:00 AM" },
+        { "id": "d", "text": "9:00 AM" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.3", "3.3.a"],
+      "units": ["7.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.4.2",
+        "title": "Disaster Recovery Metrics",
+        "quote": "",
+        "find": "the period following a disaster"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q183" }
+    },
+    {
+      "id": "n-u07-q077",
+      "stem": "A credit union has run tabletop exercises on its disaster recovery plan for years and is now planning its first validation test. Which of the following can the validation test show that the tabletop exercises could NOT?",
+      "choices": [
+        { "id": "a", "text": "Whether services come back from backup configurations and data" },
+        { "id": "b", "text": "Whether staff know who is responsible for declaring a disaster" },
+        { "id": "c", "text": "Whether the recovery team communicates well during a crisis" },
+        { "id": "d", "text": "Whether the plan covers both natural and human-made disasters" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.3", "3.3.d"],
+      "units": ["7.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.4.1",
+        "title": "Disaster Recovery Concepts",
+        "quote": "",
+        "find": "restored using backup configurations and data"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q195" }
+    },
+    {
+      "id": "n-u07-q078",
+      "stem": "A school's network team spent 2, 3, and 7 hours of unplanned maintenance fixing three switch failures during a 720-hour month. What was the MTTR for these switches that month?",
+      "choices": [
+        { "id": "a", "text": "4 hours" },
+        { "id": "b", "text": "7 hours" },
+        { "id": "c", "text": "12 hours" },
+        { "id": "d", "text": "240 hours" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.3", "3.3.a"],
+      "units": ["7.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.4.4",
+        "title": "Fault Tolerance and Redundancy",
+        "quote": "",
+        "find": "hours of unplanned maintenance divided by"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 4713" }
+    },
+    {
+      "id": "n-u07-q079",
+      "stem": "A hotel chain ran 30 identical wireless access points for 400 hours each in a pilot, and 4 of them failed and were repaired. What MTBF should the chain record for the access points?",
+      "choices": [
+        { "id": "a", "text": "100 hours" },
+        { "id": "b", "text": "400 hours" },
+        { "id": "c", "text": "3,000 hours" },
+        { "id": "d", "text": "12,000 hours" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.3", "3.3.a"],
+      "units": ["7.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.4.4",
+        "title": "Fault Tolerance and Redundancy",
+        "quote": "",
+        "find": "divided by the number of failures"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 4714" }
     }
   ]
 }
