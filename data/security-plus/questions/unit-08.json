@@ -1015,6 +1015,370 @@
         "find": "Re-scanning involves performing additional vulnerability scans"
       },
       "origin": { "kind": "teacher", "basedOn": "Study Guide 8.0 Q102" }
+    },
+    {
+      "id": "s-u08-q049",
+      "stem": "A web hosting company deletes one customer's virtual machine and gives its storage to a new customer's VM, which can then read the old customer's files. Which of the following would BEST prevent this?",
+      "choices": [
+        { "id": "a", "text": "Patch the hypervisor to block VM escape" },
+        { "id": "b", "text": "Run a credentialed scan on each new VM" },
+        { "id": "c", "text": "Sanitize disk space and memory between uses" },
+        { "id": "d", "text": "Update the firmware on each host server" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.3", "2.3.e"],
+      "units": ["8.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.1.2",
+        "title": "Vulnerability Types",
+        "quote": "",
+        "find": "not properly sanitized between each use"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q253" }
+    },
+    {
+      "id": "s-u08-q050",
+      "stem": "A security researcher finds a serious flaw in a popular smart thermostat that its maker does not know about, and no attacks using it have been seen yet. Which of the following is the BEST way for the researcher to handle the flaw?",
+      "choices": [
+        { "id": "a", "text": "Post the details online now so owners can protect themselves" },
+        { "id": "b", "text": "Tell the maker privately, then go public once a patch is out" },
+        { "id": "c", "text": "Tell the maker and post the details online the same day" },
+        { "id": "d", "text": "Wait until attacks are seen, then report the flaw to the maker" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["8.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.1.3",
+        "title": "Zero-Day Vulnerabilities",
+        "quote": "",
+        "find": "privately inform the vendor so"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q2" }
+    },
+    {
+      "id": "s-u08-q051",
+      "stem": "A sales rep at a tile distributor sideloaded a mileage-tracking app onto his company tablet. Which of the following BEST describe the risks of installing the app this way?",
+      "choices": [
+        { "id": "a", "text": "It bypassed the safety checks that official stores run" },
+        { "id": "b", "text": "The rep gained root access to the tablet's system files" },
+        { "id": "c", "text": "The tablet now runs a modified version of its OS" },
+        { "id": "d", "text": "Malware could more easily end up on the tablet" },
+        { "id": "e", "text": "The tablet is now hidden from the company's MDM" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["2.3", "2.3.j"],
+      "units": ["8.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.1.6",
+        "title": "Sideloading, Rooting, and Jailbreaking",
+        "quote": "",
+        "find": "do not undergo the same scrutiny"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q293" }
+    },
+    {
+      "id": "s-u08-q052",
+      "stem": "A vendor warns that the billing application used by an auto repair chain has a buffer overflow flaw, and a patch is weeks away. Which of the following would BEST make attacks on this flaw less likely to succeed in the meantime?",
+      "choices": [
+        { "id": "a", "text": "Using atomic check-and-use operations" },
+        { "id": "b", "text": "Verifying digital signatures on updates" },
+        { "id": "c", "text": "Wiping memory before it is reassigned" },
+        { "id": "d", "text": "Turning on ASLR and DEP protections" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["8.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.2.1",
+        "title": "Application Vulnerabilities",
+        "quote": "",
+        "find": "Buffer overflow attacks are mitigated"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q250" }
+    },
+    {
+      "id": "s-u08-q053",
+      "stem": "After an attacker got in through an unpatched router, a daycare chain wants one tool that checks its phones, desktops, servers, and routers for known flaws. Which of the following BEST fits this need?",
+      "choices": [
+        { "id": "a", "text": "A static code analysis tool" },
+        { "id": "b", "text": "A network vulnerability scanner" },
+        { "id": "c", "text": "A software composition analysis tool" },
+        { "id": "d", "text": "An application vulnerability scanner" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["8.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.3.1",
+        "title": "Vulnerability Scanning",
+        "quote": "",
+        "find": "designed to test network hosts"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q674" }
+    },
+    {
+      "id": "s-u08-q054",
+      "stem": "A spice retailer's developers build its online store on dozens of open-source libraries, and last year one with a published flaw went unnoticed for months. Which of the following would BEST help the developers catch such a flaw sooner?",
+      "choices": [
+        { "id": "a", "text": "Package monitoring of all dependencies" },
+        { "id": "b", "text": "Credentialed scans of the web servers" },
+        { "id": "c", "text": "Automated component checks against the NVD" },
+        { "id": "d", "text": "Non-credentialed scans of the perimeter" },
+        { "id": "e", "text": "Regular audits of third-party code in use" }
+      ],
+      "answer": ["a", "c", "e"],
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["8.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.3.1",
+        "title": "Vulnerability Scanning",
+        "quote": "",
+        "find": "security of third-party software packages"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q673" }
+    },
+    {
+      "id": "s-u08-q055",
+      "stem": "A cruise line's security team already relies on weekly vulnerability scans and is adding a threat feed to its vulnerability management. Which of the following will the feed provide that the scans do not?",
+      "choices": [
+        { "id": "a", "text": "Missing-patch results for every scanned host" },
+        { "id": "b", "text": "A review of its in-house code for input flaws" },
+        { "id": "c", "text": "Timely details on new exploits and attacker activity" },
+        { "id": "d", "text": "Proof that each flaw can be exploited on its systems" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["8.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.3.2",
+        "title": "Threat Feeds",
+        "quote": "",
+        "find": "by providing timely information"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q663" }
+    },
+    {
+      "id": "s-u08-q056",
+      "stem": "A car dealership group is comparing paid threat intelligence platforms. Which of the following can the group expect the providers' research to deliver?",
+      "choices": [
+        { "id": "a", "text": "Narrative write-ups of attacks and attackers' tactics" },
+        { "id": "b", "text": "Plug-ins that update the checks a vulnerability scanner runs" },
+        { "id": "c", "text": "Lists of IP addresses and domains tied to malicious activity" },
+        { "id": "d", "text": "Data that ties events in the group's own logs to known attackers" },
+        { "id": "e", "text": "Honeynets that let the group watch how hackers attack systems" }
+      ],
+      "answer": ["a", "c", "d"],
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["8.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.3.2",
+        "title": "Threat Feeds",
+        "quote": "",
+        "find": "can take three main forms"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q681" }
+    },
+    {
+      "id": "s-u08-q057",
+      "stem": "A natural gas utility joins an Information Sharing and Analysis Center (ISAC) for energy companies. Which of the following BEST describe what the utility gains from membership?",
+      "choices": [
+        { "id": "a", "text": "Automatic patching of the flaws on its systems" },
+        { "id": "b", "text": "Threat intelligence pooled from similar organizations" },
+        { "id": "c", "text": "A cash reward for each flaw its staff report" },
+        { "id": "d", "text": "Regular scans of its servers for missing patches" },
+        { "id": "e", "text": "Insight into new attacks it might not see alone" }
+      ],
+      "answer": ["b", "e"],
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["8.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.3.2",
+        "title": "Threat Feeds",
+        "quote": "",
+        "find": "gaining insights into the latest threats"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q664" }
+    },
+    {
+      "id": "s-u08-q058",
+      "stem": "To learn about a new ransomware group, a seed company's analyst reads a forum that requires an account to view and some pages that no other site links to, all in an ordinary web browser. Which of the following BEST describes this part of the web?",
+      "choices": [
+        { "id": "a", "text": "Surface web" },
+        { "id": "b", "text": "Dark net" },
+        { "id": "c", "text": "Deep web" },
+        { "id": "d", "text": "Dark web" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["8.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.3.3",
+        "title": "Deep and Dark Web",
+        "quote": "",
+        "find": "not indexed by a search engine"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q21" }
+    },
+    {
+      "id": "s-u08-q059",
+      "stem": "A dance studio chain receives the final report from a two-week penetration test of its class booking site. Which of the following activities would the report MOST likely describe?",
+      "choices": [
+        { "id": "a", "text": "Exploiting flaws to show how far an attacker could get" },
+        { "id": "b", "text": "Patching each flaw on the site as soon as it was found" },
+        { "id": "c", "text": "Paying outside researchers a reward for each flaw" },
+        { "id": "d", "text": "Using site features in ways the developers never meant" },
+        { "id": "e", "text": "Relying only on automated tools to find the flaws" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["8.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.3.4",
+        "title": "Other Vulnerability Assessment Methods",
+        "quote": "",
+        "find": "vulnerabilities to demonstrate their potential impact"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q667" }
+    },
+    {
+      "id": "s-u08-q060",
+      "stem": "Before a penetration test of its mobile ordering app, a farm supply cooperative gives the testers one customer test account and the names of the app's servers, but no source code or network diagrams. Which of the following BEST describes this test?",
+      "choices": [
+        { "id": "a", "text": "Known environment test" },
+        { "id": "b", "text": "Partially known environment test" },
+        { "id": "c", "text": "Unknown environment test" },
+        { "id": "d", "text": "Credentialed vulnerability scan" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.5", "5.5.d"],
+      "units": ["8.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.3.4",
+        "title": "Other Vulnerability Assessment Methods",
+        "quote": "",
+        "find": "consultant/attacker has some information"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B89" }
+    },
+    {
+      "id": "s-u08-q061",
+      "stem": "Scanners from two different vendors each report a flaw on a planetarium's web server, but each scanner calls the flaw by its own name. Which of the following should an analyst compare to tell whether both reports describe the same vulnerability?",
+      "choices": [
+        { "id": "a", "text": "Each flaw's CVSS score" },
+        { "id": "b", "text": "Each scanner's plug-in ID" },
+        { "id": "c", "text": "Each flaw's exposure factor" },
+        { "id": "d", "text": "Each flaw's CVE identifier" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["8.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.4.1",
+        "title": "Common Vulnerabilities and Exposures",
+        "quote": "",
+        "find": "a dictionary of vulnerabilities in published"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q680" }
+    },
+    {
+      "id": "s-u08-q062",
+      "stem": "An analyst at a cider company checks the latest scan results for four servers by hand. Which of the following results is a false positive?",
+      "choices": [
+        { "id": "a", "text": "The scan flagged a missing patch, but the patch is installed" },
+        { "id": "b", "text": "The scan flagged a missing patch, and the patch is missing" },
+        { "id": "c", "text": "The scan found no flaws, but the server is missing a patch" },
+        { "id": "d", "text": "The scan found no flaws, and the server is fully patched" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["8.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.4.2",
+        "title": "False Positives, False Negatives, and Log Review",
+        "quote": "",
+        "find": "tool incorrectly identifies a vulnerability"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q669" }
+    },
+    {
+      "id": "s-u08-q063",
+      "stem": "A bowling alley chain's latest assessment lists 40 vulnerabilities, but its small IT team can fix only five this week. Which of the following should matter MOST when the team chooses which five to fix first?",
+      "choices": [
+        { "id": "a", "text": "The damage each could cause if exploited" },
+        { "id": "b", "text": "Whether each one has a CVE identifier" },
+        { "id": "c", "text": "How many employees use each affected program" },
+        { "id": "d", "text": "Whether a credentialed scan found each one" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["8.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.4.3",
+        "title": "Vulnerability Analysis",
+        "quote": "",
+        "find": "the potential impact of an attack"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q24" }
+    },
+    {
+      "id": "s-u08-q064",
+      "stem": "After a solar panel installer patches its billing servers, an internal auditor is asked to validate the work. Which of the following will the audit include?",
+      "choices": [
+        { "id": "a", "text": "Running a new vulnerability scan on the servers" },
+        { "id": "b", "text": "Reviewing each step taken on the servers" },
+        { "id": "c", "text": "Testing that the servers still work as intended" },
+        { "id": "d", "text": "Comparing the fix process to company policy" },
+        { "id": "e", "text": "Confirming the remediation records were updated" }
+      ],
+      "answer": ["b", "d", "e"],
+      "objectives": ["4.3", "4.3.d"],
+      "units": ["8.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.4.4",
+        "title": "Vulnerability Response and Remediation",
+        "quote": "",
+        "find": "in-depth examination of the remediation process"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q704" }
+    },
+    {
+      "id": "s-u08-q065",
+      "stem": "An aquarium's security analyst finds several critical flaws in a vulnerability scan, but the written report does not reach the IT director for three weeks. Which of the following are the MOST likely results of this delay?",
+      "choices": [
+        { "id": "a", "text": "The flaws will turn into zero-day vulnerabilities" },
+        { "id": "b", "text": "Remediation of the flaws will start later" },
+        { "id": "c", "text": "The risk from the flaws will shrink as they age" },
+        { "id": "d", "text": "Attackers will have longer to exploit the flaws" },
+        { "id": "e", "text": "Leaders will have to accept the flaws as exceptions" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["4.3", "4.3.e"],
+      "units": ["8.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.4.4",
+        "title": "Vulnerability Response and Remediation",
+        "quote": "",
+        "find": "can lead to delays in remediation"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q685" }
     }
   ]
 }
