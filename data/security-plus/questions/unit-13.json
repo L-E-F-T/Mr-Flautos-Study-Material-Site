@@ -963,6 +963,413 @@
         "find": "URL analysis and the web server's"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q20" }
+    },
+    {
+      "id": "s-u13-q046",
+      "stem": "Within an hour, a malicious process spreads from one unpatched web server at a ferry company to every other server running the same web software, though no one opened a file or ran a program on them. Which of the following types of malware is MOST likely responsible?",
+      "choices": [
+        { "id": "a", "text": "Virus" },
+        { "id": "b", "text": "Worm" },
+        { "id": "c", "text": "Trojan" },
+        { "id": "d", "text": "Rootkit" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.3",
+        "title": "Computer Worms and Fileless Malware",
+        "quote": "",
+        "find": "run without user intervention and replicate"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q3" }
+    },
+    {
+      "id": "s-u13-q047",
+      "stem": "An EDR alert on a pharmacy's order PC shows a hidden program that lets an outside server browse the PC's folders, upload a password-dumping tool, and run it, all while the user sees nothing. Which of the following types of malware is MOST likely installed?",
+      "choices": [
+        { "id": "a", "text": "Keylogger" },
+        { "id": "b", "text": "Remote access Trojan" },
+        { "id": "c", "text": "Worm" },
+        { "id": "d", "text": "Crypto-ransomware" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.5",
+        "title": "Backdoors and Remote Access Trojans",
+        "quote": "",
+        "find": "upload files, and install software"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q1" }
+    },
+    {
+      "id": "s-u13-q048",
+      "stem": "On a water utility's billing server, an analyst finds an unknown process running with SYSTEM privileges, and the security log is missing every entry from the hours after that process first appeared. Which of the following types of malware is MOST likely on the server?",
+      "choices": [
+        { "id": "a", "text": "Trojan" },
+        { "id": "b", "text": "Virus" },
+        { "id": "c", "text": "Rootkit" },
+        { "id": "d", "text": "Logic bomb" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.6",
+        "title": "Rootkits",
+        "quote": "",
+        "find": "contain tools for cleaning system logs"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q8" }
+    },
+    {
+      "id": "s-u13-q049",
+      "stem": "On a travel agency laptop, an analyst finds the files and the note shown, and each file's contents are scrambled so it will not open. Which of the following BEST describe the malware on this laptop?",
+      "exhibit": { "type": "text", "text": "C:\\Users\\ana\\Documents\n  trip-plan.docx.vxk\nE:\\ (USB drive)\n  photos.zip.vxk\nS:\\ (network share)\n  rates.xlsx.vxk\nNote in each folder:\n  Send $900 in bitcoin\n  to get your files back" },
+      "choices": [
+        { "id": "a", "text": "Cryptojacking" },
+        { "id": "b", "text": "Crypto-ransomware" },
+        { "id": "c", "text": "Scareware" },
+        { "id": "d", "text": "Ransomware" },
+        { "id": "e", "text": "Logic bomb" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.7",
+        "title": "Ransomware, Crypto-Malware, and Logic Bombs",
+        "quote": "",
+        "find": "crypto class of ransomware attempts"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q7" }
+    },
+    {
+      "id": "s-u13-q050",
+      "stem": "A SIEM shows the alerts listed for a county courthouse's case server. Which of the following attacks do these indicators MOST likely point to?",
+      "exhibit": { "type": "text", "text": "Host: CASE-01\n09:12 CPU 100%\n09:12 Memory 98%\n09:14 Ping: no reply\n09:15 Web app: timeout\n09:15 File share: timeout" },
+      "choices": [
+        { "id": "a", "text": "Denial of service" },
+        { "id": "b", "text": "Ransomware" },
+        { "id": "c", "text": "On-path attack" },
+        { "id": "d", "text": "Account compromise" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.g"],
+      "units": ["13.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.9",
+        "title": "Malicious Activity Indicators",
+        "quote": "",
+        "find": "indicator of a denial of service"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q9" }
+    },
+    {
+      "id": "s-u13-q051",
+      "stem": "In the morning, staff at a bank branch find a damaged wall jack, a cut patch cable, and a small unknown device hidden above a ceiling tile in the wiring closet. Which of the following types of attack do these signs MOST likely indicate?",
+      "choices": [
+        { "id": "a", "text": "Network attack" },
+        { "id": "b", "text": "Physical attack" },
+        { "id": "c", "text": "Application attack" },
+        { "id": "d", "text": "Cryptographic attack" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["13.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.1",
+        "title": "Physical Attacks",
+        "quote": "",
+        "find": "monitored for signs of physical damage"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q327" }
+    },
+    {
+      "id": "s-u13-q052",
+      "stem": "An online ticket seller's website stops answering customers, and its server's table of pending connections is full of handshakes that thousands of different addresses started and never finished. Which of the following attacks is the company MOST likely facing?",
+      "choices": [
+        { "id": "a", "text": "ARP poisoning" },
+        { "id": "b", "text": "DNS poisoning" },
+        { "id": "c", "text": "Wireless denial of service" },
+        { "id": "d", "text": "DDoS attack" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.3",
+        "title": "Distributed Denial of Service Attacks",
+        "quote": "",
+        "find": "resource exhaustion on the victim host"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q341" }
+    },
+    {
+      "id": "s-u13-q053",
+      "stem": "During a routine check at a law office, a technician finds the entries shown in one laptop's hosts file, although the office's payroll site, pay.example, is really at 198.51.100.20. Which of the following attacks do these entries MOST likely show?",
+      "exhibit": { "type": "text", "text": "# hosts, LAPTOP-07\n127.0.0.1 localhost\n203.0.113.47 pay.example" },
+      "choices": [
+        { "id": "a", "text": "DNS server cache poisoning" },
+        { "id": "b", "text": "Typosquatting" },
+        { "id": "c", "text": "DNS client cache poisoning" },
+        { "id": "d", "text": "ARP poisoning" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.5",
+        "title": "Domain Name System Attacks",
+        "quote": "",
+        "find": "effectively poison the DNS cache"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q13" }
+    },
+    {
+      "id": "s-u13-q054",
+      "stem": "A web administrator at a credit union reviews the sign-in alert shown for the member portal. Which of the following attacks does this alert MOST likely show?",
+      "exhibit": { "type": "text", "text": "Portal sign-in alert\nSource: 198.51.100.77\nAccounts tried: 1\nAccount: dkhan\nFailed sign-ins: 612\nTime span: 38 minutes\nNext sign-in: success" },
+      "choices": [
+        { "id": "a", "text": "Password spraying attack" },
+        { "id": "b", "text": "Credential replay attack" },
+        { "id": "c", "text": "Offline password attack" },
+        { "id": "d", "text": "Online brute force attack" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.f"],
+      "units": ["13.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.7",
+        "title": "Password Attacks",
+        "quote": "",
+        "find": "repeatedly failed logins and then a"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A52" }
+    },
+    {
+      "id": "s-u13-q055",
+      "stem": "An analyst investigating an incident at a radio station finds that an attacker exploited a flaw in the station's playlist software, which let the attacker's code run with the same privileges as that software. Which of the following BEST describes this attack?",
+      "choices": [
+        { "id": "a", "text": "Network attack" },
+        { "id": "b", "text": "Application attack" },
+        { "id": "c", "text": "Cryptographic attack" },
+        { "id": "d", "text": "Physical attack" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.1",
+        "title": "Application Attacks",
+        "quote": "",
+        "find": "application attack targets a vulnerability"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q23" }
+    },
+    {
+      "id": "s-u13-q056",
+      "stem": "A worker at a garden center downloads a file named plant-catalog.pdf.js from a link in a social media post, and opening it runs hidden code on the office PC instead of showing a catalog. Which of the following BEST describes the virus in this file?",
+      "choices": [
+        { "id": "a", "text": "Boot sector virus" },
+        { "id": "b", "text": "Memory-resident virus" },
+        { "id": "c", "text": "Script virus" },
+        { "id": "d", "text": "File infector virus" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.2",
+        "title": "Computer Viruses",
+        "quote": "",
+        "find": "Script and macro viruses"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q2" }
+    },
+    {
+      "id": "s-u13-q057",
+      "stem": "Antivirus at a translation agency catches the first copy of a new piece of malware by its signature, but later copies on other PCs act the same way yet have different code and slip past that signature. Which of the following BEST describes this malware?",
+      "choices": [
+        { "id": "a", "text": "Polymorphic virus" },
+        { "id": "b", "text": "Multipartite virus" },
+        { "id": "c", "text": "Memory-resident virus" },
+        { "id": "d", "text": "Firmware rootkit" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.2",
+        "title": "Computer Viruses",
+        "quote": "",
+        "find": "can dynamically change or obfuscate"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q5" }
+    },
+    {
+      "id": "s-u13-q058",
+      "stem": "A threat researcher studies one hacking group across many attacks and writes up how it operates at three levels of detail, from broad behaviors such as keeping access after a reboot down to the exact way it runs one favorite tool. Which of the following name these levels?",
+      "choices": [
+        { "id": "a", "text": "Signature" },
+        { "id": "b", "text": "Tactic" },
+        { "id": "c", "text": "Payload" },
+        { "id": "d", "text": "Technique" },
+        { "id": "e", "text": "Procedure" }
+      ],
+      "answer": ["b", "d", "e"],
+      "objectives": ["2.4", "2.4.g"],
+      "units": ["13.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.8",
+        "title": "TTPs and IoCs",
+        "quote": "",
+        "find": "a tactic, technique, or procedure"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q10" }
+    },
+    {
+      "id": "s-u13-q059",
+      "stem": "A security analyst at a taxi company reviews the entries shown from the dispatch server's security log, which numbers each entry in the order it was written. Which of the following indicators of malicious activity do these entries reveal?",
+      "exhibit": { "type": "text", "text": "DISPATCH-1 security log\nNo.  Day Time  Event\n7710 Tue 23:41 Logon\n7711 Mon 14:05 Delete\n7712 Mon 14:06 Delete\n7713 Mon 14:08 Delete\n7714 Tue 23:50 Logoff" },
+      "choices": [
+        { "id": "a", "text": "Missing logs" },
+        { "id": "b", "text": "Concurrent session usage" },
+        { "id": "c", "text": "Impossible travel" },
+        { "id": "d", "text": "Out-of-cycle logging" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.g"],
+      "units": ["13.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.9",
+        "title": "Malicious Activity Indicators",
+        "quote": "",
+        "find": "manipulate the system time or change"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q309" }
+    },
+    {
+      "id": "s-u13-q060",
+      "stem": "A security analyst at an ice rink suspects that a worm has gotten onto the rink's office network. Which of the following signs would MOST likely point to the worm?",
+      "choices": [
+        { "id": "a", "text": "Regular small connections from one PC to an outside server" },
+        { "id": "b", "text": "Traffic between PCs that quickly uses up bandwidth" },
+        { "id": "c", "text": "Large uploads to an unknown site late each night" },
+        { "id": "d", "text": "CPU use near 100 percent on idle PCs overnight" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.3",
+        "title": "Computer Worms and Fileless Malware",
+        "quote": "",
+        "find": "rapidly consume network bandwidth"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q318" }
+    },
+    {
+      "id": "s-u13-q061",
+      "stem": "Because of repeated attacks during its yearly spring sale, an online bike shop moves its website onto a cluster of servers behind a load balancer. Which of the following attacks is the shop MOST likely trying to withstand?",
+      "choices": [
+        { "id": "a", "text": "On-path attack" },
+        { "id": "b", "text": "DNS poisoning" },
+        { "id": "c", "text": "DDoS attack" },
+        { "id": "d", "text": "Ransomware attack" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.3",
+        "title": "Distributed Denial of Service Attacks",
+        "quote": "",
+        "find": "mitigated by providing high availability services"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q17" }
+    },
+    {
+      "id": "s-u13-q062",
+      "stem": "An IDS at a recording studio flags one office PC for probing every address on the local subnet for open ports, and since then that PC has been uploading a few megabytes at a time to an unfamiliar address outside the network. Which of the following do these events MOST likely show?",
+      "choices": [
+        { "id": "a", "text": "Reconnaissance" },
+        { "id": "b", "text": "Denial of service" },
+        { "id": "c", "text": "Privilege escalation" },
+        { "id": "d", "text": "Data exfiltration" },
+        { "id": "e", "text": "Lateral movement" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.2",
+        "title": "Network Attacks",
+        "quote": "",
+        "find": "only moving small amounts of data"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q15" }
+    },
+    {
+      "id": "s-u13-q063",
+      "stem": "A pet grooming chain's file server normally writes a security log entry every few seconds, but its log has no entries at all from 1:10 AM to 2:30 AM, even though the backup software copied files from that server during that time. Which of the following indicators is MOST likely present?",
+      "choices": [
+        { "id": "a", "text": "Resource inaccessibility" },
+        { "id": "b", "text": "Out-of-cycle logging" },
+        { "id": "c", "text": "Resource consumption" },
+        { "id": "d", "text": "Missing logs" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.g"],
+      "units": ["13.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.9",
+        "title": "Malicious Activity Indicators",
+        "quote": "",
+        "find": "gaps between log entry times"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q362" }
+    },
+    {
+      "id": "s-u13-q064",
+      "stem": "With auditing turned on, a TV station's file server logs 40 access-denied events in one hour, all from a camera operator's account trying to open the payroll and contracts folders. These events are an example of which of the following indicators?",
+      "choices": [
+        { "id": "a", "text": "Blocked content" },
+        { "id": "b", "text": "Account lockout" },
+        { "id": "c", "text": "Resource inaccessibility" },
+        { "id": "d", "text": "Concurrent session usage" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.g"],
+      "units": ["13.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.9",
+        "title": "Malicious Activity Indicators",
+        "quote": "",
+        "find": "revealed by blocked content indicators"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q364" }
     }
   ]
 }
