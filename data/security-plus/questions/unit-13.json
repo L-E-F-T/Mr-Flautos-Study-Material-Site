@@ -1,0 +1,968 @@
+{
+  "$schema": "../../../schemas/question-pack.schema.json",
+  "pack": { "id": "unit-13", "title": "Unit 13.0 Analyze Indicators of Malicious Activity", "reviewed": false, "notes": "Needs revision: written hands-off; Mr. Flauto has not checked it yet. WIP: written without class materials; needs a pass once they are made." },
+  "questions": [
+    {
+      "id": "s-u13-q001",
+      "stem": "An antimalware scan of a slow laptop at a tutoring center finds that the setup file for a free video converter, which a tutor got from a pop-up ad, also installed hidden malware. Which of the following BEST describes the setup file?",
+      "choices": [
+        { "id": "a", "text": "Worm" },
+        { "id": "b", "text": "Virus" },
+        { "id": "c", "text": "Cryptojacking" },
+        { "id": "d", "text": "Trojan" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.1",
+        "title": "Malware Classification",
+        "quote": "",
+        "find": "malware concealed within an installer package"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C14" }
+    },
+    {
+      "id": "s-u13-q002",
+      "stem": "Before a real estate office lets its agents use a free mortgage calculator, an analyst tests it in a sandbox and finds that it works as promised but also quietly captures everything typed in other apps. Which of the following BEST describe this program?",
+      "choices": [
+        { "id": "a", "text": "Bloatware" },
+        { "id": "b", "text": "Trojan" },
+        { "id": "c", "text": "Rootkit" },
+        { "id": "d", "text": "Keylogger" },
+        { "id": "e", "text": "Logic bomb" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.1", "13.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.1",
+        "title": "Malware Classification",
+        "quote": "",
+        "find": "Trojan refers to malware concealed"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q308" }
+    },
+    {
+      "id": "s-u13-q003",
+      "stem": "A school district's new laptops arrive with dozens of extra apps from the maker that no one asked for, and they start up slowly even though scans find nothing malicious. Which of the following BEST describes these extra apps?",
+      "choices": [
+        { "id": "a", "text": "Trojan" },
+        { "id": "b", "text": "Spyware" },
+        { "id": "c", "text": "Bloatware" },
+        { "id": "d", "text": "Cryptojacking" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.1",
+        "title": "Malware Classification",
+        "quote": "",
+        "find": "also be referred to as bloatware"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q322" }
+    },
+    {
+      "id": "s-u13-q004",
+      "stem": "At a print shop, malicious code has attached itself to several program files, and it reaches another computer only when an employee copies one of those files there and runs it. Which of the following types of malware is MOST likely involved?",
+      "choices": [
+        { "id": "a", "text": "Worm" },
+        { "id": "b", "text": "Virus" },
+        { "id": "c", "text": "Trojan" },
+        { "id": "d", "text": "Rootkit" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.2",
+        "title": "Computer Viruses",
+        "quote": "",
+        "find": "designed to replicate and spread"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q320" }
+    },
+    {
+      "id": "s-u13-q005",
+      "stem": "A forensic analyst finds a hidden program on a lawyer's laptop that takes screenshots every few minutes, records which apps the lawyer opens, and turns on the webcam without warning. Which of the following BEST describes this program?",
+      "choices": [
+        { "id": "a", "text": "Keylogger" },
+        { "id": "b", "text": "Rootkit" },
+        { "id": "c", "text": "Bloatware" },
+        { "id": "d", "text": "Spyware" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.4",
+        "title": "Spyware and Keyloggers",
+        "quote": "",
+        "find": "take screenshots, and activate recording devices"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q316" }
+    },
+    {
+      "id": "s-u13-q006",
+      "stem": "An analyst finds a hidden file on a claims adjuster's PC that grows all day long, and part of it is shown. Which of the following types of malware MOST likely created this file?",
+      "exhibit": { "type": "text", "text": "[08:41] Email\nHi Rosa, the Vega claim\nis approved.[Enter]\n[08:47] Web browser\nclaims.insurer.example\n[Enter]\nmfranco[Tab]\nTulip#Garden88[Enter]" },
+      "choices": [
+        { "id": "a", "text": "Virus" },
+        { "id": "b", "text": "Keylogger" },
+        { "id": "c", "text": "Logic bomb" },
+        { "id": "d", "text": "Cryptojacking" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.4",
+        "title": "Spyware and Keyloggers",
+        "quote": "",
+        "find": "actively attempts to steal confidential information"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q324" }
+    },
+    {
+      "id": "s-u13-q007",
+      "stem": "Someone signed in to four fitness center employees' email accounts overnight from an outside address, each time with the right password on the first try, and all four sign in at the same check-in desk PC. Which of the following is MOST likely installed on that PC?",
+      "choices": [
+        { "id": "a", "text": "Rootkit" },
+        { "id": "b", "text": "Worm" },
+        { "id": "c", "text": "Keylogger" },
+        { "id": "d", "text": "Ransomware" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.4",
+        "title": "Spyware and Keyloggers",
+        "quote": "",
+        "find": "usually hope to discover passwords"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q6" }
+    },
+    {
+      "id": "s-u13-q008",
+      "stem": "Shortly after a warehouse worker installs what appears to be a driver for a new label printer, the mouse pointer starts moving and opening folders while no one is touching the mouse. Which of the following types of malware did the worker MOST likely install?",
+      "choices": [
+        { "id": "a", "text": "Trojan" },
+        { "id": "b", "text": "Spyware" },
+        { "id": "c", "text": "Keylogger" },
+        { "id": "d", "text": "Worm" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.5",
+        "title": "Backdoors and Remote Access Trojans",
+        "quote": "",
+        "find": "functionality of legitimate remote control"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A83" }
+    },
+    {
+      "id": "s-u13-q009",
+      "stem": "Investigators find that a college's lab PCs helped flood a concert ticket website with traffic, each one acting on commands from the same outside server. Which of the following types of malware is MOST likely installed on the lab PCs?",
+      "choices": [
+        { "id": "a", "text": "Cryptojacking" },
+        { "id": "b", "text": "Logic bomb" },
+        { "id": "c", "text": "Bot" },
+        { "id": "d", "text": "Spyware" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.5",
+        "title": "Backdoors and Remote Access Trojans",
+        "quote": "",
+        "find": "including triggering distributed denial of service"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C62" }
+    },
+    {
+      "id": "s-u13-q010",
+      "stem": "A technician boots a veterinary clinic's server from a clean USB drive and finds an unsigned driver that loads into the Windows kernel at startup, though the server's own antivirus has never flagged anything. Which of the following types of malware is MOST likely present?",
+      "choices": [
+        { "id": "a", "text": "Trojan" },
+        { "id": "b", "text": "Rootkit" },
+        { "id": "c", "text": "Spyware" },
+        { "id": "d", "text": "Virus" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.6",
+        "title": "Rootkits",
+        "quote": "",
+        "find": "is referred to as a rootkit"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B85" }
+    },
+    {
+      "id": "s-u13-q011",
+      "stem": "An administrator checks the overnight file integrity report for a newspaper's file server. Based on the report shown, which of the following types of malware MOST likely changed these files?",
+      "exhibit": { "type": "text", "text": "File integrity report\nServer: FS-02\nC:\\Windows\\System32\n02:14 taskmgr.exe\n  Corrupted, repaired\n02:14 tasklist.exe\n  Corrupted, repaired\n02:15 netstat.exe\n  Corrupted, repaired" },
+      "choices": [
+        { "id": "a", "text": "Rootkit" },
+        { "id": "b", "text": "Ransomware" },
+        { "id": "c", "text": "Worm" },
+        { "id": "d", "text": "Spyware" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.6",
+        "title": "Rootkits",
+        "quote": "",
+        "find": "it can compromise system files"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C48" }
+    },
+    {
+      "id": "s-u13-q012",
+      "stem": "At an architecture firm, every project drawing on the file server has been encrypted, and a message warns that the only decryption key will be destroyed unless the firm pays by Friday. Which of the following types of malware is MOST likely to blame?",
+      "choices": [
+        { "id": "a", "text": "Scareware" },
+        { "id": "b", "text": "Crypto-ransomware" },
+        { "id": "c", "text": "Cryptojacking" },
+        { "id": "d", "text": "Rootkit" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.7",
+        "title": "Ransomware, Crypto-Malware, and Logic Bombs",
+        "quote": "",
+        "find": "the malware destroys the key"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q312" }
+    },
+    {
+      "id": "s-u13-q013",
+      "stem": "A dental office's front desk PC starts up to a full-screen notice, made to look like it came from the police, saying the PC will stay locked until a fine is paid by wire transfer. Which of the following types of malware is MOST likely responsible?",
+      "choices": [
+        { "id": "a", "text": "Bloatware" },
+        { "id": "b", "text": "Remote access Trojan" },
+        { "id": "c", "text": "Ransomware" },
+        { "id": "d", "text": "Logic bomb" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.7",
+        "title": "Ransomware, Crypto-Malware, and Logic Bombs",
+        "quote": "",
+        "find": "to extort money from the victim"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q313" }
+    },
+    {
+      "id": "s-u13-q014",
+      "stem": "After a programmer at a moving company is laid off, a script he had hidden on the payroll server deletes the payroll files as soon as a payroll run leaves out his name. Which of the following BEST describes this script?",
+      "choices": [
+        { "id": "a", "text": "Logic bomb" },
+        { "id": "b", "text": "Trojan" },
+        { "id": "c", "text": "Backdoor" },
+        { "id": "d", "text": "Virus" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.7",
+        "title": "Ransomware, Crypto-Malware, and Logic Bombs",
+        "quote": "",
+        "find": "system or user event (logic bomb)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q311" }
+    },
+    {
+      "id": "s-u13-q015",
+      "stem": "After a breach at a hotel chain, an analyst lists the traces the attackers left behind: connections to a command and control server, backup features that were turned off, and leftover scripts in the registry. Which of the following BEST describes these traces?",
+      "choices": [
+        { "id": "a", "text": "Malware signatures" },
+        { "id": "b", "text": "Indicators of compromise" },
+        { "id": "c", "text": "Intrusion detection alerts" },
+        { "id": "d", "text": "Tactics, techniques, and procedures" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.g"],
+      "units": ["13.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.8",
+        "title": "TTPs and IoCs",
+        "quote": "",
+        "find": "a residual sign that an asset"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q359" }
+    },
+    {
+      "id": "s-u13-q016",
+      "stem": "A security analyst reviews the sign-in history shown for one employee's account. Which of the following indicators does this history show?",
+      "exhibit": { "type": "text", "text": "User: tnguyen\nDate: May 6\n08:55 Sign-in, Boston US\n09:20 Sign-out, Boston US\n09:32 Sign-in, Miami US" },
+      "choices": [
+        { "id": "a", "text": "Account lockout" },
+        { "id": "b", "text": "Out-of-cycle logging" },
+        { "id": "c", "text": "Impossible travel" },
+        { "id": "d", "text": "Concurrent session usage" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.g"],
+      "units": ["13.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.9",
+        "title": "Malicious Activity Indicators",
+        "quote": "",
+        "find": "from a geographic location that they"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q328" }
+    },
+    {
+      "id": "s-u13-q017",
+      "stem": "An accounting firm's print server is still working normally with no change in its workload, but an administrator records the memory use shown. Which of the following indicators does this record show?",
+      "exhibit": { "type": "text", "text": "Server: print-02\nInstalled RAM: 16 GB\nMemory in use at 8 AM\n  Mon:  3.2 GB\n  Tue:  7.5 GB\n  Wed: 11.8 GB\n  Thu: 15.7 GB" },
+      "choices": [
+        { "id": "a", "text": "Blocked content" },
+        { "id": "b", "text": "Resource inaccessibility" },
+        { "id": "c", "text": "Account lockout" },
+        { "id": "d", "text": "Resource consumption" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.g"],
+      "units": ["13.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.9",
+        "title": "Malicious Activity Indicators",
+        "quote": "",
+        "find": "continuous CPU usage, memory leaks"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B42" }
+    },
+    {
+      "id": "s-u13-q018",
+      "stem": "In a call center that closes every evening, the CPU on each PC stays near 100 percent all night while no one is using the computers. Which of the following BEST explains this CPU use?",
+      "choices": [
+        { "id": "a", "text": "Keylogger" },
+        { "id": "b", "text": "Backdoor" },
+        { "id": "c", "text": "Spyware" },
+        { "id": "d", "text": "Cryptojacking" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.g"],
+      "units": ["13.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.9",
+        "title": "Malicious Activity Indicators",
+        "quote": "",
+        "find": "an indicator of cryptojacking malware"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q363" }
+    },
+    {
+      "id": "s-u13-q019",
+      "stem": "Over a weekend, a script on an outside computer tries hundreds of guessed passwords against each of five pilots' user names on an airline's crew portal. Which of the following indicators is this activity MOST likely to trigger?",
+      "choices": [
+        { "id": "a", "text": "Account lockout" },
+        { "id": "b", "text": "Impossible travel" },
+        { "id": "c", "text": "Resource inaccessibility" },
+        { "id": "d", "text": "Concurrent session usage" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.g"],
+      "units": ["13.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.9",
+        "title": "Malicious Activity Indicators",
+        "quote": "",
+        "find": "has prevented access to the account"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 13.1.9 (account lockout)" }
+    },
+    {
+      "id": "s-u13-q020",
+      "stem": "An overnight guard at a parts warehouse finds that the badge-controlled door to the server room has a broken lock and a splintered frame. Which of the following attacks MOST likely took place?",
+      "choices": [
+        { "id": "a", "text": "RFID cloning attack" },
+        { "id": "b", "text": "Credential replay attack" },
+        { "id": "c", "text": "Brute force physical attack" },
+        { "id": "d", "text": "Environmental attack" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["13.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.1",
+        "title": "Physical Attacks",
+        "quote": "",
+        "find": "forcing a lock or gateway"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q11" }
+    },
+    {
+      "id": "s-u13-q021",
+      "stem": "Late on a Friday, someone deliberately cut the power cables to a city data center's cooling units, and by morning its servers had overheated and shut down. Which of the following attacks BEST describes this event?",
+      "choices": [
+        { "id": "a", "text": "DDoS attack" },
+        { "id": "b", "text": "Environmental attack" },
+        { "id": "c", "text": "RFID cloning attack" },
+        { "id": "d", "text": "Disassociation attack" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["13.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.1",
+        "title": "Physical Attacks",
+        "quote": "",
+        "find": "environmental attack could be an attempt"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q333" }
+    },
+    {
+      "id": "s-u13-q022",
+      "stem": "A city's parking payment server crashes and restarts several times an hour, each time just after the same oddly formed packet arrives, within the same second, from about 400 home routers and cameras in different countries. Which of the following attacks is MOST likely occurring?",
+      "choices": [
+        { "id": "a", "text": "On-path attack" },
+        { "id": "b", "text": "Environmental attack" },
+        { "id": "c", "text": "Wireless denial of service" },
+        { "id": "d", "text": "DDoS attack" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.3",
+        "title": "Distributed Denial of Service Attacks",
+        "quote": "",
+        "find": "launched from multiple hosts simultaneously"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A44" }
+    },
+    {
+      "id": "s-u13-q023",
+      "stem": "New players cannot join matches on an online game service, so a network engineer checks the Internet link report shown. Which of the following is the MOST likely cause?",
+      "exhibit": { "type": "text", "text": "Internet link report\nInbound use: 100%\nTime at 100%: 47 min\nSource addresses: 30,214\nTop request: GET /lobby" },
+      "choices": [
+        { "id": "a", "text": "DDoS attack" },
+        { "id": "b", "text": "ARP poisoning" },
+        { "id": "c", "text": "On-path attack" },
+        { "id": "d", "text": "Password spraying attack" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.3",
+        "title": "Distributed Denial of Service Attacks",
+        "quote": "",
+        "find": "simply aim to consume network bandwidth"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C58" }
+    },
+    {
+      "id": "s-u13-q024",
+      "stem": "At a trucking company, a packet capture shows that every frame the dispatch PC sends to the route server is addressed to a third device's MAC address, and that device then passes it on to the server without either computer logging an error. Which of the following attacks BEST describes this activity?",
+      "choices": [
+        { "id": "a", "text": "Downgrade attack" },
+        { "id": "b", "text": "Disassociation attack" },
+        { "id": "c", "text": "On-path attack" },
+        { "id": "d", "text": "Injection attack" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.4",
+        "title": "On-Path Attacks",
+        "quote": "",
+        "find": "gains a position between two hosts"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q345" }
+    },
+    {
+      "id": "s-u13-q025",
+      "stem": "A clinic's billing clerk sends an insurance claim from a workstation on the office network, and the insurer receives it with a different bank account listed for payment. Which of the following attacks could have changed the claim while it was being sent?",
+      "choices": [
+        { "id": "a", "text": "Data exfiltration" },
+        { "id": "b", "text": "On-path attack" },
+        { "id": "c", "text": "Credential harvesting" },
+        { "id": "d", "text": "ARP poisoning" },
+        { "id": "e", "text": "DDoS attack" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.4",
+        "title": "On-Path Attacks",
+        "quote": "",
+        "find": "used to covertly modify the traffic"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q16" }
+    },
+    {
+      "id": "s-u13-q026",
+      "stem": "Customers in several states say an online pet store's correct web address opens a look-alike site, and a name lookup returns the result shown, though the store's web server is at 198.51.100.10. Which of the following attacks is MOST likely occurring?",
+      "exhibit": { "type": "text", "text": "Name lookup\nName: pets.example.com\nAddress: 203.0.113.66" },
+      "choices": [
+        { "id": "a", "text": "Typosquatting" },
+        { "id": "b", "text": "ARP poisoning" },
+        { "id": "c", "text": "Evil twin" },
+        { "id": "d", "text": "DNS poisoning" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.5",
+        "title": "Domain Name System Attacks",
+        "quote": "",
+        "find": "clients query name servers to locate"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A39" }
+    },
+    {
+      "id": "s-u13-q027",
+      "stem": "A regional hospital learns that patients who get Internet service from one local provider land on a different website when they type the patient portal's correct address, while patients who use other providers reach the real portal. Which of the following BEST explains this problem?",
+      "choices": [
+        { "id": "a", "text": "DNS poisoning" },
+        { "id": "b", "text": "Typosquatting" },
+        { "id": "c", "text": "Rogue access point" },
+        { "id": "d", "text": "Downgrade attack" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.5",
+        "title": "Domain Name System Attacks",
+        "quote": "",
+        "find": "records held by the DNS server"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B13" }
+    },
+    {
+      "id": "s-u13-q028",
+      "stem": "Laptops in one study area of a university library keep dropping off the campus Wi-Fi, and monitoring finds a device there broadcasting Wi-Fi on the same channel at a far stronger signal, with no connection to any campus switch. Which of the following MOST likely explain these drops?",
+      "choices": [
+        { "id": "a", "text": "Wireless denial of service" },
+        { "id": "b", "text": "DDoS attack" },
+        { "id": "c", "text": "Rogue access point" },
+        { "id": "d", "text": "RFID cloning attack" },
+        { "id": "e", "text": "On-path attack" }
+      ],
+      "answer": ["a", "c"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.6",
+        "title": "Wireless Attacks",
+        "quote": "",
+        "find": "purposefully jam the legitimate network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q14" }
+    },
+    {
+      "id": "s-u13-q029",
+      "stem": "On a school district's domain controller, an analyst finds the audit entry shown for the Active Directory credential store, made by an account that no one at the district created. Which of the following attacks does this entry MOST likely indicate?",
+      "exhibit": { "type": "text", "text": "DC01 file audit log\nTime: 02:47\nAccount: tmp_admin9\nAction: Read\nResult: Success\nObject:\nC:\\Windows\\NTDS\\ntds.dit" },
+      "choices": [
+        { "id": "a", "text": "Online password attack" },
+        { "id": "b", "text": "Offline password attack" },
+        { "id": "c", "text": "Downgrade attack" },
+        { "id": "d", "text": "Collision attack" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.f"],
+      "units": ["13.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.7",
+        "title": "Password Attacks",
+        "quote": "",
+        "find": "file system audit log that records"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q12" }
+    },
+    {
+      "id": "s-u13-q030",
+      "stem": "A security analyst at a regional airline reviews the failed sign-ins shown from late Saturday night. Based on these entries, which of the following attacks is MOST likely taking place?",
+      "exhibit": { "type": "text", "text": "Failed sign-ins, Sat\n23:41 amoss\n23:41 bchen\n23:41 cdiaz\n23:42 dpatel\n23:42 eroth\n(408 more accounts,\n 1 or 2 tries each)\nAll from 203.0.113.8" },
+      "choices": [
+        { "id": "a", "text": "Password spraying attack" },
+        { "id": "b", "text": "Offline password attack" },
+        { "id": "c", "text": "Pass the hash attack" },
+        { "id": "d", "text": "On-path attack" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.f"],
+      "units": ["13.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.7",
+        "title": "Password Attacks",
+        "quote": "",
+        "find": "tries them in conjunction with"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C34" }
+    },
+    {
+      "id": "s-u13-q031",
+      "stem": "To break into a college's email system, a threat actor tries the common password Welcome1 against each of 3,000 usernames, then tries a second common password the next day. Which of the following BEST describes this technique?",
+      "choices": [
+        { "id": "a", "text": "Brute force attack" },
+        { "id": "b", "text": "Password spraying attack" },
+        { "id": "c", "text": "Dictionary attack" },
+        { "id": "d", "text": "Hybrid password attack" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.f"],
+      "units": ["13.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.7",
+        "title": "Password Attacks",
+        "quote": "",
+        "find": "Password spraying is a horizontal brute"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q357" }
+    },
+    {
+      "id": "s-u13-q032",
+      "stem": "After taking over one employee's workstation, a threat actor copies a domain user's password hash from the computer's memory and uses it, without cracking it, to open sessions on two file servers. Which of the following attacks BEST matches this activity?",
+      "choices": [
+        { "id": "a", "text": "Offline password attack" },
+        { "id": "b", "text": "Collision attack" },
+        { "id": "c", "text": "On-path attack" },
+        { "id": "d", "text": "Credential replay attack" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.8",
+        "title": "Credential Replay Attacks",
+        "quote": "",
+        "find": "obtain and exploit these locally stored"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q346" }
+    },
+    {
+      "id": "s-u13-q033",
+      "stem": "An analyst reviewing last year's incidents lists only the attacks that succeeded because a system still allowed weak hash functions or weak ciphers. Which of the following attacks belong on this list?",
+      "choices": [
+        { "id": "a", "text": "Downgrade attack" },
+        { "id": "b", "text": "Password spraying attack" },
+        { "id": "c", "text": "Collision attack" },
+        { "id": "d", "text": "Environmental attack" },
+        { "id": "e", "text": "Birthday attack" }
+      ],
+      "answer": ["a", "c", "e"],
+      "objectives": ["2.4", "2.4.e"],
+      "units": ["13.2.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.9",
+        "title": "Cryptographic Attacks",
+        "quote": "",
+        "find": "the system using weak cryptography"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q353" }
+    },
+    {
+      "id": "s-u13-q034",
+      "stem": "A threat actor writes a harmless purchase order and a fake one that produce the same hash value, gets a manager to digitally sign the harmless one, and then moves the signature to the fake order. Which of the following attacks did the threat actor use?",
+      "choices": [
+        { "id": "a", "text": "Replay attack" },
+        { "id": "b", "text": "Downgrade attack" },
+        { "id": "c", "text": "Collision attack" },
+        { "id": "d", "text": "Pass the hash attack" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.e"],
+      "units": ["13.2.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.9",
+        "title": "Cryptographic Attacks",
+        "quote": "",
+        "find": "collision attack exploits this vulnerability"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B56" }
+    },
+    {
+      "id": "s-u13-q035",
+      "stem": "An online bank's web server records the entries shown for one customer's connection. Which of the following attacks do these entries MOST likely show?",
+      "exhibit": { "type": "text", "text": "Web server TLS log\nClient 198.51.100.24\n14:02:17 TLS 1.3 failed\n14:02:17 TLS 1.2 failed\n14:02:18 SSL 3.0 success\n  Cipher: RC4-MD5" },
+      "choices": [
+        { "id": "a", "text": "Downgrade attack" },
+        { "id": "b", "text": "Collision attack" },
+        { "id": "c", "text": "Birthday attack" },
+        { "id": "d", "text": "DDoS attack" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.e"],
+      "units": ["13.2.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.9",
+        "title": "Cryptographic Attacks",
+        "quote": "",
+        "find": "lower specification protocol with weaker ciphers"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 13.2.9 (downgrade attack)" }
+    },
+    {
+      "id": "s-u13-q036",
+      "stem": "An analyst believes someone has been sending a warehouse's inventory program oversized input to try a buffer overflow, though no attempt has worked yet. Which of the following indicators would MOST likely reveal these failed attempts?",
+      "choices": [
+        { "id": "a", "text": "Lockouts of the program's user accounts" },
+        { "id": "b", "text": "Blocked content events in the DLP log" },
+        { "id": "c", "text": "Frequent crashes of the program's process" },
+        { "id": "d", "text": "Impossible travel in the sign-in records" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.1",
+        "title": "Application Attacks",
+        "quote": "",
+        "find": "identified through frequent process crashes"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q260" }
+    },
+    {
+      "id": "s-u13-q037",
+      "stem": "A penetration tester finds that a library's online catalog sends each user's session token over HTTP with no encryption. Which of the following attacks is this weakness MOST likely to allow?",
+      "choices": [
+        { "id": "a", "text": "Replay attack" },
+        { "id": "b", "text": "Buffer overflow attack" },
+        { "id": "c", "text": "Forgery attack" },
+        { "id": "d", "text": "Downgrade attack" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "Replay Attacks",
+        "quote": "",
+        "find": "replay attack works by capturing"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B67" }
+    },
+    {
+      "id": "s-u13-q038",
+      "stem": "At an airport coffee shop, an attacker copies a traveler's session cookie for a hotel booking site from the open Wi-Fi traffic, then loads it into her own browser and opens the traveler's reservations. Which of the following BEST describes this attack?",
+      "choices": [
+        { "id": "a", "text": "Replay attack" },
+        { "id": "b", "text": "Cross-site scripting attack" },
+        { "id": "c", "text": "Password spraying attack" },
+        { "id": "d", "text": "Directory traversal attack" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "Replay Attacks",
+        "quote": "",
+        "find": "token value, and then submitting"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C57" }
+    },
+    {
+      "id": "s-u13-q039",
+      "stem": "A clinic's patient portal lists downloads of medical records that patients say they never made, and its log shows each one came from a patient's session that dropped and resumed seconds later on an unfamiliar device. Which of the following attacks is MOST likely occurring?",
+      "choices": [
+        { "id": "a", "text": "Denial-of-service attack" },
+        { "id": "b", "text": "Replay attack" },
+        { "id": "c", "text": "Buffer overflow attack" },
+        { "id": "d", "text": "Directory traversal attack" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "Replay Attacks",
+        "quote": "",
+        "find": "reestablish the session illegitimately"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q19" }
+    },
+    {
+      "id": "s-u13-q040",
+      "stem": "A threat actor types crafted text into a field on a utility's billing website, and the server then changes a bill amount even though the site only lets customers view bills. Which of the following attacks BEST describes this?",
+      "choices": [
+        { "id": "a", "text": "Session replay attack" },
+        { "id": "b", "text": "Cross-site request forgery" },
+        { "id": "c", "text": "On-path attack" },
+        { "id": "d", "text": "Injection attack" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.4",
+        "title": "Injection Attacks",
+        "quote": "",
+        "find": "to change fields in the record"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q21" }
+    },
+    {
+      "id": "s-u13-q041",
+      "stem": "A county office's sign-in records show that a visitor got into the employee portal as a clerk by typing the clerk's real user name followed by a short string of parentheses and symbols. Which of the following attacks did the visitor MOST likely use?",
+      "choices": [
+        { "id": "a", "text": "Password spraying attack" },
+        { "id": "b", "text": "Buffer overflow attack" },
+        { "id": "c", "text": "Injection attack" },
+        { "id": "d", "text": "Directory traversal attack" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.4",
+        "title": "Injection Attacks",
+        "quote": "",
+        "find": "bypass the password check"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q344" }
+    },
+    {
+      "id": "s-u13-q042",
+      "stem": "A web administrator at a bakery finds the request shown in the site's access log. Based on the request, which of the following attacks was MOST likely attempted?",
+      "exhibit": { "type": "text", "text": "GET /recipes?card=\n  ../../../etc/passwd" },
+      "choices": [
+        { "id": "a", "text": "Command injection" },
+        { "id": "b", "text": "Directory traversal" },
+        { "id": "c", "text": "SQL injection" },
+        { "id": "d", "text": "Cross-site scripting" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.5",
+        "title": "Directory Traversal and Command Injection Attacks",
+        "quote": "",
+        "find": "submitting a path to navigate"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C49" }
+    },
+    {
+      "id": "s-u13-q043",
+      "stem": "A hotel's web server log shows one visitor requesting the server's operating system settings files, none of which the hotel's website links to. Which of the following attacks do these requests MOST likely show?",
+      "choices": [
+        { "id": "a", "text": "Command injection" },
+        { "id": "b", "text": "Server-side request forgery" },
+        { "id": "c", "text": "Buffer overflow" },
+        { "id": "d", "text": "Directory traversal" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.5",
+        "title": "Directory Traversal and Command Injection Attacks",
+        "quote": "",
+        "find": "outside the web server's root directory"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q22" }
+    },
+    {
+      "id": "s-u13-q044",
+      "stem": "An analyst at a city water department reviews the request shown from the department's web server log. Which of the following attacks is the sender MOST likely attempting?",
+      "exhibit": { "type": "text", "text": "GET /bills?pdf=\n  %2e%2e%2f%2e%2e%2f\n  %2e%2e%2f%2e%2e%2f\n  etc/shadow" },
+      "choices": [
+        { "id": "a", "text": "Canonicalization attack" },
+        { "id": "b", "text": "Command injection attack" },
+        { "id": "c", "text": "Directory traversal attack" },
+        { "id": "d", "text": "Buffer overflow attack" },
+        { "id": "e", "text": "Cross-site scripting attack" }
+      ],
+      "answer": ["a", "c"],
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.5",
+        "title": "Directory Traversal and Command Injection Attacks",
+        "quote": "",
+        "find": "use a canonicalization attack to disguise"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q24" }
+    },
+    {
+      "id": "s-u13-q045",
+      "stem": "After customers report orders they never placed, an analyst at an online furniture store wants to check the store's site for signs of replay, forgery, and injection attacks. Which of the following should the analyst start with?",
+      "choices": [
+        { "id": "a", "text": "Web server access log" },
+        { "id": "b", "text": "Antivirus scan history" },
+        { "id": "c", "text": "Customers' session cookies" },
+        { "id": "d", "text": "URL analysis" },
+        { "id": "e", "text": "Vulnerability scanning" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.6",
+        "title": "URL Analysis",
+        "quote": "",
+        "find": "URL analysis and the web server's"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q20" }
+    }
+  ]
+}

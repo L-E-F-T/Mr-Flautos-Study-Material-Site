@@ -1,0 +1,462 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-13", "title": "Unit 13.0 Analyze Indicators of Malicious Activity", "reviewed": false, "notes": "Needs revision: written hands-off; Mr. Flauto has not checked it yet. WIP: written without class materials; needs a pass once they are made." },
+  "flashcards": [
+    {
+      "id": "s-u13-f001",
+      "term": "Ransomware",
+      "definition": "Malware that extorts money by making the victim's computer or data files unavailable and demanding payment; the crypto class encrypts the files so they cannot be opened without the private key the attacker holds.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.7"],
+      "reference": { "source": "certmaster", "section": "13.1.7", "title": "Ransomware, Crypto-Malware, and Logic Bombs" }
+    },
+    {
+      "id": "s-u13-f002",
+      "term": "Trojan",
+      "definition": "Malware concealed in the installer package of software that appears to be legitimate; it seeks no consent to install and is designed to operate secretly.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.1"],
+      "reference": { "source": "certmaster", "section": "13.1.1", "title": "Malware Classification" }
+    },
+    {
+      "id": "s-u13-f003",
+      "term": "Worm",
+      "definition": "Memory-resident malware that runs and copies itself over the network with no user action, by exploiting a vulnerability in a process; as it spreads, it can rapidly use up network bandwidth.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.3"],
+      "reference": { "source": "certmaster", "section": "13.1.3", "title": "Computer Worms and Fileless Malware" }
+    },
+    {
+      "id": "s-u13-f004",
+      "term": "Spyware",
+      "definition": "Malware that tracks web activity like adware but also monitors local application activity, takes screenshots, and turns on recording devices such as the microphone or webcam.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.4"],
+      "reference": { "source": "certmaster", "section": "13.1.4", "title": "Spyware and Keyloggers" }
+    },
+    {
+      "id": "s-u13-f005",
+      "term": "Bloatware (potentially unwanted program, PUP)",
+      "definition": "Software installed alongside a package the user chose or bundled with a new computer, perhaps through a purposefully confusing license agreement; it is not automatically regarded as malicious.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.1"],
+      "reference": { "source": "certmaster", "section": "13.1.1", "title": "Malware Classification" }
+    },
+    {
+      "id": "s-u13-f006",
+      "term": "Virus",
+      "definition": "Malware that replicates by infecting a host file or media, such as a program or a document with macros, and spreads as that infected file is shared by disk, email attachment, or download.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.2"],
+      "reference": { "source": "certmaster", "section": "13.1.2", "title": "Computer Viruses" }
+    },
+    {
+      "id": "s-u13-f007",
+      "term": "Keylogger",
+      "definition": "Spyware that records what the user types to steal confidential information such as passwords or credit card data; it can also be a hardware adapter plugged in between the keyboard and its port.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.4"],
+      "reference": { "source": "certmaster", "section": "13.1.4", "title": "Spyware and Keyloggers" }
+    },
+    {
+      "id": "s-u13-f008",
+      "term": "Logic bomb",
+      "definition": "A trap that lies dormant on a system and runs only when a set system or user event occurs, such as a script a disgruntled administrator leaves to run if their account is deleted or disabled.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.7"],
+      "reference": { "source": "certmaster", "section": "13.1.7", "title": "Ransomware, Crypto-Malware, and Logic Bombs" }
+    },
+    {
+      "id": "s-u13-f009",
+      "term": "Rootkit",
+      "definition": "Malware running with SYSTEM-level privileges that can change system files so the infected machine's own process and port tools no longer reveal it, and may clean logs.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.6"],
+      "reference": { "source": "certmaster", "section": "13.1.6", "title": "Rootkits" }
+    },
+    {
+      "id": "s-u13-f010",
+      "term": "Brute force (physical attack)",
+      "definition": "A physical attack such as smashing a hardware device to deny service, or breaking a lock or gateway to get into premises or a cabinet, which points to theft or tampering.",
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["13.2.1"],
+      "reference": { "source": "certmaster", "section": "13.2.1", "title": "Physical Attacks" }
+    },
+    {
+      "id": "s-u13-f011",
+      "term": "RFID (radio frequency identification) cloning",
+      "definition": "Counterfeiting a contactless building access card or badge, by copying a lost or stolen card or skimming its details with a counterfeit reader; a sign is the card being used at a suspicious place or time of day.",
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["13.2.1"],
+      "reference": { "source": "certmaster", "section": "13.2.1", "title": "Physical Attacks" }
+    },
+    {
+      "id": "s-u13-f012",
+      "term": "Environmental (environmental attack)",
+      "definition": "A physical attack on a site's power lines, network cables, or cooling systems to deny service; building maintenance systems are also a known way for threat actors to get into company networks.",
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["13.2.1"],
+      "reference": { "source": "certmaster", "section": "13.2.1", "title": "Physical Attacks" }
+    },
+    {
+      "id": "s-u13-f013",
+      "term": "DDoS (distributed denial-of-service)",
+      "definition": "An attack from many hosts at once, usually a botnet, that uses up a target's bandwidth or exhausts its resources; it shows as an unexplained traffic spike.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.3"],
+      "reference": { "source": "certmaster", "section": "13.2.3", "title": "Distributed Denial of Service Attacks" }
+    },
+    {
+      "id": "s-u13-f014",
+      "term": "Amplified DDoS (amplification attack)",
+      "definition": "A kind of reflected attack that manipulates its requests so the servers are forced to respond with a large amount of data, using up the victim's bandwidth.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.3"],
+      "reference": { "source": "certmaster", "section": "13.2.3", "title": "Distributed Denial of Service Attacks" }
+    },
+    {
+      "id": "s-u13-f015",
+      "term": "Reflected DDoS (distributed reflected DoS, DRDoS)",
+      "definition": "An attack that spoofs the victim's IP address while opening connections with many third-party servers, so all their replies go to the victim and quickly use up its bandwidth.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.3"],
+      "reference": { "source": "certmaster", "section": "13.2.3", "title": "Distributed Denial of Service Attacks" }
+    },
+    {
+      "id": "s-u13-f016",
+      "term": "On-path attack (adversary-in-the-middle, AitM)",
+      "definition": "A threat actor gets between two hosts and transparently captures, relays, and may covertly change their traffic, such as serving a spoofed login form.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.4"],
+      "reference": { "source": "certmaster", "section": "13.2.4", "title": "On-Path Attacks" }
+    },
+    {
+      "id": "s-u13-f017",
+      "term": "Credential replay",
+      "definition": "Obtaining the secrets a Windows host caches for single sign-on, such as password hashes and Kerberos tickets, and reusing them to start authenticated sessions on other hosts, spreading across the network and gaining more privileges.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.8"],
+      "reference": { "source": "certmaster", "section": "13.2.8", "title": "Credential Replay Attacks" }
+    },
+    {
+      "id": "s-u13-f018",
+      "term": "Pass the hash (PtH)",
+      "definition": "A credential replay attack that uses a stolen NT password digest from one Windows host to start a session on another host whose file sharing or remote desktop still allows NTLM authentication.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.8"],
+      "reference": { "source": "certmaster", "section": "13.2.8", "title": "Credential Replay Attacks" }
+    },
+    {
+      "id": "s-u13-f019",
+      "term": "Pass the ticket (PtT)",
+      "definition": "A credential replay attack on Kerberos rather than NTLM that forges Kerberos credentials, either the one that opens every resource in the domain or ones for single services.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.8"],
+      "reference": { "source": "certmaster", "section": "13.2.8", "title": "Credential Replay Attacks" }
+    },
+    {
+      "id": "s-u13-f020",
+      "term": "Malicious code",
+      "definition": "Harmful software that compromised hosts run to launch network attacks, mainly exploit payloads, credential dumping, lateral movement, and persistence; endpoint protection catches it, or logs of its network, file system, and registry activity show it later.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.10"],
+      "reference": { "source": "certmaster", "section": "13.2.10", "title": "Malicious Code Indicators" }
+    },
+    {
+      "id": "s-u13-f021",
+      "term": "Shellcode",
+      "definition": "A compact payload that exploits an OS or app vulnerability to gain unauthorized privileges, or creates a backdoor if run as a Trojan; once it has a foothold, a network connection to download more tools follows.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.10"],
+      "reference": { "source": "certmaster", "section": "13.2.10", "title": "Malicious Code Indicators" }
+    },
+    {
+      "id": "s-u13-f022",
+      "term": "Credential dumping",
+      "definition": "Malware stealing stored sign-in secrets by reading the file that holds them or sniffing them from memory.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.10"],
+      "reference": { "source": "certmaster", "section": "13.2.10", "title": "Malicious Code Indicators" }
+    },
+    {
+      "id": "s-u13-f023",
+      "term": "Lateral movement (pivoting)",
+      "definition": "Using a foothold to run processes remotely on other hosts, seeking data or widening access by opening a firewall port or creating an account; with a compromised account it blends in but may be unusual for that account.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.10"],
+      "reference": { "source": "certmaster", "section": "13.2.10", "title": "Malicious Code Indicators" }
+    },
+    {
+      "id": "s-u13-f024",
+      "term": "Persistence",
+      "definition": "A mechanism that lets the threat actor's backdoor restart after the host reboots or the user logs off.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.10"],
+      "reference": { "source": "certmaster", "section": "13.2.10", "title": "Malicious Code Indicators" }
+    },
+    {
+      "id": "s-u13-f025",
+      "term": "Injection (injection attack)",
+      "definition": "An attack that exploits an unsecure way an application processes requests and queries, such as getting a profile query to return every user's record; SQL, XML, and LDAP attacks are kinds of it.",
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.4"],
+      "reference": { "source": "certmaster", "section": "13.3.4", "title": "Injection Attacks" }
+    },
+    {
+      "id": "s-u13-f026",
+      "term": "XML (Extensible Markup Language) injection",
+      "definition": "Submitting arbitrary data or code, in the tag-based format apps use for authentication and data exchange, to an app that accepts it with no encryption or input validation.",
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.4"],
+      "reference": { "source": "certmaster", "section": "13.3.4", "title": "Injection Attacks" }
+    },
+    {
+      "id": "s-u13-f027",
+      "term": "LDAP (Lightweight Directory Access Protocol) injection",
+      "definition": "Adding unsanitized filter strings to input that queries a network directory, which can bypass a login's password check, create or delete accounts, or change authorizations and privileges.",
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.4"],
+      "reference": { "source": "certmaster", "section": "13.3.4", "title": "Injection Attacks" }
+    },
+    {
+      "id": "s-u13-f028",
+      "term": "Command injection",
+      "definition": "Getting a web server to run operating system shell instructions and return their output to the browser, escaping the limits that should keep them inside the web root at the low-privilege guest level.",
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.5"],
+      "reference": { "source": "certmaster", "section": "13.3.5", "title": "Directory Traversal and Command Injection Attacks" }
+    },
+    {
+      "id": "s-u13-f029",
+      "term": "Replay attack",
+      "definition": "Capturing or guessing a web app's session token, usually held in a cookie that can be sniffed on an unsecured network, and resubmitting it to reestablish the session illegitimately.",
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.2"],
+      "reference": { "source": "certmaster", "section": "13.3.2", "title": "Replay Attacks" }
+    },
+    {
+      "id": "s-u13-f030",
+      "term": "Privilege escalation",
+      "definition": "A user or application gaining functions or data it should not have, either at a higher level or belonging to another user at the same level; the simplest indicator of an application attack, it can show in process audit logs.",
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.1"],
+      "reference": { "source": "certmaster", "section": "13.3.1", "title": "Application Attacks" }
+    },
+    {
+      "id": "s-u13-f031",
+      "term": "Vertical privilege escalation (elevation)",
+      "definition": "A user or application climbing to a higher level to reach functions or data that should not be available to it, rather than reaching another user's data at the same level.",
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.1"],
+      "reference": { "source": "certmaster", "section": "13.3.1", "title": "Application Attacks" }
+    },
+    {
+      "id": "s-u13-f032",
+      "term": "Horizontal privilege escalation",
+      "definition": "A user reaching functions or data intended for another user at the same level, instead of climbing to a higher level than their own.",
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.1"],
+      "reference": { "source": "certmaster", "section": "13.3.1", "title": "Application Attacks" }
+    },
+    {
+      "id": "s-u13-f033",
+      "term": "Forgery (forgery attack)",
+      "definition": "Hijacking an authenticated session to perform some action without the user's consent, rather than just reestablishing the session as a replay attack does; its two kinds are cross-site and server-side.",
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.3"],
+      "reference": { "source": "certmaster", "section": "13.3.3", "title": "Forgery Attacks" }
+    },
+    {
+      "id": "s-u13-f034",
+      "term": "CSRF (cross-site request forgery)",
+      "definition": "Tricking a victim's signed-in browser into sending a spoofed action, such as a password or email change, that the target web app accepts because of the valid session cookie.",
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.3"],
+      "reference": { "source": "certmaster", "section": "13.3.3", "title": "Forgery Attacks" }
+    },
+    {
+      "id": "s-u13-f035",
+      "term": "SSRF (server-side request forgery)",
+      "definition": "Making a public-facing web application send arbitrary calls to the internal services behind it, which lack authentication between them, so each call carries the application's privilege level, not just the client's; often aimed at cloud infrastructure.",
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.3"],
+      "reference": { "source": "certmaster", "section": "13.3.3", "title": "Forgery Attacks" }
+    },
+    {
+      "id": "s-u13-f036",
+      "term": "Directory traversal",
+      "definition": "Requesting a file outside the web server's root folder by putting ../ in the path to reach the parent folder.",
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.5"],
+      "reference": { "source": "certmaster", "section": "13.3.5", "title": "Directory Traversal and Command Injection Attacks" }
+    },
+    {
+      "id": "s-u13-f037",
+      "term": "Downgrade attack",
+      "definition": "Forcing a server or client onto a lower specification protocol with weaker ciphers and key lengths; evidence shows up in server logs or an IDS.",
+      "objectives": ["2.4", "2.4.e"],
+      "units": ["13.2.9"],
+      "reference": { "source": "certmaster", "section": "13.2.9", "title": "Cryptographic Attacks" }
+    },
+    {
+      "id": "s-u13-f038",
+      "term": "Collision attack",
+      "definition": "Using a weak hash function that gives two different plaintexts the same digest to forge a digital signature: the target signs a benign document, and the attacker moves that signature onto a malicious one.",
+      "objectives": ["2.4", "2.4.e"],
+      "units": ["13.2.9"],
+      "reference": { "source": "certmaster", "section": "13.2.9", "title": "Cryptographic Attacks" }
+    },
+    {
+      "id": "s-u13-f039",
+      "term": "Birthday attack",
+      "definition": "Exploiting hash collisions through brute force: the attacker makes many slightly changed versions of a benign and a malicious document, such as extra spaces or punctuation, until a pair shares a hash, sooner than most expect.",
+      "objectives": ["2.4", "2.4.e"],
+      "units": ["13.2.9"],
+      "reference": { "source": "certmaster", "section": "13.2.9", "title": "Cryptographic Attacks" }
+    },
+    {
+      "id": "s-u13-f040",
+      "term": "Spraying (password spraying)",
+      "definition": "An online password attack that tries one or a few common passwords against many usernames, going across accounts rather than deep into one.",
+      "objectives": ["2.4", "2.4.f"],
+      "units": ["13.2.7"],
+      "reference": { "source": "certmaster", "section": "13.2.7", "title": "Password Attacks" }
+    },
+    {
+      "id": "s-u13-f041",
+      "term": "Brute force (password attack)",
+      "definition": "A password attack that tries every possible combination of characters, hashing each, until one matches a captured hash; it works best on short passwords, and online it shows as repeated failed logins, then a success.",
+      "objectives": ["2.4", "2.4.f"],
+      "units": ["13.2.7"],
+      "reference": { "source": "certmaster", "section": "13.2.7", "title": "Password Attacks" }
+    },
+    {
+      "id": "s-u13-f042",
+      "term": "Account lockout",
+      "definition": "The system refusing a user's sign-ins after too many failed authentication attempts; it can also mean the user's password no longer works because a threat actor changed it.",
+      "objectives": ["2.4", "2.4.g"],
+      "units": ["13.1.9"],
+      "reference": { "source": "certmaster", "section": "13.1.9", "title": "Malicious Activity Indicators" }
+    },
+    {
+      "id": "s-u13-f043",
+      "term": "Concurrent session usage",
+      "definition": "The same account signed in on another workstation or over a remote access connection at the same time as its user, showing a threat actor has obtained its credentials.",
+      "objectives": ["2.4", "2.4.g"],
+      "units": ["13.1.9"],
+      "reference": { "source": "certmaster", "section": "13.1.9", "title": "Malicious Activity Indicators" }
+    },
+    {
+      "id": "s-u13-f044",
+      "term": "Blocked content",
+      "definition": "Access-denied events logged when an account tries to read or change a file it has no permission for, or the same kind of events a DLP system logs; they reveal attempts to reach valuable data.",
+      "objectives": ["2.4", "2.4.g"],
+      "units": ["13.1.9"],
+      "reference": { "source": "certmaster", "section": "13.1.9", "title": "Malicious Activity Indicators" }
+    },
+    {
+      "id": "s-u13-f045",
+      "term": "Impossible travel",
+      "definition": "A sign-in to an account from a geographic location the user could not physically have reached in the time since their last sign-in, showing a threat actor using remote access.",
+      "objectives": ["2.4", "2.4.g"],
+      "units": ["13.1.9"],
+      "reference": { "source": "certmaster", "section": "13.1.9", "title": "Malicious Activity Indicators" }
+    },
+    {
+      "id": "s-u13-f046",
+      "term": "Resource consumption",
+      "definition": "Abnormal, continuous use of CPU, memory, disk activity or space, or network bandwidth, seen in a performance monitor; a reason to investigate rather than proof of malware, though cryptojacking and botnets cause it.",
+      "objectives": ["2.4", "2.4.g"],
+      "units": ["13.1.9"],
+      "reference": { "source": "certmaster", "section": "13.1.9", "title": "Malicious Activity Indicators" }
+    },
+    {
+      "id": "s-u13-f047",
+      "term": "Resource inaccessibility",
+      "definition": "A network, host, file, or database that is not available, typically pointing to a DoS attack, or to ransomware or malware that disabled scanning and monitoring tools.",
+      "objectives": ["2.4", "2.4.g"],
+      "units": ["13.1.9"],
+      "reference": { "source": "certmaster", "section": "13.1.9", "title": "Malicious Activity Indicators" }
+    },
+    {
+      "id": "s-u13-f048",
+      "term": "Out-of-cycle logging",
+      "definition": "A threat actor manipulating the system time or changing the timestamps on recorded events as a way to hide activity.",
+      "objectives": ["2.4", "2.4.g"],
+      "units": ["13.1.9"],
+      "reference": { "source": "certmaster", "section": "13.1.9", "title": "Malicious Activity Indicators" }
+    },
+    {
+      "id": "s-u13-f049",
+      "term": "Published/documented (indicators)",
+      "definition": "Activity that matches well-known tactics, techniques, procedures, or indicators of compromise that threat researchers have made public, so scanning tools fed by threat feeds can flag it automatically.",
+      "objectives": ["2.4", "2.4.g"],
+      "units": ["13.1.8"],
+      "reference": { "source": "certmaster", "section": "13.1.8", "title": "TTPs and IoCs" }
+    },
+    {
+      "id": "s-u13-f050",
+      "term": "Missing logs",
+      "definition": "A threat actor deleting the file of recorded events, or removing entries from it, which shows up as unusual gaps between entry times, to cover their tracks.",
+      "objectives": ["2.4", "2.4.g"],
+      "units": ["13.1.9"],
+      "reference": { "source": "certmaster", "section": "13.1.9", "title": "Malicious Activity Indicators" }
+    },
+    {
+      "id": "s-u13-f051",
+      "term": "DNS (Domain Name System) poisoning",
+      "definition": "Corrupting name resolution so clients get a false IP address and land on a rogue site, by spoofing lookup replies, adding false HOSTS file entries, or corrupting a name server's cached records.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.5"],
+      "reference": { "source": "certmaster", "section": "13.2.5", "title": "Domain Name System Attacks" }
+    },
+    {
+      "id": "s-u13-f052",
+      "term": "Bot",
+      "definition": "An automated script or tool installed on a compromised host to perform malicious activity; one controller can direct a whole group of them to launch DDoS attacks, spam campaigns, or cryptomining.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.5"],
+      "reference": { "source": "certmaster", "section": "13.1.5", "title": "Backdoors and Remote Access Trojans" }
+    },
+    {
+      "id": "s-u13-f053",
+      "term": "Rogue access point",
+      "definition": "A wireless hotspot installed on the network without authorization, maliciously or by accident, even a smartphone with tethering; if it connects to a local segment, it creates a backdoor into the network.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.6"],
+      "reference": { "source": "certmaster", "section": "13.2.6", "title": "Wireless Attacks" }
+    },
+    {
+      "id": "s-u13-f054",
+      "term": "Evil twin",
+      "definition": "A rogue access point that masquerades as a legitimate one with a look-alike or spoofed network name, to harvest credentials users enter by mistake and run on-path attacks such as DNS redirection.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.6"],
+      "reference": { "source": "certmaster", "section": "13.2.6", "title": "Wireless Attacks" }
+    },
+    {
+      "id": "s-u13-f055",
+      "term": "Disassociation attack",
+      "definition": "A wireless denial of service that sends spoofed management frames, which are not encrypted, to disconnect one client or all of them, perhaps to push clients onto an evil twin or help recover the network key.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.6"],
+      "reference": { "source": "certmaster", "section": "13.2.6", "title": "Wireless Attacks" }
+    },
+    {
+      "id": "s-u13-f056",
+      "term": "Jamming (wireless jamming)",
+      "definition": "A wireless denial of service that disrupts the legitimate network on purpose, such as with a rogue access point that has a stronger signal, so clients cannot connect; radio interference can also do this by accident.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.6"],
+      "reference": { "source": "certmaster", "section": "13.2.6", "title": "Wireless Attacks" }
+    },
+    {
+      "id": "s-u13-f057",
+      "term": "KRACK attack",
+      "definition": "A wireless attack that uses a replay mechanism against the WPA and WPA2 4-way handshake.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.6"],
+      "reference": { "source": "certmaster", "section": "13.2.6", "title": "Wireless Attacks" }
+    }
+  ]
+}
