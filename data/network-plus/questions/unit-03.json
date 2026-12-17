@@ -1226,6 +1226,1399 @@
         "find": "use the show power inline command"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q164" }
+    },
+    {
+      "id": "n-u03-q059",
+      "stem": "A technician must add a network adapter to Server A, which connects to its switch over twisted-pair cabling, and to Server B, which connects to its switch over a fiber link. Which of the following BEST describes the adapters needed?",
+      "choices": [
+        { "id": "a", "text": "One copper Gigabit model will work for both servers" },
+        { "id": "b", "text": "Server A needs a copper model, and Server B needs a fiber model" },
+        { "id": "c", "text": "Server A needs a fiber model, and Server B needs a copper model" },
+        { "id": "d", "text": "One fiber model will work for both servers" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["3.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.1",
+        "title": "Network Interface Cards",
+        "quote": "",
+        "find": "provisioned for a fiber link"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q60" }
+    },
+    {
+      "id": "n-u03-q060",
+      "stem": "A company is buying adapters for 25 new office PCs that need only basic network speeds, and its budget is tight. Which of the following should the company buy?",
+      "choices": [
+        { "id": "a", "text": "Gigabit Ethernet adapters" },
+        { "id": "b", "text": "10 GbE adapters" },
+        { "id": "c", "text": "40 GbE adapters" },
+        { "id": "d", "text": "Fibre Channel adapters" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["3.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.1",
+        "title": "Network Interface Cards",
+        "quote": "",
+        "find": "considerable price premium over basic Gigabit"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q55" }
+    },
+    {
+      "id": "n-u03-q061",
+      "stem": "A company wants to buy SFP+ modules from a third-party maker and use them in its switches from another vendor. Which of the following is intended to make sure the modules will work in those switches?",
+      "choices": [
+        { "id": "a", "text": "Direct attach copper (DAC)" },
+        { "id": "b", "text": "Multi-source agreement (MSA)" },
+        { "id": "c", "text": "Quad small form-factor pluggable (QSFP)" },
+        { "id": "d", "text": "Wavelength division multiplexing (WDM)" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["3.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.2",
+        "title": "Modular Transceivers",
+        "quote": "",
+        "find": "transceiver from one vendor is compatible"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q8" }
+    },
+    {
+      "id": "n-u03-q062",
+      "stem": "A technician tries to reuse fiber patch cords that end in SC plugs on a new switch's SFP modules, but the plugs will not fit. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "SFP modules must be installed in matched pairs" },
+        { "id": "b", "text": "SFP modules accept only copper DAC cables" },
+        { "id": "c", "text": "SFP modules use LC connectors" },
+        { "id": "d", "text": "SFP modules work only with multimode fiber" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["3.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.2",
+        "title": "Modular Transceivers",
+        "quote": "",
+        "find": "transceivers use LC connectors and support"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q9" }
+    },
+    {
+      "id": "n-u03-q063",
+      "stem": "Two BiDi transceivers of the same model sit at the two ends of a single fiber strand, and both send at 1300 nm and receive at 1550 nm. Which of the following should the technician do to bring up the link?",
+      "choices": [
+        { "id": "a", "text": "Replace one module with its matched model, which swaps the two wavelengths" },
+        { "id": "b", "text": "Replace both modules with models that use 850 nm in both directions" },
+        { "id": "c", "text": "Replace both modules with models made by the switches' own vendor" },
+        { "id": "d", "text": "Add a second strand so that each module has a path of its own" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["3.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.3",
+        "title": "Transceiver Mismatch Issues",
+        "quote": "",
+        "find": "the Tx wavelength used by one"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q48" }
+    },
+    {
+      "id": "n-u03-q064",
+      "stem": "A transceiver has failed on a link between two buildings that uses single mode fiber. Which of the following should the technician install in its place?",
+      "choices": [
+        { "id": "a", "text": "A multimode module with an LED light source" },
+        { "id": "b", "text": "A single mode module with an LED light source" },
+        { "id": "c", "text": "A multimode module with a VCSEL light source" },
+        { "id": "d", "text": "A single mode module with a laser diode light source" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["3.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.3",
+        "title": "Transceiver Mismatch Issues",
+        "quote": "",
+        "find": "single mode fiber use laser diodes"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q62" }
+    },
+    {
+      "id": "n-u03-q065",
+      "stem": "A technician replaces a failed 850 nm SFP at one end of a duplex fiber link with a spare labeled 1300 nm, and the link now shows heavy signal loss. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The spare puts out a negative dBm value" },
+        { "id": "b", "text": "The two modules work at different wavelengths" },
+        { "id": "c", "text": "The fiber cable has aged since it was installed" },
+        { "id": "d", "text": "The Tx and Rx strands are now transposed" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["3.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.3",
+        "title": "Transceiver Mismatch Issues",
+        "quote": "",
+        "find": "designed to work at different optical"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q3" }
+    },
+    {
+      "id": "n-u03-q066",
+      "stem": "A technician is ordering fiber for a link that will use a parallel deployment. How many strands should the cable MOST likely have?",
+      "choices": [
+        { "id": "a", "text": "One" },
+        { "id": "b", "text": "Two" },
+        { "id": "c", "text": "Four" },
+        { "id": "d", "text": "Eight" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["3.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.3",
+        "title": "Transceiver Mismatch Issues",
+        "quote": "",
+        "find": "multiple strands (typically eight or twenty)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q31" }
+    },
+    {
+      "id": "n-u03-q067",
+      "stem": "A technician must set up a two-way wavelength division multiplexing (WDM) link between two buildings. Which of the following strand layouts can the link use?",
+      "choices": [
+        { "id": "a", "text": "One strand that carries light in both directions" },
+        { "id": "b", "text": "Eight strands split into transmit and receive groups" },
+        { "id": "c", "text": "Two strands that each carry light in one direction" },
+        { "id": "d", "text": "Twinax copper with an SFP+ module on each end" },
+        { "id": "e", "text": "One strand that carries light in one direction only" }
+      ],
+      "answer": ["a", "c"],
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["3.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.3",
+        "title": "Transceiver Mismatch Issues",
+        "quote": "",
+        "find": "uses either a single bidirectional strand"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q20" }
+    },
+    {
+      "id": "n-u03-q068",
+      "stem": "A new technician sees transmit power readings near -3 dBm on every SFP in a rack and wants to replace them all. Which of the following BEST explains these readings?",
+      "choices": [
+        { "id": "a", "text": "The fiber's attenuation is too high on every link" },
+        { "id": "b", "text": "The modules are aging and losing their power" },
+        { "id": "c", "text": "The modules output less than 1 mW, which is normal" },
+        { "id": "d", "text": "The Tx and Rx strands are transposed on every link" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["3.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.4",
+        "title": "Transceiver Signal Strength Issues",
+        "quote": "",
+        "find": "typical of Ethernet transceivers, which output"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q40" }
+    },
+    {
+      "id": "n-u03-q069",
+      "stem": "A fiber link passed its tests when it was installed, but its signal strength dropped after the cable was rerouted through a tight space behind a rack. Which of the following should the technician check FIRST?",
+      "choices": [
+        { "id": "a", "text": "Whether the new route bends or stresses the fiber" },
+        { "id": "b", "text": "Whether the transceivers put out a negative dBm value" },
+        { "id": "c", "text": "Whether the patch cords match the fiber's mode" },
+        { "id": "d", "text": "Whether nearby power cables cause interference" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["3.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.4",
+        "title": "Transceiver Signal Strength Issues",
+        "quote": "",
+        "find": "suboptimal installation conditions (such as bends"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q24" }
+    },
+    {
+      "id": "n-u03-q070",
+      "stem": "A new fiber run has no splices and no tight bends, yet a power meter still shows some loss of signal strength from one end to the other. Which of the following BEST explains this loss?",
+      "choices": [
+        { "id": "a", "text": "Crosstalk between the strands in the cable" },
+        { "id": "b", "text": "Collisions on the shared fiber segment" },
+        { "id": "c", "text": "Tiny flaws in the glass itself" },
+        { "id": "d", "text": "Electromagnetic interference from nearby cables" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["3.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.4",
+        "title": "Transceiver Signal Strength Issues",
+        "quote": "",
+        "find": "microscopic imperfections in the structure of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q19" }
+    },
+    {
+      "id": "n-u03-q071",
+      "stem": "A host must send one frame that every node in its broadcast domain will process. Which of the following patterns does the frame's destination MAC address use?",
+      "choices": [
+        { "id": "a", "text": "Only the I/G bit set to 1" },
+        { "id": "b", "text": "Only the U/L bit set to 1" },
+        { "id": "c", "text": "All 48 bits set to 0" },
+        { "id": "d", "text": "All 48 bits set to 1" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["3.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.6",
+        "title": "Media Access Control Address Format",
+        "quote": "",
+        "find": "entirely of 1s is the broadcast"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q44" }
+    },
+    {
+      "id": "n-u03-q072",
+      "stem": "A 100 Mbps hub connects 10 PCs in a small office, and a technician plans to plug 6 more PCs into it. Which of the following should the technician expect?",
+      "choices": [
+        { "id": "a", "text": "Each PC will get a smaller share of the bandwidth" },
+        { "id": "b", "text": "Each PC will get a collision domain of its own" },
+        { "id": "c", "text": "The hub will begin filtering frames by MAC address" },
+        { "id": "d", "text": "The hub will split into two broadcast domains" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["3.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.1",
+        "title": "Hubs",
+        "quote": "",
+        "find": "is shared between all nodes"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q124" }
+    },
+    {
+      "id": "n-u03-q073",
+      "stem": "A technician is sorting the devices on a lab diagram by the OSI layers they work at. Which of the following devices works only at the Physical layer?",
+      "choices": [
+        { "id": "a", "text": "A bridge" },
+        { "id": "b", "text": "A network interface card" },
+        { "id": "c", "text": "A switch" },
+        { "id": "d", "text": "A hub" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["3.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.1",
+        "title": "Hubs",
+        "quote": "",
+        "find": "works only at the Physical layer"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q70" }
+    },
+    {
+      "id": "n-u03-q074",
+      "stem": "A guest's laptop plugged into a lobby hub recorded file transfers between two staff PCs on the same hub. Which setting on the laptop MOST likely allowed this?",
+      "choices": [
+        { "id": "a", "text": "Promiscuous mode on its network adapter" },
+        { "id": "b", "text": "Autonegotiation of its link speed" },
+        { "id": "c", "text": "Half-duplex mode on its network adapter" },
+        { "id": "d", "text": "A locally administered MAC address" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["3.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.1",
+        "title": "Hubs",
+        "quote": "",
+        "find": "setting an interface to promiscuous mode"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q74" }
+    },
+    {
+      "id": "n-u03-q075",
+      "stem": "A technician connects a PC to a hub with a patch cable that is wired the same way at both ends, and the link works. Which of the following BEST explains why?",
+      "choices": [
+        { "id": "a", "text": "The PC's interface is MDIX, so it crosses the wires itself" },
+        { "id": "b", "text": "The hub's interface is MDIX, so it crosses the wires itself" },
+        { "id": "c", "text": "The hub repeats every signal, so wire order does not matter" },
+        { "id": "d", "text": "The hub reads the PC's MAC address to pick the wire pairs" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["3.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.1",
+        "title": "Hubs",
+        "quote": "",
+        "find": "transmit (Tx) wires on the host"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q128" }
+    },
+    {
+      "id": "n-u03-q076",
+      "stem": "A bridge links an office's 100 Mbps hub to a warehouse's 10 Mbps hub, where the barcode scanners connect. Which of the following BEST describes the effect on the office PCs?",
+      "choices": [
+        { "id": "a", "text": "They drop to 10 Mbps to match the scanners" },
+        { "id": "b", "text": "They contend with the scanners for the media" },
+        { "id": "c", "text": "They keep their speed but cannot reach the scanners" },
+        { "id": "d", "text": "They keep their speed and can still reach the scanners" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["3.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.2",
+        "title": "Bridges",
+        "quote": "",
+        "find": "The bridge isolates these segments"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q93" }
+    },
+    {
+      "id": "n-u03-q077",
+      "stem": "A technician plans to bring a lab up to Gigabit speeds by putting Gigabit adapters in its PCs while keeping the lab's hubs. Which of the following BEST explains why this plan will NOT work?",
+      "choices": [
+        { "id": "a", "text": "Gigabit adapters can connect only over fiber links" },
+        { "id": "b", "text": "Gigabit Ethernet can be deployed only with switches" },
+        { "id": "c", "text": "Hubs can forward frames only between two segments" },
+        { "id": "d", "text": "Gigabit adapters can run only in half-duplex mode" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["3.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.3",
+        "title": "Switches",
+        "quote": "",
+        "find": "can only be deployed using switches"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q69" }
+    },
+    {
+      "id": "n-u03-q078",
+      "stem": "A switch shows a rising collision count on port 14 and on no other port. Which of the following is MOST likely connected to port 14?",
+      "choices": [
+        { "id": "a", "text": "A laptop with a Gigabit adapter" },
+        { "id": "b", "text": "A second switch on an uplink port" },
+        { "id": "c", "text": "A file server with two aggregated ports" },
+        { "id": "d", "text": "A hub shared by several older PCs" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.b"],
+      "units": ["3.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.3",
+        "title": "Switches",
+        "quote": "",
+        "find": "legacy network card or a hub"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q83" }
+    },
+    {
+      "id": "n-u03-q079",
+      "stem": "A company joins four 48-port switches into a switch stack in its server room. Which of the following BEST describes how an administrator can manage the stack?",
+      "choices": [
+        { "id": "a", "text": "As four separate switches, each with its own settings" },
+        { "id": "b", "text": "As a single unit, from one place" },
+        { "id": "c", "text": "As plug-in cards in one modular chassis" },
+        { "id": "d", "text": "Only through a console cable on each switch" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["3.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.4",
+        "title": "Ethernet Switch Types",
+        "quote": "",
+        "find": "managed as a single unit"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q123" }
+    },
+    {
+      "id": "n-u03-q080",
+      "stem": "A company wants a core switch that it can later expand with more ports, including fiber ports, by adding cards. Which type of switch BEST meets this need?",
+      "choices": [
+        { "id": "a", "text": "Fixed" },
+        { "id": "b", "text": "Desktop" },
+        { "id": "c", "text": "Modular" },
+        { "id": "d", "text": "Unmanaged" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["3.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.4",
+        "title": "Ethernet Switch Types",
+        "quote": "",
+        "find": "has slots for plug-in cards"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q97" }
+    },
+    {
+      "id": "n-u03-q081",
+      "stem": "A security camera recorder's network adapter is set by hand to 100 Mbps, full duplex. Which of the following port settings should a technician apply on the recorder's switch port so both ends match?",
+      "choices": [
+        { "id": "a", "text": "speed 10 and duplex full" },
+        { "id": "b", "text": "speed 100 and duplex half" },
+        { "id": "c", "text": "speed 100 and duplex full" },
+        { "id": "d", "text": "speed 1000 and duplex full" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.b"],
+      "units": ["3.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.5",
+        "title": "Switch Interface Configuration",
+        "quote": "",
+        "find": "Using speed 100 and duplex"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q121" }
+    },
+    {
+      "id": "n-u03-q082",
+      "stem": "A school wants the switch port for a lobby kiosk to accept only the kiosk and no other device. After entering interface configuration mode for that port, which command should the technician use?",
+      "choices": [
+        { "id": "a", "text": "switchport mode access" },
+        { "id": "b", "text": "shutdown" },
+        { "id": "c", "text": "switchport port-security" },
+        { "id": "d", "text": "speed auto" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["3.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.5",
+        "title": "Switch Interface Configuration",
+        "quote": "",
+        "find": "switchport port-security allows configuration"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q104" }
+    },
+    {
+      "id": "n-u03-q083",
+      "stem": "A technician has selected four switch ports with the interface range command and needs them to form one logical link to a file server using LACP. Which of the following commands should the technician enter next?",
+      "choices": [
+        { "id": "a", "text": "switchport mode access" },
+        { "id": "b", "text": "spanning-tree vlan 1 root primary" },
+        { "id": "c", "text": "power inline auto max 15000" },
+        { "id": "d", "text": "channel-group 1 mode active" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.b"],
+      "units": ["3.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.1",
+        "title": "Link Aggregation and NIC Teaming",
+        "quote": "",
+        "find": "following commands configure LACP to group"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q185" }
+    },
+    {
+      "id": "n-u03-q084",
+      "stem": "A purchase request says the new core switches must support the IEEE standard for bonding several ports into one channel with LACP. Which of the following standards should the switches list?",
+      "choices": [
+        { "id": "a", "text": "802.1D" },
+        { "id": "b", "text": "802.1Q" },
+        { "id": "c", "text": "802.3ad" },
+        { "id": "d", "text": "802.3at" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.b"],
+      "units": ["3.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.1",
+        "title": "Link Aggregation and NIC Teaming",
+        "quote": "",
+        "find": "Link aggregation is typically implemented using"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q154" }
+    },
+    {
+      "id": "n-u03-q085",
+      "stem": "A network team is reviewing a list of planned changes. Which of the following changes are examples of link aggregation?",
+      "choices": [
+        { "id": "a", "text": "Replacing a 1 Gbps uplink between two switches with one 10 Gbps uplink" },
+        { "id": "b", "text": "Bonding four 1 Gbps ports between two access switches into one logical link" },
+        { "id": "c", "text": "Letting spanning tree block one of the two links between a pair of switches" },
+        { "id": "d", "text": "Teaming two network adapters in a file server so they act as one link" },
+        { "id": "e", "text": "Raising the MTU on a storage port so that it carries 9,000-byte frames" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["2.2", "2.2.b"],
+      "units": ["3.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.1",
+        "title": "Link Aggregation and NIC Teaming",
+        "quote": "",
+        "find": "combining two or more separate cabled"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q158" }
+    },
+    {
+      "id": "n-u03-q086",
+      "stem": "A technician enables STP on a campus network whose switches are joined by several redundant links. Which of the following describe how STP builds a loop-free topology?",
+      "choices": [
+        { "id": "a", "text": "The switches are placed in a hierarchy under one root bridge." },
+        { "id": "b", "text": "Each frame carries a TTL value that drops at every hop." },
+        { "id": "c", "text": "Every switch works out its shortest route toward the root bridge." },
+        { "id": "d", "text": "The switch with the highest priority value becomes the root bridge." },
+        { "id": "e", "text": "Each pair of parallel links is bonded into one LACP channel." }
+      ],
+      "answer": ["a", "c"],
+      "objectives": ["2.2", "2.2.c"],
+      "units": ["3.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.3",
+        "title": "Spanning Tree Protocol",
+        "quote": "",
+        "find": "determines the shortest path to the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q159" }
+    },
+    {
+      "id": "n-u03-q087",
+      "stem": "A core switch with a priority of 4096 and two access switches that keep the default priority of 32768 are cabled in a triangle with links of equal speed. Which of the following links will have a port in the blocking state once STP converges?",
+      "choices": [
+        { "id": "a", "text": "The link between the core switch and the first access switch" },
+        { "id": "b", "text": "The link between the core switch and the second access switch" },
+        { "id": "c", "text": "The link between the two access switches" },
+        { "id": "d", "text": "Both of the links that connect to the core switch" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.c"],
+      "units": ["3.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.3",
+        "title": "Spanning Tree Protocol",
+        "quote": "",
+        "find": "Bridge B, the interface is blocked"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q205" }
+    },
+    {
+      "id": "n-u03-q088",
+      "stem": "A protocol analyzer on a link between two switches captures multicast frames that the switches use to share spanning tree information. Which of the following are these frames?",
+      "choices": [
+        { "id": "a", "text": "Bridge protocol data units (BPDUs)" },
+        { "id": "b", "text": "Link Aggregation Control Protocol (LACP) frames" },
+        { "id": "c", "text": "Address Resolution Protocol (ARP) requests" },
+        { "id": "d", "text": "802.1Q tagged frames" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.c"],
+      "units": ["3.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.3",
+        "title": "Spanning Tree Protocol",
+        "quote": "",
+        "find": "This STP information is packaged as"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q136" }
+    },
+    {
+      "id": "n-u03-q089",
+      "stem": "A technician needs to find out which switch is the root bridge and which ports on the local switch are blocking. Which of the following commands should the technician run?",
+      "choices": [
+        { "id": "a", "text": "show running-config" },
+        { "id": "b", "text": "show etherchannel" },
+        { "id": "c", "text": "show interface" },
+        { "id": "d", "text": "show spanning-tree" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.c"],
+      "units": ["3.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.4",
+        "title": "Spanning Tree Protocol Configuration",
+        "quote": "",
+        "find": "command to report the current"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q135" }
+    },
+    {
+      "id": "n-u03-q090",
+      "stem": "A technician wants the core switch to be the root bridge for VLAN 1 and the distribution switch to take over as root only if the core switch fails. Which of the following should the technician configure?",
+      "choices": [
+        { "id": "a", "text": "spanning-tree vlan 1 root primary on the core switch and root secondary on the distribution switch" },
+        { "id": "b", "text": "spanning-tree vlan 1 root primary on both switches" },
+        { "id": "c", "text": "spanning-tree vlan 1 root secondary on the core switch and root primary on the distribution switch" },
+        { "id": "d", "text": "spanning-tree vlan 1 root secondary on both switches" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.c"],
+      "units": ["3.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.4",
+        "title": "Spanning Tree Protocol Configuration",
+        "quote": "",
+        "find": "assign main and backup priority values"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q134" }
+    },
+    {
+      "id": "n-u03-q091",
+      "stem": "Each time a link between two switches fails, users lose network access for about 40 seconds while the original 802.1D spanning tree recalculates. Which of the following changes would BEST shorten these outages?",
+      "choices": [
+        { "id": "a", "text": "Running Rapid STP (802.1w) on every switch" },
+        { "id": "b", "text": "Setting a lower priority value on the root bridge" },
+        { "id": "c", "text": "Enabling jumbo frames on every switch uplink" },
+        { "id": "d", "text": "Setting every uplink port to full duplex" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.c"],
+      "units": ["3.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.4",
+        "title": "Spanning Tree Protocol Configuration",
+        "quote": "",
+        "find": "creates outages of a few seconds"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q133" }
+    },
+    {
+      "id": "n-u03-q092",
+      "stem": "A root bridge has one link to each of two other switches, and spanning tree has converged. Which of the following describes the roles of the root bridge's two ports?",
+      "choices": [
+        { "id": "a", "text": "One port is a root port, and the other is a designated port." },
+        { "id": "b", "text": "Both ports are designated ports." },
+        { "id": "c", "text": "Both ports are root ports." },
+        { "id": "d", "text": "One port is a designated port, and the other is blocking." }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.c"],
+      "units": ["3.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.3",
+        "title": "Spanning Tree Protocol",
+        "quote": "",
+        "find": "The root bridge has two designated"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q189" }
+    },
+    {
+      "id": "n-u03-q093",
+      "stem": "After a technician removes a switch from a network that runs STP, the remaining bridges exchange topology change notifications. Which of the following is the MOST likely result?",
+      "choices": [
+        { "id": "a", "text": "Every port keeps its current state until the switches are restarted." },
+        { "id": "b", "text": "All ports move to the blocking state until the MAC tables are cleared." },
+        { "id": "c", "text": "The remaining switches bundle their uplinks into one LACP channel." },
+        { "id": "d", "text": "A port that was blocking may move to forwarding to restore a path." }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.c"],
+      "units": ["3.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.3",
+        "title": "Spanning Tree Protocol",
+        "quote": "",
+        "find": "if devices are added or removed"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q132" }
+    },
+    {
+      "id": "n-u03-q094",
+      "stem": "A technician is preparing a switch for new database servers that send jumbo frames. Which of the following commands should the technician enter on the switch?",
+      "choices": [
+        { "id": "a", "text": "duplex full" },
+        { "id": "b", "text": "mtu 9018" },
+        { "id": "c", "text": "speed auto" },
+        { "id": "d", "text": "mtu 1500" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.d"],
+      "units": ["3.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.2",
+        "title": "Maximum Transmission Unit",
+        "quote": "",
+        "find": "can be configured using the command"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q178" }
+    },
+    {
+      "id": "n-u03-q095",
+      "stem": "A visiting trainer plugs a laptop that does not support PoE into a PoE+ port in a conference room. Which of the following will MOST likely happen?",
+      "choices": [
+        { "id": "a", "text": "The port supplies its full PoE+ power and may damage the laptop's adapter." },
+        { "id": "b", "text": "The switch finds no powered device, so it sends data but no power." },
+        { "id": "c", "text": "The port goes into the error disabled state until the laptop is removed." },
+        { "id": "d", "text": "The switch lowers the port to the original 802.3af power level." }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["3.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.5",
+        "title": "Power Over Ethernet",
+        "quote": "",
+        "find": "it does not supply power over"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q138" }
+    },
+    {
+      "id": "n-u03-q096",
+      "stem": "A thin client kiosk in a library lobby needs up to 55 W delivered to the device over its PoE cable. Which of the following standards must the switch port support?",
+      "choices": [
+        { "id": "a", "text": "802.3af (PoE)" },
+        { "id": "b", "text": "802.3at (PoE+)" },
+        { "id": "c", "text": "802.3bt Type 3 (PoE++)" },
+        { "id": "d", "text": "802.3bt Type 4 (PoE++)" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["3.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.5",
+        "title": "Power Over Ethernet",
+        "quote": "",
+        "find": "51 W and 71 W usable"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q208" }
+    },
+    {
+      "id": "n-u03-q097",
+      "stem": "An IP camera must be mounted over a loading dock door with no outlet nearby, but the switch in that closet does not support PoE. Which of the following is the BEST way to power the camera?",
+      "choices": [
+        { "id": "a", "text": "Place a power injector between the switch and the camera" },
+        { "id": "b", "text": "Enter power inline auto on the camera's switch port" },
+        { "id": "c", "text": "Run Cat 6A cable from the switch to the camera" },
+        { "id": "d", "text": "Set the camera's switch port to the 802.3at standard" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["3.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.5",
+        "title": "Power Over Ethernet",
+        "quote": "",
+        "find": "a device called a power injector"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q180" }
+    },
+    {
+      "id": "n-u03-q098",
+      "stem": "A school wants its IP phones and cameras to sleep when they are not in use and wants a cap on how much power each one can draw. Which of the following makes this possible?",
+      "choices": [
+        { "id": "a", "text": "A separate wall AC adapter for each phone and camera" },
+        { "id": "b", "text": "A UPS in each wiring closet that feeds the switches" },
+        { "id": "c", "text": "Management software that controls the PoE switch ports" },
+        { "id": "d", "text": "Link aggregation on the uplinks between the switches" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["3.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.5",
+        "title": "Power Over Ethernet",
+        "quote": "",
+        "find": "allows network management software to control"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q170" }
+    },
+    {
+      "id": "n-u03-q099",
+      "stem": "A PoE+ switch in a wiring closet supplies power directly to the phones and cameras cabled to its ports. Which of the following terms describes the switch in this role?",
+      "choices": [
+        { "id": "a", "text": "Midspan power injector" },
+        { "id": "b", "text": "Endspan power sourcing equipment (PSE)" },
+        { "id": "c", "text": "Powered device (PD)" },
+        { "id": "d", "text": "Uninterruptible power supply (UPS)" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["3.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.5",
+        "title": "Power Over Ethernet",
+        "quote": "",
+        "find": "switches are referred to as endspan"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q172" }
+    },
+    {
+      "id": "n-u03-q100",
+      "stem": "A technician is bundling four ports between two core switches and wants the switches to catch any port that is set up wrong on one side before it joins the bundle. Which of the following should the technician use?",
+      "choices": [
+        { "id": "a", "text": "Rapid Spanning Tree Protocol (RSTP)" },
+        { "id": "b", "text": "802.1Q tagging on each port" },
+        { "id": "c", "text": "Link Aggregation Control Protocol (LACP)" },
+        { "id": "d", "text": "A static link aggregation group" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.b"],
+      "units": ["3.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.1",
+        "title": "Link Aggregation and NIC Teaming",
+        "quote": "",
+        "find": "used to detect configuration errors and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q173" }
+    },
+    {
+      "id": "n-u03-q101",
+      "stem": "A clinic's wiring closet has a UPS that powers its servers and switches. When utility power fails, which of the following does the UPS give the staff time to do?",
+      "choices": [
+        { "id": "a", "text": "Move the load to a backup generator" },
+        { "id": "b", "text": "Keep every device running on battery until utility power returns hours later" },
+        { "id": "c", "text": "Restart each switch so it loads its startup configuration" },
+        { "id": "d", "text": "Repair the wiring fault that caused the outage" },
+        { "id": "e", "text": "Shut the systems down gracefully to avoid losing data" }
+      ],
+      "answer": ["a", "e"],
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["3.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.4.1",
+        "title": "Hardware Failure Issues",
+        "quote": "",
+        "find": "switch in a secondary power"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q223" }
+    },
+    {
+      "id": "n-u03-q102",
+      "stem": "A technician is listing possible reasons for a rising discards counter on a switch port. Which of the following should NOT be on the list?",
+      "choices": [
+        { "id": "a", "text": "The port carries a very high traffic load." },
+        { "id": "b", "text": "The frames come from a host that the port's ACL permits." },
+        { "id": "c", "text": "The MTU does not match on the two ends of the link." },
+        { "id": "d", "text": "The port has a VLAN configuration problem." }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.2", "5.2.b"],
+      "units": ["3.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.4.4",
+        "title": "Interface Error Counters",
+        "quote": "",
+        "find": "the sender is not on the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q289" }
+    },
+    {
+      "id": "n-u03-q103",
+      "stem": "A switch's log shows that one interface went from up to down and back again 30 times in an hour. Which of the following terms describes this interface?",
+      "choices": [
+        { "id": "a", "text": "Error disabled" },
+        { "id": "b", "text": "Suspended" },
+        { "id": "c", "text": "Flapping" },
+        { "id": "d", "text": "Administratively down" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.2", "5.2.b"],
+      "units": ["3.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.4.4",
+        "title": "Interface Error Counters",
+        "quote": "",
+        "find": "between up and down states"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q219" }
+    },
+    {
+      "id": "n-u03-q104",
+      "stem": "A switch port's resets counter climbed by 25 overnight, although no one restarted the port. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "An LACP channel on the port that has not been negotiated" },
+        { "id": "b", "text": "An MTU on the port that is set for jumbo frames" },
+        { "id": "c", "text": "An unsaved change in the switch's running configuration" },
+        { "id": "d", "text": "A very high volume of traffic on the port" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.2", "5.2.b"],
+      "units": ["3.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.4.4",
+        "title": "Interface Error Counters",
+        "quote": "",
+        "find": "could restart automatically if traffic volume"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q238" }
+    },
+    {
+      "id": "n-u03-q105",
+      "stem": "A technician reviews the sizes of frames that a switch port flagged. Which of the following frames would MOST likely be called a baby giant?",
+      "choices": [
+        { "id": "a", "text": "A 60-byte frame" },
+        { "id": "b", "text": "A 1,518-byte frame" },
+        { "id": "c", "text": "A 1,560-byte frame" },
+        { "id": "d", "text": "A 9,000-byte frame" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.2", "5.2.b"],
+      "units": ["3.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.4.4",
+        "title": "Interface Error Counters",
+        "quote": "",
+        "find": "referred to as a baby giant"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q237" }
+    },
+    {
+      "id": "n-u03-q106",
+      "stem": "The CRC error counter keeps rising on a switch port that serves a classroom wall jack. Which of the following should a technician check FIRST?",
+      "choices": [
+        { "id": "a", "text": "The entries in the switch's MAC address table" },
+        { "id": "b", "text": "The driver on the classroom PC's network adapter" },
+        { "id": "c", "text": "The MTU setting on the switch port" },
+        { "id": "d", "text": "The patch cable and its connectors" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.2", "5.2.b"],
+      "units": ["3.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.4.4",
+        "title": "Interface Error Counters",
+        "quote": "",
+        "find": "due to poor quality cable or"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q273" }
+    },
+    {
+      "id": "n-u03-q107",
+      "stem": "The giants counter is rising on a switch port that links to another switch, but no host on the network uses jumbo frames. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "Only one end of the link is set for 802.1Q tagging." },
+        { "id": "b", "text": "The two ends of the link have a duplex mismatch." },
+        { "id": "c", "text": "The cable between the switches has poor termination." },
+        { "id": "d", "text": "A host on the far switch has a faulty adapter driver." }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.2", "5.2.b"],
+      "units": ["3.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.4.4",
+        "title": "Interface Error Counters",
+        "quote": "",
+        "find": "the frames will appear too large"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q243" }
+    },
+    {
+      "id": "n-u03-q108",
+      "stem": "A modular switch stopped passing traffic after a cleaning crew worked in its wiring closet over the weekend. Which of the following should the technician check FIRST?",
+      "choices": [
+        { "id": "a", "text": "Whether its plug-in cards and modules are fully seated" },
+        { "id": "b", "text": "Whether the adapter driver needs to be replaced in Device Manager" },
+        { "id": "c", "text": "Whether its status LEDs show that it is operating" },
+        { "id": "d", "text": "Whether the MTU on its uplinks is set for jumbo frames" },
+        { "id": "e", "text": "Whether each port's duplex setting is set to auto" }
+      ],
+      "answer": ["a", "c"],
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["3.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.4.1",
+        "title": "Hardware Failure Issues",
+        "quote": "",
+        "find": "network appliance, use status LEDs to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q270" }
+    },
+    {
+      "id": "n-u03-q109",
+      "stem": "A switch on an open shelf in a small office restarts on its own most afternoons, and its case feels hot. Which of the following should the technician do?",
+      "choices": [
+        { "id": "a", "text": "Replace its patch cables with Cat 6A cable" },
+        { "id": "b", "text": "Restart it each morning to clear transitory errors" },
+        { "id": "c", "text": "Clear dust from its fans and keep its vents unblocked" },
+        { "id": "d", "text": "Save its running configuration to startup" },
+        { "id": "e", "text": "Move it out of direct sunlight" }
+      ],
+      "answer": ["c", "e"],
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["3.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.4.1",
+        "title": "Hardware Failure Issues",
+        "quote": "",
+        "find": "Make sure there is good airflow"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q283" }
+    },
+    {
+      "id": "n-u03-q110",
+      "stem": "A technician finds that a wiring closet's circuit breaker keeps tripping, and the lights in every building on the street flicker each afternoon. Which of the following should the technician escalate these problems to?",
+      "choices": [
+        { "id": "a", "text": "The internet service provider" },
+        { "id": "b", "text": "An electrician" },
+        { "id": "c", "text": "The switch manufacturer" },
+        { "id": "d", "text": "The power company" },
+        { "id": "e", "text": "A network cabling contractor" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["5.1", "5.1.e"],
+      "units": ["3.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.4.1",
+        "title": "Hardware Failure Issues",
+        "quote": "",
+        "find": "escalated to an electrician or the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q268" }
+    },
+    {
+      "id": "n-u03-q111",
+      "stem": "A technician thinks that restarting the core switch will clear errors that keep dropping users in one building. Which of the following should the technician do FIRST?",
+      "choices": [
+        { "id": "a", "text": "Restart the switch at once, since restarts often clear errors" },
+        { "id": "b", "text": "Clear the switch's MAC address table before the restart" },
+        { "id": "c", "text": "Plan for the restart's effect on users and get approval" },
+        { "id": "d", "text": "Replace the switch's power supply before the restart" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.1", "5.1.d"],
+      "units": ["3.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.4.1",
+        "title": "Hardware Failure Issues",
+        "quote": "",
+        "find": "seek authorization for your plan before"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q280" }
+    },
+    {
+      "id": "n-u03-q112",
+      "stem": "After a stormy afternoon with several brief outages, a switch in a branch office shows no status lights at all. Which of the following should the technician check FIRST?",
+      "choices": [
+        { "id": "a", "text": "Whether its plug-in modules are fully seated" },
+        { "id": "b", "text": "Whether air can flow freely through its vents" },
+        { "id": "c", "text": "Whether its PoE power budget is exceeded" },
+        { "id": "d", "text": "Whether its UPS and outlet are supplying power" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["3.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.4.1",
+        "title": "Hardware Failure Issues",
+        "quote": "",
+        "find": "If power is not the issue"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q228" }
+    },
+    {
+      "id": "n-u03-q113",
+      "stem": "A technician must choose between 23 AWG and 24 AWG pure copper cable for long PoE++ runs to cameras. Which of the following is the BEST choice, and why?",
+      "choices": [
+        { "id": "a", "text": "24 AWG, because its conductors are thicker" },
+        { "id": "b", "text": "23 AWG, because its conductors are thinner" },
+        { "id": "c", "text": "23 AWG, because its conductors are thicker" },
+        { "id": "d", "text": "24 AWG, because its conductors are thinner" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["3.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.4.7",
+        "title": "Power Over Ethernet Issues",
+        "quote": "",
+        "find": "will have superior PoE performance to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q281" }
+    },
+    {
+      "id": "n-u03-q114",
+      "stem": "Before adding PoE+ phones, a technician checks the cable already in the walls. Which of the following is the lowest cable category that meets the PoE+ requirement?",
+      "choices": [
+        { "id": "a", "text": "Cat 5" },
+        { "id": "b", "text": "Cat 5e" },
+        { "id": "c", "text": "Cat 6" },
+        { "id": "d", "text": "Cat 6A" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["3.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.4.7",
+        "title": "Power Over Ethernet Issues",
+        "quote": "",
+        "find": "must be Cat 5e or better"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q284" }
+    },
+    {
+      "id": "n-u03-q115",
+      "stem": "Cameras on a tight bundle of PoE++ cables in a hot ceiling space stay powered but get lower data rates than cameras on other runs. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The switch's PoE power budget has been exceeded." },
+        { "id": "b", "text": "Heat from the power on the cables is not carried away." },
+        { "id": "c", "text": "The cameras were built for the wrong PoE standard." },
+        { "id": "d", "text": "The runs use 23 AWG cable instead of 24 AWG cable." }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["3.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.4.7",
+        "title": "Power Over Ethernet Issues",
+        "quote": "",
+        "find": "it can affect data rates"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q287" }
+    },
+    {
+      "id": "n-u03-q116",
+      "stem": "The total PoE load on a switch rises and falls by tens of watts during the day, even though no devices were added or removed. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "Pan-tilt-zoom cameras use more power while their motors run." },
+        { "id": "b", "text": "A duplex mismatch makes the switch resend frames to the cameras." },
+        { "id": "c", "text": "A broadcast storm raises the switch's CPU load at busy times." },
+        { "id": "d", "text": "The cables to the cameras use 23 AWG conductors." }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["3.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.4.7",
+        "title": "Power Over Ethernet Issues",
+        "quote": "",
+        "find": "use more power when its motor"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q275" }
+    },
+    {
+      "id": "n-u03-q117",
+      "stem": "A switch is already using nearly all of its PoE power budget, and four more PoE access points must be added in the same area. Which of the following is the BEST solution?",
+      "choices": [
+        { "id": "a", "text": "Upgrade the cable runs to the new access points to Cat 6A" },
+        { "id": "b", "text": "Set the ports for the new access points to PoE++ Type 4" },
+        { "id": "c", "text": "Restart the switch after the new access points are connected" },
+        { "id": "d", "text": "Connect the new access points to a second PoE switch" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["3.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.4.7",
+        "title": "Power Over Ethernet Issues",
+        "quote": "",
+        "find": "to provision another switch, though"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q239" }
+    },
+    {
+      "id": "n-u03-q118",
+      "stem": "A loop between two switches has started a broadcast storm on a school's network. Which of the following will a technician MOST likely see on the switches?",
+      "choices": [
+        { "id": "a", "text": "Switch CPU use at 80 percent or higher" },
+        { "id": "b", "text": "CRC error counts rising on every port" },
+        { "id": "c", "text": "PoE devices losing power on every port" },
+        { "id": "d", "text": "Link speeds dropping to 10 Mbps on every port" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.3", "5.3.a"],
+      "units": ["3.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.4.6",
+        "title": "Network Loop and Broadcast Storm Issues",
+        "quote": "",
+        "find": "the CPU utilization of the switches"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q259" }
+    },
+    {
+      "id": "n-u03-q119",
+      "stem": "Before a planned restart, a technician wants to see exactly which settings the switch will load when it boots back up. Which of the following commands should the technician use?",
+      "choices": [
+        { "id": "a", "text": "show power inline" },
+        { "id": "b", "text": "show startup-config" },
+        { "id": "c", "text": "show etherchannel" },
+        { "id": "d", "text": "show running-config" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.5", "5.5.c"],
+      "units": ["3.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.4.3",
+        "title": "Switch Show Commands",
+        "quote": "",
+        "find": "which is configured on next boot"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q220" }
+    },
+    {
+      "id": "n-u03-q120",
+      "stem": "A technician checks a switch port with show interface and sees that its line status is up while its protocol status is down. Which of the following BEST describes the connection?",
+      "choices": [
+        { "id": "a", "text": "A host is attached by a good cable, but no Ethernet link is up." },
+        { "id": "b", "text": "No host is attached, so the port has no link." },
+        { "id": "c", "text": "The cable between the port and the host is damaged." },
+        { "id": "d", "text": "The port is up and passing traffic normally." }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.5", "5.5.c"],
+      "units": ["3.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.4.3",
+        "title": "Switch Show Commands",
+        "quote": "",
+        "find": "up if an Ethernet link is"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q248" }
+    },
+    {
+      "id": "n-u03-q121",
+      "stem": "A PC on port 5 of a switch sends its first frame after being plugged in. Which new dynamic entry should then appear in the output of show mac address-table?",
+      "choices": [
+        { "id": "a", "text": "The destination's MAC address mapped to port 5" },
+        { "id": "b", "text": "No entry until the destination host replies" },
+        { "id": "c", "text": "The PC's MAC address mapped to port 5" },
+        { "id": "d", "text": "The PC's IP address mapped to port 5" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.5", "5.5.c"],
+      "units": ["3.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.4.5",
+        "title": "MAC Address Table",
+        "quote": "",
+        "find": "by reading the source address when"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q267" }
+    },
+    {
+      "id": "n-u03-q122",
+      "stem": "A switch with a 370 W PoE budget already powers 20 phones at 6 W each and 8 access points at 25 W each. What is the largest number of 20 W cameras it can also power without going over its budget?",
+      "choices": [
+        { "id": "a", "text": "1" },
+        { "id": "b", "text": "2" },
+        { "id": "c", "text": "3" },
+        { "id": "d", "text": "4" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["3.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.4.7",
+        "title": "Power Over Ethernet Issues",
+        "quote": "",
+        "find": "exceed the budget, some will not"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q147" }
+    },
+    {
+      "id": "n-u03-q123",
+      "stem": "A printer's new patch cable tests good and its network adapter works on another network, but the light for its switch port stays off. Which of the following should the technician check NEXT?",
+      "choices": [
+        { "id": "a", "text": "Whether the switch port has been shut down" },
+        { "id": "b", "text": "Whether the printer's adapter driver is current" },
+        { "id": "c", "text": "Whether the switch's PoE budget has been exceeded" },
+        { "id": "d", "text": "Whether the port's MTU is set for jumbo frames" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.2", "5.2.b"],
+      "units": ["3.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.4.2",
+        "title": "Port Status Indicators",
+        "quote": "",
+        "find": "or the port is shut down"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q291" }
+    },
+    {
+      "id": "n-u03-q124",
+      "stem": "Two switches with spanning tree turned off are joined by two patch cables, and the network flooded with traffic as soon as both links came up. Which of the following BEST breaks the loop the way spanning tree would?",
+      "choices": [
+        { "id": "a", "text": "Lower the bridge priority on one of the switches" },
+        { "id": "b", "text": "Clear the MAC address tables on both switches" },
+        { "id": "c", "text": "Set both links between the switches to full duplex" },
+        { "id": "d", "text": "Shut down the port at one end of one link" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.3", "5.3.a"],
+      "units": ["3.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.4.6",
+        "title": "Network Loop and Broadcast Storm Issues",
+        "quote": "",
+        "find": "spanning tree should shut down the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q269" }
     }
   ]
 }
