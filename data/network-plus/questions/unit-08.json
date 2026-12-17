@@ -4128,6 +4128,343 @@
         "find": "must implement a dropping algorithm"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q361" }
+    },
+    {
+      "id": "n-u08-q197",
+      "stem": "Before replacing a failed UPS in a server rack, a technician needs to know which servers' power supplies are plugged into each of its outlets. Which of the following documents should show this?",
+      "choices": [
+        { "id": "a", "text": "Port location diagram" },
+        { "id": "b", "text": "Rack diagram" },
+        { "id": "c", "text": "Asset inventory" },
+        { "id": "d", "text": "Data Link (layer 2) diagram" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["8.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.1.7",
+        "title": "Physical Network Diagrams",
+        "quote": "",
+        "find": "Rack diagrams should also show"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q1" }
+    },
+    {
+      "id": "n-u08-q198",
+      "stem": "A technician is drawing the PHY (layer 1) diagram for a car dealership's network and needs it to show which links run over fiber and which run over copper. Which of the following should the technician use?",
+      "choices": [
+        { "id": "a", "text": "Asset IDs" },
+        { "id": "b", "text": "Color-coding" },
+        { "id": "c", "text": "VLAN IDs" },
+        { "id": "d", "text": "Line styles" },
+        { "id": "e", "text": "Bandwidth labels" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["8.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.1.8",
+        "title": "Logical Network Diagrams",
+        "quote": "",
+        "find": "line styles to represent the cable"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q91" }
+    },
+    {
+      "id": "n-u08-q199",
+      "stem": "A university's network team keeps one schematic that shows every cable, port, VLAN, subnet, and server on its campus, and staff find it hard to read. Which of the following should the team do?",
+      "choices": [
+        { "id": "a", "text": "Draw separate diagrams for the PHY, Data Link, and IP layers" },
+        { "id": "b", "text": "Redraw it to scale on the campus floor plans" },
+        { "id": "c", "text": "Swap its icons for pictures of the actual devices" },
+        { "id": "d", "text": "Rebuild it automatically with network mapping software" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["8.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.1.8",
+        "title": "Logical Network Diagrams",
+        "quote": "",
+        "find": "create separate diagrams for the PHY"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q45" }
+    },
+    {
+      "id": "n-u08-q200",
+      "stem": "A dental practice's asset inventory already lists its computers, servers, and switches. Which of the following must also be added to complete its list of hardware assets?",
+      "choices": [
+        { "id": "a", "text": "The operating systems it runs" },
+        { "id": "b", "text": "The cabling and patch panels it uses" },
+        { "id": "c", "text": "The warranty contracts it holds" },
+        { "id": "d", "text": "The applications it licenses" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["8.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.1.4",
+        "title": "Asset Inventory Documentation",
+        "quote": "",
+        "find": "servers, workstations, and passive network infrastructure"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q54" }
+    },
+    {
+      "id": "n-u08-q201",
+      "stem": "A company will give its old laptops to a charity for reuse, and the laptops' solid-state drives are not self-encrypting. Which of the following should a technician use to sanitize the drives?",
+      "choices": [
+        { "id": "a", "text": "An overwrite utility run in three passes" },
+        { "id": "b", "text": "Each laptop's built-in factory reset" },
+        { "id": "c", "text": "The drives' Instant Secure Erase (ISE)" },
+        { "id": "d", "text": "The drives' Secure Erase (SE) command" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["8.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.1.6",
+        "title": "Decommissioning",
+        "quote": "",
+        "find": "command marks all blocks as empty"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q29" }
+    },
+    {
+      "id": "n-u08-q202",
+      "stem": "A technician writes up why a warehouse's core switch must be replaced and the steps for replacing it, then submits the document for review. Which of the following has the technician written?",
+      "choices": [
+        { "id": "a", "text": "A Request for Change (RFC)" },
+        { "id": "b", "text": "A standard operating procedure (SOP)" },
+        { "id": "c", "text": "A set of work instructions" },
+        { "id": "d", "text": "An entry in the job log" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.c"],
+      "units": ["8.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.1.3",
+        "title": "Change Management",
+        "quote": "",
+        "find": "captured in a Request for Change"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q37" }
+    },
+    {
+      "id": "n-u08-q203",
+      "stem": "A hospital plans to move its payroll system to a cloud provider, a major change that could stop paychecks if it goes wrong. Under a formal change management process, which of the following should happen FIRST?",
+      "choices": [
+        { "id": "a", "text": "The Change Advisory Board (CAB) approves the move" },
+        { "id": "b", "text": "The affected departments are told about the move" },
+        { "id": "c", "text": "A Request for Change (RFC) for the move is submitted" },
+        { "id": "d", "text": "The payroll system is tested at the cloud provider" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.c"],
+      "units": ["8.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.1.3",
+        "title": "Change Management",
+        "quote": "",
+        "find": "then be considered at the appropriate"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q111" }
+    },
+    {
+      "id": "n-u08-q204",
+      "stem": "A hospital's network team makes dozens of changes each month, and its managers keep asking which changes were approved, who each one affects, and how far its testing has gone. Which of the following would BEST let the team track this?",
+      "choices": [
+        { "id": "a", "text": "A job log kept by each technician" },
+        { "id": "b", "text": "A service request ticket system" },
+        { "id": "c", "text": "A configuration version history" },
+        { "id": "d", "text": "The Change Advisory Board (CAB)" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.c"],
+      "units": ["8.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.1.3",
+        "title": "Change Management",
+        "quote": "",
+        "find": "using a ticket system facilitates"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q77" }
+    },
+    {
+      "id": "n-u08-q205",
+      "stem": "An audit finds that a clinic's firewall no longer matches its documented baseline because of a rule added last month, and removing the rule would cut the clinic's lab system off from its cloud service. Which of the following is the BEST way to resolve this finding?",
+      "choices": [
+        { "id": "a", "text": "Remove the rule so the firewall matches the baseline" },
+        { "id": "b", "text": "Restore the firewall from its most recent backup" },
+        { "id": "c", "text": "Reset the firewall to its factory defaults" },
+        { "id": "d", "text": "Update the baseline so it includes the new rule" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.d"],
+      "units": ["8.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.1.2",
+        "title": "Network Device Backup Management",
+        "quote": "",
+        "find": "cannot be reverted without causing disruption"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q69" }
+    },
+    {
+      "id": "n-u08-q206",
+      "stem": "A technician copied a new system image to a branch router's flash memory, then ran the command sequence that replaces the old image with the new one. Which of the following BEST describes when the router will begin running the new image?",
+      "choices": [
+        { "id": "a", "text": "The next time the router starts up" },
+        { "id": "b", "text": "As soon as the command sequence finishes" },
+        { "id": "c", "text": "Once the old image is erased from the router's flash" },
+        { "id": "d", "text": "After the router's configuration backup is restored" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["8.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.1.5",
+        "title": "Lifecycle Management",
+        "quote": "",
+        "find": "load the new one at startup"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q71" }
+    },
+    {
+      "id": "n-u08-q207",
+      "stem": "Before a hospital's yearly security audit, a technician running Nmap with administrator rights must list the open TCP ports on the servers in 10.40.8.0/24 quickly and with less chance of being noticed. Which of the following commands should the technician run?",
+      "choices": [
+        { "id": "a", "text": "nmap -sT 10.40.8.0/24" },
+        { "id": "b", "text": "nmap -sV 10.40.8.0/24" },
+        { "id": "c", "text": "nmap -A 10.40.8.0/24" },
+        { "id": "d", "text": "nmap -sS 10.40.8.0/24" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["8.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.2.3",
+        "title": "Nmap Port Scanning",
+        "quote": "",
+        "find": "This is a fast technique"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q185" }
+    },
+    {
+      "id": "n-u08-q208",
+      "stem": "On a Cisco switch, show cdp neighbors lists the Cisco devices on its other ports but not the access point from another vendor on port 12. Which of the following would let the switch and the access point identify each other?",
+      "choices": [
+        { "id": "a", "text": "Enable LLDP on both devices" },
+        { "id": "b", "text": "Shorten the CDP announcement interval on both devices" },
+        { "id": "c", "text": "Run an Nmap scan from the switch" },
+        { "id": "d", "text": "Configure SNMP traps on both devices" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["8.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.2.4",
+        "title": "Discovery Protocols",
+        "quote": "",
+        "find": "standards-based approach that offers similar functionality"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q158" }
+    },
+    {
+      "id": "n-u08-q209",
+      "stem": "A county dispatch center monitors its routers with SNMP v3 and usernames, and a new rule says the statistics sent to the monitor must be unreadable to anyone who captures them. Which of the following should the administrator configure?",
+      "choices": [
+        { "id": "a", "text": "Run the agents in authNoPriv mode" },
+        { "id": "b", "text": "Give the agents hard-to-guess community strings" },
+        { "id": "c", "text": "Run the agents in authPriv mode" },
+        { "id": "d", "text": "Limit SNMP access to the monitor's IP address" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["8.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.3.2",
+        "title": "SNMP Security",
+        "quote": "",
+        "find": "authPriv enables encryption using the credential"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q219" }
+    },
+    {
+      "id": "n-u08-q210",
+      "stem": "An event management system rates a printer's low toner warning as a low priority alert and a core router's failed power supply as a high priority alert. Which of the following would the system MOST likely do for the router alert but NOT for the printer alert?",
+      "choices": [
+        { "id": "a", "text": "Show the alert on the system dashboard" },
+        { "id": "b", "text": "Record the alert in the system's event log" },
+        { "id": "c", "text": "Text the alert to an administrator's phone" },
+        { "id": "d", "text": "Match the event to one of the alert filters" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["8.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.4.3",
+        "title": "Event Prioritization and Alerting",
+        "quote": "",
+        "find": "some sort of active notification messaging"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q233" }
+    },
+    {
+      "id": "n-u08-q211",
+      "stem": "Overnight, a new administrator account was created on a company's file server, and no one on the IT staff says they made it. Which of the following is the BEST way for the IT manager to learn which user created the account?",
+      "choices": [
+        { "id": "a", "text": "Review the system log on the server" },
+        { "id": "b", "text": "Review the audit log on the server" },
+        { "id": "c", "text": "Check the job logs that the IT staff keep" },
+        { "id": "d", "text": "Compare the server's settings with its baseline configuration" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["8.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.4.1",
+        "title": "Network Device Logs",
+        "quote": "",
+        "find": "an action with a particular user"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q279" }
+    },
+    {
+      "id": "n-u08-q212",
+      "stem": "A school plans to have 300 laptops, each needing 5 Mbps for video lessons, share one 500 Mbps link, and it accepts the resulting 3:1 figure because the laptops will seldom all stream at once. Which of the following does the 3:1 figure describe?",
+      "choices": [
+        { "id": "a", "text": "Throughput" },
+        { "id": "b", "text": "Congestion" },
+        { "id": "c", "text": "Contention" },
+        { "id": "d", "text": "Bottlenecking" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.4", "5.4.a"],
+      "units": ["8.6.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.6.5",
+        "title": "Bandwidth Management",
+        "quote": "",
+        "find": "Contention is the ratio between demand"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q337" }
     }
   ]
 }
