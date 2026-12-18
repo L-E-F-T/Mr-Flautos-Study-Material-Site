@@ -113,19 +113,17 @@ $apath = "$asm\packs\unit-$nn.questions.json"
 if (-not (Test-Path $apath)) { $alog | Select-Object -Last 15; throw "assemble.ps1 built no pack (see $Out\assemble.log)" }
 $alines = @($alog | ForEach-Object { "$_" })
 "assemble.ps1: " + (@($alines | Where-Object { $_ -match "^Questions:" }) -join " ")
-# Every problem assemble.ps1 reports stops the append, but one known gap: it does not yet know a row of his keyed
-# workbook ("XLS row N", a source since 2026-12-17) as an item, which the content check accepts.
+# Every problem assemble.ps1 reports stops the append. An "XLS row N" source needs a pool\ from extract-sources.ps1
+# run since 2026-12-17 (its unplaced.txt); a row with an old pool name goes by that name.
 $nprob = 0; foreach ($l in $alines) { if ($l -match "problems: (\d+)") { $nprob += [int]$Matches[1] } }
-$known = @($alines | Where-Object { $_ -match "basedOn 'XLS row \d+' is not an item of pool" })
-if ($known.Count) { "NOTE: $($known.Count) XLS row sources, which assemble.ps1 does not know yet (accepted)" }
 if ($Check) {
-  $plines = @($alines | Where-Object { $_ -match "^  \S" -and $_ -notmatch "basedOn 'XLS row \d+' is not an item of pool" })
+  $plines = @($alines | Where-Object { $_ -match "^  \S" })
   $neg = @($plines | Where-Object { $_ -match "asks a negative in lowercase" })
   $plines
   if (-not $plines.Count) { "check: 0 problems; nothing built"; return }
   "check: $($plines.Count) problems ($($neg.Count) a lowercase negative): fix the drafts, then check again; nothing built"; exit 1
 }
-if ($nprob -gt $known.Count) { $alines | Where-Object { $_ -match "problems: |^  \S" }; throw "assemble.ps1 reported problems: fix final.json (the input, never the pack) and run again" }
+if ($nprob -gt 0) { $alines | Where-Object { $_ -match "problems: |^  \S" }; throw "assemble.ps1 reported problems: fix final.json (the input, never the pack) and run again" }
 
 # ---- 2. renumber from q001 to the first new id ----
 $a = [IO.File]::ReadAllText($apath, $utf8)

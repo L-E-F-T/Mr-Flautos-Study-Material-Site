@@ -131,10 +131,11 @@ foreach ($t in @(Get-ChildItem -LiteralPath "$Scratch\practice" -Filter 'practic
 # The CertMaster pools (extract-sources.ps1): a pool basedOn must be an item headed in pool\, written as
 # its header writes it, and an All.txt item that repeats a unit file's item goes by that item's name
 # (pool\All-repeats.tsv), so no item has two names (docs/CONTENT-GUIDE.md, "Numbering source items").
+# A row of his keyed workbook with no old pool name is "XLS row N" (pool\unplaced.txt, since 2026-12-17).
 # With no pool\ files there is nothing to check a name against.
 $poolItems = New-Object 'System.Collections.Generic.HashSet[string]' ([StringComparer]::Ordinal)
 foreach ($t in @(Get-ChildItem -LiteralPath "$Scratch\pool" -Filter '*.txt' -File -ErrorAction SilentlyContinue)) {
-  foreach ($m in [regex]::Matches([IO.File]::ReadAllText($t.FullName, [Text.Encoding]::UTF8), '(?m)^=== (CertMaster .+ Q[1-9]\d*) ===\r?$')) { [void]$poolItems.Add($m.Groups[1].Value) }
+  foreach ($m in [regex]::Matches([IO.File]::ReadAllText($t.FullName, [Text.Encoding]::UTF8), '(?m)^=== (CertMaster .+ Q[1-9]\d*|XLS row [1-9]\d*) ===\r?$')) { [void]$poolItems.Add($m.Groups[1].Value) }
 }
 $poolRepeat = @{}
 if (Test-Path -LiteralPath "$Scratch\pool\All-repeats.tsv") {
@@ -144,9 +145,10 @@ function Get-PoolProblem([string]$kind, [string]$basedOn) {
   if ($kind -ne 'certmaster-variation' -or -not $basedOn -or -not $poolItems.Count) { return }
   if ($poolRepeat.ContainsKey($basedOn)) { "basedOn '$basedOn' repeats $($poolRepeat[$basedOn]), the same source item: name it '$($poolRepeat[$basedOn])'" }
   elseif ($poolItems.Contains($basedOn)) { return }
+  elseif ($basedOn -cmatch '^XLS row [1-9]\d*$' -and -not (Test-Path -LiteralPath "$Scratch\pool\unplaced.txt")) { "basedOn '$basedOn': pool\ has no unplaced.txt. Run extract-sources.ps1 again (it reads his workbook since 2026-12-17)" }
   elseif ($basedOn -cmatch '^CertMaster All Q' -and $Exam -ne 'security-plus') { "basedOn '$basedOn': only Security+'s All.txt is numbered. Name the item from its unit file" }
   elseif ($basedOn -cmatch '^CertMaster All Q' -and -not (Test-Path -LiteralPath "$Scratch\pool\All.txt")) { "basedOn '$basedOn': pool\ has no All.txt. Run extract-sources.ps1 again (it numbers Security+'s All.txt since 2026-11-26)" }
-  else { "basedOn '$basedOn' is not an item of pool\ (write it as its header does: 'CertMaster 8.0 Q12', 'CertMaster All Q679')" }
+  else { "basedOn '$basedOn' is not an item of pool\ (write it as its header does: 'CertMaster 8.0 Q12', 'CertMaster All Q679', 'XLS row 57')" }
 }
 
 # ---- What the exam's other packs already use ---------------------------------------------------------

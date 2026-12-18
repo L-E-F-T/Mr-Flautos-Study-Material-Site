@@ -27,6 +27,13 @@
     pool\<file>.txt           Each CertMaster pool file with its items numbered "=== CertMaster 3.0 Q41 ===".
                               Numbering follows the guide: count the lines that read "answer". Network+'s
                               All.txt (its unit files joined) is skipped.
+                              With no .txt files in the pool folder (they were deleted on 2026-12-17) the
+                              keyed workbook there ("... Practice Tests.xlsx", sheet Questions) is read
+                              instead, by its "Old txt pool" column: the same names, each item now with
+                              "The Answer:", the correct answer's text, and the explanation. Also
+                              pool-q\<file>.txt (no key, for blind checks), pool\unplaced.txt ("=== XLS row 57 ===":
+                              no old pool item), and pool\units.tsv (item, unit, lesson, sheet row). Rows
+                              whose Objective starts with "Not on" are skipped.
     pool\All.txt              Security+ only: All.txt numbered the same way, after the unit files
                               ("=== CertMaster All Q679 ==="). An item that repeats a unit file's item
                               is that item: it shows only its header and the name it keeps.
@@ -104,7 +111,13 @@ $index | Sort-Object { Get-SortKey $_.id } | Export-Csv (Join-Path $textDir '_in
 
 # ---- 2. CertMaster pools: number the items by counting "answer" lines ------------------------------
 $pools = Join-Path $CourseDir $PoolDir
-if (Test-Path -LiteralPath $pools) {
+# The pool .txt files were deleted on 2026-12-17: when the folder holds none, the keyed workbook next to them is read (below).
+$poolTxt = if (Test-Path -LiteralPath $pools) { @(Get-ChildItem -LiteralPath $pools -Filter *.txt -File) } else { @() }
+$xlsx = $null
+if (-not $poolTxt.Count) {
+  foreach ($dir in @($pools, $CourseDir)) { if (-not $xlsx -and (Test-Path -LiteralPath $dir)) { $xlsx = [string](Get-ChildItem -LiteralPath $dir -Filter *Practice*Tests*.xlsx -File | Where-Object { $_.Name -notlike '~$*' } | Select-Object -First 1 -ExpandProperty FullName) } }
+}
+if ($poolTxt.Count) {
   $poolOut = New-Dir (Join-Path $Scratch 'pool')
   # A pool file's items, each numbered by its "answer" line (docs/CONTENT-GUIDE.md, "Numbering source
   # items"): its stem (the lines since the last "Select Question" line) and its choices (a letter line,
@@ -244,6 +257,127 @@ if (Test-Path -LiteralPath $pools) {
     "Pool All: unit file items that All.txt repeats more than once: " + $(if ($twice.Count) { $twice -join '; ' } else { 'none' })
     "Pool All: unit file items that repeat another unit file's item: " + $(if ($unitTwins.Count) { $unitTwins -join '; ' } else { 'none' })
   }
+} elseif ($xlsx) {
+  # No pool .txt files (Mr. Flauto deleted them on 2026-12-17). The keyed workbook for the exam replaces them:
+  # its sheet "Questions" (never "Notes") holds every item with its key, and the column "Old txt pool" names
+  # the item's old place ("4.0.txt #12; All.txt #1234"). Columns are found by header text, not letter.
+  # Writes the same names as before (pool\<file>.txt, pool\All.txt, pool\All-repeats.tsv), now with the key
+  # and explanation, plus pool-q\ (no key, for blind checks), pool\unplaced.txt, and pool\units.tsv.
+  $poolOut = New-Dir (Join-Path $Scratch 'pool'); $poolQ = New-Dir (Join-Path $Scratch 'pool-q')
+  function Read-ZipXml($z, $n) { $e = $z.GetEntry($n); if (-not $e) { return $null }; $r = New-Object IO.StreamReader($e.Open()); try { [xml]$r.ReadToEnd() } finally { $r.Close() } }
+  function Read-QuestionsSheet([string]$path) {
+    Add-Type -AssemblyName System.IO.Compression.FileSystem
+    $z = [IO.Compression.ZipFile]::OpenRead($path)
+    try {
+      $wb = Read-ZipXml $z 'xl/workbook.xml'
+      $rid = $null
+      foreach ($s in $wb.workbook.sheets.sheet) { if ($s.name -eq 'Questions') { $rid = $s.GetAttribute('id', 'http://schemas.openxmlformats.org/officeDocument/2006/relationships') } }
+      if (-not $rid) { throw "No sheet named Questions in $path" }
+      $rels = Read-ZipXml $z 'xl/_rels/workbook.xml.rels'
+      $target = $null
+      foreach ($r in $rels.Relationships.Relationship) { if ($r.Id -eq $rid) { $target = $r.Target } }
+      $part = if ($target.StartsWith('/')) { $target.TrimStart('/') } else { "xl/$target" }
+      $strings = New-Object System.Collections.Generic.List[string]
+      $ssx = Read-ZipXml $z 'xl/sharedStrings.xml'
+      if ($ssx) { foreach ($si in $ssx.sst.si) { $strings.Add([string]$si.InnerText) } }
+      $sheet = Read-ZipXml $z $part
+      $rows = New-Object System.Collections.Generic.List[object]
+      foreach ($row in $sheet.worksheet.sheetData.row) {
+        $cells = @{}
+        foreach ($c in $row.c) {
+          $col = ([string]$c.r) -replace '\d', ''
+          $t = [string]$c.t
+          $v = if ($t -eq 's') { $strings[[int]$c.v] } elseif ($t -eq 'inlineStr') { [string]$c.is.InnerText } else { [string]$c.v }
+          if ($null -ne $v -and $v.Trim() -ne '') { $cells[$col] = $v.Trim() }
+        }
+        $rows.Add([pscustomobject]@{ row = [int]$row.r; cells = $cells })
+      }
+      ,$rows
+    } finally { $z.Dispose() }
+  }
+  $all = Read-QuestionsSheet $xlsx
+  # The header row is the first row with a cell that reads "Question".
+  $head = $null
+  foreach ($r in $all) { if (@($r.cells.Values | Where-Object { $_ -ceq 'Question' }).Count) { $head = $r; break } }
+  if (-not $head) { throw "No header row (a cell reading Question) on the Questions sheet of $xlsx" }
+  $col = @{}
+  foreach ($kv in $head.cells.GetEnumerator()) { if (-not $col.ContainsKey($kv.Value)) { $col[$kv.Value] = $kv.Key } }
+  $objCol = ($head.cells.GetEnumerator() | Where-Object { $_.Value -like 'Objective*' } | Select-Object -First 1).Key
+  $letters = 'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I'
+  function Get-Cell($r, [string]$name) { if ($col.ContainsKey($name)) { $v = $r.cells[$col[$name]]; if ($v) { return [string]$v } }; '' }
+  function Format-XlsItem($label, $r, [bool]$withKey) {
+    $sb = New-Object System.Text.StringBuilder
+    [void]$sb.AppendLine("=== $label ===")
+    [void]$sb.AppendLine((Get-Cell $r 'Question'))
+    foreach ($l in $letters) { $c = Get-Cell $r "Choice $l"; if ($c) { [void]$sb.AppendLine("$l) $c") } }
+    if ($withKey) {
+      [void]$sb.AppendLine()
+      [void]$sb.AppendLine("The Answer: $(Get-Cell $r 'Correct')")
+      $ca = Get-Cell $r 'Correct answer'; if ($ca) { [void]$sb.AppendLine($ca) }
+      $ex = Get-Cell $r 'Explanation'; if ($ex) { [void]$sb.AppendLine($ex) }
+    }
+    [void]$sb.AppendLine()
+    $sb.ToString()
+  }
+  # item: label, file, n, row. fileItems: file name -> items. repeats: rows for All-repeats.tsv.
+  $byFile = @{}; $labels = @{}; $unplaced = New-Object System.Collections.Generic.List[object]
+  $repeats = New-Object System.Collections.Generic.List[string]; $repeats.Add("item`tsameAs`tdiffers")
+  $skipped = 0; $rowCount = 0; $dups = New-Object System.Collections.Generic.List[string]
+  $units = New-Object System.Collections.Generic.List[string]; $units.Add("item`tunit`tlesson`tsheet row")
+  function Add-Placed([string]$file, [int]$n, $r) {
+    $label = "CertMaster $file Q$n"
+    if ($labels.ContainsKey($label)) { $dups.Add("$label (rows $($labels[$label]) and $($r.row))"); return $label }
+    $labels[$label] = $r.row
+    if (-not $byFile.ContainsKey($file)) { $byFile[$file] = New-Object System.Collections.Generic.List[object] }
+    $byFile[$file].Add([pscustomobject]@{ n = $n; label = $label; row = $r })
+    $units.Add("$label`t$(Get-Cell $r 'Unit')`t$(Get-Cell $r 'Lesson')`t$($r.row)")
+    $label
+  }
+  foreach ($r in $all) {
+    if ($r.row -le $head.row) { continue }
+    if (-not (Get-Cell $r 'Question')) { continue }
+    $obj = if ($objCol) { [string]$r.cells[$objCol] } else { '' }
+    if ($obj -like 'Not on*') { $skipped++; continue }
+    $rowCount++
+    # "4.0.txt #12; All.txt #1234", "5.0.txt #95, #351; All.txt #1413, #1669": a file name, then its numbers.
+    $unitEntries = New-Object System.Collections.Generic.List[object]; $allNums = New-Object System.Collections.Generic.List[int]
+    foreach ($part in ((Get-Cell $r 'Old txt pool') -split ';')) {
+      if ($part -match '^\s*(.+?)\.txt\s+(#.*)$') {
+        $f = $matches[1].Trim(); $nums = @([regex]::Matches($matches[2], '\d+') | ForEach-Object { [int]$_.Value })
+        foreach ($n in $nums) { if ($f -eq 'All') { $allNums.Add($n) } else { $unitEntries.Add([pscustomobject]@{ file = $f; n = $n }) } }
+      }
+    }
+    $first = $null
+    foreach ($e in $unitEntries) { $lab = Add-Placed $e.file $e.n $r; if (-not $first) { $first = $lab } }
+    if ($NumberAll) {
+      $sorted = @($allNums | Sort-Object)
+      if (-not $first -and $sorted.Count) { $first = Add-Placed 'All' $sorted[0] $r; $sorted = @($sorted | Select-Object -Skip 1) }
+      foreach ($n in $sorted) { if ($first) { $repeats.Add("CertMaster All Q$n`t$first`t-") } }
+    }
+    if (-not $first) { $unplaced.Add($r) }
+  }
+  $ordered = @($byFile.Keys | Sort-Object { Get-SortKey $_ })
+  foreach ($f in $ordered) {
+    $sb = New-Object System.Text.StringBuilder; $sq = New-Object System.Text.StringBuilder
+    $list = @($byFile[$f] | Sort-Object n)
+    foreach ($it in $list) { [void]$sb.Append((Format-XlsItem $it.label $it.row $true)); [void]$sq.Append((Format-XlsItem $it.label $it.row $false)) }
+    [IO.File]::WriteAllText((Join-Path $poolOut "$f.txt"), $sb.ToString(), $utf8)
+    [IO.File]::WriteAllText((Join-Path $poolQ "$f.txt"), $sq.ToString(), $utf8)
+    $multi = @($list | Where-Object { (Get-Cell $_.row 'Type') -match 'Select' }).Count
+    "Pool ${f}: $($list.Count) items ($multi say select two, three, or four)"
+  }
+  $sb = New-Object System.Text.StringBuilder; $sq = New-Object System.Text.StringBuilder
+  foreach ($r in ($unplaced | Sort-Object row)) {
+    $lab = "XLS row $($r.row)"
+    [void]$sb.Append((Format-XlsItem $lab $r $true)); [void]$sq.Append((Format-XlsItem $lab $r $false))
+    $units.Add("$lab`t$(Get-Cell $r 'Unit')`t$(Get-Cell $r 'Lesson')`t$($r.row)")
+  }
+  [IO.File]::WriteAllText((Join-Path $poolOut 'unplaced.txt'), $sb.ToString(), $utf8)
+  [IO.File]::WriteAllText((Join-Path $poolQ 'unplaced.txt'), $sq.ToString(), $utf8)
+  [IO.File]::WriteAllLines((Join-Path $poolOut 'units.tsv'), $units, $utf8)
+  if ($NumberAll) { [IO.File]::WriteAllLines((Join-Path $poolOut 'All-repeats.tsv'), $repeats, $utf8) }
+  "Pool: read $xlsx, sheet Questions, $rowCount rows ($skipped skipped as Not on the exam); $($labels.Count) items in $($ordered.Count) files, $($unplaced.Count) unplaced (pool\unplaced.txt), $($repeats.Count - 1) All.txt repeats"
+  "Pool: duplicate item names (kept the first row): " + $(if ($dups.Count) { $dups -join '; ' } else { 'none' })
 } else { "No pool folder at $pools" }
 
 # ---- 3. Messer practice exams ------------------------------------------------------------------------
