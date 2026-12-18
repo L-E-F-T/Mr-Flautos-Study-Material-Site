@@ -1,0 +1,1944 @@
+{
+  "$schema": "../../schemas/objectives.schema.json",
+  "exam": "220-1202",
+  "title": "CompTIA A+ Core 2 (220-1202) Exam Objectives",
+  "source": "CompTIA A+ Core 2 (220-1202) V15 Exam Objectives, Document Version 4.0 (CompTIA A+ 220-1202 Exam Objectives.pdf in his Core 2 folder). Copied by script from the PDF text and checked against its printed layout.",
+  "notes": "Sub-objective ids (1.1.a, 1.1.b, ...) are assigned by this site in the order CompTIA prints the bullets. \"details\" holds the nested bullets, flattened as \"Parent > child\". Objective 2.6 lists its numbered steps as sub-objectives, in order.",
+  "domains": [
+    {
+      "id": "1.0",
+      "title": "Operating Systems",
+      "weight": 28,
+      "objectives": [
+        {
+          "id": "1.1",
+          "title": "Explain common operating system (OS) types and their purposes.",
+          "subobjectives": [
+            {
+              "id": "1.1.a",
+              "title": "Workstation systems (OSs)",
+              "details": [
+                "Windows",
+                "Linux",
+                "macOS",
+                "Chrome OS"
+              ]
+            },
+            {
+              "id": "1.1.b",
+              "title": "Mobile OSs",
+              "details": [
+                "iPadOS",
+                "iOS",
+                "Android"
+              ]
+            },
+            {
+              "id": "1.1.c",
+              "title": "Various filesystem types",
+              "details": [
+                "New Technology File System (NTFS)",
+                "Resilient File System (ReFS)",
+                "File Allocation Table 32 (FAT32)",
+                "Fourth extended filesystem (ext4)",
+                "Extended filesystem (XFS)",
+                "Apple File System (APFS)",
+                "Extensible File Allocation Table (exFAT)"
+              ]
+            },
+            {
+              "id": "1.1.d",
+              "title": "Vendor life-cycle limitations",
+              "details": [
+                "End-of-life (EOL)",
+                "Update limitations"
+              ]
+            },
+            {
+              "id": "1.1.e",
+              "title": "Compatibility concerns between operating systems"
+            }
+          ]
+        },
+        {
+          "id": "1.2",
+          "title": "Given a scenario, perform OS installations and upgrades in a diverse environment.",
+          "subobjectives": [
+            {
+              "id": "1.2.a",
+              "title": "Boot methods",
+              "details": [
+                "Universal Serial Bus (USB)",
+                "Network",
+                "Solid-state/flash drives",
+                "Internet-based",
+                "External/hot-swappable drive",
+                "Internal hard drive (partition)",
+                "Multiboot"
+              ]
+            },
+            {
+              "id": "1.2.b",
+              "title": "Types of installations",
+              "details": [
+                "Clean install",
+                "Upgrade",
+                "Image deployment",
+                "Remote network installation",
+                "Zero-touch deployment",
+                "Recovery partition",
+                "Repair installation",
+                "Other considerations",
+                "Other considerations > Third-party drivers"
+              ]
+            },
+            {
+              "id": "1.2.c",
+              "title": "Partitioning",
+              "details": [
+                "GUID [globally unique identifier] Partition Table (GPT)",
+                "Master boot record (MBR)"
+              ]
+            },
+            {
+              "id": "1.2.d",
+              "title": "Drive format"
+            },
+            {
+              "id": "1.2.e",
+              "title": "Upgrade considerations",
+              "details": [
+                "Backup files and user preferences",
+                "Application and driver support/backward compatibility",
+                "Hardware compatibility"
+              ]
+            },
+            {
+              "id": "1.2.f",
+              "title": "Feature updates",
+              "details": [
+                "Product life cycle"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1.3",
+          "title": "Compare and contrast basic features of Microsoft Windows editions.",
+          "subobjectives": [
+            {
+              "id": "1.3.a",
+              "title": "Windows 10 editions",
+              "details": [
+                "Home",
+                "Pro",
+                "Pro for Workstations",
+                "Enterprise"
+              ]
+            },
+            {
+              "id": "1.3.b",
+              "title": "Windows 11 editions",
+              "details": [
+                "Home",
+                "Pro",
+                "Enterprise"
+              ]
+            },
+            {
+              "id": "1.3.c",
+              "title": "N versions"
+            },
+            {
+              "id": "1.3.d",
+              "title": "Feature differences",
+              "details": [
+                "Domain vs. workgroup",
+                "Desktop styles/user interface",
+                "Availability of Remote Desktop Protocol (RDP)",
+                "Random-access memory (RAM) support limitations",
+                "BitLocker",
+                "gpedit.msc"
+              ]
+            },
+            {
+              "id": "1.3.e",
+              "title": "Upgrade paths",
+              "details": [
+                "In-place upgrade",
+                "Clean install"
+              ]
+            },
+            {
+              "id": "1.3.f",
+              "title": "Hardware requirements",
+              "details": [
+                "Trusted Platform Module (TPM)",
+                "Unified Extensible Firmware Interface (UEFI)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1.4",
+          "title": "Given a scenario, use Microsoft Windows operating system features and tools.",
+          "subobjectives": [
+            {
+              "id": "1.4.a",
+              "title": "Task Manager",
+              "details": [
+                "Services",
+                "Startup",
+                "Performance",
+                "Processes",
+                "Users"
+              ]
+            },
+            {
+              "id": "1.4.b",
+              "title": "Microsoft Management Console (MMC) snap-in",
+              "details": [
+                "Event Viewer (eventvwr.msc)",
+                "Disk Management (diskmgmt.msc)",
+                "Task Scheduler (taskschd.msc)",
+                "Device Manager (devmgmt.msc)",
+                "Certificate Manager (certmgr.msc)",
+                "Local User and Groups (lusrmgr.msc)",
+                "Performance Monitor (perfmon.msc)",
+                "Group Policy Editor (gpedit.msc)"
+              ]
+            },
+            {
+              "id": "1.4.c",
+              "title": "Additional tools",
+              "details": [
+                "System Information (msinfo32.exe)",
+                "Resource Monitor (resmon.exe)",
+                "System Configuration (msconfig.exe)",
+                "Disk Cleanup (cleanmgr.exe)",
+                "Disk Defragment (dfrgui.exe)",
+                "Registry Editor (regedit.exe)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1.5",
+          "title": "Given a scenario, use the appropriate Microsoft command-line tools.",
+          "subobjectives": [
+            {
+              "id": "1.5.a",
+              "title": "Navigation",
+              "details": [
+                "cd",
+                "dir"
+              ]
+            },
+            {
+              "id": "1.5.b",
+              "title": "Network",
+              "details": [
+                "ipconfig",
+                "ping",
+                "netstat",
+                "nslookup",
+                "net use",
+                "tracert",
+                "pathping"
+              ]
+            },
+            {
+              "id": "1.5.c",
+              "title": "Disk management",
+              "details": [
+                "chkdsk",
+                "format",
+                "diskpart"
+              ]
+            },
+            {
+              "id": "1.5.d",
+              "title": "File management",
+              "details": [
+                "md",
+                "rmdir",
+                "robocopy"
+              ]
+            },
+            {
+              "id": "1.5.e",
+              "title": "Informational",
+              "details": [
+                "hostname",
+                "net user",
+                "winver",
+                "whoami",
+                "[command name] /?"
+              ]
+            },
+            {
+              "id": "1.5.f",
+              "title": "OS management",
+              "details": [
+                "gpupdate",
+                "gpresult",
+                "sfc"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1.6",
+          "title": "Given a scenario, configure Microsoft Windows settings.",
+          "subobjectives": [
+            {
+              "id": "1.6.a",
+              "title": "Internet Options"
+            },
+            {
+              "id": "1.6.b",
+              "title": "Devices and Printers"
+            },
+            {
+              "id": "1.6.c",
+              "title": "Program and Features"
+            },
+            {
+              "id": "1.6.d",
+              "title": "Network and Sharing Center"
+            },
+            {
+              "id": "1.6.e",
+              "title": "System"
+            },
+            {
+              "id": "1.6.f",
+              "title": "Windows Defender Firewall"
+            },
+            {
+              "id": "1.6.g",
+              "title": "Mail"
+            },
+            {
+              "id": "1.6.h",
+              "title": "Sound"
+            },
+            {
+              "id": "1.6.i",
+              "title": "User Accounts"
+            },
+            {
+              "id": "1.6.j",
+              "title": "Device Manager"
+            },
+            {
+              "id": "1.6.k",
+              "title": "Indexing Options"
+            },
+            {
+              "id": "1.6.l",
+              "title": "Administrative Tools"
+            },
+            {
+              "id": "1.6.m",
+              "title": "File Explorer Options",
+              "details": [
+                "View hidden files",
+                "Hide extensions",
+                "General options",
+                "View options"
+              ]
+            },
+            {
+              "id": "1.6.n",
+              "title": "Power Options",
+              "details": [
+                "Hibernate",
+                "Power plans",
+                "Sleep/suspend",
+                "Standby",
+                "Choose what closing the lid does",
+                "Turn on fast startup",
+                "USB selective suspend"
+              ]
+            },
+            {
+              "id": "1.6.o",
+              "title": "Ease of Access"
+            },
+            {
+              "id": "1.6.p",
+              "title": "Time and Language"
+            },
+            {
+              "id": "1.6.q",
+              "title": "Update and Security"
+            },
+            {
+              "id": "1.6.r",
+              "title": "Personalization"
+            },
+            {
+              "id": "1.6.s",
+              "title": "Apps"
+            },
+            {
+              "id": "1.6.t",
+              "title": "Privacy"
+            },
+            {
+              "id": "1.6.u",
+              "title": "System"
+            },
+            {
+              "id": "1.6.v",
+              "title": "Devices"
+            },
+            {
+              "id": "1.6.w",
+              "title": "Network and Internet"
+            },
+            {
+              "id": "1.6.x",
+              "title": "Gaming"
+            },
+            {
+              "id": "1.6.y",
+              "title": "Accounts"
+            }
+          ]
+        },
+        {
+          "id": "1.7",
+          "title": "Given a scenario, configure Microsoft Windows networking features on a client/desktop.",
+          "subobjectives": [
+            {
+              "id": "1.7.a",
+              "title": "Domain joined vs. workgroup",
+              "details": [
+                "Shared resources",
+                "Printers",
+                "File servers",
+                "Mapped drives"
+              ]
+            },
+            {
+              "id": "1.7.b",
+              "title": "Local OS firewall settings",
+              "details": [
+                "Application restrictions and exceptions",
+                "Configuration"
+              ]
+            },
+            {
+              "id": "1.7.c",
+              "title": "Client network configuration",
+              "details": [
+                "Internet Protocol (IP) addressing scheme",
+                "Domain Name System (DNS) settings",
+                "Subnet mask",
+                "Gateway",
+                "Static vs. dynamic"
+              ]
+            },
+            {
+              "id": "1.7.d",
+              "title": "Establish network connections",
+              "details": [
+                "Virtual private network (VPN)",
+                "Wireless",
+                "Wired",
+                "Wireless wide area network (WWAN)/cellular network"
+              ]
+            },
+            {
+              "id": "1.7.e",
+              "title": "Proxy settings"
+            },
+            {
+              "id": "1.7.f",
+              "title": "Public network vs. private network"
+            },
+            {
+              "id": "1.7.g",
+              "title": "File Explorer navigation–network paths"
+            },
+            {
+              "id": "1.7.h",
+              "title": "Metered connections and limitations"
+            }
+          ]
+        },
+        {
+          "id": "1.8",
+          "title": "Explain common features and tools of the macOS/desktop operating system.",
+          "subobjectives": [
+            {
+              "id": "1.8.a",
+              "title": "Installation and uninstallation of applications",
+              "details": [
+                "File types",
+                "File types > .dmg",
+                "File types > .pkg",
+                "File types > .app",
+                "App Store",
+                "Uninstallation process"
+              ]
+            },
+            {
+              "id": "1.8.b",
+              "title": "System folders",
+              "details": [
+                "/Applications",
+                "/Users",
+                "/Library",
+                "/System",
+                "/Users/Library"
+              ]
+            },
+            {
+              "id": "1.8.c",
+              "title": "Apple ID and corporate restrictions"
+            },
+            {
+              "id": "1.8.d",
+              "title": "Best practices",
+              "details": [
+                "Backups",
+                "Antivirus",
+                "Updates/patches",
+                "Rapid Security Response (RSR)"
+              ]
+            },
+            {
+              "id": "1.8.e",
+              "title": "System Preferences",
+              "details": [
+                "Displays",
+                "Networks",
+                "Printers",
+                "Scanners",
+                "Privacy",
+                "Accessibility",
+                "Time Machine"
+              ]
+            },
+            {
+              "id": "1.8.f",
+              "title": "Features",
+              "details": [
+                "Multiple desktops",
+                "Mission Control",
+                "Keychain",
+                "Spotlight",
+                "iCloud",
+                "iCloud > iMessage",
+                "iCloud > FaceTime",
+                "iCloud > Drive",
+                "Gestures",
+                "Finder",
+                "Dock",
+                "Continuity"
+              ]
+            },
+            {
+              "id": "1.8.g",
+              "title": "Disk Utility"
+            },
+            {
+              "id": "1.8.h",
+              "title": "FileVault"
+            },
+            {
+              "id": "1.8.i",
+              "title": "Terminal"
+            },
+            {
+              "id": "1.8.j",
+              "title": "Force Quit"
+            }
+          ]
+        },
+        {
+          "id": "1.9",
+          "title": "Identify common features and tools of the Linux client/desktop operating system.",
+          "subobjectives": [
+            {
+              "id": "1.9.a",
+              "title": "File management",
+              "details": [
+                "ls",
+                "pwd",
+                "mv",
+                "cp",
+                "rm",
+                "chmod",
+                "chown",
+                "grep",
+                "find"
+              ]
+            },
+            {
+              "id": "1.9.b",
+              "title": "Filesystem management",
+              "details": [
+                "fsck",
+                "mount"
+              ]
+            },
+            {
+              "id": "1.9.c",
+              "title": "Administrative",
+              "details": [
+                "su",
+                "sudo"
+              ]
+            },
+            {
+              "id": "1.9.d",
+              "title": "Package management",
+              "details": [
+                "apt",
+                "dnf"
+              ]
+            },
+            {
+              "id": "1.9.e",
+              "title": "Network",
+              "details": [
+                "ip",
+                "ping",
+                "curl",
+                "dig",
+                "traceroute"
+              ]
+            },
+            {
+              "id": "1.9.f",
+              "title": "Informational",
+              "details": [
+                "man",
+                "cat",
+                "top",
+                "ps",
+                "du",
+                "df"
+              ]
+            },
+            {
+              "id": "1.9.g",
+              "title": "Text editors",
+              "details": [
+                "nano"
+              ]
+            },
+            {
+              "id": "1.9.h",
+              "title": "Common configuration files",
+              "details": [
+                "/etc/passwd",
+                "/etc/shadow",
+                "/etc/hosts",
+                "/etc/fstab",
+                "/etc/resolv.conf"
+              ]
+            },
+            {
+              "id": "1.9.i",
+              "title": "OS components",
+              "details": [
+                "systemd",
+                "kernel",
+                "bootloader"
+              ]
+            },
+            {
+              "id": "1.9.j",
+              "title": "Root account"
+            }
+          ]
+        },
+        {
+          "id": "1.10",
+          "title": "Given a scenario, install applications according to requirements.",
+          "subobjectives": [
+            {
+              "id": "1.10.a",
+              "title": "System requirements for applications",
+              "details": [
+                "32-bit vs. 64-bit dependent application requirements",
+                "Dedicated vs. integrated graphics card",
+                "Video random-access memory (VRAM) requirements",
+                "RAM requirements",
+                "Central processing unit (CPU) requirements",
+                "External hardware tokens",
+                "Storage requirements",
+                "Application to OS compatibility"
+              ]
+            },
+            {
+              "id": "1.10.b",
+              "title": "Distribution methods",
+              "details": [
+                "Physical media vs. mountable ISO file",
+                "Downloadable package",
+                "Image deployment"
+              ]
+            },
+            {
+              "id": "1.10.c",
+              "title": "Impact considerations for new applications",
+              "details": [
+                "Device",
+                "Network",
+                "Operation",
+                "Business"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1.11",
+          "title": "Given a scenario, install and configure cloud-based productivity tools.",
+          "subobjectives": [
+            {
+              "id": "1.11.a",
+              "title": "Email systems"
+            },
+            {
+              "id": "1.11.b",
+              "title": "Storage",
+              "details": [
+                "Sync/folder settings"
+              ]
+            },
+            {
+              "id": "1.11.c",
+              "title": "Collaboration tools",
+              "details": [
+                "Spreadsheets",
+                "Videoconferencing",
+                "Presentation tools",
+                "Word processing tools",
+                "Instant messaging"
+              ]
+            },
+            {
+              "id": "1.11.d",
+              "title": "Identity synchronization"
+            },
+            {
+              "id": "1.11.e",
+              "title": "Licensing assignment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.0",
+      "title": "Security",
+      "weight": 28,
+      "objectives": [
+        {
+          "id": "2.1",
+          "title": "Summarize various security measures and their purposes.",
+          "subobjectives": [
+            {
+              "id": "2.1.a",
+              "title": "Physical security",
+              "details": [
+                "Bollards",
+                "Access control vestibule",
+                "Badge reader",
+                "Video surveillance",
+                "Alarm systems",
+                "Motion sensors",
+                "Door locks",
+                "Equipment locks",
+                "Security guards",
+                "Fences"
+              ]
+            },
+            {
+              "id": "2.1.b",
+              "title": "Physical access security",
+              "details": [
+                "Key fobs",
+                "Smart cards",
+                "Mobile digital key",
+                "Keys",
+                "Biometrics",
+                "Biometrics > Retina scanner",
+                "Biometrics > Fingerprint scanner",
+                "Biometrics > Palm print scanner",
+                "Biometrics > Facial recognition technology (FRT)",
+                "Biometrics > Voice recognition technology",
+                "Lighting",
+                "Magnetometers"
+              ]
+            },
+            {
+              "id": "2.1.c",
+              "title": "Logical security",
+              "details": [
+                "Principle of least privilege",
+                "Zero Trust model",
+                "Access control lists (ACLs)",
+                "Multifactor authentication (MFA)",
+                "Multifactor authentication (MFA) > Email",
+                "Multifactor authentication (MFA) > Hardware token",
+                "Multifactor authentication (MFA) > Authenticator application",
+                "Multifactor authentication (MFA) > Short Message Service (SMS)",
+                "Multifactor authentication (MFA) > Voice call",
+                "Multifactor authentication (MFA) > Time-based one-time password (TOTP)",
+                "Multifactor authentication (MFA) > One-time password/passcode (OTP)",
+                "Security Assertions Markup Language (SAML)",
+                "Single sign-on (SSO)",
+                "Just-in-time access",
+                "Just-in-time access > Privileged access management (PAM)",
+                "Mobile device management (MDM)",
+                "Data loss prevention (DLP)",
+                "Identity access management (IAM)",
+                "Directory services"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2.2",
+          "title": "Given a scenario, configure and apply basic Microsoft Windows OS security settings.",
+          "subobjectives": [
+            {
+              "id": "2.2.a",
+              "title": "Defender Antivirus",
+              "details": [
+                "Activate/deactivate",
+                "Update definitions"
+              ]
+            },
+            {
+              "id": "2.2.b",
+              "title": "Firewall",
+              "details": [
+                "Activate/deactivate",
+                "Port security",
+                "Application security"
+              ]
+            },
+            {
+              "id": "2.2.c",
+              "title": "User and groups",
+              "details": [
+                "Local vs. Microsoft account",
+                "Standard account",
+                "Administrator",
+                "Guest user",
+                "Power user"
+              ]
+            },
+            {
+              "id": "2.2.d",
+              "title": "Log-in OS options",
+              "details": [
+                "Username and password",
+                "Personal identification number (PIN)",
+                "Fingerprint",
+                "Facial recognition",
+                "SSO",
+                "Passwordless/Windows Hello"
+              ]
+            },
+            {
+              "id": "2.2.e",
+              "title": "NTFS vs. share permissions",
+              "details": [
+                "File and folder attributes",
+                "Inheritance"
+              ]
+            },
+            {
+              "id": "2.2.f",
+              "title": "Run as administrator vs. standard user"
+            },
+            {
+              "id": "2.2.g",
+              "title": "User Account Control (UAC)"
+            },
+            {
+              "id": "2.2.h",
+              "title": "BitLocker"
+            },
+            {
+              "id": "2.2.i",
+              "title": "BitLocker-To-Go"
+            },
+            {
+              "id": "2.2.j",
+              "title": "Encrypting File System (EFS)"
+            },
+            {
+              "id": "2.2.k",
+              "title": "Active Directory",
+              "details": [
+                "Joining domain",
+                "Assigning log-in script",
+                "Moving objects within organizational units",
+                "Assigning home folders",
+                "Applying Group Policy",
+                "Selecting security groups",
+                "Configuring folder redirection"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2.3",
+          "title": "Compare and contrast wireless security protocols and authentication methods.",
+          "subobjectives": [
+            {
+              "id": "2.3.a",
+              "title": "Protocols and encryption",
+              "details": [
+                "Wi-Fi Protected Access 2 (WPA2)",
+                "WPA3",
+                "Temporal Key Integrity Protocol (TKIP)",
+                "Advanced Encryption Standard (AES)"
+              ]
+            },
+            {
+              "id": "2.3.b",
+              "title": "Authentication",
+              "details": [
+                "Remote Authentication Dial-in User Service (RADIUS)",
+                "Terminal Access Controller Access-control System (TACACS+)",
+                "Kerberos",
+                "Multifactor"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2.4",
+          "title": "Summarize types of malware and tools/methods for detection, removal, and prevention.",
+          "subobjectives": [
+            {
+              "id": "2.4.a",
+              "title": "Malware",
+              "details": [
+                "Trojan",
+                "Rootkit",
+                "Virus",
+                "Spyware",
+                "Ransomware",
+                "Keylogger",
+                "Boot sector virus",
+                "Cryptominer",
+                "Stalkerware",
+                "Fileless"
+              ]
+            },
+            {
+              "id": "2.4.b",
+              "title": "Adware",
+              "details": [
+                "Potentially unwanted program (PUP)"
+              ]
+            },
+            {
+              "id": "2.4.c",
+              "title": "Tools and methods",
+              "details": [
+                "Recovery console",
+                "Endpoint detection and response (EDR)",
+                "Managed detection and response (MDR)",
+                "Extended detection and response (XDR)",
+                "Antivirus",
+                "Anti-malware",
+                "Email security gateway",
+                "Software firewalls",
+                "User education regarding common threats",
+                "User education regarding common threats > Antiphishing training",
+                "OS reinstallation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2.5",
+          "title": "Compare and contrast common social engineering attacks, threats, and vulnerabilities.",
+          "subobjectives": [
+            {
+              "id": "2.5.a",
+              "title": "Social engineering",
+              "details": [
+                "Phishing",
+                "Phishing > Vishing",
+                "Phishing > Smishing",
+                "Phishing > QR code phishing",
+                "Phishing > Spear phishing",
+                "Phishing > Whaling",
+                "Shoulder surfing",
+                "Tailgating",
+                "Impersonation",
+                "Dumpster diving"
+              ]
+            },
+            {
+              "id": "2.5.b",
+              "title": "Threats",
+              "details": [
+                "Denial of service (DoS)",
+                "Distributed denial of service (DDoS)",
+                "Evil twin",
+                "Zero-day attack",
+                "Spoofing",
+                "On-path attack",
+                "Brute-force attack",
+                "Dictionary attack",
+                "Insider threat",
+                "Structured Query Language (SQL) injection",
+                "Cross-site scripting (XSS)",
+                "Business email compromise (BEC)",
+                "Supply chain/pipeline attack"
+              ]
+            },
+            {
+              "id": "2.5.c",
+              "title": "Vulnerabilities",
+              "details": [
+                "Non-compliant systems",
+                "Unpatched systems",
+                "Unprotected systems (missing antivirus/missing firewall)",
+                "EOL",
+                "Bring your own device (BYOD)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2.6",
+          "title": "Given a scenario, implement procedures for basic small office/home office (SOHO) malware removal.",
+          "subobjectives": [
+            {
+              "id": "2.6.a",
+              "title": "Investigate and verify malware symptoms."
+            },
+            {
+              "id": "2.6.b",
+              "title": "Quarantine infected system."
+            },
+            {
+              "id": "2.6.c",
+              "title": "Disable System Restore in Windows Home."
+            },
+            {
+              "id": "2.6.d",
+              "title": "Remediate infected systems."
+            },
+            {
+              "id": "2.6.e",
+              "title": "Update anti-malware software."
+            },
+            {
+              "id": "2.6.f",
+              "title": "Scan and removal techniques (e.g., safe mode, preinstallation environment)"
+            },
+            {
+              "id": "2.6.g",
+              "title": "Reimage/reinstall."
+            },
+            {
+              "id": "2.6.h",
+              "title": "Schedule scans and run updates."
+            },
+            {
+              "id": "2.6.i",
+              "title": "Enable System Restore and create a restore point in Windows Home."
+            },
+            {
+              "id": "2.6.j",
+              "title": "Educate the end user."
+            }
+          ]
+        },
+        {
+          "id": "2.7",
+          "title": "Given a scenario, apply workstation security options and hardening techniques.",
+          "subobjectives": [
+            {
+              "id": "2.7.a",
+              "title": "Data-at-rest encryption"
+            },
+            {
+              "id": "2.7.b",
+              "title": "Password considerations",
+              "details": [
+                "Length",
+                "Character types",
+                "Uniqueness",
+                "Complexity",
+                "Expiration"
+              ]
+            },
+            {
+              "id": "2.7.c",
+              "title": "Basic input/output system (BIOS)/Unified Extensible Firmware Interface (UEFI) passwords"
+            },
+            {
+              "id": "2.7.d",
+              "title": "End-user best practices",
+              "details": [
+                "Use screensaver locks",
+                "Log off when not in use",
+                "Secure/protect critical hardware (e.g., laptops)",
+                "Secure personally identifiable information (PII) and passwords",
+                "Use password managers"
+              ]
+            },
+            {
+              "id": "2.7.e",
+              "title": "Account management",
+              "details": [
+                "Restrict user permissions",
+                "Restrict log-in times",
+                "Disable guest account",
+                "Use failed attempts lockout",
+                "Use timeout/screen lock",
+                "Apply account expiration dates"
+              ]
+            },
+            {
+              "id": "2.7.f",
+              "title": "Change default administrator’s user account/password"
+            },
+            {
+              "id": "2.7.g",
+              "title": "Disable AutoRun"
+            },
+            {
+              "id": "2.7.h",
+              "title": "Disable unused services"
+            }
+          ]
+        },
+        {
+          "id": "2.8",
+          "title": "Given a scenario, apply common methods for securing mobile devices.",
+          "subobjectives": [
+            {
+              "id": "2.8.a",
+              "title": "Hardening techniques",
+              "details": [
+                "Device encryption",
+                "Screen locks",
+                "Screen locks > Facial recognition",
+                "Screen locks > PIN codes",
+                "Screen locks > Fingerprint",
+                "Screen locks > Pattern",
+                "Screen locks > Swipe",
+                "Configuration profiles"
+              ]
+            },
+            {
+              "id": "2.8.b",
+              "title": "Patch management",
+              "details": [
+                "OS updates",
+                "Application updates"
+              ]
+            },
+            {
+              "id": "2.8.c",
+              "title": "Endpoint security software",
+              "details": [
+                "Antivirus",
+                "Anti-malware",
+                "Content filtering"
+              ]
+            },
+            {
+              "id": "2.8.d",
+              "title": "Locator applications"
+            },
+            {
+              "id": "2.8.e",
+              "title": "Remote wipes"
+            },
+            {
+              "id": "2.8.f",
+              "title": "Remote backup applications"
+            },
+            {
+              "id": "2.8.g",
+              "title": "Failed log-in attempts restrictions"
+            },
+            {
+              "id": "2.8.h",
+              "title": "Policies and procedures",
+              "details": [
+                "MDM",
+                "BYOD vs. corporate-owned devices",
+                "Profile security requirements"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2.9",
+          "title": "Compare and contrast common data destruction and disposal methods.",
+          "subobjectives": [
+            {
+              "id": "2.9.a",
+              "title": "Physical destruction of hard drives",
+              "details": [
+                "Drilling",
+                "Shredding",
+                "Degaussing",
+                "Incineration"
+              ]
+            },
+            {
+              "id": "2.9.b",
+              "title": "Recycling or repurposing best practices",
+              "details": [
+                "Erasing/wiping",
+                "Low-level formatting",
+                "Standard formatting"
+              ]
+            },
+            {
+              "id": "2.9.c",
+              "title": "Outsourcing concepts",
+              "details": [
+                "Third-party vendor",
+                "Certification of destruction/recycling"
+              ]
+            },
+            {
+              "id": "2.9.d",
+              "title": "Regulatory and environmental requirements"
+            }
+          ]
+        },
+        {
+          "id": "2.10",
+          "title": "Given a scenario, apply security settings on SOHO wireless and wired networks.",
+          "subobjectives": [
+            {
+              "id": "2.10.a",
+              "title": "Router settings",
+              "details": [
+                "Change default passwords",
+                "IP filtering",
+                "Firmware updates",
+                "Content filtering",
+                "Physical placement/secure locations",
+                "Universal Plug and Play (UPnP)",
+                "Screened subnet",
+                "Configure secure management access"
+              ]
+            },
+            {
+              "id": "2.10.b",
+              "title": "Wireless specific",
+              "details": [
+                "Changing the service set identifier (SSID)",
+                "Disabling SSID broadcast",
+                "Encryption settings",
+                "Configuring guest access"
+              ]
+            },
+            {
+              "id": "2.10.c",
+              "title": "Firewall settings",
+              "details": [
+                "Disabling unused ports",
+                "Port forwarding/mapping"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2.11",
+          "title": "Given a scenario, configure relevant security settings in a browser.",
+          "subobjectives": [
+            {
+              "id": "2.11.a",
+              "title": "Browser download/installation",
+              "details": [
+                "Trusted sources",
+                "Trusted sources > Hashing",
+                "Untrusted sources"
+              ]
+            },
+            {
+              "id": "2.11.b",
+              "title": "Browser patching"
+            },
+            {
+              "id": "2.11.c",
+              "title": "Extensions and plug-ins",
+              "details": [
+                "Trusted sources",
+                "Untrusted sources"
+              ]
+            },
+            {
+              "id": "2.11.d",
+              "title": "Password managers"
+            },
+            {
+              "id": "2.11.e",
+              "title": "Secure connections/sites–valid certificates"
+            },
+            {
+              "id": "2.11.f",
+              "title": "Settings",
+              "details": [
+                "Pop-up blocker",
+                "Clearing browsing data",
+                "Clearing cache",
+                "Private-browsing mode",
+                "Sign-in/browser data synchronization",
+                "Ad blockers",
+                "Proxy",
+                "Secure DNS"
+              ]
+            },
+            {
+              "id": "2.11.g",
+              "title": "Browser feature management",
+              "details": [
+                "Enable/disable",
+                "Enable/disable > Plug-ins",
+                "Enable/disable > Extensions",
+                "Enable/disable > Features"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.0",
+      "title": "Software Troubleshooting",
+      "weight": 23,
+      "objectives": [
+        {
+          "id": "3.1",
+          "title": "Given a scenario, troubleshoot common Windows OS issues.",
+          "subobjectives": [
+            {
+              "id": "3.1.a",
+              "title": "Blue screen of death (BSOD)"
+            },
+            {
+              "id": "3.1.b",
+              "title": "Degraded performance"
+            },
+            {
+              "id": "3.1.c",
+              "title": "Boot issues"
+            },
+            {
+              "id": "3.1.d",
+              "title": "Frequent shutdowns"
+            },
+            {
+              "id": "3.1.e",
+              "title": "Services not starting"
+            },
+            {
+              "id": "3.1.f",
+              "title": "Applications crashing"
+            },
+            {
+              "id": "3.1.g",
+              "title": "Low memory warnings"
+            },
+            {
+              "id": "3.1.h",
+              "title": "USB controller resource warnings"
+            },
+            {
+              "id": "3.1.i",
+              "title": "System instability"
+            },
+            {
+              "id": "3.1.j",
+              "title": "No OS found"
+            },
+            {
+              "id": "3.1.k",
+              "title": "Slow profile load"
+            },
+            {
+              "id": "3.1.l",
+              "title": "Time drift"
+            }
+          ]
+        },
+        {
+          "id": "3.2",
+          "title": "Given a scenario, troubleshoot common mobile OS and application issues.",
+          "subobjectives": [
+            {
+              "id": "3.2.a",
+              "title": "Application fails to launch"
+            },
+            {
+              "id": "3.2.b",
+              "title": "Application fails to close/crashes"
+            },
+            {
+              "id": "3.2.c",
+              "title": "Application fails to update"
+            },
+            {
+              "id": "3.2.d",
+              "title": "Application fails to install"
+            },
+            {
+              "id": "3.2.e",
+              "title": "Slow to respond"
+            },
+            {
+              "id": "3.2.f",
+              "title": "OS fails to update"
+            },
+            {
+              "id": "3.2.g",
+              "title": "Battery life issues"
+            },
+            {
+              "id": "3.2.h",
+              "title": "Random reboots"
+            },
+            {
+              "id": "3.2.i",
+              "title": "Connectivity issues",
+              "details": [
+                "Bluetooth",
+                "Wi-Fi",
+                "Near-field communication (NFC)"
+              ]
+            },
+            {
+              "id": "3.2.j",
+              "title": "Screen does not autorotate"
+            }
+          ]
+        },
+        {
+          "id": "3.3",
+          "title": "Given a scenario, troubleshoot common mobile OS and application security issues.",
+          "subobjectives": [
+            {
+              "id": "3.3.a",
+              "title": "Security concerns",
+              "details": [
+                "Application source/unofficial application stores",
+                "Developer mode",
+                "Root access/jailbreak",
+                "Unauthorized/malicious application",
+                "Unauthorized/malicious application > Application spoofing"
+              ]
+            },
+            {
+              "id": "3.3.b",
+              "title": "Common symptoms",
+              "details": [
+                "High network traffic",
+                "Degraded response time",
+                "Data-usage limit notification",
+                "Limited internet connectivity",
+                "No internet connectivity",
+                "High number of ads",
+                "Fake security warnings",
+                "Unexpected application behavior",
+                "Leaked personal files/data"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "3.4",
+          "title": "Given a scenario, troubleshoot common personal computer (PC) security issues.",
+          "subobjectives": [
+            {
+              "id": "3.4.a",
+              "title": "Common symptoms",
+              "details": [
+                "Unable to access the network",
+                "Desktop alerts",
+                "False alerts regarding antivirus protection",
+                "Altered system or personal files",
+                "Altered system or personal files > Missing/renamed files",
+                "Altered system or personal files > Inability to access files",
+                "Unwanted notifications within the OS",
+                "OS updates failures"
+              ]
+            },
+            {
+              "id": "3.4.b",
+              "title": "Browser-related symptoms",
+              "details": [
+                "Random/frequent pop-ups",
+                "Certificate warnings",
+                "Redirection",
+                "Degraded browser performance"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4.0",
+      "title": "Operational Procedures",
+      "weight": 21,
+      "objectives": [
+        {
+          "id": "4.1",
+          "title": "Given a scenario, implement best practices associated with documentation and support systems information management.",
+          "subobjectives": [
+            {
+              "id": "4.1.a",
+              "title": "Ticketing systems",
+              "details": [
+                "User information",
+                "Device information",
+                "Description of issues",
+                "Categories",
+                "Severity",
+                "Escalation levels",
+                "Clear, concise written communication",
+                "Clear, concise written communication > Issue description",
+                "Clear, concise written communication > Progress notes",
+                "Clear, concise written communication > Issue resolution"
+              ]
+            },
+            {
+              "id": "4.1.b",
+              "title": "Asset management",
+              "details": [
+                "Inventory lists",
+                "Configuration management database (CMDB)",
+                "Asset tags and IDs",
+                "Procurement life cycle",
+                "Warranty and licensing",
+                "Assigned users"
+              ]
+            },
+            {
+              "id": "4.1.c",
+              "title": "Types of documents",
+              "details": [
+                "Incident reports",
+                "Standard operating procedures (SOPs)",
+                "Standard operating procedures (SOPs) > Software package custom installation procedure",
+                "New user/onboarding setup checklist",
+                "User off-boarding checklist",
+                "Service-level agreements (SLAs)",
+                "Service-level agreements (SLAs) > Internal",
+                "Service-level agreements (SLAs) > External/third-party",
+                "Knowledge base/articles"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "4.2",
+          "title": "Given a scenario, apply change management procedures.",
+          "subobjectives": [
+            {
+              "id": "4.2.a",
+              "title": "Documented business processes",
+              "details": [
+                "Rollback plan",
+                "Backup plan",
+                "Sandbox testing",
+                "Responsible staff members"
+              ]
+            },
+            {
+              "id": "4.2.b",
+              "title": "Change management",
+              "details": [
+                "Request forms",
+                "Purpose of the change",
+                "Scope of the change",
+                "Change type",
+                "Change type > Standard change",
+                "Change type > Normal change",
+                "Change type > Emergency change",
+                "Date and time of change",
+                "Date and time of change > Change freeze",
+                "Date and time of change > Maintenance windows",
+                "Affected systems/impact",
+                "Risk analysis",
+                "Risk analysis > Risk level",
+                "Change board approvals",
+                "Implementation",
+                "Peer review",
+                "End-user acceptance"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "4.3",
+          "title": "Given a scenario, implement workstation backup and recovery methods.",
+          "subobjectives": [
+            {
+              "id": "4.3.a",
+              "title": "Backup",
+              "details": [
+                "Full",
+                "Incremental",
+                "Differential",
+                "Synthetic full"
+              ]
+            },
+            {
+              "id": "4.3.b",
+              "title": "Recovery",
+              "details": [
+                "In-place/overwrite",
+                "Alternative location"
+              ]
+            },
+            {
+              "id": "4.3.c",
+              "title": "Backup testing",
+              "details": [
+                "Frequency"
+              ]
+            },
+            {
+              "id": "4.3.d",
+              "title": "Backup rotation schemes",
+              "details": [
+                "Onsite vs. offsite",
+                "Grandfather-father-son (GFS)",
+                "3-2-1 backup rule"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "4.4",
+          "title": "Given a scenario, use common safety procedures.",
+          "subobjectives": [
+            {
+              "id": "4.4.a",
+              "title": "Electrostatic discharge (ESD) straps"
+            },
+            {
+              "id": "4.4.b",
+              "title": "ESD mats"
+            },
+            {
+              "id": "4.4.c",
+              "title": "Electrical safety",
+              "details": [
+                "Equipment grounding"
+              ]
+            },
+            {
+              "id": "4.4.d",
+              "title": "Proper component handling and storage"
+            },
+            {
+              "id": "4.4.e",
+              "title": "Cable management"
+            },
+            {
+              "id": "4.4.f",
+              "title": "Antistatic bags"
+            },
+            {
+              "id": "4.4.g",
+              "title": "Compliance with government regulations"
+            },
+            {
+              "id": "4.4.h",
+              "title": "Personal safety",
+              "details": [
+                "Disconnect power before repairing PC",
+                "Lifting techniques",
+                "Fire safety",
+                "Safety goggles",
+                "Air filter mask"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "4.5",
+          "title": "Summarize environmental impacts and local environment controls.",
+          "subobjectives": [
+            {
+              "id": "4.5.a",
+              "title": "Material safety data sheet (MSDS) documentation for handling and disposal",
+              "details": [
+                "Proper battery disposal",
+                "Proper toner disposal",
+                "Proper disposal of other devices and assets"
+              ]
+            },
+            {
+              "id": "4.5.b",
+              "title": "Temperature, humidity-level awareness, and proper ventilation",
+              "details": [
+                "Location/equipment placement",
+                "Dust cleanup",
+                "Compressed air/vacuums"
+              ]
+            },
+            {
+              "id": "4.5.c",
+              "title": "Power surges, brownouts, and blackouts",
+              "details": [
+                "Uninterruptible power supply (UPS)",
+                "Surge suppressor"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "4.6",
+          "title": "Explain the importance of prohibited content/activity and privacy, licensing, and policy concepts.",
+          "subobjectives": [
+            {
+              "id": "4.6.a",
+              "title": "Incident response",
+              "details": [
+                "Chain of custody",
+                "Informing management/law enforcement as necessary",
+                "Copy of drive (data integrity and preservation)",
+                "Incident documentation",
+                "Order of volatility"
+              ]
+            },
+            {
+              "id": "4.6.b",
+              "title": "Licensing/digital rights management (DRM)/end-user license agreement (EULA)",
+              "details": [
+                "Valid licenses",
+                "Perpetual license agreement",
+                "Personal-use license vs. corporate-use license",
+                "Open-source license"
+              ]
+            },
+            {
+              "id": "4.6.c",
+              "title": "Non-disclosure agreement (NDA)/mutual non-disclosure agreement (MNDA)"
+            },
+            {
+              "id": "4.6.d",
+              "title": "Regulated data",
+              "details": [
+                "Credit card payment information",
+                "Personal government-issued information",
+                "PII",
+                "Healthcare data",
+                "Data retention requirements"
+              ]
+            },
+            {
+              "id": "4.6.e",
+              "title": "Acceptable use policy (AUP)"
+            },
+            {
+              "id": "4.6.f",
+              "title": "Regulatory and business compliance requirements",
+              "details": [
+                "Splash screens"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "4.7",
+          "title": "Given a scenario, use proper communication techniques and professionalism.",
+          "subobjectives": [
+            {
+              "id": "4.7.a",
+              "title": "Present a professional appearance and wear appropriate attire.",
+              "details": [
+                "Match the required attire of the given environment.",
+                "Match the required attire of the given environment. > Formal",
+                "Match the required attire of the given environment. > Business casual"
+              ]
+            },
+            {
+              "id": "4.7.b",
+              "title": "Use proper language and avoid jargon, acronyms, and slang, when applicable."
+            },
+            {
+              "id": "4.7.c",
+              "title": "Maintain a positive attitude/project confidence."
+            },
+            {
+              "id": "4.7.d",
+              "title": "Actively listen and avoid interrupting the customer."
+            },
+            {
+              "id": "4.7.e",
+              "title": "Be culturally sensitive.",
+              "details": [
+                "Use appropriate professional titles and designations, when applicable."
+              ]
+            },
+            {
+              "id": "4.7.f",
+              "title": "Be on time (if late, contact the customer)."
+            },
+            {
+              "id": "4.7.g",
+              "title": "Avoid distractions.",
+              "details": [
+                "Personal calls",
+                "Texting/social media sites",
+                "Personal interruptions"
+              ]
+            },
+            {
+              "id": "4.7.h",
+              "title": "Appropriately deal with difficult customers or situations.",
+              "details": [
+                "Do not argue with customer and/or be defensive.",
+                "Avoid dismissing customer issues.",
+                "Avoid being judgmental.",
+                "Clarify customer statements (i.e., ask open-ended questions to narrow the scope of the issue, restate the issue, or question to verify understanding).",
+                "Use discretion and professionalism when discussing experiences/encounters."
+              ]
+            },
+            {
+              "id": "4.7.i",
+              "title": "Set and meet expectations/timeline and communicate status with the customer.",
+              "details": [
+                "Offer repair/replacement options, as needed.",
+                "Provide proper documentation on the services provided.",
+                "Follow up with customer/user at a later date to verify satisfaction."
+              ]
+            },
+            {
+              "id": "4.7.j",
+              "title": "Appropriately handle customers’ confidential and private materials.",
+              "details": [
+                "Located on a computer, desktop, printer, etc."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "4.8",
+          "title": "Explain the basics of scripting.",
+          "subobjectives": [
+            {
+              "id": "4.8.a",
+              "title": "Script file types",
+              "details": [
+                ".bat",
+                ".ps1",
+                ".vbs",
+                ".sh",
+                ".js",
+                ".py"
+              ]
+            },
+            {
+              "id": "4.8.b",
+              "title": "Use cases for scripting",
+              "details": [
+                "Basic automation",
+                "Restarting machines",
+                "Remapping network drives",
+                "Installation of applications",
+                "Automated backups",
+                "Gathering of information/data",
+                "Initiating updates"
+              ]
+            },
+            {
+              "id": "4.8.c",
+              "title": "Other considerations when using scripts",
+              "details": [
+                "Unintentionally introducing malware",
+                "Inadvertently changing system settings",
+                "Browser or system crashes due to mishandling of resources"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "4.9",
+          "title": "Given a scenario, use remote access technologies.",
+          "subobjectives": [
+            {
+              "id": "4.9.a",
+              "title": "Methods/tools",
+              "details": [
+                "RDP",
+                "VPN",
+                "Virtual network computer (VNC)",
+                "Secure Shell (SSH)",
+                "Remote monitoring and management (RMM)",
+                "Simple Protocol for Independent Computing Environments (SPICE)",
+                "Windows Remote Management (WinRM)",
+                "Third-party tools",
+                "Third-party tools > Screen-sharing software",
+                "Third-party tools > Videoconferencing software",
+                "Third-party tools > File transfer software",
+                "Third-party tools > Desktop management software"
+              ]
+            },
+            {
+              "id": "4.9.b",
+              "title": "Security considerations of each access method"
+            }
+          ]
+        },
+        {
+          "id": "4.10",
+          "title": "Explain basic concepts related to artificial intelligence (AI).",
+          "subobjectives": [
+            {
+              "id": "4.10.a",
+              "title": "Application integration"
+            },
+            {
+              "id": "4.10.b",
+              "title": "Policy",
+              "details": [
+                "Appropriate use",
+                "Plagiarism"
+              ]
+            },
+            {
+              "id": "4.10.c",
+              "title": "Limitations",
+              "details": [
+                "Bias",
+                "Hallucinations",
+                "Accuracy"
+              ]
+            },
+            {
+              "id": "4.10.d",
+              "title": "Private vs. public",
+              "details": [
+                "Data security",
+                "Data source",
+                "Data privacy"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
