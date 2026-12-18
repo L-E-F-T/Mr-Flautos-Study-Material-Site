@@ -18,9 +18,14 @@ initThemeToggle();
 
 // The unlock link opens on this page (lib/unlock.js). A dynamic import with a check, so a cached
 // older unlock.js without takeUnlockLinkOnly can never stop the home page from loading.
-import('../lib/unlock.js')
-  .then((m) => (typeof m.takeUnlockLinkOnly === 'function' ? m.takeUnlockLinkOnly(fetchJSON) : null))
-  .catch(() => {});
+// It also says which exams this device has unlocked, so an exam with only locked questions
+// (A+ Core 2) gets its Practice test button here; a locked device gets [] and sees no change.
+const unlockedExams = import('../lib/unlock.js')
+  .then(async (m) => {
+    if (typeof m.takeUnlockLinkOnly === 'function') await m.takeUnlockLinkOnly(fetchJSON);
+    return typeof m.unlockedExamIds === 'function' ? m.unlockedExamIds(fetchJSON) : [];
+  })
+  .catch(() => []);
 
 // Where the flashcards and practice pages save an exam's deck and its unfinished test.
 const deckKey = (examId) => `flashcards:${examId}`;
@@ -145,6 +150,12 @@ try {
       }
     })),
   ]).then((lists) => lists.map((entries) => new Map(entries)));
+
+  // Unlocked: an exam's locked questions count for its Practice test button.
+  for (const id of await unlockedExams) {
+    const has = available.get(id);
+    if (has && !has.questions) available.set(id, { ...has, questions: true });
+  }
 
   const list = document.getElementById('exam-list');
   const render = () => mount(list, exams.map((exam) => examCard(exam, available.get(exam.id), commands.get(exam.id))));

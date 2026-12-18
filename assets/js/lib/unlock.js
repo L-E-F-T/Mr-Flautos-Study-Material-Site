@@ -133,6 +133,24 @@ export async function takeUnlockLinkOnly(readJSON) {
 }
 
 /**
+ * The exams whose locked packs this device can open (its saved key passes the check), for the
+ * home page: an exam with only locked questions (A+ Core 2) still gets its Practice test button
+ * on an unlocked device. Resolves to [] when locked. Never throws.
+ */
+export async function unlockedExamIds(readJSON) {
+  try {
+    const keyBytes = savedKey();
+    if (!keyBytes || !hasWebCrypto()) return [];
+    const config = await readJSON(UNLOCK_PATH, { optional: true });
+    if (!config || unlockProblems(config).length > 0) return [];
+    if (await decryptText(keyBytes, config.check, checkAad(config.kdf.salt)) !== CHECK_TEXT) return [];
+    return config.exams.slice();
+  } catch {
+    return [];
+  }
+}
+
+/**
  * The locked packs of one exam, for bootExamPage. Resolves to
  *   { offered, unlocked, questionPacks, flashcardPacks, config }
  * offered: the exam has locked packs (the control is drawn). unlocked: this device's key
