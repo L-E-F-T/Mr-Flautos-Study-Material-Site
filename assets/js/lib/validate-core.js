@@ -14,6 +14,7 @@ import {
 } from './command-match.js';
 import { drawWeight, exhibitText, helpOff, isExtra, outputText, partnerIds, partnerQuestions, quotePartner } from './command-items.js';
 import { bankEntries, bankPath, loadCommandBank, toolOf, unlistedSwitches, usedSwitches } from './command-bank.js';
+import { UNLOCK_PATH, lockedFileProblems, lockedPath, unlockProblems } from './locked-format.js';
 
 export const MAX_QUOTE_WORDS = 40;
 const EXAM_STATUSES = ['live', 'planned', 'hidden'];
@@ -38,7 +39,7 @@ function checkDashes(warn, where, label, text) {
 
 /** Load and validate everything. readJSON follows the contract in content.js. */
 export async function validateAll(readJSON, { includePrivate = true } = {}) {
-  const report = { errors: [], warnings: [], exams: [], caseTable: null };
+  const report = { errors: [], warnings: [], exams: [], caseTable: null, locked: null };
   const error = (where, message) => report.errors.push({ where, message });
   const warn = (where, message) => report.warnings.push({ where, message });
 
@@ -140,7 +141,48 @@ export async function validateAll(readJSON, { includePrivate = true } = {}) {
     }
   }
 
+  report.locked = await checkLockedPacks(readJSON, registry, error);
   return report;
+}
+
+/**
+ * The encrypted exact-wording packs (lib/locked-format.js): data/unlock.json and each listed
+ * exam's locked.json, by shape only. Their plain packs are checked by tools/encrypt-exact.mjs
+ * before it encrypts them. Returns the ids of the exams with locked packs, or null.
+ */
+async function checkLockedPacks(readJSON, registry, error) {
+  let config;
+  try {
+    config = await readJSON(UNLOCK_PATH, { optional: true });
+  } catch (e) {
+    error(UNLOCK_PATH, e.message);
+    return null;
+  }
+  if (config === null) {
+    error(UNLOCK_PATH, 'Missing. Every flashcards and practice page asks for it. With no locked packs it is { "format": 1, "exams": [] }.');
+    return null;
+  }
+  const problems = unlockProblems(config);
+  for (const problem of problems) error(UNLOCK_PATH, problem);
+  const listed = Array.isArray(config.exams) ? config.exams.filter((id) => typeof id === 'string') : [];
+  for (const id of listed) {
+    const exam = registry.exams.find((e) => e.id === id);
+    if (!exam || exam.status !== 'live' || !nonEmptyString(exam.dataPath)) {
+      error(UNLOCK_PATH, `exams lists "${id}", which is not a live exam.`);
+      continue;
+    }
+    const path = lockedPath(exam);
+    let file;
+    try {
+      file = await readJSON(path, { optional: true });
+    } catch (e) {
+      error(path, e.message);
+      continue;
+    }
+    if (file === null) error(path, `Missing, though ${UNLOCK_PATH} lists ${id}. Run the encrypt script again.`);
+    else for (const problem of lockedFileProblems(file, id)) error(path, problem);
+  }
+  return problems.length ? null : listed;
 }
 
 function validateExam(exam, content, { error, warn, commandPacks = [], commandsError = null, bank = null, bankError = null }) {
@@ -1419,6 +1461,7 @@ export function caseTableLine(report) {
 /** Plain-text summary for the CLI. */
 export function formatReport(report) {
   const lines = [caseTableLine(report)];
+  if (report.locked) lines.push(`Locked packs (class password): ${report.locked.length ? report.locked.join(', ') : 'none'}`);
   for (const exam of report.exams) {
     const s = exam.stats;
     lines.push(`${exam.name} (${exam.code}): ${s.questions} questions (${s.multiAnswer} choose-two+), ${s.flashcards} flashcards, ${s.drafts} drafts, ${s.privateItems} lab-only, ${s.quotesMissing} questions missing a quote`);

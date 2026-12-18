@@ -10,6 +10,7 @@
 import { loadRegistry, loadExamContent, liveExams, findExam, itemsFromPacks, isPlaceholderPack, commandUnits, commandState } from './content.js';
 import { objectiveTaxonomy, unitTaxonomy, indexTaxonomy } from './taxonomy.js';
 import { h, mount } from './dom.js';
+import { loadLockedContent, mountUnlockControl } from './unlock.js';
 
 /** Browser implementation of readJSON for content.js. */
 export async function fetchJSON(path, { optional = false } = {}) {
@@ -177,7 +178,22 @@ export async function bootExamPage(mode) {
       return null;
     }
 
-    const content = await loadExamContent(fetchJSON, exam, { includePrivate: includePrivatePacks() });
+    // The locked (exact-wording) packs load beside the rest, and only on the flashcards and practice
+    // pages. loadLockedContent never throws, and a device that is not unlocked gets no packs from
+    // it, so without the class password the page is exactly as before (lib/unlock.js).
+    const [content, locked] = await Promise.all([
+      loadExamContent(fetchJSON, exam, { includePrivate: includePrivatePacks() }),
+      mode === 'commands' ? null : loadLockedContent(fetchJSON, exam).catch(() => null),
+    ]);
+    if (locked && locked.unlocked) {
+      content.questionPacks.push(...locked.questionPacks);
+      content.flashcardPacks.push(...locked.flashcardPacks);
+    }
+    try {
+      mountUnlockControl(locked);
+    } catch {
+      /* the control is extra: the page goes on without it */
+    }
     const placeholderContent = [...content.flashcardPacks, ...content.questionPacks].some(isPlaceholderPack);
     // The Command line page draws the banner itself, once, when its command packs are counted too.
     if (mode !== 'commands') showTestContentBanner(placeholderContent);

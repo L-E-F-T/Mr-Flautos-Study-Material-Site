@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Unlock settings (data/unlock.json)",
+  "description": "Which exams have exact-wording packs behind the class password, and how the key is made from the password. Written only by tools/encrypt-exact.mjs. The format is in assets/js/lib/locked-format.js.",
+  "type": "object",
+  "required": ["format", "exams"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "format": { "const": 1 },
+    "exams": { "type": "array", "uniqueItems": true, "items": { "type": "string" } },
+    "kdf": {
+      "type": "object",
+      "required": ["name", "hash", "iterations", "salt"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "const": "PBKDF2" },
+        "hash": { "const": "SHA-256" },
+        "iterations": { "type": "integer", "minimum": 100000 },
+        "salt": { "type": "string", "description": "base64, at least 16 bytes" }
+      }
+    },
+    "check": {
+      "type": "object",
+      "required": ["iv", "data"],
+      "additionalProperties": false,
+      "properties": {
+        "iv": { "type": "string", "description": "base64, 12 bytes" },
+        "data": { "type": "string", "description": "base64: a fixed text, encrypted, with its 16-byte tag" }
+      }
+    }
+  }
+}

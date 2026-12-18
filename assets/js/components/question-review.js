@@ -36,6 +36,10 @@ export function referenceBlock(ctx, item) {
     ref.quote
       ? h('blockquote', { class: 'reference-quote' }, `“${ref.quote}”`)
       : ctx.showDrafts ? h('p', { class: 'reference-missing' }, 'Quote not added yet.') : null,
+    // Only the exact-wording packs behind Unlock carry his sheet's explanation (lib/unlock.js).
+    typeof item.explanation === 'string' && item.explanation.trim()
+      ? h('p', { class: 'reference-explanation' }, item.explanation.trim())
+      : null,
   );
 }
 

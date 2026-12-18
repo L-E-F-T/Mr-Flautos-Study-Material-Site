@@ -49,6 +49,8 @@ const ICON_PATHS = {
   check: 'M4 12.5l5 5L20 6.5',
   x: 'M6 6l12 12M18 6L6 18',
   minus: 'M5 12h14',
+  lock: 'M6 11h12v10H6zM8.5 11V7.5a3.5 3.5 0 0 1 7 0V11',
+  unlock: 'M6 11h12v10H6zM8.5 11V7.5a3.5 3.5 0 0 1 6.9-0.8',
 };
 
 /**

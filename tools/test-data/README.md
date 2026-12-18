@@ -45,3 +45,13 @@ Start the preview server named `study-site-fixture` (`.claude/launch.json`). It 
 - Nothing here is ever copied into `data/` or into a pack, and no content is copied into here. A test item may name a published question or flashcard by its id, and nothing more.
 - Test ids use units 97 to 99 (`n-u99-c001`, `n-u99-v001`, `n-u98-c001`, `n-u97-c001`). No real unit is 97, 98, or 99.
 - Never put test data under `data/`, not even in a `private/` folder: port 8080 would read it.
+
+## Unlock (exact-wording packs behind the class password)
+
+Fake data for the Unlock control (`assets/js/lib/unlock.js`, the format in `assets/js/lib/locked-format.js`), on port 8091 only.
+
+- `ready/unlock.json` and `ready/network-plus/locked.json` are the encrypted test pack, written by `node tools/encrypt-exact.mjs --source tools/test-data/exact-source --data tools/test-data/ready`. Run that again after changing the source. On every other port the real `data/unlock.json` answers.
+- `exact-source/` holds the plain test pack the script reads: `network-plus/questions/unit-99-exact.json` (4 questions, `n-u99-q001` to `n-u99-q004`, each with a TEST explanation; 2 tagged to objective 2.3 and Unit 2.0, which have no published questions, and 2 to 1.1 and Unit 4.0) and `network-plus/flashcards/unit-99-exact-cards.json` (2 cards). Both are marked `"placeholder": true`, so the Test content banner shows when unlocked.
+- `exact-source/password.txt` is the fake class password, and `exact-source/unlock-link.txt` the fake unlock link the script writes beside it. Both open only this test pack.
+- Locked, port 8091 shows the real Network+ counts and an Unlock control in the footer of its flashcards and practice pages. Unlocked: 4 more questions, 2 more cards, objective 2.3 and Unit 2.0 no longer Coming soon.
+- The cookie's name carries the port (`certprep-unlock-8091`), so an unlock on a test port never reaches port 8080.

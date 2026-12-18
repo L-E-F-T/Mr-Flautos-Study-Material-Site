@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Locked packs of one exam (<dataPath>/locked.json)",
+  "description": "Every exact-wording pack of one exam, encrypted with the key from the class password (AES-GCM). Nothing in it is readable. Written only by tools/encrypt-exact.mjs. The format is in assets/js/lib/locked-format.js.",
+  "type": "object",
+  "required": ["format", "exam", "iv", "data"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "format": { "const": 1 },
+    "exam": { "type": "string" },
+    "iv": { "type": "string", "description": "base64, 12 bytes" },
+    "data": { "type": "string", "description": "base64: the encrypted packs and the 16-byte tag" }
+  }
+}
