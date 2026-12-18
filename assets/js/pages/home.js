@@ -16,6 +16,12 @@ import { discardButton } from '../components/discard-button.js';
 
 initThemeToggle();
 
+// The unlock link opens on this page (lib/unlock.js). A dynamic import with a check, so a cached
+// older unlock.js without takeUnlockLinkOnly can never stop the home page from loading.
+import('../lib/unlock.js')
+  .then((m) => (typeof m.takeUnlockLinkOnly === 'function' ? m.takeUnlockLinkOnly(fetchJSON) : null))
+  .catch(() => {});
+
 // Where the flashcards and practice pages save an exam's deck and its unfinished test.
 const deckKey = (examId) => `flashcards:${examId}`;
 const testKey = (examId) => `practice-run:${examId}`;

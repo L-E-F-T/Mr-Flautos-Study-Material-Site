@@ -273,7 +273,7 @@ console.log(samePassword
 // so it is written only beside the password file, never printed.
 if (lockedExams.length) {
   const linkKey = key.toString('base64').replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
-  const page = `practice.html?exam=${lockedExams[0].id}#ths-student=${linkKey}`;
+  const page = `index.html#ths-student=${linkKey}`; // the home page (his word, 2026-12-18)
   const linkFile = path.join(path.dirname(passwordFile), 'unlock-link.txt');
   await writeFile(linkFile, [
     'Unlock link: opening it once unlocks that device for about 30 days. Share it only with the class.',

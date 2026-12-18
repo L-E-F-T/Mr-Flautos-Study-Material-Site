@@ -117,6 +117,22 @@ window.addEventListener('hashchange', () => {
 });
 
 /**
+ * The home page takes the unlock link too (his word, 2026-12-18: the link opens on the home page).
+ * It saves the key for the whole site and takes "#ths-student=" out of the address bar; the
+ * course pages then load the locked packs. Never throws.
+ */
+export async function takeUnlockLinkOnly(readJSON) {
+  try {
+    if (!/^#(?:ths-student|unlock)=/.test(window.location.hash) || !hasWebCrypto()) return;
+    const config = await readJSON(UNLOCK_PATH, { optional: true });
+    if (!config || unlockProblems(config).length > 0) return;
+    await takeUnlockLink(config);
+  } catch {
+    /* the link is extra: the page goes on without it */
+  }
+}
+
+/**
  * The locked packs of one exam, for bootExamPage. Resolves to
  *   { offered, unlocked, questionPacks, flashcardPacks, config }
  * offered: the exam has locked packs (the control is drawn). unlocked: this device's key
