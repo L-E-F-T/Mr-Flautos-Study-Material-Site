@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Keeps the site out of search results: it is shared by link, not meant to be found. -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>CompTIA Cert Prep</title>
+  <!--
+    The locked view, for Mr. Flauto's checks (2026-12-18): this tab shows the site as a student
+    without the unlock link sees it, even on an unlocked device. locked/?off ends it; so does
+    closing the tab. It only sets a flag in this tab's sessionStorage (lib/unlock.js), then opens
+    the home page. The saved unlock is never touched.
+  -->
+  <script>
+    try {
+      if (/(^|[?&])off($|[=&])/.test(location.search.slice(1))) sessionStorage.removeItem('certprep-force-locked');
+      else sessionStorage.setItem('certprep-force-locked', '1');
+    } catch (e) { /* storage blocked: the home page opens as usual */ }
+    location.replace('../index.html');
+  </script>
+</head>
+<body>
+  <p><a href="../index.html">Home</a></p>
+</body>
+</html>

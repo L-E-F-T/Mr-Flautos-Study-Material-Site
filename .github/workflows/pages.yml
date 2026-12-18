@@ -76,7 +76,7 @@ jobs:
       - name: Assemble site
         run: |
           mkdir -p _site
-          cp -R ./*.html assets data _site/
+          cp -R ./*.html assets data locked _site/
           # Lab-only content never ships to the public site, even if it was committed by mistake.
           find _site/data -type d -name private -prune -exec rm -rf {} +
           find _site/data -name 'manifest.private.json' -delete

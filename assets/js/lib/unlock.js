@@ -42,7 +42,22 @@ function fromUrlSafe(text) {
   return base64 + '='.repeat((4 - (base64.length % 4)) % 4);
 }
 
+/**
+ * The locked view for this tab (his ask, 2026-12-18: see the site as a student without the link
+ * does, to check the regular content). locked/ sets it and locked/?off clears it; it lives in
+ * sessionStorage, so it ends with the tab and never touches the saved key.
+ */
+const FORCE_LOCKED = 'certprep-force-locked';
+function forcedLocked() {
+  try {
+    return window.sessionStorage.getItem(FORCE_LOCKED) === '1';
+  } catch {
+    return false;
+  }
+}
+
 function savedKey() {
+  if (forcedLocked()) return null;
   try {
     const name = `${cookieName()}=`;
     const entry = document.cookie.split(';').map((part) => part.trim()).find((part) => part.startsWith(name));
