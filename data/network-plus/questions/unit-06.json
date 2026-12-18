@@ -3915,6 +3915,27 @@
         "find": "command queries Google's public DNS"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q421" }
+    },
+    {
+      "id": "n-u06-q186",
+      "stem": "A clinic's backup software copies a large file to a remote server over TCP, and some segments are delayed and arrive after segments that were sent later. Which of the following lets the server place each late segment's data where it belongs in the file?",
+      "choices": [
+        { "id": "a", "text": "The checksum in each segment" },
+        { "id": "b", "text": "The acknowledgment number in each segment" },
+        { "id": "c", "text": "The sequence number in each segment" },
+        { "id": "d", "text": "The window size in each segment" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["6.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.2",
+        "title": "Transmission Control Protocol",
+        "quote": "",
+        "find": "receiver to rebuild the message"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q172" }
     }
   ]
 }
