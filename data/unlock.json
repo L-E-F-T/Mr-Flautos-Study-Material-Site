@@ -1,5 +1,19 @@
 {
   "$schema": "../schemas/unlock.schema.json",
   "format": 1,
-  "exams": []
+  "exams": [
+    "a-plus-core-1",
+    "network-plus",
+    "security-plus"
+  ],
+  "kdf": {
+    "name": "PBKDF2",
+    "hash": "SHA-256",
+    "iterations": 600000,
+    "salt": "H3+PhXkXzEp/LZ5WqmtaQA=="
+  },
+  "check": {
+    "iv": "7cUOh2SC/IJXOsRk",
+    "data": "6UdlAd7VjeddGo5mbr1hUNmLv824wH3pewN7W3MeXs2lvqzH3Q=="
+  }
 }

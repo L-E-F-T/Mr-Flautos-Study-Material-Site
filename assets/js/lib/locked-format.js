@@ -37,7 +37,9 @@ const UNLOCK_KEYS = ['$schema', 'format', 'exams', 'kdf', 'check'];
 const KDF_KEYS = ['name', 'hash', 'iterations', 'salt'];
 const BOX_KEYS = ['iv', 'data'];
 const LOCKED_KEYS = ['$schema', 'format', 'exam', 'iv', 'data'];
-const BASE64 = /^(?:[A-Za-z0-9+/]{4})*(?:[A-Za-z0-9+/]{2}==|[A-Za-z0-9+/]{3}=)?$/;
+// One flat character class, not a repeated group: a repeated group overflows the stack on a
+// multi-megabyte locked file in Chrome and Node. Padding only at the end, length a multiple of 4.
+const BASE64 = /^[A-Za-z0-9+/]*={0,2}$/;
 
 /** Where an exam's locked packs are, e.g. "data/network-plus/locked.json". */
 export function lockedPath(exam) {
@@ -54,7 +56,7 @@ export function examAad(examId, salt) {
 
 /** Strict base64 to bytes, or null when the text is not base64. */
 export function base64Bytes(text) {
-  if (typeof text !== 'string' || text.length === 0 || !BASE64.test(text)) return null;
+  if (typeof text !== 'string' || text.length === 0 || text.length % 4 !== 0 || !BASE64.test(text)) return null;
   const binary = atob(text);
   const bytes = new Uint8Array(binary.length);
   for (let i = 0; i < binary.length; i += 1) bytes[i] = binary.charCodeAt(i);
