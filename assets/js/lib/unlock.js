@@ -10,7 +10,7 @@
  * Unlocked, the key made from the password (never the password) is kept in a cookie for about
  * 30 days. The cookie's name carries the port, so the test ports (8081 to 8095) never share an
  * unlock with port 8080: browsers keep cookies by host, not by port. Lock deletes it.
- * The unlock link the encrypt script writes ("#unlock=<key>") does the same with no typing.
+ * The unlock link the encrypt script writes ("#ths-student=<key>"; the older "#unlock=<key>" still works) does the same with no typing.
  * Web Crypto works only on https and localhost, so elsewhere the control is not shown.
  * The file formats are in lib/locked-format.js; the encrypt script is tools/encrypt-exact.mjs.
  */
@@ -88,13 +88,13 @@ async function decryptText(keyBytes, box, aad) {
 }
 
 /**
- * The unlock link (tools/encrypt-exact.mjs writes it): "#unlock=<key>" at the end of the address.
+ * The unlock link (tools/encrypt-exact.mjs writes it): "#ths-student=<key>" at the end of the address (his name for it, 2026-12-18; "#unlock=<key>" links already shared still work).
  * The part after "#" never goes to a server. A key that opens the check is saved like a typed
- * password; the "#unlock=" part is then taken out of the address bar either way, so it is not
+ * password; the "#ths-student=" part is then taken out of the address bar either way, so it is not
  * left on screen or in the history.
  */
 async function takeUnlockLink(config) {
-  const match = window.location.hash.match(/^#unlock=([A-Za-z0-9_-]{43})$/);
+  const match = window.location.hash.match(/^#(?:ths-student|unlock)=([A-Za-z0-9_-]{43})$/);
   if (!match) return;
   try {
     window.history.replaceState(window.history.state, '', window.location.pathname + window.location.search);
@@ -113,7 +113,7 @@ async function takeUnlockLink(config) {
 // The link opened on the page it points to only changes the "#" part, which does not load the
 // page again: load it, so the link is read.
 window.addEventListener('hashchange', () => {
-  if (/^#unlock=/.test(window.location.hash)) window.location.reload();
+  if (/^#(?:ths-student|unlock)=/.test(window.location.hash)) window.location.reload();
 });
 
 /**

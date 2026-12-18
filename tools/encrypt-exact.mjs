@@ -268,12 +268,12 @@ console.log(samePassword
   ? 'Same password as before: devices that are unlocked stay unlocked.'
   : 'New password (or the first one): every device has to unlock again.');
 
-// The unlock link: the key after "#unlock=", which the browser never sends to a server. Opening
+// The unlock link: the key after "#ths-student=", which the browser never sends to a server. Opening
 // it once unlocks the device with no typing (lib/unlock.js). It opens what the password opens,
 // so it is written only beside the password file, never printed.
 if (lockedExams.length) {
   const linkKey = key.toString('base64').replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
-  const page = `practice.html?exam=${lockedExams[0].id}#unlock=${linkKey}`;
+  const page = `practice.html?exam=${lockedExams[0].id}#ths-student=${linkKey}`;
   const linkFile = path.join(path.dirname(passwordFile), 'unlock-link.txt');
   await writeFile(linkFile, [
     'Unlock link: opening it once unlocks that device for about 30 days. Share it only with the class.',
