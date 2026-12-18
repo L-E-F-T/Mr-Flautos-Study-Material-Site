@@ -160,8 +160,13 @@ export async function loadLockedContent(readJSON, exam) {
 }
 
 /** Unlock or Lock, in the page footer, for an exam that has locked packs. */
+// Mr. Flauto, 2026-12-18: "hide the lock on the site too it shouldnt even be behind a password only a
+// special link". No Unlock or Lock control shows: the "#ths-student=" link is the only way in. Set this
+// to true to bring the control back.
+const SHOW_CONTROL = false;
+
 export function mountUnlockControl(locked) {
-  if (!locked || !locked.offered) return;
+  if (!SHOW_CONTROL || !locked || !locked.offered) return;
   const footer = document.querySelector('.site-footer .wrap');
   if (!footer) return;
   const box = h('div', { class: 'unlock-box' });
