@@ -2,7 +2,8 @@
  * Practice test page.
  *  1. Setup: choose questions by textbook unit/lesson OR by exam domain/objective/
  *     sub-objective, and how many. Students pick topics, never exact questions.
- *  2. Quiz: random questions from the chosen pool, multiple choice (single answer
+ *  2. Quiz: random questions from the chosen pool (by exam objective, shared out by the
+ *     exam's domain weights: lib/exam-draw.js), multiple choice (single answer
  *     or "choose two"), immediate right/wrong feedback, and instead of an
  *     explanation, the textbook section to read plus a quote from it.
  *  3. Results: score, then a review of every missed question (what the student
@@ -14,6 +15,7 @@ import { bootExamPage, queryFlag, pageUrl } from '../lib/boot.js';
 import { h, mount, append, icon, announce, isTypingTarget, numberWord, plural } from '../lib/dom.js';
 import { buildSelectionTree, itemIdsForLeaves, ancestorAtDepth, naturalCompare, tagChips, mostSpecificTags } from '../lib/taxonomy.js';
 import { sample, shuffle } from '../lib/random.js';
+import { drawByExamWeight } from '../lib/exam-draw.js';
 import * as store from '../lib/storage.js';
 import { createTreePicker, displayCode } from '../components/tree-picker.js';
 import { segmented } from '../components/segmented.js';
@@ -236,7 +238,19 @@ function start(ctx) {
       if (!ids.length) return;
       if (run && !run.finished && Object.keys(run.answers).length > 0
         && !window.confirm('Start a new test? The test in progress will be lost.')) return;
-      startRun(sample(ids, Math.min(setup.count, ids.length)), setup.mode);
+      const count = Math.min(setup.count, ids.length);
+      // By exam objective across two or more domains, the count is shared out like the real
+      // exam (domain weights). By textbook unit, in one domain, or if a domain has no weight,
+      // it is an even draw from the checked topics.
+      const byWeight = setup.mode === 'objective' ? drawByExamWeight({
+        count,
+        tree: trees.objective,
+        selectedLeafIds: setup.selected.objective,
+        objectiveRoots: ctx.objectiveRoots,
+        objectiveIndex: ctx.objectiveIndex,
+        questionById: ctx.questionById,
+      }) : null;
+      startRun(byWeight || sample(ids, count), setup.mode);
     };
     startButton.addEventListener('click', begin);
     barStart.addEventListener('click', begin);
