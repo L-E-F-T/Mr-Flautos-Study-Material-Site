@@ -44,6 +44,7 @@ Teacher pages while the server runs:
 | `docs/CONTENT-HANDOFF.md` | The prompt to paste into a new Claude Code chat, one chat per unit |
 | `docs/CONTENT-NOTES.md` | Notes passed from one unit's chat to the next: source items another unit answers, reading problems, open questions |
 | `docs/content-kit/` | Scripts and agent briefs the content chats use (they write only to the chat's scratchpad) |
+| `docs/archive/` | Finished history: the Command line build's checklists and push notes, and older content notes |
 | `CLAUDE.md` | Short notes Claude reads at the start of every chat in this folder |
 | `.github/workflows/pages.yml` | Checks content, then publishes to GitHub Pages |
 
