@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/question-pack.schema.json",
-  "pack": { "id": "unit-09", "title": "Unit 9.0 Explaining Network Security Concepts", "reviewed": false, "notes": "WIP: written without class materials; needs a pass once they are made." },
+  "pack": { "id": "unit-09", "title": "Unit 9.0 Explaining Network Security Concepts", "reviewed": false, "notes": "" },
   "questions": [
     {
       "id": "n-u09-q001",
@@ -955,7 +955,7 @@
       "id": "n-u09-q046",
       "stem": "A vandal cuts the network cabling behind a county library, and the library cannot reach the county's servers for the rest of the day. Which of the following BEST describes this attack?",
       "choices": [
-        { "id": "a", "text": "A reflection or amplification DoS" },
+        { "id": "a", "text": "A distributed reflection DoS (DRDoS)" },
         { "id": "b", "text": "A blinding attack" },
         { "id": "c", "text": "A physical DoS" },
         { "id": "d", "text": "A resource exhaustion DoS" }
@@ -978,7 +978,7 @@
       "choices": [
         { "id": "a", "text": "A distributed DoS" },
         { "id": "b", "text": "A SYN flood" },
-        { "id": "c", "text": "A reflection or amplification DoS" },
+        { "id": "c", "text": "A distributed reflection DoS (DRDoS)" },
         { "id": "d", "text": "A physical DoS" }
       ],
       "answer": ["d"],
@@ -2176,7 +2176,7 @@
       "id": "n-u09-q104",
       "stem": "A threat actor on a branch office's network uses DNS spoofing so that the usual name of the company's payroll portal now leads to a server the threat actor controls. Which of the following is the MOST likely impact on employees who visit the portal?",
       "choices": [
-        { "id": "a", "text": "They type their sign-in details into a fake copy of the site" },
+        { "id": "a", "text": "They type their credentials into a fake copy of the site" },
         { "id": "b", "text": "Their PCs are flooded with traffic until they stop responding" },
         { "id": "c", "text": "Their frames are sent out of every port on the office switch" },
         { "id": "d", "text": "Their password hashes are cracked from a stolen password file" }
