@@ -121,6 +121,23 @@ Why they were dropped:
 
 What is in place instead: each student's own test history and trends are kept on their device with no account. Nothing built so far has to change to add sign-in later, because answers are recorded in one place in the code. A natural time to revisit is when the lab server is up: a server can require school Google sign-in for the whole site before any page loads, which is simpler and stronger than doing it inside the page.
 
+### The class link (live since 2026-12-18)
+
+There is still no sign-in. One link, posted in Google Classroom, opens 9,345 more questions in CertMaster's exact wording: A+ Core 1 1,724, A+ Core 2 1,991, Network+ 4,492, Security+ 1,138. Without the link, the site is exactly as before.
+
+1. The plain questions, the password, and the link stay on this PC, in `private/exact-wording/`, which Git ignores. Never commit them or paste them anywhere public.
+2. After a change to those questions or the password, double-click `tools\encrypt-exact.cmd` (or run `node tools/encrypt-exact.mjs`). It runs the content check, stops on any error, and writes `data/unlock.json` and each exam's `locked.json`, encrypted.
+3. Commit exactly those files, push, and watch the run.
+4. The same password keeps the same link, and devices already open stay open. A new password makes a new link and closes every device.
+
+Things to know:
+
+- One tap opens all four exams on that device for 30 days. Safari on an iPhone forgets it after 7. Tapping the link again opens it again.
+- Only an open device downloads the encrypted files (the largest, Network+, is 8 MB).
+- There is no Unlock button. One line in `assets/js/lib/unlock.js` (`SHOW_CONTROL`) brings it back.
+- `locked/` at the end of the site's address shows that tab as a student without the link sees it. `locked/?off`, or closing the tab, ends it.
+- It needs https or localhost, so a lab server on plain http cannot open the packs.
+
 ### What was wanted, if it is ever built
 
 1. Students sign in with their school Google accounts (`thsnet.net`).
@@ -207,6 +224,7 @@ Open question for IT if this goes ahead: is `ths.org` an alias of `thsnet.net` i
 18. **The command bank** (2026-11-20). Under each command, closed until the student opens it: the commands the tool covers on that system, with every switch the reading teaches. A right command after opening it reads Correct with bank, does not count on the first try, and comes back in Retry missed.
 19. **A Windows switch one letter off costs no try** (2026-11-20). The tool reads it as Misspelled switch and keeps the line in the field. A Linux switch or a device word one letter off still costs a try.
 20. **The terminal works like the exam's** (2026-11-26, `docs/COMMAND-LINE-PLAN.md` section 15). No limit on tries: the results count the tries each command took. `help` lists the commands of the task's system, and a command's own help (`ipconfig /?`, `show ?`) its switches, from the command bank, in place of the Command bank toggle; help costs no try, and Retry brings back a command where help was used. A command the system does not know prints the system's own error. Right command, wrong details is kept. Show answer appears after 2 counted tries, Skip moves a command to the end of the drill, cls or clear empties the box, and Up and Down bring back earlier lines. Help is off on the easiest quarter of the commands, which a content chat marks.
+21. **Exact wording, behind the class link** (2026-12-18, section 5). CertMaster's exact wording goes on the site only in encrypted packs that the link in Google Classroom opens. The public packs stay reworded (decision 1), and a student without the link still has the whole regular site.
 
 ## 8. What I need from you
 

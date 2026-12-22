@@ -21,6 +21,8 @@ A chat that was not started with that prompt, and has not been asked for content
 
 - **No sign-in and no scoreboard.** Mr. Flauto dropped both for now (2026-11-10). Do not build or propose them unless he raises it. The site is shared by link, and every page has a `noindex` tag to stay out of search results.
 - Notes for if it comes back are in `docs/PLAN.md` section 5: school Google accounts in `thsnet.net` only, remember the device, **no Firebase**.
+- **The class link** (2026-12-18, Mr. Flauto's choice) opens the exact-wording questions, CertMaster's own wording, on one device for 30 days (7 in Safari on an iPhone). They are committed only encrypted (`data/<exam>/locked.json`, written by `tools/encrypt-exact.mjs`), and without the link the site is exactly as before. The link is the only way in: there is no Unlock button. `locked/` shows one tab as a student without the link sees it, and `locked/?off` ends it.
+- **Never print, paste, or commit anything from `private/exact-wording/`:** it holds the password, the link, and the plain questions. How it all works is in `docs/PLAN.md` section 5.
 
 ## Command line tool
 
