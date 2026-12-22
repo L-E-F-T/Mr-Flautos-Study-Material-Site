@@ -1,0 +1,1758 @@
+{
+  "$schema": "../../../schemas/question-pack.schema.json",
+  "pack": { "id": "unit-02", "title": "Unit 2.0 Compare Threat Types", "reviewed": false, "notes": "Needs revision: written hands-off; Mr. Flauto has not checked it yet." },
+  "questions": [
+    {
+      "id": "s-u02-q001",
+      "stem": "A shipyard discovers that attackers with tools made just for its network have been copying its submarine plans for four years and have left its bank details alone. Which of the following threat actors BEST fits these facts?",
+      "choices": [
+        { "id": "a", "text": "Hacktivist" },
+        { "id": "b", "text": "Nation-state" },
+        { "id": "c", "text": "Unskilled attacker" },
+        { "id": "d", "text": "Organized crime" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["2.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.5",
+        "title": "Nation-State Actors",
+        "quote": "",
+        "find": "disinformation and espionage for strategic advantage"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q162" }
+    },
+    {
+      "id": "s-u02-q002",
+      "stem": "A vaccine lab is warned that a nation-state actor is trying to get into its network. Which of the following does this actor MOST likely want?",
+      "choices": [
+        { "id": "a", "text": "To be paid for unlocking the lab's files" },
+        { "id": "b", "text": "To make the lab stop testing on animals" },
+        { "id": "c", "text": "To read the lab's unpublished test results" },
+        { "id": "d", "text": "To be famous for getting past its firewall" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["2.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.5",
+        "title": "Nation-State Actors",
+        "quote": "",
+        "find": "The goals of state actors are"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q160" }
+    },
+    {
+      "id": "s-u02-q003",
+      "stem": "Each time the security team at a satellite maker closes one way into its network, the same outside group is soon back inside through another. Which of the following is the company MOST likely dealing with?",
+      "choices": [
+        { "id": "a", "text": "DoS" },
+        { "id": "b", "text": "MSP" },
+        { "id": "c", "text": "CERT" },
+        { "id": "d", "text": "APT" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["2.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.5",
+        "title": "Nation-State Actors",
+        "quote": "",
+        "find": "to obtain and maintain access"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q164" }
+    },
+    {
+      "id": "s-u02-q004",
+      "stem": "A gang gives a shipping clerk at a textile mill $300,000 worth of attack tools to run from the clerk's work account, and the clerk has no idea how the tools work. Which of the following BEST describes the clerk as a threat actor?",
+      "choices": [
+        { "id": "a", "text": "Internal, high funding, low sophistication" },
+        { "id": "b", "text": "Internal, low funding, high sophistication" },
+        { "id": "c", "text": "External, high funding, high sophistication" },
+        { "id": "d", "text": "External, low funding, low sophistication" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["2.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.2",
+        "title": "Attributes of Threat Actors",
+        "quote": "",
+        "find": "internal/insider threat actor has been granted"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 + 2.0 Q26" }
+    },
+    {
+      "id": "s-u02-q005",
+      "stem": "For two days, a free attack tool on its standard settings was aimed at the Linux servers of a cement maker and hundreds of other companies, although the tool works only against Windows. Which of the following MOST likely ran the tool?",
+      "choices": [
+        { "id": "a", "text": "Nation-state" },
+        { "id": "b", "text": "Unskilled attacker" },
+        { "id": "c", "text": "Insider threat" },
+        { "id": "d", "text": "Organized crime" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["2.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.4",
+        "title": "Hackers and Hacktivists",
+        "quote": "",
+        "find": "hacker tools without necessarily understanding how"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q165" }
+    },
+    {
+      "id": "s-u02-q006",
+      "stem": "A reporter at a news website needs an example of the work of an unskilled attacker. Which of the following attacks would be the BEST example?",
+      "choices": [
+        { "id": "a", "text": "Robots at a car plant were stopped by code written for them" },
+        { "id": "b", "text": "Paychecks at a hotel chain were sent to a gang's bank accounts" },
+        { "id": "c", "text": "Orders at a fur seller were blocked on the day of a protest march" },
+        { "id": "d", "text": "Strangers online were sent a ready-made virus signed with a nickname" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["2.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.4",
+        "title": "Hackers and Hacktivists",
+        "quote": "",
+        "find": "other than gaining attention or proving"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q166" }
+    },
+    {
+      "id": "s-u02-q007",
+      "stem": "Outsiders broke into a plastics company's label printers and put the words \"This will end up in the ocean\" on nine thousand boxes, but they never asked for money. Which of the following MOST likely did this?",
+      "choices": [
+        { "id": "a", "text": "Hacktivist" },
+        { "id": "b", "text": "Unskilled attacker" },
+        { "id": "c", "text": "Organized crime" },
+        { "id": "d", "text": "Insider threat" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["2.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.4",
+        "title": "Hackers and Hacktivists",
+        "quote": "",
+        "find": "cyber weapons to promote a political"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A58" }
+    },
+    {
+      "id": "s-u02-q008",
+      "stem": "An analyst must decide whether it was hacktivists or organized crime that knocked a road builder's job calendar offline and left a note. Which of the following facts about the note would BEST point to hacktivists?",
+      "choices": [
+        { "id": "a", "text": "It was sent to every manager at the company" },
+        { "id": "b", "text": "It tells the company where to send a payment" },
+        { "id": "c", "text": "It tells the company to keep out of a forest" },
+        { "id": "d", "text": "It was written in two different languages" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["2.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.4",
+        "title": "Hackers and Hacktivists",
+        "quote": "",
+        "find": "to promote a political agenda"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q167" }
+    },
+    {
+      "id": "s-u02-q009",
+      "stem": "Hacktivists have copied five years of internal emails from a leather factory. Which of the following will they MOST likely do next?",
+      "choices": [
+        { "id": "a", "text": "Offer the emails to the highest bidder" },
+        { "id": "b", "text": "Ask the factory to pay to keep them private" },
+        { "id": "c", "text": "Keep reading new emails in secret" },
+        { "id": "d", "text": "Post the emails where anyone can read them" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["2.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.4",
+        "title": "Hackers and Hacktivists",
+        "quote": "",
+        "find": "release confidential information to the public"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 + 2.0 Q18" }
+    },
+    {
+      "id": "s-u02-q010",
+      "stem": "Overnight, someone signed in on the first try and copied a snowboard factory's new designs from a computer that is not connected to any network, in a room that opens only with a badge. Which of the following should the factory suspect FIRST?",
+      "choices": [
+        { "id": "a", "text": "Nation-state" },
+        { "id": "b", "text": "Unskilled attacker" },
+        { "id": "c", "text": "Insider threat" },
+        { "id": "d", "text": "Hacktivist" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["2.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.7",
+        "title": "Internal Threat Actors",
+        "quote": "",
+        "find": "granted some type of access"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C12" }
+    },
+    {
+      "id": "s-u02-q011",
+      "stem": "A phone company adds a firewall that keeps people on the internet from breaking into its network. Which of the following threat actors will this do the LEAST to stop?",
+      "choices": [
+        { "id": "a", "text": "Nation-state" },
+        { "id": "b", "text": "Insider threat" },
+        { "id": "c", "text": "Organized crime" },
+        { "id": "d", "text": "Hacktivist" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["2.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.7",
+        "title": "Internal Threat Actors",
+        "quote": "",
+        "find": "granted some type of access"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q170" }
+    },
+    {
+      "id": "s-u02-q012",
+      "stem": "A designer at a furnace maker uses one password for both work and a game site, and attackers who stole it from the site have used it to open the company's plans. Which of the following BEST describes the designer?",
+      "choices": [
+        { "id": "a", "text": "Malicious insider threat" },
+        { "id": "b", "text": "External threat actor" },
+        { "id": "c", "text": "Unintentional insider threat" },
+        { "id": "d", "text": "Unskilled attacker" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["2.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.7",
+        "title": "Internal Threat Actors",
+        "quote": "",
+        "find": "lack of awareness or carelessness"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 2.1.7 (unintentional insider)" }
+    },
+    {
+      "id": "s-u02-q013",
+      "stem": "A group locks the files of truck stops and other companies, charges bigger victims more, and runs a help desk for those who pay. Which type of threat actor is this group MOST likely to be?",
+      "choices": [
+        { "id": "a", "text": "Organized crime" },
+        { "id": "b", "text": "Shadow IT" },
+        { "id": "c", "text": "Nation-state" },
+        { "id": "d", "text": "Unskilled attacker" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["2.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.6",
+        "title": "Organized Crime and Competitors",
+        "quote": "",
+        "find": "Criminals will seek any opportunity for"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A8" }
+    },
+    {
+      "id": "s-u02-q014",
+      "stem": "Police know the names of everyone in the gang that set up a fake log cabin company online and kept thousands of customers' payments, but two years later none of them has been arrested. Which of the following MOST likely explains this?",
+      "choices": [
+        { "id": "a", "text": "It used tools that anyone can download" },
+        { "id": "b", "text": "It operates from another country" },
+        { "id": "c", "text": "It never damaged a victim's computer" },
+        { "id": "d", "text": "It stole from people and not from a company" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["2.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.6",
+        "title": "Organized Crime and Competitors",
+        "quote": "",
+        "find": "from a different jurisdiction than its"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q173" }
+    },
+    {
+      "id": "s-u02-q015",
+      "stem": "To watch a slow machine from the break room, the night crew at a tire factory bought a camera and connected it to the factory's network without asking the network administrators. Which type of threat actor does the crew BEST fit?",
+      "choices": [
+        { "id": "a", "text": "Hacktivist" },
+        { "id": "b", "text": "Organized crime" },
+        { "id": "c", "text": "Unskilled attacker" },
+        { "id": "d", "text": "Shadow IT" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["2.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.7",
+        "title": "Internal Threat Actors",
+        "quote": "",
+        "find": "workplace without the sanction of the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q174" }
+    },
+    {
+      "id": "s-u02-q016",
+      "stem": "Engineers at a bridge design firm share drawings through a free cloud storage account that they opened on their own, and they mean no harm. Which of the following makes the account a risk to the firm anyway?",
+      "choices": [
+        { "id": "a", "text": "The firm's security staff do not watch it" },
+        { "id": "b", "text": "Files in cloud storage cannot be encrypted" },
+        { "id": "c", "text": "The engineers now count as outsiders to the firm" },
+        { "id": "d", "text": "A free account holds fewer files than a paid one" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["2.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.7",
+        "title": "Internal Threat Actors",
+        "quote": "",
+        "find": "creates a new unmonitored attack surface"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B30" }
+    },
+    {
+      "id": "s-u02-q017",
+      "stem": "A thief climbs through a window of a news photo agency at night and copies files from a computer that an editor left signed in. Which of the following BEST classifies the thief, and why?",
+      "choices": [
+        { "id": "a", "text": "Internal, because the thief was inside the building" },
+        { "id": "b", "text": "Internal, because the thief used an editor's account" },
+        { "id": "c", "text": "External, because the thief was never given access" },
+        { "id": "d", "text": "External, because the thief took the files away" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["2.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.2",
+        "title": "Attributes of Threat Actors",
+        "quote": "",
+        "find": "has no account or authorized access"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q1099" }
+    },
+    {
+      "id": "s-u02-q018",
+      "stem": "Four people misused a barge company's scheduling system last year, and none of them was an employee. Which of the following was an internal threat actor?",
+      "choices": [
+        { "id": "a", "text": "A student who guessed the password of a dispatcher" },
+        { "id": "b", "text": "A contractor who used a login issued for repair work" },
+        { "id": "c", "text": "A rival's programmer who found a hole in the firewall" },
+        { "id": "d", "text": "A stranger who bought a clerk's stolen password online" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["2.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.2",
+        "title": "Attributes of Threat Actors",
+        "quote": "",
+        "find": "also arise from contractors and business"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Study Guide 1.0-2.0 mix-up: internal and external" }
+    },
+    {
+      "id": "s-u02-q019",
+      "stem": "The group attacking a turbine factory has three buildings, sixty full-time coders, and a turbine of its own to practice on. Which attribute of a threat actor do these facts BEST describe?",
+      "choices": [
+        { "id": "a", "text": "Internal/external" },
+        { "id": "b", "text": "Motivation" },
+        { "id": "c", "text": "Attack surface" },
+        { "id": "d", "text": "Resources/funding" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["2.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.2",
+        "title": "Attributes of Threat Actors",
+        "quote": "",
+        "find": "customized attack tools and skilled strategists"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Study Guide 1.0-2.0 mix-up: funding" }
+    },
+    {
+      "id": "s-u02-q020",
+      "stem": "After an attack on a sewage treatment plant, an investigator rates the attacker's level of sophistication as high. Which of the following findings BEST supports that rating?",
+      "choices": [
+        { "id": "a", "text": "The attacker wrote a new exploit for the pump controls" },
+        { "id": "b", "text": "The attacker paid a high price for the tools" },
+        { "id": "c", "text": "The attacker sent the same email to every plant in the state" },
+        { "id": "d", "text": "The attacker guessed a password on the second try" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["2.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.2",
+        "title": "Attributes of Threat Actors",
+        "quote": "",
+        "find": "can fashion new exploits in operating"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q178" }
+    },
+    {
+      "id": "s-u02-q021",
+      "stem": "After an attack, every file on a magazine's server is still there and still opens, but its unpublished interviews turn up on a stranger's server. Which of the following did the attacker achieve?",
+      "choices": [
+        { "id": "a", "text": "Service disruption" },
+        { "id": "b", "text": "Data exfiltration" },
+        { "id": "c", "text": "Blackmail" },
+        { "id": "d", "text": "Disruption/chaos" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["2.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.3",
+        "title": "Motivations of Threat Actors",
+        "quote": "",
+        "find": "copy of some type of valuable"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q187" }
+    },
+    {
+      "id": "s-u02-q022",
+      "stem": "Before each meeting about a trade deal, an attacker read one side's private notes, and none of the notes has ever been sold or published. Which of the following was MOST likely the attacker's motivation?",
+      "choices": [
+        { "id": "a", "text": "Revenge" },
+        { "id": "b", "text": "Financial gain" },
+        { "id": "c", "text": "Service disruption" },
+        { "id": "d", "text": "Espionage" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["2.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.3",
+        "title": "Motivations of Threat Actors",
+        "quote": "",
+        "find": "aimed to learn secrets rather"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q185" }
+    },
+    {
+      "id": "s-u02-q023",
+      "stem": "Attackers were in a harbor's network for four minutes, just long enough to shut down the program that runs its cranes, and they have not been heard from since. Which of the following was MOST likely their goal?",
+      "choices": [
+        { "id": "a", "text": "Service disruption" },
+        { "id": "b", "text": "Blackmail" },
+        { "id": "c", "text": "Disinformation" },
+        { "id": "d", "text": "Data exfiltration" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["2.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.3",
+        "title": "Motivations of Threat Actors",
+        "quote": "",
+        "find": "an organization from working as it"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q188" }
+    },
+    {
+      "id": "s-u02-q024",
+      "stem": "The manager of a chemical company opens the message shown. Which of the following motivations BEST matches this message?",
+      "exhibit": { "type": "text", "text": "We have your test reports\non the river water.\nPay $40,000 by May 3, or\nthe newspapers get them." },
+      "choices": [
+        { "id": "a", "text": "Espionage" },
+        { "id": "b", "text": "Revenge" },
+        { "id": "c", "text": "Blackmail" },
+        { "id": "d", "text": "Service disruption" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["2.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.3",
+        "title": "Motivations of Threat Actors",
+        "quote": "",
+        "find": "demanding payment to prevent the release"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q182" }
+    },
+    {
+      "id": "s-u02-q025",
+      "stem": "After an attack on a county tax office exposed people's records, hundreds of refunds were claimed in their names. Which of the following motivations BEST explains the attack?",
+      "choices": [
+        { "id": "a", "text": "Philosophical/political beliefs" },
+        { "id": "b", "text": "Espionage" },
+        { "id": "c", "text": "Revenge" },
+        { "id": "d", "text": "Financial gain" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["2.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.3",
+        "title": "Motivations of Threat Actors",
+        "quote": "",
+        "find": "use them for financial gain grew"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q183" }
+    },
+    {
+      "id": "s-u02-q026",
+      "stem": "In a documentary, convicted hackers explain what they wanted from the companies they attacked. Which of the following statements shows an attack driven by philosophical or political beliefs?",
+      "choices": [
+        { "id": "a", "text": "\"I wanted them to know what firing me would cost.\"" },
+        { "id": "b", "text": "\"I wanted them to pay my rent for the next ten years.\"" },
+        { "id": "c", "text": "\"I wanted them to stop using child labor overseas.\"" },
+        { "id": "d", "text": "\"I wanted them to see my name on every screen.\"" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["2.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.3",
+        "title": "Motivations of Threat Actors",
+        "quote": "",
+        "find": "to their ethical or philosophical beliefs"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q156" }
+    },
+    {
+      "id": "s-u02-q027",
+      "stem": "A newly promoted inspector at a forklift company shows a safety agency that the company fakes its brake tests, and then turns down the agency's reward. Which of the following BEST describes the inspector's motivation?",
+      "choices": [
+        { "id": "a", "text": "Financial gain" },
+        { "id": "b", "text": "Ethical" },
+        { "id": "c", "text": "Revenge" },
+        { "id": "d", "text": "Disruption/chaos" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["2.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.3",
+        "title": "Motivations of Threat Actors",
+        "quote": "",
+        "find": "whistleblower because of some ethical concern"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q157" }
+    },
+    {
+      "id": "s-u02-q028",
+      "stem": "At a subway construction company, a planner erased months of a coworker's drawings the day after the coworker got the job that the planner had wanted. Which of the following BEST describe this attack?",
+      "choices": [
+        { "id": "a", "text": "Insider threat" },
+        { "id": "b", "text": "Financial gain" },
+        { "id": "c", "text": "Hacktivist" },
+        { "id": "d", "text": "Revenge" },
+        { "id": "e", "text": "Espionage" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["2.1", "2.1.a", "2.1.c"],
+      "units": ["2.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.7",
+        "title": "Internal Threat Actors",
+        "quote": "",
+        "find": "threat actor are revenge and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q159" }
+    },
+    {
+      "id": "s-u02-q029",
+      "stem": "Minutes after every traffic light in a city turned red, the post shown appeared online. Which motivation does the post MOST likely point to?",
+      "exhibit": { "type": "text", "text": "GhostKid99 - 5:48 PM\nThat was me, everybody!\n300 lights, all red, for\nno reason at all. Turn on\nthe news and enjoy lol" },
+      "choices": [
+        { "id": "a", "text": "War" },
+        { "id": "b", "text": "Disruption/chaos" },
+        { "id": "c", "text": "Financial gain" },
+        { "id": "d", "text": "Ethical" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["2.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.3",
+        "title": "Motivations of Threat Actors",
+        "quote": "",
+        "find": "to gain credit for the hack"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 2.1.3 (chaos)" }
+    },
+    {
+      "id": "s-u02-q030",
+      "stem": "Hours before one country sent soldiers into another, its hackers shut down the railroad that carried the other country's fuel and food. Which of the following was the MOST likely motivation for the attack?",
+      "choices": [
+        { "id": "a", "text": "War" },
+        { "id": "b", "text": "Financial gain" },
+        { "id": "c", "text": "Revenge" },
+        { "id": "d", "text": "Disruption/chaos" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["2.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.3",
+        "title": "Motivations of Threat Actors",
+        "quote": "",
+        "find": "another state in pursuit of war"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q189" }
+    },
+    {
+      "id": "s-u02-q031",
+      "stem": "This month, the IT staff at a tennis club closed unused network ports, deleted the accounts of former workers, and took extra programs off every PC. Which of the following did all of these steps reduce?",
+      "choices": [
+        { "id": "a", "text": "Supply chain" },
+        { "id": "b", "text": "Attack surface" },
+        { "id": "c", "text": "Threat vector" },
+        { "id": "d", "text": "Shadow IT" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2"],
+      "units": ["2.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.1",
+        "title": "Attack Surface and Threat Vectors",
+        "quote": "",
+        "find": "Minimizing the attack surface means"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 + 2.0 Q27" }
+    },
+    {
+      "id": "s-u02-q032",
+      "stem": "An analyst writes four notes about one attack on a piano school's network. Which of the notes names the threat vector?",
+      "choices": [
+        { "id": "a", "text": "A gang that targets schools was behind it" },
+        { "id": "b", "text": "The attackers wanted to make quick money" },
+        { "id": "c", "text": "A fake invoice was emailed to the office clerk" },
+        { "id": "d", "text": "The card numbers of 300 families were stolen" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2"],
+      "units": ["2.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.1",
+        "title": "Attack Surface and Threat Vectors",
+        "quote": "",
+        "find": "threat vector is the path"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 + 2.0 Q29" }
+    },
+    {
+      "id": "s-u02-q033",
+      "stem": "A driving school is deciding which PDF readers to put on the PCs at its ten branches. Which of the following plans would BEST reduce the school's attack surface?",
+      "choices": [
+        { "id": "a", "text": "One reader, in the same version at every branch" },
+        { "id": "b", "text": "One reader, in whatever version each branch picks" },
+        { "id": "c", "text": "Two readers on every PC, in case one stops working" },
+        { "id": "d", "text": "Any reader, with a second antivirus program on each PC" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.f"],
+      "units": ["2.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.2",
+        "title": "Vulnerable Software Vectors",
+        "quote": "",
+        "find": "consolidating to fewer products"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Study Guide 1.0-2.0 mix-up: fewer products" }
+    },
+    {
+      "id": "s-u02-q034",
+      "stem": "An attacker wants to email a document with hidden malware to the staff of a sports medicine center, whose PCs are fully patched. Which of the following does the attacker need MOST for this attack to work?",
+      "choices": [
+        { "id": "a", "text": "A list of the staff's sign-in passwords" },
+        { "id": "b", "text": "A message that the staff will believe" },
+        { "id": "c", "text": "A flaw in the center's mail server" },
+        { "id": "d", "text": "An open port in the center's firewall" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.a"],
+      "units": ["2.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.5",
+        "title": "Message-Based Vectors",
+        "quote": "",
+        "find": "needs to use social engineering techniques"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 + 2.0 Q32" }
+    },
+    {
+      "id": "s-u02-q035",
+      "stem": "All email at a pet insurance company is scanned for harmful links, yet one reached the employees' work phones in an SMS text message. Which of the following is the MOST likely reason that no tool caught it?",
+      "choices": [
+        { "id": "a", "text": "Text messages are too short for a scanner to read" },
+        { "id": "b", "text": "Text messages do not pass through the company's systems" },
+        { "id": "c", "text": "Text messages are encrypted from end to end" },
+        { "id": "d", "text": "Text messages cannot be opened on a work PC" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.a"],
+      "units": ["2.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.5",
+        "title": "Message-Based Vectors",
+        "quote": "",
+        "find": "unlikely to have any monitoring capability"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Study Guide 1.0-2.0 mix-up: SMS" }
+    },
+    {
+      "id": "s-u02-q036",
+      "stem": "The crew at a tent rental company chats in a messaging app that encrypts every message and photo. Which of the following dangers does this encryption NOT stop?",
+      "choices": [
+        { "id": "a", "text": "A stranger on the same Wi-Fi reads a chat" },
+        { "id": "b", "text": "A worker at the internet provider opens a photo" },
+        { "id": "c", "text": "An attacker takes over a phone through a software flaw" },
+        { "id": "d", "text": "An attacker who records the traffic learns what was said" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.a"],
+      "units": ["2.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.5",
+        "title": "Message-Based Vectors",
+        "quote": "",
+        "find": "still contain software vulnerabilities"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q204" }
+    },
+    {
+      "id": "s-u02-q037",
+      "stem": "Lawyers at an immigration law office now send each other documents through an encrypted messaging app instead of by email. Which of the following has the encryption made harder for the security team?",
+      "choices": [
+        { "id": "a", "text": "Checking the shared files for malware" },
+        { "id": "b", "text": "Keeping strangers from reading the files" },
+        { "id": "c", "text": "Putting updates for the app on each phone" },
+        { "id": "d", "text": "Learning who has the app on a work phone" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.a"],
+      "units": ["2.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.5",
+        "title": "Message-Based Vectors",
+        "quote": "",
+        "find": "encryption can make it difficult"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Study Guide 1.0-2.0 mix-up: instant messaging" }
+    },
+    {
+      "id": "s-u02-q038",
+      "stem": "Malware infected a home inspector's laptop right after the browser displayed a photo of a roof, though the inspector clicked on nothing. Which of the following BEST explains how this could happen?",
+      "choices": [
+        { "id": "a", "text": "The photo was a program that the inspector opened" },
+        { "id": "b", "text": "An infected USB drive was plugged into the laptop" },
+        { "id": "c", "text": "Hidden code in the photo used a flaw in the browser" },
+        { "id": "d", "text": "The photo was on a fake site that took a password" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.b"],
+      "units": ["2.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.4",
+        "title": "Lure-Based Vectors",
+        "quote": "",
+        "find": "conceals exploit code within an image"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q205" }
+    },
+    {
+      "id": "s-u02-q039",
+      "stem": "A travel agent opened a packing checklist from a public download page, and a script inside the checklist installed malware. Which of the following threat vectors does this describe?",
+      "choices": [
+        { "id": "a", "text": "Image-based" },
+        { "id": "b", "text": "File-based" },
+        { "id": "c", "text": "Open service port" },
+        { "id": "d", "text": "Removable device" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.c"],
+      "units": ["2.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.4",
+        "title": "Lure-Based Vectors",
+        "quote": "",
+        "find": "conceals malicious code by embedding it"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 2.2.4 (document files)" }
+    },
+    {
+      "id": "s-u02-q040",
+      "stem": "An attacker got the night clerk at a beach motel to turn off a PC's firewall, yet the attacker had never been there and had sent nothing to view, open, or click. Which of the following threat vectors did the attacker MOST likely use?",
+      "choices": [
+        { "id": "a", "text": "Image-based" },
+        { "id": "b", "text": "File-based" },
+        { "id": "c", "text": "Removable device" },
+        { "id": "d", "text": "Voice call" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.d"],
+      "units": ["2.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.5",
+        "title": "Message-Based Vectors",
+        "quote": "",
+        "find": "simply by placing a voice call"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Study Guide 1.0-2.0 mix-up: voice call" }
+    },
+    {
+      "id": "s-u02-q041",
+      "stem": "To see how workers would react to a drop attack, the security team at a concert hall scatters harmless USB drives around the building. Which of the following results means that a real attack could have worked?",
+      "choices": [
+        { "id": "a", "text": "One of the drives was plugged into a ticket office PC" },
+        { "id": "b", "text": "All of the drives were picked up within an hour" },
+        { "id": "c", "text": "Two of the drives were still on the floor at night" },
+        { "id": "d", "text": "Three of the drives were thrown out with the trash" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.e"],
+      "units": ["2.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.4",
+        "title": "Lure-Based Vectors",
+        "quote": "",
+        "find": "pick one up and plug it"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 + 2.0 Q33" }
+    },
+    {
+      "id": "s-u02-q042",
+      "stem": "The PC that runs the scoreboard at a hockey arena has malware on it, although it has no email and has never been connected to any network. Which of the following threat vectors MOST likely brought the malware in?",
+      "choices": [
+        { "id": "a", "text": "Message-based" },
+        { "id": "b", "text": "Open service port" },
+        { "id": "c", "text": "Removable device" },
+        { "id": "d", "text": "Unsecure network" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.e"],
+      "units": ["2.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.4",
+        "title": "Lure-Based Vectors",
+        "quote": "",
+        "find": "simply connecting the media"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Study Guide 1.0-2.0 mix-up: drop attack" }
+    },
+    {
+      "id": "s-u02-q043",
+      "stem": "The lease on a sleep clinic's breathing monitors forbids adding any program to them, but the clinic must check them for software flaws. Which of the following are true of the scan that the clinic should use?",
+      "choices": [
+        { "id": "a", "text": "It is an agentless scan" },
+        { "id": "b", "text": "It is a client-based scan" },
+        { "id": "c", "text": "It runs as a process on each device" },
+        { "id": "d", "text": "It is the kind that attackers favor" },
+        { "id": "e", "text": "It fixes each flaw that it finds" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["2.2", "2.2.f"],
+      "units": ["2.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.2",
+        "title": "Vulnerable Software Vectors",
+        "quote": "",
+        "find": "agentless techniques to scan a host"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q211" }
+    },
+    {
+      "id": "s-u02-q044",
+      "stem": "A truck rental company's security team learns one fact about each of four booking programs that it may buy. Which of the following facts should worry the team MOST?",
+      "choices": [
+        { "id": "a", "text": "Its maker fixes most new flaws within a day" },
+        { "id": "b", "text": "Its users must sign in again after each break" },
+        { "id": "c", "text": "Its accounts lock after five wrong passwords" },
+        { "id": "d", "text": "Its updates must be installed by hand on each PC" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.f"],
+      "units": ["2.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.2",
+        "title": "Vulnerable Software Vectors",
+        "quote": "",
+        "find": "not have an effective patch management"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 + 2.0 Q30" }
+    },
+    {
+      "id": "s-u02-q045",
+      "stem": "The vendor of an orthodontist's X-ray program has gone out of business, yet the office can still fix new flaws in the program. Which of the following MOST likely makes this possible?",
+      "choices": [
+        { "id": "a", "text": "It has the program's code and a programmer who can change it" },
+        { "id": "b", "text": "It has the newest version that the vendor ever released" },
+        { "id": "c", "text": "It keeps the program on a network that few PCs can reach" },
+        { "id": "d", "text": "It keeps a backup copy of the program and all of its data" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.g"],
+      "units": ["2.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.2",
+        "title": "Vulnerable Software Vectors",
+        "quote": "",
+        "find": "able to patch the faulty code"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 + 2.0 Q28" }
+    },
+    {
+      "id": "s-u02-q046",
+      "stem": "An administrator moves an unsupported laser machine at an eye surgery center to an isolated network segment. Which of the following is true of the machine after the move?",
+      "choices": [
+        { "id": "a", "text": "Its flaws are gone, so it needs no more updates" },
+        { "id": "b", "text": "Its flaws remain, but they are harder to reach" },
+        { "id": "c", "text": "Its flaws remain, but no attacker can use them now" },
+        { "id": "d", "text": "Its flaws remain, but the data on it is encrypted" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.g"],
+      "units": ["2.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.2",
+        "title": "Vulnerable Software Vectors",
+        "quote": "",
+        "find": "reduce opportunities for a threat actor"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q284" }
+    },
+    {
+      "id": "s-u02-q047",
+      "stem": "On a tour of a cooking school, a visitor plugs a small box into a network jack in an empty classroom, and the box can soon talk to every server. Which of the following threat vectors let the box in?",
+      "choices": [
+        { "id": "a", "text": "Wireless network" },
+        { "id": "b", "text": "Bluetooth" },
+        { "id": "c", "text": "Open service port" },
+        { "id": "d", "text": "Wired network" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.h"],
+      "units": ["2.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.3",
+        "title": "Network Vectors",
+        "quote": "",
+        "find": "attaches an unauthorized device to a"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Review 1.0-6.0 slide 23 (wired network)" }
+    },
+    {
+      "id": "s-u02-q048",
+      "stem": "An auditor reports that the network at an RV park lacks integrity. Which of the following attacks does this make MOST likely?",
+      "choices": [
+        { "id": "a", "text": "Eavesdropping attack" },
+        { "id": "b", "text": "On-path attack" },
+        { "id": "c", "text": "Denial of service attack" },
+        { "id": "d", "text": "Drop attack" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.h"],
+      "units": ["2.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.3",
+        "title": "Network Vectors",
+        "quote": "",
+        "find": "often described as on-path attacks"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q218" }
+    },
+    {
+      "id": "s-u02-q049",
+      "stem": "At a cafe near a travel insurance office, an attacker sets up a Wi-Fi network with the same name as the office's, and employees who join it are asked for their work password. Which of the following is the attacker MOST likely to do next?",
+      "choices": [
+        { "id": "a", "text": "Crack the Wi-Fi security protocol that the cafe uses" },
+        { "id": "b", "text": "Plug a device into a network jack at the office" },
+        { "id": "c", "text": "Sign in to the office's network as an employee" },
+        { "id": "d", "text": "Send files to the employees' phones over Bluetooth" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.h"],
+      "units": ["2.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.3",
+        "title": "Network Vectors",
+        "quote": "",
+        "find": "the attacker spoofs a trusted resource"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 2.2.3 (wireless network)" }
+    },
+    {
+      "id": "s-u02-q050",
+      "stem": "A phone on a train was in airplane mode, with only its wireless earbuds still connected, when another rider sent it a harmful file. Which of the following vectors did the rider MOST likely use?",
+      "choices": [
+        { "id": "a", "text": "Message-based" },
+        { "id": "b", "text": "Open service port" },
+        { "id": "c", "text": "Removable device" },
+        { "id": "d", "text": "Bluetooth" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.h"],
+      "units": ["2.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.3",
+        "title": "Network Vectors",
+        "quote": "",
+        "find": "over the Bluetooth personal area wireless"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q220" }
+    },
+    {
+      "id": "s-u02-q051",
+      "stem": "For years no one had used an old file-sharing program on a marathon's web server, but the program still answered connections from the internet, and an attacker got in through a flaw in it. Which of the following threat vectors was used?",
+      "choices": [
+        { "id": "a", "text": "Default credentials" },
+        { "id": "b", "text": "Open service port" },
+        { "id": "c", "text": "Message-based" },
+        { "id": "d", "text": "Removable device" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.i"],
+      "units": ["2.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.3",
+        "title": "Network Vectors",
+        "quote": "",
+        "find": "able to establish an unauthenticated connection"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Review 1.0-6.0 slide 23 (open service port)" }
+    },
+    {
+      "id": "s-u02-q052",
+      "stem": "A vacation rental agency's server hosts its website, handles its email, and lets the IT staff sign in over SSH. Based on the open ports shown, which port should an administrator close FIRST?",
+      "exhibit": { "type": "text", "text": "Port  Service\n22    SSH\n25    Email (SMTP)\n443   Website (HTTPS)\n3389  Remote Desktop" },
+      "choices": [
+        { "id": "a", "text": "Port 22" },
+        { "id": "b", "text": "Port 25" },
+        { "id": "c", "text": "Port 443" },
+        { "id": "d", "text": "Port 3389" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.i"],
+      "units": ["2.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.3",
+        "title": "Network Vectors",
+        "quote": "",
+        "find": "should not be configured to allow"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 2.2.3 (unnecessary ports)" }
+    },
+    {
+      "id": "s-u02-q053",
+      "stem": "On the first night after a retirement community installed a new gate controller, someone on the internet took control of it. Based on the log shown, which of the following MOST likely let the attacker in?",
+      "exhibit": { "type": "text", "text": "GATE CONTROLLER LOG\nMay 4  16:10  Installed\nMay 5  02:47  Sign-in\n User:   admin\n From:   203.0.113.9\n Tries:  1\n Result: Success" },
+      "choices": [
+        { "id": "a", "text": "Its default password was never changed" },
+        { "id": "b", "text": "A program tried thousands of passwords" },
+        { "id": "c", "text": "A flaw in its software was exploited" },
+        { "id": "d", "text": "A worker opened a harmful attachment" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.j"],
+      "units": ["2.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.3",
+        "title": "Network Vectors",
+        "quote": "",
+        "find": "left configured with a default password"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B37" }
+    },
+    {
+      "id": "s-u02-q054",
+      "stem": "A technician keeps the maker's password on a new smart thermostat in an apartment building because it is 16 characters long and looks random. Which of the following did the technician MOST likely overlook?",
+      "choices": [
+        { "id": "a", "text": "A maker's password expires within a few weeks" },
+        { "id": "b", "text": "A program could guess it in a few minutes" },
+        { "id": "c", "text": "The maker lists it in a public setup guide" },
+        { "id": "d", "text": "Random passwords are sent without encryption" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.j"],
+      "units": ["2.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.3",
+        "title": "Network Vectors",
+        "quote": "",
+        "find": "credentials are likely to be published"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Study Guide 1.0-2.0 mix-up: default credentials" }
+    },
+    {
+      "id": "s-u02-q055",
+      "stem": "Criminals broke into a copier repair company first and then used its maintenance connection to get into the network of a hotel that it serves. Which of the following BEST describes the attack on the hotel?",
+      "choices": [
+        { "id": "a", "text": "Watering hole attack" },
+        { "id": "b", "text": "Denial of service attack" },
+        { "id": "c", "text": "Drop attack" },
+        { "id": "d", "text": "Supply chain attack" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["2.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.6",
+        "title": "Supply Chain Attack Surface",
+        "quote": "",
+        "find": "via companies in its supply chain"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C18" }
+    },
+    {
+      "id": "s-u02-q056",
+      "stem": "Tablets for a school district passed a firmware check as they left the factory, but the firmware had been changed by the time the boxes arrived. Which of the following parts of the supply chain could have changed it?",
+      "choices": [
+        { "id": "a", "text": "The company that made the tablets' chips" },
+        { "id": "b", "text": "The courier that delivered the tablets" },
+        { "id": "c", "text": "The company that wrote the firmware code" },
+        { "id": "d", "text": "The staff who give out the tablets at school" },
+        { "id": "e", "text": "The reseller that sold the tablets" }
+      ],
+      "answer": ["b", "e"],
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["2.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.6",
+        "title": "Supply Chain Attack Surface",
+        "quote": "",
+        "find": "OEM reseller, courier delivery company"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q203" }
+    },
+    {
+      "id": "s-u02-q057",
+      "stem": "A gymnastics league plans to let a managed service provider (MSP) run its network in place of its own IT staff. Which of the following would be a result of this change?",
+      "choices": [
+        { "id": "a", "text": "The MSP's workers become possible insider threats" },
+        { "id": "b", "text": "The MSP's workers become possible external threats" },
+        { "id": "c", "text": "The league's coaches can no longer be insider threats" },
+        { "id": "d", "text": "The league can no longer encrypt its network traffic" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["2.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.6",
+        "title": "Supply Chain Attack Surface",
+        "quote": "",
+        "find": "all potential sources of insider threat"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 + 2.0 Q35" }
+    },
+    {
+      "id": "s-u02-q058",
+      "stem": "A summer music camp must buy ten PCs and wants the lowest risk that someone has tampered with their firmware. Which of the following is the BEST way to buy them?",
+      "choices": [
+        { "id": "a", "text": "Used, with a fresh copy of the operating system" },
+        { "id": "b", "text": "Used, with a full scan for malware on each one" },
+        { "id": "c", "text": "New, from the online seller with the lowest price" },
+        { "id": "d", "text": "New, from a computer vendor with a good reputation" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["2.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.6",
+        "title": "Supply Chain Attack Surface",
+        "quote": "",
+        "find": "use of reputable vendors will represent"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 2.2.6 (reputable vendors)" }
+    },
+    {
+      "id": "s-u02-q059",
+      "stem": "A firm sells keyboards to other companies. Which of the following facts would BEST show that it is a supplier rather than a vendor?",
+      "choices": [
+        { "id": "a", "text": "It sells more keyboards than any other firm" },
+        { "id": "b", "text": "It prints each buyer's logo on the keyboards" },
+        { "id": "c", "text": "It buys the keyboards straight from the factory" },
+        { "id": "d", "text": "It gives each buyer a phone number for help" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["2.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.6",
+        "title": "Supply Chain Attack Surface",
+        "quote": "",
+        "find": "directly from a manufacturer to sell"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Study Guide 1.0-2.0 mix-up: supplier and vendor" }
+    },
+    {
+      "id": "s-u02-q060",
+      "stem": "The Wi-Fi at a student housing office still uses an old security protocol that is easy to crack. Which of the following would this MOST likely let an attacker do?",
+      "choices": [
+        { "id": "a", "text": "Join the office network from outside the building" },
+        { "id": "b", "text": "Sign in to any office PC as an administrator" },
+        { "id": "c", "text": "Read files that the office keeps encrypted" },
+        { "id": "d", "text": "Unlock the work phones that the staff carry" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.h"],
+      "units": ["2.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.3",
+        "title": "Network Vectors",
+        "quote": "",
+        "find": "cracks the security protocols used for"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 2.2.3 (cracked wireless security)" }
+    },
+    {
+      "id": "s-u02-q061",
+      "stem": "To get the website passwords of a karate school's students, an attacker decides to use phishing. Which of the following steps is the attacker MOST likely to take?",
+      "choices": [
+        { "id": "a", "text": "Email the students a link to a fake sign-in page" },
+        { "id": "b", "text": "Watch the students' fingers as they type" },
+        { "id": "c", "text": "Try common passwords until a student's account opens" },
+        { "id": "d", "text": "Leave infected USB drives in the students' locker room" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.3",
+        "title": "Phishing and Pharming",
+        "quote": "",
+        "find": "attacker then emails users of the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q201" }
+    },
+    {
+      "id": "s-u02-q062",
+      "stem": "The front desk at a lakeside inn received the email shown. Which of the following details BEST shows that it is phishing?",
+      "exhibit": { "type": "text", "text": "From: Payroll Office\nTo: Front desk staff\nSent: Monday, 6:15 AM\n\nYour June pay stubs are\nready to view.\n\nLink text:\n lakeinn.example/pay\nLink opens:\n k7files.example/form" },
+      "choices": [
+        { "id": "a", "text": "It was sent early on a Monday morning" },
+        { "id": "b", "text": "It was sent to several employees at once" },
+        { "id": "c", "text": "Its link leads to a different site than it says" },
+        { "id": "d", "text": "It names an office instead of a person" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.3",
+        "title": "Phishing and Pharming",
+        "quote": "",
+        "find": "disguised link that actually leads to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q1112" }
+    },
+    {
+      "id": "s-u02-q063",
+      "stem": "A traveler answers a call from someone who says that a flight was canceled and asks for the traveler's airline password to rebook it. Which type of attack is this?",
+      "choices": [
+        { "id": "a", "text": "Watering hole" },
+        { "id": "b", "text": "Smishing" },
+        { "id": "c", "text": "Typosquatting" },
+        { "id": "d", "text": "Vishing" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.3",
+        "title": "Phishing and Pharming",
+        "quote": "",
+        "find": "conducted through a voice channel"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q199" }
+    },
+    {
+      "id": "s-u02-q064",
+      "stem": "The bookkeeper at a guitar repair shop deletes every strange email but paid a fake bill after a caller used a computer-made copy of the owner's voice. Which of the following BEST explains why the call worked?",
+      "choices": [
+        { "id": "a", "text": "A caller's number cannot be faked the way an email address can" },
+        { "id": "b", "text": "A live request is harder to turn down than a written one" },
+        { "id": "c", "text": "A call puts malware on a phone as soon as it is answered" },
+        { "id": "d", "text": "A call can reach more workers at once than an email can" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.3",
+        "title": "Phishing and Pharming",
+        "quote": "",
+        "find": "difficult for someone to refuse"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 2.3.3 (deepfake voice)" }
+    },
+    {
+      "id": "s-u02-q065",
+      "stem": "Umpires in a softball league each get a text message that offers free shoes in return for the password to the league's website. Which of the following attacks are they facing?",
+      "choices": [
+        { "id": "a", "text": "Smishing" },
+        { "id": "b", "text": "Pharming" },
+        { "id": "c", "text": "Vishing" },
+        { "id": "d", "text": "Watering hole" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.3",
+        "title": "Phishing and Pharming",
+        "quote": "",
+        "find": "uses simple message service (SMS) text"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B11" }
+    },
+    {
+      "id": "s-u02-q066",
+      "stem": "Renters get calls from someone who poses as their landlord, says that last month's rent never arrived, and asks for payment by gift card. Which of the following changes would turn this attack into smishing?",
+      "choices": [
+        { "id": "a", "text": "Calling only the renters who pay late" },
+        { "id": "b", "text": "Posing as the renters' bank instead" },
+        { "id": "c", "text": "Sending the same claim in a text message" },
+        { "id": "d", "text": "Sending the same claim in an email" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.3",
+        "title": "Phishing and Pharming",
+        "quote": "",
+        "find": "phishing attack that uses simple message"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q191" }
+    },
+    {
+      "id": "s-u02-q067",
+      "stem": "A tour bus company pays travel blogs to report that a rival's buses failed a safety check, although it knows that they passed. Which of the following BEST describes what the company is doing?",
+      "choices": [
+        { "id": "a", "text": "Misinformation" },
+        { "id": "b", "text": "Brand impersonation" },
+        { "id": "c", "text": "Blackmail" },
+        { "id": "d", "text": "Disinformation" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.5",
+        "title": "Business Email Compromise",
+        "quote": "",
+        "find": "refers to a purposeful motivation to"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B50" }
+    },
+    {
+      "id": "s-u02-q068",
+      "stem": "After attackers posted a false report that a children's clinic was closing, several nurses thought that it was true and shared it with patients. Which of the following terms fits what the nurses did?",
+      "choices": [
+        { "id": "a", "text": "Typosquatting" },
+        { "id": "b", "text": "Misinformation" },
+        { "id": "c", "text": "Disinformation" },
+        { "id": "d", "text": "Data exfiltration" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.5",
+        "title": "Business Email Compromise",
+        "quote": "",
+        "find": "refers to repeating false claims"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 2.3.5 (misinformation)" }
+    },
+    {
+      "id": "s-u02-q069",
+      "stem": "No one at a tool rental branch had met the chain's new district manager, so a stranger who used the manager's name at the counter was handed the master keys. Which of the following attacks took place?",
+      "choices": [
+        { "id": "a", "text": "Impersonation" },
+        { "id": "b", "text": "Blackmail" },
+        { "id": "c", "text": "Drop attack" },
+        { "id": "d", "text": "Supply chain attack" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.2",
+        "title": "Impersonation and Pretexting",
+        "quote": "",
+        "find": "simply means pretending to be someone"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q192" }
+    },
+    {
+      "id": "s-u02-q070",
+      "stem": "Teachers at a middle school received four fake messages this week. Which of the following messages relies on urgency?",
+      "choices": [
+        { "id": "a", "text": "\"Most of your coworkers signed up last week.\"" },
+        { "id": "b", "text": "\"You always give such quick and helpful answers.\"" },
+        { "id": "c", "text": "\"Your account closes at noon unless you reply.\"" },
+        { "id": "d", "text": "\"Could you do me a small favor when you have time?\"" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.2",
+        "title": "Impersonation and Pretexting",
+        "quote": "",
+        "find": "not acting quickly enough to prevent"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 + 2.0 Q39" }
+    },
+    {
+      "id": "s-u02-q071",
+      "stem": "A visitor at a courthouse window gives a real case number, the name of a clerk who is on vacation, and a made-up reason for needing a witness's address. Which of the following techniques is this?",
+      "choices": [
+        { "id": "a", "text": "Drop attack" },
+        { "id": "b", "text": "Brand impersonation" },
+        { "id": "c", "text": "Typosquatting" },
+        { "id": "d", "text": "Pretexting" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.2",
+        "title": "Impersonation and Pretexting",
+        "quote": "",
+        "find": "carefully crafted story with convincing"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q196" }
+    },
+    {
+      "id": "s-u02-q072",
+      "stem": "A criminal takes over a vendor's inbox and uses it to send a nursing home's finance director a new bank account number for the next bill. Which of the following attacks does this describe?",
+      "choices": [
+        { "id": "a", "text": "Typosquatting" },
+        { "id": "b", "text": "Business email compromise" },
+        { "id": "c", "text": "Vishing" },
+        { "id": "d", "text": "Pharming" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.5",
+        "title": "Business Email Compromise",
+        "quote": "",
+        "find": "targets a specific individual within a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q200" }
+    },
+    {
+      "id": "s-u02-q073",
+      "stem": "A filter at a sports agency blocks harmful links and attachments, yet a business email compromise message got past it. Which of the following is MOST likely true of the message?",
+      "choices": [
+        { "id": "a", "text": "Its attachment was protected with a password" },
+        { "id": "b", "text": "Its link was hidden behind a picture of a button" },
+        { "id": "c", "text": "It was only words, with no link or file to check" },
+        { "id": "d", "text": "It was sent to thousands of inboxes at once" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.5",
+        "title": "Business Email Compromise",
+        "quote": "",
+        "find": "spoofed links or malware file attachments"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Study Guide 1.0-2.0 mix-up: business email compromise" }
+    },
+    {
+      "id": "s-u02-q074",
+      "stem": "Six employees of a car insurance company are in the same bowling league, and their PCs were all infected when they visited the league's real website at its correct address. Which of the following attacks MOST likely infected the PCs?",
+      "choices": [
+        { "id": "a", "text": "Watering hole" },
+        { "id": "b", "text": "Pharming" },
+        { "id": "c", "text": "Business email compromise" },
+        { "id": "d", "text": "Typosquatting" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.5",
+        "title": "Business Email Compromise",
+        "quote": "",
+        "find": "relies on a group of targets"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 + 2.0 Q43" }
+    },
+    {
+      "id": "s-u02-q075",
+      "stem": "Attackers who want to break into a large hospital put malware on the website of a small daycare down the street. Which of the following did the attackers MOST likely know about the site?",
+      "choices": [
+        { "id": "a", "text": "Its web address looks like the hospital's" },
+        { "id": "b", "text": "Its owner keeps copies of the hospital's records" },
+        { "id": "c", "text": "It sends email to the hospital's patients" },
+        { "id": "d", "text": "Many of the hospital's workers visit it" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.5",
+        "title": "Business Email Compromise",
+        "quote": "",
+        "find": "targets that use an unsecure third-party"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q195" }
+    },
+    {
+      "id": "s-u02-q076",
+      "stem": "Fans gave credit card numbers to a fake ticket page because its colors, logo, and writing style matched a baseball team's real page, though its web address looked nothing like the team's. Which of the following did the scammers use?",
+      "choices": [
+        { "id": "a", "text": "Typosquatting" },
+        { "id": "b", "text": "Brand impersonation" },
+        { "id": "c", "text": "Watering hole" },
+        { "id": "d", "text": "Business email compromise" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.5",
+        "title": "Business Email Compromise",
+        "quote": "",
+        "find": "commits resources to accurately duplicate"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q245" }
+    },
+    {
+      "id": "s-u02-q077",
+      "stem": "A roof repair company buys a dozen web addresses that are each one letter different from its own and points them all to its real site. Which of the following attacks is it MOST likely trying to prevent?",
+      "choices": [
+        { "id": "a", "text": "Drop attack" },
+        { "id": "b", "text": "Pharming" },
+        { "id": "c", "text": "Typosquatting" },
+        { "id": "d", "text": "Watering hole" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.4",
+        "title": "Typosquatting",
+        "quote": "",
+        "find": "registers a domain name very similar"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 + 2.0 Q41" }
+    },
+    {
+      "id": "s-u02-q078",
+      "stem": "The real website of a scooter rental company is harborscooters.example. Which of the following web addresses are MOST likely examples of typosquatting?",
+      "choices": [
+        { "id": "a", "text": "harborscoters.example/deals" },
+        { "id": "b", "text": "harborscooters.example/deals" },
+        { "id": "c", "text": "deals.harborscooters.example" },
+        { "id": "d", "text": "habrorscooters.example/deals" },
+        { "id": "e", "text": "downtownbikes.example/deals" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.4",
+        "title": "Typosquatting",
+        "quote": "",
+        "find": "users will not notice the difference"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q194" }
+    },
+    {
+      "id": "s-u02-q079",
+      "stem": "A flight school's security report for last month lists four events. Which of the following events is an example of social engineering?",
+      "choices": [
+        { "id": "a", "text": "A rival used a flaw in the website to copy its database" },
+        { "id": "b", "text": "A student guessed the password to a teacher's account" },
+        { "id": "c", "text": "A neighbor cracked the password for the school's Wi-Fi" },
+        { "id": "d", "text": "A visitor got a mechanic to share the server's name" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.1",
+        "title": "Human Vectors",
+        "quote": "",
+        "find": "means of either eliciting information from"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q231" }
+    },
+    {
+      "id": "s-u02-q080",
+      "stem": "Testers could not get past a sheet music publisher's firewall or find a flaw in its software, but they asked for passwords at the order desk and were given three. Which part of the publisher's attack surface is the weakest?",
+      "choices": [
+        { "id": "a", "text": "Default credentials" },
+        { "id": "b", "text": "Human vectors" },
+        { "id": "c", "text": "Unsecure networks" },
+        { "id": "d", "text": "Supply chain" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.1",
+        "title": "Human Vectors",
+        "quote": "",
+        "find": "attack surface referred to as human"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q229" }
+    },
+    {
+      "id": "s-u02-q081",
+      "stem": "A stranger carrying boxes got a nurse at an allergy clinic to hold open a locked door but asked for no information. Which of the following BEST explains whether this was social engineering?",
+      "choices": [
+        { "id": "a", "text": "No, because the nurse did not give away any information" },
+        { "id": "b", "text": "No, because the stranger did not use a computer or a file" },
+        { "id": "c", "text": "Yes, because the nurse was led to do something for the stranger" },
+        { "id": "d", "text": "Yes, because the stranger was able to get into the building" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.1",
+        "title": "Human Vectors",
+        "quote": "",
+        "find": "perform some action for the threat"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A19" }
+    },
+    {
+      "id": "s-u02-q082",
+      "stem": "An unexpected email offers the staff of a boat rental company a program for viewing boat photos, and the program asks for a work password before it opens. Which of the following will the program MOST likely do?",
+      "choices": [
+        { "id": "a", "text": "Lock the files on each PC until someone pays" },
+        { "id": "b", "text": "Flood the company's website with traffic" },
+        { "id": "c", "text": "Show ads whenever the staff go online" },
+        { "id": "d", "text": "Keep a copy of whatever the staff type into it" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.1",
+        "title": "Human Vectors",
+        "quote": "",
+        "find": "records whatever the user inputs"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q240" }
+    },
+    {
+      "id": "s-u02-q083",
+      "stem": "Pretending to be a doctor from another town, a caller got a pharmacy technician to read out a patient's prescriptions. Which of the following would BEST have exposed the caller?",
+      "choices": [
+        { "id": "a", "text": "Phoning the doctor's office at its published number" },
+        { "id": "b", "text": "Listening for signs that the caller was nervous" },
+        { "id": "c", "text": "Asking the caller for the patient's full name" },
+        { "id": "d", "text": "Asking the caller for the doctor's full name" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.2",
+        "title": "Impersonation and Pretexting",
+        "quote": "",
+        "find": "possible when the target cannot verify"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Study Guide 1.0-2.0 mix-up: impersonation" }
+    }
+  ]
+}

@@ -1,0 +1,454 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-02", "title": "Unit 2.0 Compare Threat Types", "reviewed": false, "notes": "Needs revision: written hands-off; Mr. Flauto has not checked it yet." },
+  "flashcards": [
+    {
+      "id": "s-u02-f001",
+      "term": "Threat actor (threat agent)",
+      "definition": "Who or what is behind a danger to security: the person or thing that could exploit a vulnerability, on purpose or by accident.",
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["2.1.1"],
+      "reference": { "source": "certmaster", "section": "2.1.1", "title": "Vulnerability, Threat, and Risk" }
+    },
+    {
+      "id": "s-u02-f002",
+      "term": "Nation-state actor",
+      "definition": "An attacker sponsored and protected by a government or military, whose main goals are espionage and disinformation for strategic advantage.",
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["2.1.5"],
+      "reference": { "source": "certmaster", "section": "2.1.5", "title": "Nation-State Actors" }
+    },
+    {
+      "id": "s-u02-f003",
+      "term": "Unskilled attacker",
+      "definition": "A threat actor who uses hacker tools without necessarily understanding how they work, perhaps only to get attention or prove technical ability.",
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["2.1.4"],
+      "reference": { "source": "certmaster", "section": "2.1.4", "title": "Hackers and Hacktivists" }
+    },
+    {
+      "id": "s-u02-f004",
+      "term": "Hacktivist",
+      "definition": "A threat actor that uses cyber weapons to promote a political agenda, such as by defacing websites or releasing confidential information to the public.",
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["2.1.4"],
+      "reference": { "source": "certmaster", "section": "2.1.4", "title": "Hackers and Hacktivists" }
+    },
+    {
+      "id": "s-u02-f005",
+      "term": "Insider threat",
+      "definition": "Someone the organization has granted access, such as an employee, contractor, or guest, who could harm its security on purpose or by mistake.",
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["2.1.7"],
+      "reference": { "source": "certmaster", "section": "2.1.7", "title": "Internal Threat Actors" }
+    },
+    {
+      "id": "s-u02-f006",
+      "term": "Organized crime",
+      "definition": "A threat actor that will seek any opportunity for profit, typically through financial fraud, blackmail, or extortion.",
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["2.1.6"],
+      "reference": { "source": "certmaster", "section": "2.1.6", "title": "Organized Crime and Competitors" }
+    },
+    {
+      "id": "s-u02-f007",
+      "term": "Shadow IT",
+      "definition": "Hardware or software that users bring to work without approval or a security analysis, creating an unmonitored attack surface.",
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["2.1.7"],
+      "reference": { "source": "certmaster", "section": "2.1.7", "title": "Internal Threat Actors" }
+    },
+    {
+      "id": "s-u02-f008",
+      "term": "Internal/external (attribute of threat actors)",
+      "definition": "Whether an attacker had authorized access to the target system before the attack, no matter where the attack was carried out.",
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["2.1.2"],
+      "reference": { "source": "certmaster", "section": "2.1.2", "title": "Attributes of Threat Actors" }
+    },
+    {
+      "id": "s-u02-f009",
+      "term": "Resources/funding (attribute of threat actors)",
+      "definition": "What an attacker can draw on: money, customized attack tools, and skilled people.",
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["2.1.2"],
+      "reference": { "source": "certmaster", "section": "2.1.2", "title": "Attributes of Threat Actors" }
+    },
+    {
+      "id": "s-u02-f010",
+      "term": "Level of sophistication/capability (attribute of threat actors)",
+      "definition": "How well an attacker can use advanced exploit techniques and tools, such as creating new exploits instead of relying on widely available tools.",
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["2.1.2"],
+      "reference": { "source": "certmaster", "section": "2.1.2", "title": "Attributes of Threat Actors" }
+    },
+    {
+      "id": "s-u02-f011",
+      "term": "Data exfiltration",
+      "definition": "An attack strategy that transfers a copy of valuable information from a computer or network without authorization, to keep, sell, or use for blackmail.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["2.1.3"],
+      "reference": { "source": "certmaster", "section": "2.1.3", "title": "Motivations of Threat Actors" }
+    },
+    {
+      "id": "s-u02-f012",
+      "term": "Espionage (motivation)",
+      "definition": "The reason behind an attack meant to learn secrets, such as another nation's or a competitor's, not to sell them or use the theft for blackmail.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["2.1.3"],
+      "reference": { "source": "certmaster", "section": "2.1.3", "title": "Motivations of Threat Actors" }
+    },
+    {
+      "id": "s-u02-f013",
+      "term": "Service disruption",
+      "definition": "An attack strategy that prevents an organization from working as it normally does, whether by attacking its website or by using malware to block access to its computers.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["2.1.3"],
+      "reference": { "source": "certmaster", "section": "2.1.3", "title": "Motivations of Threat Actors" }
+    },
+    {
+      "id": "s-u02-f014",
+      "term": "Blackmail (motivation)",
+      "definition": "Demanding payment from a victim to prevent the release of information.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["2.1.3"],
+      "reference": { "source": "certmaster", "section": "2.1.3", "title": "Motivations of Threat Actors" }
+    },
+    {
+      "id": "s-u02-f015",
+      "term": "Financial gain (motivation)",
+      "definition": "The reason behind an attack meant to make money, such as by selling stolen data, committing fraud, or demanding payment from the victim.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["2.1.3"],
+      "reference": { "source": "certmaster", "section": "2.1.3", "title": "Motivations of Threat Actors" }
+    },
+    {
+      "id": "s-u02-f016",
+      "term": "Philosophical/political beliefs (motivation)",
+      "definition": "The reason behind an attack meant to change society or how it is governed, as when a campaign group disrupts an organization whose actions it opposes.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["2.1.3"],
+      "reference": { "source": "certmaster", "section": "2.1.3", "title": "Motivations of Threat Actors" }
+    },
+    {
+      "id": "s-u02-f017",
+      "term": "Ethical (motivation)",
+      "definition": "The reason an employee might act as a whistleblower: a concern that the organization's behavior is wrong.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["2.1.3"],
+      "reference": { "source": "certmaster", "section": "2.1.3", "title": "Motivations of Threat Actors" }
+    },
+    {
+      "id": "s-u02-f018",
+      "term": "Revenge (motivation)",
+      "definition": "The reason behind an attack by someone with a grievance, such as an employee, a former employee, or any external party.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["2.1.3"],
+      "reference": { "source": "certmaster", "section": "2.1.3", "title": "Motivations of Threat Actors" }
+    },
+    {
+      "id": "s-u02-f019",
+      "term": "Disruption/chaos (motivation)",
+      "definition": "The reason behind an attack done for its own sake, such as defacing a website or releasing a worm just to get credit for the hack.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["2.1.3"],
+      "reference": { "source": "certmaster", "section": "2.1.3", "title": "Motivations of Threat Actors" }
+    },
+    {
+      "id": "s-u02-f020",
+      "term": "War (motivation)",
+      "definition": "The reason behind a nation-state's attack on another country's government organizations or companies: to further its aims in an armed conflict.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["2.1.3"],
+      "reference": { "source": "certmaster", "section": "2.1.3", "title": "Motivations of Threat Actors" }
+    },
+    {
+      "id": "s-u02-f021",
+      "term": "Threat vector",
+      "definition": "The path an attacker uses to carry out a data exfiltration, service disruption, or disinformation attack.",
+      "objectives": ["2.2"],
+      "units": ["2.2.1"],
+      "reference": { "source": "certmaster", "section": "2.2.1", "title": "Attack Surface and Threat Vectors" }
+    },
+    {
+      "id": "s-u02-f022",
+      "term": "Attack surface",
+      "definition": "All the points where a threat actor could try to exploit a vulnerability, including any way to interact with a port, app, computer, or user.",
+      "objectives": ["2.2"],
+      "units": ["2.2.1"],
+      "reference": { "source": "certmaster", "section": "2.2.1", "title": "Attack Surface and Threat Vectors" }
+    },
+    {
+      "id": "s-u02-f023",
+      "term": "Message-based (threat vector)",
+      "definition": "The attack paths that reach users directly, such as email, SMS, and IM, to deliver a malicious file or persuade someone to reveal a password.",
+      "objectives": ["2.2", "2.2.a"],
+      "units": ["2.2.5"],
+      "reference": { "source": "certmaster", "section": "2.2.5", "title": "Message-Based Vectors" }
+    },
+    {
+      "id": "s-u02-f024",
+      "term": "Email (message-based threat vector)",
+      "definition": "An attack path that sends a malicious file attachment to the target's inbox.",
+      "objectives": ["2.2", "2.2.a"],
+      "units": ["2.2.5"],
+      "reference": { "source": "certmaster", "section": "2.2.5", "title": "Message-Based Vectors" }
+    },
+    {
+      "id": "s-u02-f025",
+      "term": "Short Message Service (SMS)",
+      "definition": "The texting built into smartphones. An organization probably cannot monitor this attack path, because the phone or SIM card provider operates it.",
+      "objectives": ["2.2", "2.2.a"],
+      "units": ["2.2.5"],
+      "reference": { "source": "certmaster", "section": "2.2.5", "title": "Message-Based Vectors" }
+    },
+    {
+      "id": "s-u02-f026",
+      "term": "Instant messaging (IM)",
+      "definition": "Chat services that replace SMS. Most are encrypted and more secure, but the encryption can make it hard for an organization to scan chats for threats.",
+      "objectives": ["2.2", "2.2.a"],
+      "units": ["2.2.5"],
+      "reference": { "source": "certmaster", "section": "2.2.5", "title": "Message-Based Vectors" }
+    },
+    {
+      "id": "s-u02-f027",
+      "term": "Image-based (threat vector)",
+      "definition": "An attack path in which exploit code is hidden in a picture, to target a vulnerability in browser or document editing software.",
+      "objectives": ["2.2", "2.2.b"],
+      "units": ["2.2.4"],
+      "reference": { "source": "certmaster", "section": "2.2.4", "title": "Lure-Based Vectors" }
+    },
+    {
+      "id": "s-u02-f028",
+      "term": "File-based (threat vector)",
+      "definition": "An attack path in which malicious code is hidden in a program or a document, and does its harm when the target opens it.",
+      "objectives": ["2.2", "2.2.c"],
+      "units": ["2.2.4"],
+      "reference": { "source": "certmaster", "section": "2.2.4", "title": "Lure-Based Vectors" }
+    },
+    {
+      "id": "s-u02-f029",
+      "term": "Voice call (threat vector)",
+      "definition": "The attack path that vishing uses: a phone conversation, in which a user may be persuaded to reveal a password or weaken security settings.",
+      "objectives": ["2.2", "2.2.d"],
+      "units": ["2.2.5", "2.3.3"],
+      "reference": { "source": "certmaster", "section": "2.2.5", "title": "Message-Based Vectors" }
+    },
+    {
+      "id": "s-u02-f030",
+      "term": "Removable device (threat vector)",
+      "definition": "An attack path in which malware is hidden on a USB thumb drive or memory card that employees are tricked into connecting to a PC, laptop, or smartphone.",
+      "objectives": ["2.2", "2.2.e"],
+      "units": ["2.2.4"],
+      "reference": { "source": "certmaster", "section": "2.2.4", "title": "Lure-Based Vectors" }
+    },
+    {
+      "id": "s-u02-f031",
+      "term": "Vulnerable software",
+      "definition": "Programs with a flaw in their code or design that can be exploited to get around access control or make them crash.",
+      "objectives": ["2.2", "2.2.f"],
+      "units": ["2.2.2"],
+      "reference": { "source": "certmaster", "section": "2.2.2", "title": "Vulnerable Software Vectors" }
+    },
+    {
+      "id": "s-u02-f032",
+      "term": "Client-based scanning",
+      "definition": "Finding software vulnerabilities with an agent that is installed on each host and reports to a management server.",
+      "objectives": ["2.2", "2.2.f"],
+      "units": ["2.2.2"],
+      "reference": { "source": "certmaster", "section": "2.2.2", "title": "Vulnerable Software Vectors" }
+    },
+    {
+      "id": "s-u02-f033",
+      "term": "Agentless scanning",
+      "definition": "Finding software vulnerabilities on a host without installing anything on it, the method most likely to be used in threat actor reconnaissance.",
+      "objectives": ["2.2", "2.2.f"],
+      "units": ["2.2.2"],
+      "reference": { "source": "certmaster", "section": "2.2.2", "title": "Vulnerable Software Vectors" }
+    },
+    {
+      "id": "s-u02-f034",
+      "term": "Unsupported systems and applications",
+      "definition": "An attack path left open by products whose vendor no longer develops updates and patches, so those products stay highly vulnerable to exploits.",
+      "objectives": ["2.2", "2.2.g"],
+      "units": ["2.2.2"],
+      "reference": { "source": "certmaster", "section": "2.2.2", "title": "Vulnerable Software Vectors" }
+    },
+    {
+      "id": "s-u02-f035",
+      "term": "Unsecure network",
+      "definition": "Connected computers that lack confidentiality, integrity, and availability, so attackers can snoop on traffic, attach unauthorized devices, or disrupt service.",
+      "objectives": ["2.2", "2.2.h"],
+      "units": ["2.2.3"],
+      "reference": { "source": "certmaster", "section": "2.2.3", "title": "Network Vectors" }
+    },
+    {
+      "id": "s-u02-f036",
+      "term": "Wireless network (threat vector)",
+      "definition": "An attack path that needs no cable: the attacker obtains credentials, cracks the authentication protocol, or spoofs a trusted access point.",
+      "objectives": ["2.2", "2.2.h"],
+      "units": ["2.2.3"],
+      "reference": { "source": "certmaster", "section": "2.2.3", "title": "Network Vectors" }
+    },
+    {
+      "id": "s-u02-f037",
+      "term": "Wired network (threat vector)",
+      "definition": "An attack path over a cable: someone with access to the site attaches an unauthorized device to a physical port, and it can communicate with other hosts.",
+      "objectives": ["2.2", "2.2.h"],
+      "units": ["2.2.3"],
+      "reference": { "source": "certmaster", "section": "2.2.3", "title": "Network Vectors" }
+    },
+    {
+      "id": "s-u02-f038",
+      "term": "Open service port",
+      "definition": "A logical TCP or UDP connection point that an attacker can reach without authenticating, so the application behind it might be exploited or disrupted.",
+      "objectives": ["2.2", "2.2.i"],
+      "units": ["2.2.3"],
+      "reference": { "source": "certmaster", "section": "2.2.3", "title": "Network Vectors" }
+    },
+    {
+      "id": "s-u02-f039",
+      "term": "Default credentials",
+      "definition": "The preset password left on a network device or app. It is likely published in the setup documentation, so an attacker can easily take control.",
+      "objectives": ["2.2", "2.2.j"],
+      "units": ["2.2.3"],
+      "reference": { "source": "certmaster", "section": "2.2.3", "title": "Network Vectors" }
+    },
+    {
+      "id": "s-u02-f040",
+      "term": "Supply chain",
+      "definition": "The end-to-end process of designing, manufacturing, and distributing goods and services to a customer, which an attacker may use to infiltrate a target.",
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["2.2.6"],
+      "reference": { "source": "certmaster", "section": "2.2.6", "title": "Supply Chain Attack Surface" }
+    },
+    {
+      "id": "s-u02-f041",
+      "term": "Managed service provider (MSP)",
+      "definition": "An outside company that sets up and supports an organization's IT resources, such as networks or security. Its employees are potential insider threats.",
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["2.2.6"],
+      "reference": { "source": "certmaster", "section": "2.2.6", "title": "Supply Chain Attack Surface" }
+    },
+    {
+      "id": "s-u02-f042",
+      "term": "Vendor",
+      "definition": "A company that buys products from suppliers to sell to retail businesses or directly to customers.",
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["2.2.6"],
+      "reference": { "source": "certmaster", "section": "2.2.6", "title": "Supply Chain Attack Surface" }
+    },
+    {
+      "id": "s-u02-f043",
+      "term": "Supplier",
+      "definition": "A company that buys products directly from a manufacturer to sell in bulk to other businesses.",
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["2.2.6"],
+      "reference": { "source": "certmaster", "section": "2.2.6", "title": "Supply Chain Attack Surface" }
+    },
+    {
+      "id": "s-u02-f044",
+      "term": "Human vectors",
+      "definition": "The people who operate computers and accounts, seen as part of the attack surface because they know about the network and security system.",
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.1"],
+      "reference": { "source": "certmaster", "section": "2.3.1", "title": "Human Vectors" }
+    },
+    {
+      "id": "s-u02-f045",
+      "term": "Social engineering",
+      "definition": "Any means of getting information out of someone or getting them to perform some action for a threat actor.",
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.1"],
+      "reference": { "source": "certmaster", "section": "2.3.1", "title": "Human Vectors" }
+    },
+    {
+      "id": "s-u02-f046",
+      "term": "Phishing",
+      "definition": "Persuading or tricking a target into using a malicious resource disguised as a trusted one, such as a spoofed bank website, traditionally by email.",
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.3"],
+      "reference": { "source": "certmaster", "section": "2.3.3", "title": "Phishing and Pharming" }
+    },
+    {
+      "id": "s-u02-f047",
+      "term": "Vishing",
+      "definition": "A phishing attack made over the telephone or VoIP, such as by someone who claims to be from the target's bank and asks for security details.",
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.3"],
+      "reference": { "source": "certmaster", "section": "2.3.3", "title": "Phishing and Pharming" }
+    },
+    {
+      "id": "s-u02-f048",
+      "term": "Smishing (SMiShing)",
+      "definition": "A phishing attack that reaches the target by text message, instead of by email or a phone call.",
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.3"],
+      "reference": { "source": "certmaster", "section": "2.3.3", "title": "Phishing and Pharming" }
+    },
+    {
+      "id": "s-u02-f049",
+      "term": "Misinformation",
+      "definition": "Repeating false claims or rumors without the intention to deceive, such as passing on false facts that someone else created.",
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.5"],
+      "reference": { "source": "certmaster", "section": "2.3.5", "title": "Business Email Compromise" }
+    },
+    {
+      "id": "s-u02-f050",
+      "term": "Disinformation",
+      "definition": "Spreading false claims on purpose to deceive people, for example in fake social media posts that others might then repeat.",
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.5"],
+      "reference": { "source": "certmaster", "section": "2.3.5", "title": "Business Email Compromise" }
+    },
+    {
+      "id": "s-u02-f051",
+      "term": "Impersonation",
+      "definition": "Pretending to be someone else, which is possible when the target cannot easily verify the attacker's identity, such as over the phone.",
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.2"],
+      "reference": { "source": "certmaster", "section": "2.3.2", "title": "Impersonation and Pretexting" }
+    },
+    {
+      "id": "s-u02-f052",
+      "term": "Pretexting",
+      "definition": "Using a carefully crafted story with convincing or intimidating details to get a target to go along with a request.",
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.2"],
+      "reference": { "source": "certmaster", "section": "2.3.2", "title": "Impersonation and Pretexting" }
+    },
+    {
+      "id": "s-u02-f053",
+      "term": "Business email compromise",
+      "definition": "Posing as a colleague or vendor in a campaign against one specific person at a company, for example to persuade a budget holder to authorize a fraudulent payment.",
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.5"],
+      "reference": { "source": "certmaster", "section": "2.3.5", "title": "Business Email Compromise" }
+    },
+    {
+      "id": "s-u02-f054",
+      "term": "Watering hole attack",
+      "definition": "Compromising an unsecure third-party website that a group of targets uses, so that it runs exploit code on its visitors.",
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.5"],
+      "reference": { "source": "certmaster", "section": "2.3.5", "title": "Business Email Compromise" }
+    },
+    {
+      "id": "s-u02-f055",
+      "term": "Brand impersonation",
+      "definition": "Accurately duplicating a company's logos, fonts, and colors to make a phishing message or a fake website look convincing.",
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.5"],
+      "reference": { "source": "certmaster", "section": "2.3.5", "title": "Business Email Compromise" }
+    },
+    {
+      "id": "s-u02-f056",
+      "term": "Typosquatting",
+      "definition": "Registering a domain name very similar to a real one, hoping that users will not notice the difference and will trust the site or the sender.",
+      "objectives": ["2.2", "2.2.l"],
+      "units": ["2.3.4"],
+      "reference": { "source": "certmaster", "section": "2.3.4", "title": "Typosquatting" }
+    }
+  ]
+}
