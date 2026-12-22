@@ -1,0 +1,3492 @@
+{
+  "$schema": "../../../schemas/question-pack.schema.json",
+  "pack": { "id": "unit-10", "title": "Unit 10.0 Applying Network Security Features", "reviewed": false },
+  "questions": [
+    {
+      "id": "n-u10-q001",
+      "stem": "A campground's server lets its booking program read the price file but blocks the program from changing it. Which of the following BEST describes what access control is doing here?",
+      "choices": [
+        { "id": "a", "text": "Proving that a subject, the program, is what it claims to be" },
+        { "id": "b", "text": "Governing how a subject, the program, may use an object, the file" },
+        { "id": "c", "text": "Tracking what a subject, the program, has done to an object, the file" },
+        { "id": "d", "text": "Governing how an object, the program, may use a subject, the file" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.1",
+        "title": "Access Control",
+        "quote": "",
+        "find": "may interact with objects"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q19" }
+    },
+    {
+      "id": "n-u10-q002",
+      "stem": "An orchard is setting up an identity and access management (IAM) system and hopes that it will do four jobs. Which of the following jobs will MOST likely need a different tool?",
+      "choices": [
+        { "id": "a", "text": "Encrypting each file before it is sent" },
+        { "id": "b", "text": "Checking a picker's password at sign-in" },
+        { "id": "c", "text": "Recording which files each clerk opens" },
+        { "id": "d", "text": "Giving each new tablet an ID of its own" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.1",
+        "title": "Access Control",
+        "quote": "",
+        "find": "comprises four main processes"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q63" }
+    },
+    {
+      "id": "n-u10-q003",
+      "stem": "A greenhouse is adding 30 sensors to its network, and its identity and access management (IAM) system must authenticate each sensor before the sensor can send data. Which of the following must be done FIRST for each sensor?",
+      "choices": [
+        { "id": "a", "text": "Create an ID that only that sensor will use" },
+        { "id": "b", "text": "Check the certificate that the sensor presents" },
+        { "id": "c", "text": "Decide which servers the sensor may use" },
+        { "id": "d", "text": "Record the data that the sensor sends" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.1",
+        "title": "Access Control",
+        "quote": "",
+        "find": "account or ID that uniquely represents"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q46" }
+    },
+    {
+      "id": "n-u10-q004",
+      "stem": "Before a handheld scanner can join a freight yard's network, the network checks the scanner's digital certificate. Which of the following does a passing check show?",
+      "choices": [
+        { "id": "a", "text": "The scanner is the device it claims to be" },
+        { "id": "b", "text": "The scanner encrypts all of the data it sends" },
+        { "id": "c", "text": "The scanner may open any file on the network" },
+        { "id": "d", "text": "The scanner has been used only as allowed" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.1",
+        "title": "Access Control",
+        "quote": "",
+        "find": "is who or what it claims"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q33" }
+    },
+    {
+      "id": "n-u10-q005",
+      "stem": "A vendor sells a sign-in device in three versions: one asks for a PIN, one reads a smart card, and one scans a fingerprint. Which of the following is different from one version to the next?",
+      "choices": [
+        { "id": "a", "text": "The type of authentication factor" },
+        { "id": "b", "text": "The number of authentication factors" },
+        { "id": "c", "text": "The rights that each user will have" },
+        { "id": "d", "text": "The ID that stands for each user" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.1",
+        "title": "Access Control",
+        "quote": "",
+        "find": "authentication factor determines what sort of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q15" }
+    },
+    {
+      "id": "n-u10-q006",
+      "stem": "A defense contractor's servers use a mandatory access control model. Which of the following is an example of this model at work?",
+      "choices": [
+        { "id": "a", "text": "The analyst who creates a file chooses which coworkers may open it" },
+        { "id": "b", "text": "The server's rules set who may open a file, and no user can change them" },
+        { "id": "c", "text": "Every analyst must type a password before the server opens a file" },
+        { "id": "d", "text": "The server must record the name of each analyst who opens a file" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.1",
+        "title": "Access Control",
+        "quote": "",
+        "find": "and cannot be changed by any"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q14" }
+    },
+    {
+      "id": "n-u10-q007",
+      "stem": "An engineer at a candy factory has the right to open every recipe file, and one night she opens all 900 of them. Which of the following identity and access management (IAM) processes would BEST bring this to a manager's attention?",
+      "choices": [
+        { "id": "a", "text": "Identification" },
+        { "id": "b", "text": "Authentication" },
+        { "id": "c", "text": "Authorization" },
+        { "id": "d", "text": "Accounting" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.1",
+        "title": "Access Control",
+        "quote": "",
+        "find": "Tracking authorized usage of a resource"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q65" }
+    },
+    {
+      "id": "n-u10-q008",
+      "stem": "A server keeps a log of each visit by a user. Based on the log shown, which of the following lines records authorization?",
+      "exhibit": { "type": "text", "text": "1 User ID: mreyes\n2 Card and PIN match\n3 Payroll: no access\n4 Files opened: 12" },
+      "choices": [
+        { "id": "a", "text": "Line 1" },
+        { "id": "b", "text": "Line 2" },
+        { "id": "c", "text": "Line 3" },
+        { "id": "d", "text": "Line 4" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.1",
+        "title": "Access Control",
+        "quote": "",
+        "find": "Determining what rights subjects should have"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 7 Q35" }
+    },
+    {
+      "id": "n-u10-q009",
+      "stem": "An airline wants one system to create each employee's account during onboarding and to take away the employee's rights during offboarding. Which of the following does the airline need?",
+      "choices": [
+        { "id": "a", "text": "An encryption key management system" },
+        { "id": "b", "text": "A network access control (NAC) system" },
+        { "id": "c", "text": "A public key infrastructure (PKI)" },
+        { "id": "d", "text": "An identity and access management (IAM) system" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.1",
+        "title": "Access Control",
+        "quote": "",
+        "find": "implemented as an identity and access"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 7 Q50" }
+    },
+    {
+      "id": "n-u10-q010",
+      "stem": "At a car wash, workers open their pay records by typing the employee number printed on the weekly schedule, and one worker has been reading a coworker's records. Which of the following changes would BEST stop this?",
+      "choices": [
+        { "id": "a", "text": "Give each worker a longer employee number" },
+        { "id": "b", "text": "Ask for a PIN along with the employee number" },
+        { "id": "c", "text": "Keep a log of every employee number typed in" },
+        { "id": "d", "text": "Let workers read their pay records but not edit them" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.2",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "authentication verifies that only the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q95" }
+    },
+    {
+      "id": "n-u10-q011",
+      "stem": "A toy maker's sign-in page asks each employee for the name of the street where the employee grew up. Which of the following types of authentication factor is this?",
+      "choices": [
+        { "id": "a", "text": "Location factor" },
+        { "id": "b", "text": "Knowledge factor" },
+        { "id": "c", "text": "Biometric factor" },
+        { "id": "d", "text": "Behavioral factor" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.2",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "Something you know (such as"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q8" }
+    },
+    {
+      "id": "n-u10-q012",
+      "stem": "A film studio's policy says that every sign-in must include an ownership factor. Which of the following meets the policy?",
+      "choices": [
+        { "id": "a", "text": "A smart card issued to each user" },
+        { "id": "b", "text": "A scan of each user's own fingerprint" },
+        { "id": "c", "text": "A PIN of each user's own choosing" },
+        { "id": "d", "text": "A gesture drawn by each user" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.2",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "Something you have (such as"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q105" }
+    },
+    {
+      "id": "n-u10-q013",
+      "stem": "At a robotics lab, every user signs in by tracing the same circle on a tablet with a finger, and the tablet checks the speed and pressure of the stroke. Which of the following is this sign-in based on?",
+      "choices": [
+        { "id": "a", "text": "Something the user is" },
+        { "id": "b", "text": "Something the user has" },
+        { "id": "c", "text": "Something the user knows" },
+        { "id": "d", "text": "Something the user does" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.2",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "Something you do (such as"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 3082" }
+    },
+    {
+      "id": "n-u10-q014",
+      "stem": "A visitor copies a dispatcher's password from a sticky note but still cannot sign in to the dispatcher's account. Which of the following MOST likely stopped the visitor?",
+      "choices": [
+        { "id": "a", "text": "The account uses single sign-on (SSO)" },
+        { "id": "b", "text": "The password is stored as a hash" },
+        { "id": "c", "text": "The password is 20 characters long" },
+        { "id": "d", "text": "The account also asks for a smart card" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.2",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "considered strong if it combines"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q79" }
+    },
+    {
+      "id": "n-u10-q015",
+      "stem": "A ski shop's staff sign in to its sales system by inserting a smart card, and the system asks for nothing else. Which of the following is the MOST serious weakness of this credential when it is used alone?",
+      "choices": [
+        { "id": "a", "text": "It can be learned by someone who watches the user type" },
+        { "id": "b", "text": "It can be found or stolen and used by another person" },
+        { "id": "c", "text": "It can be told to a scammer over the phone" },
+        { "id": "d", "text": "It can be misread, because scans have a high error rate" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.2",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "a smart card could be lost"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q80" }
+    },
+    {
+      "id": "n-u10-q016",
+      "stem": "An observatory wants to drop passwords and automatically sign in any laptop that is inside its main building. Which of the following should a technician recommend instead?",
+      "choices": [
+        { "id": "a", "text": "Drop passwords, and check each laptop's location twice" },
+        { "id": "b", "text": "Drop passwords, and sign in any laptop during work hours" },
+        { "id": "c", "text": "Keep passwords, because location can play no part in a sign-in" },
+        { "id": "d", "text": "Keep passwords, and check each laptop's location as well" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.2",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "can supplement other factors to make"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q7" }
+    },
+    {
+      "id": "n-u10-q017",
+      "stem": "A technician lists the credentials that a dental lab's four systems ask for at sign-in, as shown. Which of the following systems uses multifactor authentication?",
+      "exhibit": { "type": "text", "text": "VPN: iris, fingerprint\nFiles: smart card, fob\nEmail: smart card, PIN\nBackup: two passwords" },
+      "choices": [
+        { "id": "a", "text": "VPN" },
+        { "id": "b", "text": "Files" },
+        { "id": "c", "text": "Email" },
+        { "id": "d", "text": "Backup" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.2",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "something such as a smart card"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q6" }
+    },
+    {
+      "id": "n-u10-q018",
+      "stem": "To open a vault's control program, a guard inserts a smart card, touches a fingerprint reader, and types a PIN and then a password. Which of the following BEST describes this sign-in?",
+      "choices": [
+        { "id": "a", "text": "Single-factor authentication" },
+        { "id": "b", "text": "Two-factor authentication" },
+        { "id": "c", "text": "Three-factor authentication" },
+        { "id": "d", "text": "Four-factor authentication" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.2",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "combines three of the possible technologies"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q24" }
+    },
+    {
+      "id": "n-u10-q019",
+      "stem": "An insurer will cover a quarry only if its employees sign in with something they have as well as something they know. Which of the following must the quarry set up?",
+      "choices": [
+        { "id": "a", "text": "Multifactor authentication" },
+        { "id": "b", "text": "Single sign-on" },
+        { "id": "c", "text": "Mandatory access control" },
+        { "id": "d", "text": "Geofencing" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.2",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "Multifactor authentication requires a combination of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q66" }
+    },
+    {
+      "id": "n-u10-q020",
+      "stem": "On a nurse's first day at a hospital, no account is ready, so the nurse borrows a coworker's password. Which of the following processes did the hospital MOST likely skip?",
+      "choices": [
+        { "id": "a", "text": "Accounting" },
+        { "id": "b", "text": "Onboarding" },
+        { "id": "c", "text": "Federation" },
+        { "id": "d", "text": "Offboarding" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.2",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "identity, issuing credentials securely, and allocating"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 3 Q30" }
+    },
+    {
+      "id": "n-u10-q021",
+      "stem": "A bank teller gets a new position in the same bank's loan office. Which of the following should the bank's offboarding process do with the teller's account?",
+      "choices": [
+        { "id": "a", "text": "Leave it as it is, because the teller still works there" },
+        { "id": "b", "text": "Delete it, because the old job has ended" },
+        { "id": "c", "text": "Change its permissions to fit the new job" },
+        { "id": "d", "text": "Give it a new password and the same permissions" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.2",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "changes roles or leaves the company"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q61" }
+    },
+    {
+      "id": "n-u10-q022",
+      "stem": "A swim club wants members to sign in at a kiosk without having to carry or remember anything. Which of the following should the kiosk ask for?",
+      "choices": [
+        { "id": "a", "text": "A fingerprint" },
+        { "id": "b", "text": "A PIN" },
+        { "id": "c", "text": "A smart card" },
+        { "id": "d", "text": "A key fob" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.2",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "Something you are (such as"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 7 Q27" }
+    },
+    {
+      "id": "n-u10-q023",
+      "stem": "The day after a carpenter burns a thumb, the carpenter's laptop refuses every sign-in, though nothing about the laptop or the account has changed. Which of the following types of authentication factor does the laptop MOST likely use?",
+      "choices": [
+        { "id": "a", "text": "Knowledge factor" },
+        { "id": "b", "text": "Ownership factor" },
+        { "id": "c", "text": "Location factor" },
+        { "id": "d", "text": "Biometric factor" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.2",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "Something you are (such as"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q15" }
+    },
+    {
+      "id": "n-u10-q024",
+      "stem": "A courthouse's sign-in asks for a fingerprint, a PIN, and a password, and the staff want a shorter sign-in. Which of the following changes, made alone, would keep the sign-in multifactor?",
+      "choices": [
+        { "id": "a", "text": "Drop the fingerprint" },
+        { "id": "b", "text": "Drop the PIN" },
+        { "id": "c", "text": "Drop the password" },
+        { "id": "d", "text": "Drop the PIN and the password" },
+        { "id": "e", "text": "Drop the fingerprint and the PIN" }
+      ],
+      "answer": ["b", "c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.2",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "requires a combination of different technologies"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q2" }
+    },
+    {
+      "id": "n-u10-q025",
+      "stem": "A cruise line turns on geofencing around its offices for sign-ins to its payroll website. Which of the following sign-ins will now be blocked?",
+      "choices": [
+        { "id": "a", "text": "A clerk uses the correct password at the office at midnight" },
+        { "id": "b", "text": "A visitor uses a stolen password on an office PC" },
+        { "id": "c", "text": "A clerk uses the correct password from a hotel" },
+        { "id": "d", "text": "A clerk uses a coworker's password at the office" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.2",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "specific location, known as geofencing"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 6 Q95" }
+    },
+    {
+      "id": "n-u10-q026",
+      "stem": "An aquarium clerk's user name and password work at the front desk PC every afternoon, but the same PC refuses them at 11 PM. Which of the following does the aquarium MOST likely use?",
+      "choices": [
+        { "id": "a", "text": "Location-based authentication" },
+        { "id": "b", "text": "Biometric authentication" },
+        { "id": "c", "text": "Time-based authentication" },
+        { "id": "d", "text": "Behavioral authentication" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.2",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "permitted to start a session during"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Domain 4.0 Blooket Q42" }
+    },
+    {
+      "id": "n-u10-q027",
+      "stem": "A technician installs an operating system on a vineyard's new PC and leaves its sign-in settings at their defaults. Which of the following will the PC MOST likely ask the user for?",
+      "choices": [
+        { "id": "a", "text": "A password or PIN" },
+        { "id": "b", "text": "A smart card or key fob" },
+        { "id": "c", "text": "A fingerprint or iris scan" },
+        { "id": "d", "text": "A gesture or drawn pattern" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.3",
+        "title": "Local Authentication",
+        "quote": "",
+        "find": "the default authentication provider for most"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q27" }
+    },
+    {
+      "id": "n-u10-q028",
+      "stem": "A technician signs in to a Windows PC with a local account. Which of the following does the PC compare with the password that the technician types?",
+      "choices": [
+        { "id": "a", "text": "A plaintext copy that is stored on the PC" },
+        { "id": "b", "text": "A hash that is stored on a network server" },
+        { "id": "c", "text": "A plaintext copy that is stored on a network server" },
+        { "id": "d", "text": "A hash that is stored on the PC" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.3",
+        "title": "Local Authentication",
+        "quote": "",
+        "find": "credential to a hash stored in"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q38" }
+    },
+    {
+      "id": "n-u10-q029",
+      "stem": "An administrator is building a Windows network on which every application is current, with no legacy software. Which of the following is the BEST choice for authenticating users to the network's servers?",
+      "choices": [
+        { "id": "a", "text": "TACACS+" },
+        { "id": "b", "text": "Kerberos" },
+        { "id": "c", "text": "NT LAN Manager" },
+        { "id": "d", "text": "RADIUS" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.3",
+        "title": "Local Authentication",
+        "quote": "",
+        "find": "network authentication is based on Kerberos"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q64" }
+    },
+    {
+      "id": "n-u10-q030",
+      "stem": "A storm knocks out the whole network at a branch office, and a technician must sign in to a PC there that the technician has never used before. Which of the following accounts will still work?",
+      "choices": [
+        { "id": "a", "text": "One stored on the computer itself" },
+        { "id": "b", "text": "One stored on the directory server" },
+        { "id": "c", "text": "One stored on the RADIUS server" },
+        { "id": "d", "text": "One stored at an identity provider" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.3",
+        "title": "Local Authentication",
+        "quote": "",
+        "find": "credential to a hash stored in"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q39" }
+    },
+    {
+      "id": "n-u10-q031",
+      "stem": "A sawmill's security log shows that each employee now authenticates once a day instead of eight times, though employees still use the same eight services. Which of the following did the administrator MOST likely set up?",
+      "choices": [
+        { "id": "a", "text": "Multifactor authentication" },
+        { "id": "b", "text": "Single-factor authentication" },
+        { "id": "c", "text": "Single sign-on" },
+        { "id": "d", "text": "Role-based access control" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.4",
+        "title": "Single Sign-On and Kerberos",
+        "quote": "",
+        "find": "without having to enter credentials"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q58" }
+    },
+    {
+      "id": "n-u10-q032",
+      "stem": "After a company sets up single sign-on (SSO), its staff open most programs without signing in again, but one old inventory program still asks for credentials. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The program is not compatible with the SSO system" },
+        { "id": "b", "text": "The staff have no rights to the program's data" },
+        { "id": "c", "text": "The program stores its passwords as hashes" },
+        { "id": "d", "text": "The staff signed in to the SSO system with a PIN" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.4",
+        "title": "Single Sign-On and Kerberos",
+        "quote": "",
+        "find": "authorized to access compatible application servers"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q54" }
+    },
+    {
+      "id": "n-u10-q033",
+      "stem": "An attacker gets hold of the credentials that a cannery's manager uses for single sign-on (SSO). Which of the following can the attacker now MOST likely open?",
+      "choices": [
+        { "id": "a", "text": "Every account that uses the cannery's SSO system" },
+        { "id": "b", "text": "Every service that the manager reaches through SSO" },
+        { "id": "c", "text": "Only the last service that the manager opened" },
+        { "id": "d", "text": "Only the PC that the manager signs in to" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.4",
+        "title": "Single Sign-On and Kerberos",
+        "quote": "",
+        "find": "allows the user to authenticate once"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 3084" }
+    },
+    {
+      "id": "n-u10-q034",
+      "stem": "A company whose Windows network uses Kerberos is adding Linux servers, and a manager worries that users will need a separate sign-in for them. Which of the following should a technician tell the manager?",
+      "choices": [
+        { "id": "a", "text": "Kerberos works only with Windows servers" },
+        { "id": "b", "text": "Kerberos gives access to one server per sign-in" },
+        { "id": "c", "text": "Kerberos needs a new account for each Linux server" },
+        { "id": "d", "text": "Kerberos also works with non-Windows systems" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.4",
+        "title": "Single Sign-On and Kerberos",
+        "quote": "",
+        "find": "as well as compatibility with other"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q11" }
+    },
+    {
+      "id": "n-u10-q035",
+      "stem": "On a Kerberos network, people who are already signed in can still open servers that are new to them, but no one else can sign in. Which of the following has MOST likely failed?",
+      "choices": [
+        { "id": "a", "text": "The whole Key Distribution Center (KDC)" },
+        { "id": "b", "text": "The Authentication Service" },
+        { "id": "c", "text": "The Ticket Granting Service" },
+        { "id": "d", "text": "The application servers" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.4",
+        "title": "Single Sign-On and Kerberos",
+        "quote": "",
+        "find": "responsible for authenticating user logon requests"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q17" }
+    },
+    {
+      "id": "n-u10-q036",
+      "stem": "On a Kerberos network, a user who signed in an hour ago opens a server for the first time today, and no password prompt appears. Which of the following did the user's PC present to get a ticket for that server?",
+      "choices": [
+        { "id": "a", "text": "The Ticket Granting Ticket from the sign-in" },
+        { "id": "b", "text": "The service ticket for another server" },
+        { "id": "c", "text": "The password typed at the sign-in" },
+        { "id": "d", "text": "The digital certificate of that server" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.4",
+        "title": "Single Sign-On and Kerberos",
+        "quote": "",
+        "find": "supplying the Ticket Granting Ticket to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q10" }
+    },
+    {
+      "id": "n-u10-q037",
+      "stem": "The log shown is from the server that checks sign-ins on a company's network. Based on the log, which of the following is the network using?",
+      "exhibit": { "type": "text", "text": "08:01 jmoss logged on\n08:02 service ticket:\n  jmoss for FILES01\n08:40 service ticket:\n  jmoss for PRINT01" },
+      "choices": [
+        { "id": "a", "text": "RADIUS" },
+        { "id": "b", "text": "LDAP" },
+        { "id": "c", "text": "Kerberos" },
+        { "id": "d", "text": "Federated identity" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.4",
+        "title": "Single Sign-On and Kerberos",
+        "quote": "",
+        "find": "the client requests a service ticket"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q36" }
+    },
+    {
+      "id": "n-u10-q038",
+      "stem": "A law firm's mail server has a digital certificate from a trusted certificate authority (CA), yet each attorney must still type a password to read mail. Which of the following BEST explains why the password is needed?",
+      "choices": [
+        { "id": "a", "text": "The certificate can expire, but a password cannot" },
+        { "id": "b", "text": "The certificate identifies the server, not the user" },
+        { "id": "c", "text": "The password is the key that encrypts the mail" },
+        { "id": "d", "text": "The password proves to the attorney that the server is real" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.5",
+        "title": "Digital Certificates and PKI",
+        "quote": "",
+        "find": "email server to validate its identity"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q34" }
+    },
+    {
+      "id": "n-u10-q039",
+      "stem": "A consultant asks four clients how they encrypt the files they send. Which of the following clients uses symmetric encryption?",
+      "choices": [
+        { "id": "a", "text": "A bakery encrypts and decrypts its files with one secret key" },
+        { "id": "b", "text": "A bank has customers encrypt files with the bank's public key" },
+        { "id": "c", "text": "A clinic opens incoming files with a private key it never shares" },
+        { "id": "d", "text": "A studio makes a pair of keys and posts one of them online" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.5",
+        "title": "Digital Certificates and PKI",
+        "quote": "",
+        "find": "the same key can perform both"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q107" }
+    },
+    {
+      "id": "n-u10-q040",
+      "stem": "An intern wants only a supplier to be able to read a contract but encrypts it with the intern's own public key, and the supplier cannot open it. Which of the following keys should the intern have used?",
+      "choices": [
+        { "id": "a", "text": "The intern's private key" },
+        { "id": "b", "text": "The supplier's private key" },
+        { "id": "c", "text": "The supplier's public key" },
+        { "id": "d", "text": "The certificate authority's public key" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.5",
+        "title": "Digital Certificates and PKI",
+        "quote": "",
+        "find": "you give them your public key"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q90" }
+    },
+    {
+      "id": "n-u10-q041",
+      "stem": "A file-sharing app encrypts each file with a new symmetric key and uses the recipient's public key only to encrypt that small symmetric key. Which of the following BEST explains why the app does NOT encrypt the whole file with the public key?",
+      "choices": [
+        { "id": "a", "text": "The public key would have to be kept secret" },
+        { "id": "b", "text": "The recipient would need the sender's private key" },
+        { "id": "c", "text": "Anyone who has the public key could open the file" },
+        { "id": "d", "text": "Encryption with a public key is relatively slow" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.5",
+        "title": "Digital Certificates and PKI",
+        "quote": "",
+        "find": "a public key is relatively slow"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q113" }
+    },
+    {
+      "id": "n-u10-q042",
+      "stem": "At a shipping company, no employee may hand out an encryption key without a digital certificate for it from the company's certificate authority (CA). Which of the following has the company set up?",
+      "choices": [
+        { "id": "a", "text": "Key Distribution Center (KDC)" },
+        { "id": "b", "text": "Public key infrastructure (PKI)" },
+        { "id": "c", "text": "Symmetric key encryption" },
+        { "id": "d", "text": "Federated identity management" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.5",
+        "title": "Digital Certificates and PKI",
+        "quote": "",
+        "find": "Under PKI, anyone distributing public keys"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q28" }
+    },
+    {
+      "id": "n-u10-q043",
+      "stem": "A supplier can email its public key to an accountant either by itself or inside a certificate from a trusted certificate authority (CA). Which of the following does the certificate give the accountant?",
+      "choices": [
+        { "id": "a", "text": "A copy of the supplier's private key" },
+        { "id": "b", "text": "A faster way to encrypt large files" },
+        { "id": "c", "text": "A way to decrypt files the key has encrypted" },
+        { "id": "d", "text": "Proof that the key is really the supplier's" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.5",
+        "title": "Digital Certificates and PKI",
+        "quote": "",
+        "find": "aims to prove that the owners"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q78" }
+    },
+    {
+      "id": "n-u10-q044",
+      "stem": "An auditor opens the certificate of a county's tax payment website to see what it contains. Which of the following would the auditor NOT find in it?",
+      "choices": [
+        { "id": "a", "text": "The website's public key" },
+        { "id": "b", "text": "The website's private key" },
+        { "id": "c", "text": "The certificate's subject" },
+        { "id": "d", "text": "The certificate's issuer" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.5",
+        "title": "Digital Certificates and PKI",
+        "quote": "",
+        "find": "it contains information about the subject"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q25" }
+    },
+    {
+      "id": "n-u10-q045",
+      "stem": "A technician connects to a lab server named web01 and views the certificate details shown. Based on the details, which of the following signed the certificate?",
+      "exhibit": { "type": "text", "text": "Subject: web01.lab\nIssuer:  web01.lab\nExpires: 2046-05-01" },
+      "choices": [
+        { "id": "a", "text": "A public certificate authority (CA)" },
+        { "id": "b", "text": "The technician's browser" },
+        { "id": "c", "text": "The lab server itself" },
+        { "id": "d", "text": "The company's RADIUS server" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.5",
+        "title": "Digital Certificates and PKI",
+        "quote": "",
+        "find": "digitally signed to prove that it"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q51" }
+    },
+    {
+      "id": "n-u10-q046",
+      "stem": "To save money, a hospital plans to use self-signed certificates wherever they are a good fit. Which of the following systems should get one?",
+      "choices": [
+        { "id": "a", "text": "The server that stores patients' records" },
+        { "id": "b", "text": "The website where patients pay their bills" },
+        { "id": "c", "text": "The gateway that staff use to sign in from home" },
+        { "id": "d", "text": "The test server that only the developers use" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.5",
+        "title": "Digital Certificates and PKI",
+        "quote": "",
+        "find": "useful in development and test environments"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q22" }
+    },
+    {
+      "id": "n-u10-q047",
+      "stem": "A technician is setting up a new SOHO router, and the browser on the technician's laptop marks the router's HTTPS admin page as untrusted. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "The router uses a self-signed certificate" },
+        { "id": "b", "text": "The laptop has no certificate of its own" },
+        { "id": "c", "text": "The technician has yet to sign in to the router" },
+        { "id": "d", "text": "The laptop and the router share no secret key" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.5",
+        "title": "Digital Certificates and PKI",
+        "quote": "",
+        "find": "The operating system or browser will"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q30" }
+    },
+    {
+      "id": "n-u10-q048",
+      "stem": "A tenant uses the landlord's public key to check the digital signature on a lease, and the check passes, but the landlord denies signing it. Which of the following could explain this?",
+      "choices": [
+        { "id": "a", "text": "Someone else got the landlord's private key" },
+        { "id": "b", "text": "The landlord gave out the public key too freely" },
+        { "id": "c", "text": "The tenant signed the lease with the public key" },
+        { "id": "d", "text": "The landlord did sign the lease" },
+        { "id": "e", "text": "The lease was emailed without encryption" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.5",
+        "title": "Digital Certificates and PKI",
+        "quote": "",
+        "find": "only you could have created the"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q53" }
+    },
+    {
+      "id": "n-u10-q049",
+      "stem": "A weather service plans to put a digital signature on the storm warnings that it emails to schools. Which of the following needs will the signature NOT meet?",
+      "choices": [
+        { "id": "a", "text": "Showing schools who really sent a warning" },
+        { "id": "b", "text": "Helping schools spot a fake warning" },
+        { "id": "c", "text": "Keeping outsiders from reading a warning" },
+        { "id": "d", "text": "Keeping the service from denying a warning it sent" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.5",
+        "title": "Digital Certificates and PKI",
+        "quote": "",
+        "find": "you create a signature using your"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q52" }
+    },
+    {
+      "id": "n-u10-q050",
+      "stem": "A company's key management policy has a section for each stage of a key's lifecycle. Which of the following rules belongs in the key generation section?",
+      "choices": [
+        { "id": "a", "text": "Keys must be kept where only two administrators can get them" },
+        { "id": "b", "text": "Keys must be taken out of use as soon as they are stolen" },
+        { "id": "c", "text": "Keys must be at least 256 bits long and use an approved cipher" },
+        { "id": "d", "text": "Keys must have their certificates renewed once a year" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.3", "4.3.c"],
+      "units": ["10.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.6",
+        "title": "Key Management",
+        "quote": "",
+        "find": "strength, using the chosen cipher"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q16" }
+    },
+    {
+      "id": "n-u10-q051",
+      "stem": "An administrator has just made the private key for a ski resort's web server. Which of the following is the BEST way to store the key?",
+      "choices": [
+        { "id": "a", "text": "In the server's certificate, along with the public key" },
+        { "id": "b", "text": "In a key management system that few can open, with a backup" },
+        { "id": "c", "text": "On one USB drive in a desk, with no other copies" },
+        { "id": "d", "text": "On a shared drive, where any technician can get it" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.3", "4.3.c"],
+      "units": ["10.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.6",
+        "title": "Key Management",
+        "quote": "",
+        "find": "unauthorized access to a private or"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q3" }
+    },
+    {
+      "id": "n-u10-q052",
+      "stem": "An attacker copied the key that a museum uses to encrypt its donor files, so the museum revoked the key. Which of the following should the museum do with the encrypted files?",
+      "choices": [
+        { "id": "a", "text": "Leave them as they are, since the stolen key no longer works" },
+        { "id": "b", "text": "Leave them as they are, and renew the stolen key for a year" },
+        { "id": "c", "text": "Decrypt them, and encrypt them again with the same key" },
+        { "id": "d", "text": "Decrypt them, and encrypt them again with a new key" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.3", "4.3.c"],
+      "units": ["10.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.6",
+        "title": "Key Management",
+        "quote": "",
+        "find": "If a key is revoked"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q89" }
+    },
+    {
+      "id": "n-u10-q053",
+      "stem": "The certificate on a florist's web server expires in two weeks, and its key pair is still safe. Which of the following actions is BEST?",
+      "choices": [
+        { "id": "a", "text": "Do nothing, because a certificate with a safe key stays valid" },
+        { "id": "b", "text": "Switch to a self-signed certificate, because it never expires" },
+        { "id": "c", "text": "Renew the certificate, with the same key pair or a new one" },
+        { "id": "d", "text": "Revoke the key pair, and re-encrypt the data on the server" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.3", "4.3.c"],
+      "units": ["10.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.6",
+        "title": "Key Management",
+        "quote": "",
+        "find": "Certificates can be renewed with the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q102" }
+    },
+    {
+      "id": "n-u10-q054",
+      "stem": "At an engineering firm, each laptop generates and manages its own encryption keys. Which of the following is a drawback of this setup?",
+      "choices": [
+        { "id": "a", "text": "It makes a compromised key harder to detect" },
+        { "id": "b", "text": "It takes special setup work on every laptop" },
+        { "id": "c", "text": "It puts all of the firm's keys on one server" },
+        { "id": "d", "text": "It puts a copy of every key on every laptop" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.3", "4.3.c"],
+      "units": ["10.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.6",
+        "title": "Key Management",
+        "quote": "",
+        "find": "the detection of key compromise more"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q84" }
+    },
+    {
+      "id": "n-u10-q055",
+      "stem": "A furniture maker uses federation so that its suppliers' staff can sign in to its ordering portal. When a clerk at one supplier quits, which of the following parties is responsible for disabling the clerk's account?",
+      "choices": [
+        { "id": "a", "text": "The furniture maker, which runs the ordering portal" },
+        { "id": "b", "text": "The supplier, which created and manages the account" },
+        { "id": "c", "text": "The portal's web host, which checks the account's password" },
+        { "id": "d", "text": "A certificate authority, which vouches for the supplier" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.7",
+        "title": "Federated Identity and SAML",
+        "quote": "",
+        "find": "trusts accounts created and managed by"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q41" }
+    },
+    {
+      "id": "n-u10-q056",
+      "stem": "A salesperson who has not signed in yet opens a cloud expense app that trusts the company's identity provider (IdP). Which of the following will the app do NEXT?",
+      "choices": [
+        { "id": "a", "text": "Ask the IdP for the salesperson's password" },
+        { "id": "b", "text": "Send the IdP a signed claim about the salesperson" },
+        { "id": "c", "text": "Send the salesperson to the IdP to sign in" },
+        { "id": "d", "text": "Create an account for the salesperson at the IdP" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.7",
+        "title": "Federated Identity and SAML",
+        "quote": "",
+        "find": "The service provider redirects the principal"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q40" }
+    },
+    {
+      "id": "n-u10-q057",
+      "stem": "A graduate student signs in at a university's identity provider, and a journal's website then lets the student in without ever getting a password. Which of the following does the website accept as proof instead?",
+      "choices": [
+        { "id": "a", "text": "A self-signed certificate from the student's laptop" },
+        { "id": "b", "text": "The private key of the university's identity provider" },
+        { "id": "c", "text": "A copy of the university's database of student accounts" },
+        { "id": "d", "text": "A signed claim that asserts who the student is" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.7",
+        "title": "Federated Identity and SAML",
+        "quote": "",
+        "find": "The principal presents the claim to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q71" }
+    },
+    {
+      "id": "n-u10-q058",
+      "stem": "A marketing firm's staff must use the firm's own accounts to sign in to another company's web-based design tool. Which of the following BEST lets the firm send that company proof of each user's identity?",
+      "choices": [
+        { "id": "a", "text": "SAML" },
+        { "id": "b", "text": "LDAP" },
+        { "id": "c", "text": "Kerberos" },
+        { "id": "d", "text": "RADIUS" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.7",
+        "title": "Federated Identity and SAML",
+        "quote": "",
+        "find": "Security Assertion Markup Language"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q93" }
+    },
+    {
+      "id": "n-u10-q059",
+      "stem": "When a user signs in to a cloud service, the user's browser hands the service the text shown. Which of the following did the browser MOST likely send?",
+      "exhibit": { "type": "text", "text": "<Assertion>\n  <Issuer>\n    idp.bay.example\n  </Issuer>\n  <Subject>\n    jlee\n  </Subject>\n</Assertion>" },
+      "choices": [
+        { "id": "a", "text": "A Kerberos service ticket" },
+        { "id": "b", "text": "A digital certificate" },
+        { "id": "c", "text": "A RADIUS shared secret" },
+        { "id": "d", "text": "A SAML identity claim" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.7",
+        "title": "Federated Identity and SAML",
+        "quote": "",
+        "find": "are written in eXtensible Markup Language"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q74" }
+    },
+    {
+      "id": "n-u10-q060",
+      "stem": "An administrator used to sign in to a server at its own keyboard and now signs in to it from another floor with RDP. Which of the following BEST describes this change?",
+      "choices": [
+        { "id": "a", "text": "From local to remote authentication" },
+        { "id": "b", "text": "From remote to local authentication" },
+        { "id": "c", "text": "From password to certificate authentication" },
+        { "id": "d", "text": "From single-factor to multifactor authentication" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.8",
+        "title": "Remote Authentication",
+        "quote": "",
+        "find": "login requests initiated via another host"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q81" }
+    },
+    {
+      "id": "n-u10-q061",
+      "stem": "A consultant advises a company to stop storing user accounts on its VPN server and to keep them on an internal server instead. Which of the following is the BEST reason for this advice?",
+      "choices": [
+        { "id": "a", "text": "The VPN server can check certificates, but never passwords" },
+        { "id": "b", "text": "The VPN server is on the network edge, more exposed to attack" },
+        { "id": "c", "text": "The VPN server deletes its accounts each time a session ends" },
+        { "id": "d", "text": "The VPN server has to send its accounts to every VPN client" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.8",
+        "title": "Remote Authentication",
+        "quote": "",
+        "find": "it is more vulnerable to attacks"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q99" }
+    },
+    {
+      "id": "n-u10-q062",
+      "stem": "A company's new RADIUS server will check the user name and password of each person who joins the network. Because it is an AAA server, which of the following can it also do?",
+      "choices": [
+        { "id": "a", "text": "Lease each user an IP address and set the default gateway" },
+        { "id": "b", "text": "Issue each user a certificate and guarantee that it is valid" },
+        { "id": "c", "text": "Set what each user may access and record the user's activity" },
+        { "id": "d", "text": "Encrypt each user's files and keep the keys in a safe place" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.8",
+        "title": "Remote Authentication",
+        "quote": "",
+        "find": "remote access usually uses an authentication"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 4725" }
+    },
+    {
+      "id": "n-u10-q063",
+      "stem": "A company has VPN servers in three cities, each with its own list of user accounts, and a former employee's account was left active on one of them. Which of the following would BEST keep this from happening again?",
+      "choices": [
+        { "id": "a", "text": "Give all three servers the same shared secret" },
+        { "id": "b", "text": "Give all three servers certificates from one CA" },
+        { "id": "c", "text": "Require longer passwords on all three servers" },
+        { "id": "d", "text": "Have all three servers use one RADIUS server" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.8",
+        "title": "Remote Authentication",
+        "quote": "",
+        "find": "To mitigate these issues, remote access"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q66" }
+    },
+    {
+      "id": "n-u10-q064",
+      "stem": "A school district keeps its staff accounts on a directory server and is adding a RADIUS server to check VPN sign-ins. Which of the following lets the district avoid maintaining a second set of accounts?",
+      "choices": [
+        { "id": "a", "text": "Copying the directory to the VPN gateway every week" },
+        { "id": "b", "text": "Letting the RADIUS server query the directory server" },
+        { "id": "c", "text": "Moving the directory server to the network edge" },
+        { "id": "d", "text": "Typing the accounts into the RADIUS server by hand" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.8",
+        "title": "Remote Authentication",
+        "quote": "",
+        "find": "has access to a directory server"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q112" }
+    },
+    {
+      "id": "n-u10-q065",
+      "stem": "An intern learns that RADIUS stands for Remote Authentication Dial-In User Service and asks to shut down the RADIUS server, since no one uses a dial-up modem anymore. Which of the following should the administrator point out to the intern?",
+      "choices": [
+        { "id": "a", "text": "The server builds the encrypted tunnels for the VPN" },
+        { "id": "b", "text": "The server filters the websites that VPN users open" },
+        { "id": "c", "text": "The server spreads VPN users across several gateways" },
+        { "id": "d", "text": "The server checks the sign-ins of people who use the VPN" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.8",
+        "title": "Remote Authentication",
+        "quote": "",
+        "find": "is very widely used for client"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 4723" }
+    },
+    {
+      "id": "n-u10-q066",
+      "stem": "A firewall between a company's VPN gateway and its RADIUS server blocks any traffic that no rule allows. Which of the following rules should an administrator add so that VPN users can sign in?",
+      "choices": [
+        { "id": "a", "text": "Allow TCP port 49" },
+        { "id": "b", "text": "Allow UDP ports 67 and 68" },
+        { "id": "c", "text": "Allow UDP ports 1812 and 1813" },
+        { "id": "d", "text": "Allow TCP port 3389" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.8",
+        "title": "Remote Authentication",
+        "quote": "",
+        "find": "UDP ports 1812 and 1813"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q73" }
+    },
+    {
+      "id": "n-u10-q067",
+      "stem": "A company checks sign-ins with RADIUS, SAML, and TACACS+, each for a different group of people. Which of the following groups is the BEST fit for TACACS+?",
+      "choices": [
+        { "id": "a", "text": "Salespeople who connect their laptops through the VPN" },
+        { "id": "b", "text": "Engineers who sign in to manage the company's switches" },
+        { "id": "c", "text": "Partner firms' staff who sign in to a shared web app" },
+        { "id": "d", "text": "Office workers who connect their phones to the Wi-Fi" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.8",
+        "title": "Remote Authentication",
+        "quote": "",
+        "find": "authenticating administrative access to routers and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q104" }
+    },
+    {
+      "id": "n-u10-q068",
+      "stem": "A technician captures the packet shown on its way to the server that checks a company's sign-ins. Which of the following protocols does the server use?",
+      "exhibit": { "type": "text", "text": "Source: 10.9.0.1\nDestination: 10.9.4.20\nProtocol: TCP\nDestination port: 49" },
+      "choices": [
+        { "id": "a", "text": "TACACS+" },
+        { "id": "b", "text": "RADIUS" },
+        { "id": "c", "text": "LDAP" },
+        { "id": "d", "text": "LDAPS" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.8",
+        "title": "Remote Authentication",
+        "quote": "",
+        "find": "port 49, and the reliable delivery"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q43" }
+    },
+    {
+      "id": "n-u10-q069",
+      "stem": "A company's routers check administrators' sign-ins with a RADIUS server, and last week the server was down for hours before anyone noticed. Which of the following changes would MOST likely make such a failure easier to notice?",
+      "choices": [
+        { "id": "a", "text": "Keep RADIUS, but use a new shared secret" },
+        { "id": "b", "text": "Keep RADIUS, but use different UDP ports" },
+        { "id": "c", "text": "Switch to TACACS+, which runs over TCP" },
+        { "id": "d", "text": "Switch to TACACS+, which runs over UDP" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.8",
+        "title": "Remote Authentication",
+        "quote": "",
+        "find": "easier to detect when a server"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q29" }
+    },
+    {
+      "id": "n-u10-q070",
+      "stem": "A bank wants its junior administrators to run only a few commands on its routers, while senior administrators may run them all. Which of the following makes TACACS+ a better fit than RADIUS for this?",
+      "choices": [
+        { "id": "a", "text": "It sends each sign-in over UDP to save time" },
+        { "id": "b", "text": "It keeps every account on the routers themselves" },
+        { "id": "c", "text": "It signs each command with a digital certificate" },
+        { "id": "d", "text": "It can authorize users one command at a time" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.8",
+        "title": "Remote Authentication",
+        "quote": "",
+        "find": "supports this workflow better than RADIUS"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q53" }
+    },
+    {
+      "id": "n-u10-q071",
+      "stem": "A technician sets up a second VPN server to use a company's RADIUS server, but every sign-in through it fails, while the first VPN server still works. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The RADIUS server can serve only one VPN server" },
+        { "id": "b", "text": "The second VPN server has no copy of the user accounts" },
+        { "id": "c", "text": "The second VPN server has the wrong shared secret" },
+        { "id": "d", "text": "The RADIUS server has the wrong password for each user" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.8",
+        "title": "Remote Authentication",
+        "quote": "",
+        "find": "plus the same shared secret"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 10.0 Q114" }
+    },
+    {
+      "id": "n-u10-q072",
+      "stem": "A help desk worker says that the RADIUS server is the authenticator in a wired 802.1X sign-in, because it checks each user's password. Which of the following is the BEST reply?",
+      "choices": [
+        { "id": "a", "text": "That is right, because the server decides who may join" },
+        { "id": "b", "text": "The authenticator is the user's PC, which sends the password" },
+        { "id": "c", "text": "The authenticator is the directory server, which stores the accounts" },
+        { "id": "d", "text": "The authenticator is the switch, which forwards the request to the server" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.8",
+        "title": "Remote Authentication",
+        "quote": "",
+        "find": "These are also referred to as"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q118" }
+    },
+    {
+      "id": "n-u10-q073",
+      "stem": "A design firm moves its file server from discretionary access control to role-based access control. Which of the following will an employee who creates a file no longer be able to do?",
+      "choices": [
+        { "id": "a", "text": "Save changes to the file" },
+        { "id": "b", "text": "Give a coworker rights to the file" },
+        { "id": "c", "text": "Get rights to files that coworkers create" },
+        { "id": "d", "text": "Get rights from more than one source" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.1",
+        "title": "Authorization and Role-Based Access Control",
+        "quote": "",
+        "find": "each principal cannot modify the ACL"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q117" }
+    },
+    {
+      "id": "n-u10-q074",
+      "stem": "A company that uses role-based access control installs a backup program that has to read the files on every server. Which of the following should the administrator do with the program's service account?",
+      "choices": [
+        { "id": "a", "text": "Make it the owner of the files it has to read" },
+        { "id": "b", "text": "Assign it to the role that administrators hold" },
+        { "id": "c", "text": "Give it read rights to each file, with no role" },
+        { "id": "d", "text": "Assign it to a role that can only read files" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.1",
+        "title": "Authorization and Role-Based Access Control",
+        "quote": "",
+        "find": "Each principal (user or service account)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q147" }
+    },
+    {
+      "id": "n-u10-q075",
+      "stem": "All 300 agents at a call center hold the same role, and they now need to open a new refunds folder. Under role-based access control, which of the following must the system owner change?",
+      "choices": [
+        { "id": "a", "text": "The permissions of that one role" },
+        { "id": "b", "text": "The permissions of all 300 accounts" },
+        { "id": "c", "text": "The role that each account holds" },
+        { "id": "d", "text": "The owner of the refunds folder" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.1",
+        "title": "Authorization and Role-Based Access Control",
+        "quote": "",
+        "find": "(through being assigned to a role)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q152" }
+    },
+    {
+      "id": "n-u10-q076",
+      "stem": "An audit at a museum that uses role-based access control finds that a server administrator added rights to the role that the administrator's own account holds. Which of the following should the museum do to keep this from happening again?",
+      "choices": [
+        { "id": "a", "text": "Limit each account to one role at a time" },
+        { "id": "b", "text": "Let the creator of each file choose who can open it" },
+        { "id": "c", "text": "Let only a system owner change the rights of a role" },
+        { "id": "d", "text": "Give administrators their rights without using roles" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.1",
+        "title": "Authorization and Role-Based Access Control",
+        "quote": "",
+        "find": "role is reserved to a system"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q146" }
+    },
+    {
+      "id": "n-u10-q077",
+      "stem": "After a technician moves a charity's sign-up sheets to a new folder on the same file server, the volunteers can still read the sheets but can no longer change them. Which of the following should the technician check FIRST?",
+      "choices": [
+        { "id": "a", "text": "The passwords that the volunteers sign in with" },
+        { "id": "b", "text": "The folder's access control list (ACL)" },
+        { "id": "c", "text": "The firewall between the volunteers and the server" },
+        { "id": "d", "text": "The times of day when the volunteers may sign in" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.1",
+        "title": "Authorization and Role-Based Access Control",
+        "quote": "",
+        "find": "modify its access control list (ACL)"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 5 Q147" }
+    },
+    {
+      "id": "n-u10-q078",
+      "stem": "Based on the access control lists (ACLs) shown for two shared folders, which of the following can an employee who belongs to both the Sales and Drafting groups do?",
+      "exhibit": { "type": "text", "text": "Folder: Blueprints\n Drafting: read, write\n Interns: no access\nFolder: Prices\n Sales: read\n Interns: no access" },
+      "choices": [
+        { "id": "a", "text": "Open Blueprints only, and save changes in it" },
+        { "id": "b", "text": "Open both folders, but save changes only in Blueprints" },
+        { "id": "c", "text": "Open both folders, and save changes in both of them" },
+        { "id": "d", "text": "Open Prices only, and save no changes in it" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.3", "4.3.d"],
+      "units": ["10.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.1",
+        "title": "Authorization and Role-Based Access Control",
+        "quote": "",
+        "find": "receive rights and permissions from several"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q129" }
+    },
+    {
+      "id": "n-u10-q079",
+      "stem": "After a breach at a shipping company, no one can say which accounts are able to turn off the servers' security software, or who used those accounts last month. Which of the following would BEST close this gap?",
+      "choices": [
+        { "id": "a", "text": "Discretionary access control" },
+        { "id": "b", "text": "Multifactor authentication" },
+        { "id": "c", "text": "Privileged access management" },
+        { "id": "d", "text": "Separation of duties" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.2",
+        "title": "Privileged Access Management",
+        "quote": "",
+        "find": "identify and document privileged accounts"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q142" }
+    },
+    {
+      "id": "n-u10-q080",
+      "stem": "At a stock brokerage, the same administrator requests, approves, and makes every change to the firewall. Which of the following would BEST apply the principle of separation of duties?",
+      "choices": [
+        { "id": "a", "text": "Have a second person approve each request" },
+        { "id": "b", "text": "Have the administrator approve each request in writing" },
+        { "id": "c", "text": "Give the administrator rights to the firewall only" },
+        { "id": "d", "text": "Make the administrator sign in with two factors" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.2",
+        "title": "Privileged Access Management",
+        "quote": "",
+        "find": "should be divided among individuals"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q122" }
+    },
+    {
+      "id": "n-u10-q081",
+      "stem": "An administrator lists what each group does with a company's switches and the rights that its accounts have. Based on the list shown, which of the following groups has more rights than the principle of least privilege allows?",
+      "exhibit": { "type": "text", "text": "Night crew\n Job: view port status\n Rights: read-only\nInstallers\n Job: set up switches\n Rights: read/write\nAuditors\n Job: view settings\n Rights: read/write\nEngineers\n Job: change VLANs\n Rights: read/write" },
+      "choices": [
+        { "id": "a", "text": "The night crew" },
+        { "id": "b", "text": "The installers" },
+        { "id": "c", "text": "The auditors" },
+        { "id": "d", "text": "The engineers" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.2",
+        "title": "Privileged Access Management",
+        "quote": "",
+        "find": "sufficient rights to perform their job"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q107" }
+    },
+    {
+      "id": "n-u10-q082",
+      "stem": "A thief gets the password of a warehouse clerk at a company that follows the principle of least privilege. Which of the following BEST describes how the principle limits the damage?",
+      "choices": [
+        { "id": "a", "text": "The thief is sent to a decoy server instead of a real one" },
+        { "id": "b", "text": "The thief can sign in only during the clerk's shift" },
+        { "id": "c", "text": "The thief also needs a second factor to sign in" },
+        { "id": "d", "text": "The thief gains only the rights that the clerk's job needs" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.2",
+        "title": "Privileged Access Management",
+        "quote": "",
+        "find": "mitigates risk if the account should"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q123" }
+    },
+    {
+      "id": "n-u10-q083",
+      "stem": "Over nine years, an employee at a furniture chain has worked in four departments and can still open the private files of all four. Which of the following would MOST likely have prevented this?",
+      "choices": [
+        { "id": "a", "text": "Regular audits of each account's rights" },
+        { "id": "b", "text": "A longer password for each account" },
+        { "id": "c", "text": "Single sign-on for all four departments" },
+        { "id": "d", "text": "Two people assigned to each critical duty" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.2",
+        "title": "Privileged Access Management",
+        "quote": "",
+        "find": "privileges are required and by performing"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q145" }
+    },
+    {
+      "id": "n-u10-q084",
+      "stem": "A network administrator reads email and browses the web with an account that has full rights to every server. Which of the following changes would BEST follow the principle of least privilege?",
+      "choices": [
+        { "id": "a", "text": "Make the account's password at least 14 characters long" },
+        { "id": "b", "text": "Have a second person approve each change to a server" },
+        { "id": "c", "text": "Ask for a smart card each time the account signs in" },
+        { "id": "d", "text": "Use a second, standard account for everyday work" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.2",
+        "title": "Privileged Access Management",
+        "quote": "",
+        "find": "granted sufficient rights to perform their"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 6 Q52" }
+    },
+    {
+      "id": "n-u10-q085",
+      "stem": "A packet capture shows that a school library's checkout system opens an LDAP session with a Windows server each time a student borrows a book. Which of the following is the checkout system MOST likely doing?",
+      "choices": [
+        { "id": "a", "text": "Copying a file from a shared folder" },
+        { "id": "b", "text": "Emailing a due date to the student" },
+        { "id": "c", "text": "Looking up the student in a directory" },
+        { "id": "d", "text": "Setting its clock to the correct time" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["10.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.3",
+        "title": "Lightweight Directory Access Protocol",
+        "quote": "",
+        "find": "protocol used to query and update"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q124" }
+    },
+    {
+      "id": "n-u10-q086",
+      "stem": "A nurse signs in to a hospital's network and opens the shift schedule, but the file server refuses to open the payroll records. Which of the following did the server MOST likely compare to make this decision?",
+      "choices": [
+        { "id": "a", "text": "The nurse's password with a stored hash" },
+        { "id": "b", "text": "The nurse's group memberships with an access list" },
+        { "id": "c", "text": "The nurse's work hours with the time of day" },
+        { "id": "d", "text": "The PC's IP address with a firewall's rules" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.3",
+        "title": "Lightweight Directory Access Protocol",
+        "quote": "",
+        "find": "security service matches username and group"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q126" }
+    },
+    {
+      "id": "n-u10-q087",
+      "stem": "A trucking company keeps a separate list of user accounts on each of its 20 servers, so a new hire has to be added 20 times. Which of the following would let the company manage every account and its rights in one place?",
+      "choices": [
+        { "id": "a", "text": "A certificate authority (CA)" },
+        { "id": "b", "text": "A reverse proxy server" },
+        { "id": "c", "text": "An access control list (ACL)" },
+        { "id": "d", "text": "A directory service" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.3",
+        "title": "Lightweight Directory Access Protocol",
+        "quote": "",
+        "find": "Directory services are the principal means"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q153" }
+    },
+    {
+      "id": "n-u10-q088",
+      "stem": "A clinic's security policy says that passwords must never cross the network in a form that others can read. Which of the following settings on its directory server breaks this policy?",
+      "choices": [
+        { "id": "a", "text": "It accepts simple binds on port 389" },
+        { "id": "b", "text": "It accepts LDAPS connections on port 636" },
+        { "id": "c", "text": "It has a digital certificate installed" },
+        { "id": "d", "text": "It refuses anonymous connections" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["10.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.4",
+        "title": "LDAP Secure",
+        "quote": "",
+        "find": "passed as plaintext"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q127" }
+    },
+    {
+      "id": "n-u10-q089",
+      "stem": "A payroll app can look up staff in the company's directory with plain LDAP, but every LDAPS connection fails, even though port 636 is open. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The payroll app has no digital certificate" },
+        { "id": "b", "text": "The directory server has no digital certificate" },
+        { "id": "c", "text": "The directory server also listens on port 389" },
+        { "id": "d", "text": "The firewall is blocking port 443" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["10.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.4",
+        "title": "LDAP Secure",
+        "quote": "",
+        "find": "server is installed with a digital"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q141" }
+    },
+    {
+      "id": "n-u10-q090",
+      "stem": "A county office trusts anything plugged in behind its one firewall, and a visitor's infected laptop has just spread malware from a meeting room. Which of the following changes BEST applies defense in depth?",
+      "choices": [
+        { "id": "a", "text": "Buy a newer firewall with stricter inbound rules" },
+        { "id": "b", "text": "Put security controls on the switches, servers, and PCs" },
+        { "id": "c", "text": "Make outside users connect through a VPN" },
+        { "id": "d", "text": "Block more websites at the Internet connection" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.3.1",
+        "title": "Defense in Depth",
+        "quote": "",
+        "find": "placing security controls throughout the network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q196" }
+    },
+    {
+      "id": "n-u10-q091",
+      "stem": "An IT team is sorting its security controls for a defense in depth plan. Which of the following belongs under endpoint security?",
+      "choices": [
+        { "id": "a", "text": "A setting on each laptop that limits who can connect to it" },
+        { "id": "b", "text": "A rule that filters traffic at the Internet connection" },
+        { "id": "c", "text": "A decoy server that records break-in attempts" },
+        { "id": "d", "text": "A list that gives each job its own set of permissions" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["10.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.3.1",
+        "title": "Defense in Depth",
+        "quote": "",
+        "find": "restrict both remote and local network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q172" }
+    },
+    {
+      "id": "n-u10-q092",
+      "stem": "A new technician says that switches only forward frames, so there is no reason to harden them. Which of the following BEST shows why the technician is wrong?",
+      "choices": [
+        { "id": "a", "text": "Switches forward frames faster once they are hardened" },
+        { "id": "b", "text": "Switches are the only barrier between a LAN and the Internet" },
+        { "id": "c", "text": "Switches keep a copy of each user's password" },
+        { "id": "d", "text": "Switches run firmware and remote management services" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["10.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.3.2",
+        "title": "Device and Service Hardening",
+        "quote": "",
+        "find": "host numerous services to enable remote"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q168" }
+    },
+    {
+      "id": "n-u10-q093",
+      "stem": "A school district's new password policy sets a minimum of 8 characters for some accounts and 14 characters for others. Which of the following accounts should have the longer minimum?",
+      "choices": [
+        { "id": "a", "text": "The account that a parent uses to check grades" },
+        { "id": "b", "text": "The account that a teacher uses to read email" },
+        { "id": "c", "text": "The account that a technician uses to manage a switch" },
+        { "id": "d", "text": "The account that a student uses to turn in homework" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["10.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.3.2",
+        "title": "Device and Service Hardening",
+        "quote": "",
+        "find": "passwords for network appliances should be"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q163" }
+    },
+    {
+      "id": "n-u10-q094",
+      "stem": "A company requires passwords of at least 14 characters on its network devices, yet a tester cracks the password \"congratulations\" on its firewall in seconds. Which of the following rules should the company add?",
+      "choices": [
+        { "id": "a", "text": "Passwords must be at least 15 characters long" },
+        { "id": "b", "text": "Passwords may not be words from a dictionary" },
+        { "id": "c", "text": "Passwords must be changed every 30 days" },
+        { "id": "d", "text": "Passwords may not be shared by two people" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["10.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.3.2",
+        "title": "Device and Service Hardening",
+        "quote": "",
+        "find": "password that could be matched to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q185" }
+    },
+    {
+      "id": "n-u10-q095",
+      "stem": "A review of a hosting company's routers finds that nine technicians, who do different jobs, all sign in with the same root account. Which of the following hardening steps BEST addresses this finding?",
+      "choices": [
+        { "id": "a", "text": "Make the root password at least 14 characters long" },
+        { "id": "b", "text": "Replace the protocols that send data in plaintext" },
+        { "id": "c", "text": "Turn off the services that the technicians never use" },
+        { "id": "d", "text": "Set up role-based access for the technicians" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["10.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.3.2",
+        "title": "Device and Service Hardening",
+        "quote": "",
+        "find": "a limited set of permissions is"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 3085" }
+    },
+    {
+      "id": "n-u10-q096",
+      "stem": "A technician checks a branch office's new router before it goes into service. Based on the settings shown, which of the following should the technician change?",
+      "exhibit": { "type": "text", "text": "Login: admin / admin\nSSH: on, in use\nDHCP: on, not in use\nSNMP: version 3\nFirmware: current" },
+      "choices": [
+        { "id": "a", "text": "The SSH service" },
+        { "id": "b", "text": "The administrator login" },
+        { "id": "c", "text": "The SNMP version" },
+        { "id": "d", "text": "The DHCP service" },
+        { "id": "e", "text": "The firmware version" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["10.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.3.2",
+        "title": "Device and Service Hardening",
+        "quote": "",
+        "find": "or protocols that are not used"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q182" }
+    },
+    {
+      "id": "n-u10-q097",
+      "stem": "An audit of a firewall lists four services that are turned on but that no one uses. Which of the following is the MOST important to turn off?",
+      "choices": [
+        { "id": "a", "text": "A time service for staff PCs" },
+        { "id": "b", "text": "A DNS service for a branch office" },
+        { "id": "c", "text": "A web page for managing the device" },
+        { "id": "d", "text": "A DHCP service for guest devices" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["10.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.3.2",
+        "title": "Device and Service Hardening",
+        "quote": "",
+        "find": "particularly important to disable unused administration"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q192" }
+    },
+    {
+      "id": "n-u10-q098",
+      "stem": "An auditor's report says that a small office's router has a large attack surface, though no one has ever broken into it. Which of the following does the report mean?",
+      "choices": [
+        { "id": "a", "text": "The router has many features that an attacker could try to exploit" },
+        { "id": "b", "text": "The router has already been the target of many attacks" },
+        { "id": "c", "text": "The router's Wi-Fi signal reaches well outside the office" },
+        { "id": "d", "text": "The router would take many users offline if it were attacked" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["10.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.3.2",
+        "title": "Device and Service Hardening",
+        "quote": "",
+        "find": "range of things that an attacker"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q165" }
+    },
+    {
+      "id": "n-u10-q099",
+      "stem": "A bus company's older policy says that each password must be complex, with all four character classes. Which of the following passwords meets the policy?",
+      "choices": [
+        { "id": "a", "text": "riverstonelanternbridge" },
+        { "id": "b", "text": "river-stone-2026" },
+        { "id": "c", "text": "River#26" },
+        { "id": "d", "text": "RiverStone2026" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["10.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.3.2",
+        "title": "Device and Service Hardening",
+        "quote": "",
+        "find": "(mixing letters, case, digits, and"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q111" }
+    },
+    {
+      "id": "n-u10-q100",
+      "stem": "A trade school has wall jacks in its open hallways and wants to make it hard for strangers to connect a laptop to the wired network. Which of the following should a technician do on the school's access switches?",
+      "choices": [
+        { "id": "a", "text": "Set port security on the ports in use" },
+        { "id": "b", "text": "Mirror the ports in use to an IDS sensor" },
+        { "id": "c", "text": "Change the ports in use to trunk ports" },
+        { "id": "d", "text": "Disable the ports that no device uses" },
+        { "id": "e", "text": "Mark the ports in use as trusted for DHCP" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["10.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.1",
+        "title": "Network Access Control and Port Security",
+        "quote": "",
+        "find": "attachment of unauthorized devices"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 4731" }
+    },
+    {
+      "id": "n-u10-q101",
+      "stem": "At a dance studio, a technician disables every switch port that no device is using, including the ports that lead to empty wall jacks. Which of the following could an intruder still do to get a laptop onto the wired network?",
+      "choices": [
+        { "id": "a", "text": "Plug it into an empty wall jack in the lobby" },
+        { "id": "b", "text": "Plug it into a spare port on the switch" },
+        { "id": "c", "text": "Plug it into a hub on an empty wall jack" },
+        { "id": "d", "text": "Plug it into the front desk PC's wall jack" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["10.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.1",
+        "title": "Network Access Control and Port Security",
+        "quote": "",
+        "find": "attacker could unplug a device from"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q239" }
+    },
+    {
+      "id": "n-u10-q102",
+      "stem": "A piano maker installs a network access control (NAC) system, and a visiting trainer then plugs an unknown laptop into a wall jack. Which of the following will the NAC system do?",
+      "choices": [
+        { "id": "a", "text": "Let the laptop connect, then copy its traffic to a sensor" },
+        { "id": "b", "text": "Hold the laptop back until it has been authenticated" },
+        { "id": "c", "text": "Let the laptop connect, then log the websites it visits" },
+        { "id": "d", "text": "Hold the laptop back until its traffic is encrypted" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.1",
+        "title": "Network Access Control and Port Security",
+        "quote": "",
+        "find": "authenticating endpoints before they can fully"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q243" }
+    },
+    {
+      "id": "n-u10-q103",
+      "stem": "An audit tells a pet store to add at least a basic form of network access control (NAC), but the store cannot buy any new equipment. Which of the following features of its managed switches should a technician set up?",
+      "choices": [
+        { "id": "a", "text": "Link aggregation" },
+        { "id": "b", "text": "Port mirroring" },
+        { "id": "c", "text": "Spanning tree" },
+        { "id": "d", "text": "Port security" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.1",
+        "title": "Network Access Control and Port Security",
+        "quote": "",
+        "find": "implemented by configuring port security mechanisms"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q232" }
+    },
+    {
+      "id": "n-u10-q104",
+      "stem": "A toy maker moves its switches into a locked room, and only its network staff have keys. Which of the following does the locked room NOT protect against?",
+      "choices": [
+        { "id": "a", "text": "A driver who plugs a laptop into a switch" },
+        { "id": "b", "text": "A thief who carries off a switch" },
+        { "id": "c", "text": "An administrator who tampers with a switch" },
+        { "id": "d", "text": "A cleaner who unplugs a cable from a switch" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.1",
+        "title": "Network Access Control and Port Security",
+        "quote": "",
+        "find": "still vulnerable to rogue administrators"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q199" }
+    },
+    {
+      "id": "n-u10-q105",
+      "stem": "A technician swaps a brewery's old shipping PC for a new one, which gets a link light but cannot reach the network. If the switch uses MAC filtering, which of the following should the technician do?",
+      "choices": [
+        { "id": "a", "text": "Give the new PC the old PC's IP address" },
+        { "id": "b", "text": "Give the new PC the old PC's host name" },
+        { "id": "c", "text": "Add the new PC's hardware address to the port's list" },
+        { "id": "d", "text": "Set the port to the new PC's speed and duplex" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.1",
+        "title": "Network Access Control and Port Security",
+        "quote": "",
+        "find": "defining which MAC addresses are permitted"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q201" }
+    },
+    {
+      "id": "n-u10-q106",
+      "stem": "A greenhouse has 14 wired climate sensors that cannot store a password or a certificate. Which of the following would BEST limit the greenhouse's switch ports to these 14 sensors?",
+      "choices": [
+        { "id": "a", "text": "802.1X with a RADIUS server" },
+        { "id": "b", "text": "MAC filtering with a static list" },
+        { "id": "c", "text": "NAC with a health policy" },
+        { "id": "d", "text": "DHCP snooping with trusted ports" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.1",
+        "title": "Network Access Control and Port Security",
+        "quote": "",
+        "find": "a static lock list of valid"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q230" }
+    },
+    {
+      "id": "n-u10-q107",
+      "stem": "With port security in restrict mode, an editor's PC works at its own desk but not at a coworker's desk, where the coworker's PC works well. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "The editor's PC has the wrong default gateway" },
+        { "id": "b", "text": "The coworker's port runs at a different speed" },
+        { "id": "c", "text": "The editor's PC is using the coworker's IP address" },
+        { "id": "d", "text": "The allowed devices are set separately for each port" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.1",
+        "title": "Network Access Control and Port Security",
+        "quote": "",
+        "find": "to connect to a particular port"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q186" }
+    },
+    {
+      "id": "n-u10-q108",
+      "stem": "Port security limits a switch port to two MAC addresses, and two laptops in a training room already share that port through a small switch. Which of the following will put the port into a violation state?",
+      "choices": [
+        { "id": "a", "text": "A third laptop sends a frame through the port" },
+        { "id": "b", "text": "One of the two laptops gets a new IP address" },
+        { "id": "c", "text": "Both laptops send large files through the port" },
+        { "id": "d", "text": "One of the two laptops is restarted" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.1",
+        "title": "Network Access Control and Port Security",
+        "quote": "",
+        "find": "will record the first two"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q221" }
+    },
+    {
+      "id": "n-u10-q109",
+      "stem": "A guest plugs a laptop into the PC port on a desk phone, and port security on the switch keeps the laptop off the network while the phone keeps working. If the switch logged nothing and sent no alert, which of the following violation modes is in use?",
+      "choices": [
+        { "id": "a", "text": "Restrict" },
+        { "id": "b", "text": "Blocking" },
+        { "id": "c", "text": "Shutdown" },
+        { "id": "d", "text": "Protect" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.1",
+        "title": "Network Access Control and Port Security",
+        "quote": "",
+        "find": "Protect mode means the port drops"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q200" }
+    },
+    {
+      "id": "n-u10-q110",
+      "stem": "A repair worker's laptop causes a port security violation on a port that uses the default violation mode. After the desk's approved PC is plugged back in, which of the following must happen before the PC can use the port?",
+      "choices": [
+        { "id": "a", "text": "The PC must renew its IP address lease" },
+        { "id": "b", "text": "An administrator must re-enable the port" },
+        { "id": "c", "text": "The violation must time out on the port" },
+        { "id": "d", "text": "The PC must be restarted at the desk" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.1",
+        "title": "Network Access Control and Port Security",
+        "quote": "",
+        "find": "The port must be manually"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q211" }
+    },
+    {
+      "id": "n-u10-q111",
+      "stem": "A talent agency's 802.1X network signs users in with passwords, and the agency wants to start using certificates instead. Which of the following will the agency have to change?",
+      "choices": [
+        { "id": "a", "text": "The VLANs that its switch ports belong to" },
+        { "id": "b", "text": "The IEEE standard that its switch ports follow" },
+        { "id": "c", "text": "The EAP method that its laptops and server use" },
+        { "id": "d", "text": "The shared secret that its switches and server use" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.5",
+        "title": "Extensible Authentication Protocol and IEEE 802.1X",
+        "quote": "",
+        "find": "EAP implements a particular authentication factor"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q209" }
+    },
+    {
+      "id": "n-u10-q112",
+      "stem": "Staff at an ice rink type a password to join the network, and the EAP method in use puts a digital certificate on the authentication server. Which of the following does this certificate do?",
+      "choices": [
+        { "id": "a", "text": "It proves that a laptop has current patches" },
+        { "id": "b", "text": "It lets a laptop trust the server" },
+        { "id": "c", "text": "It lists the MAC addresses that may connect" },
+        { "id": "d", "text": "It gives the switch a copy of each password" },
+        { "id": "e", "text": "It helps create a secure tunnel for the password" }
+      ],
+      "answer": ["b", "e"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.5",
+        "title": "Extensible Authentication Protocol and IEEE 802.1X",
+        "quote": "",
+        "find": "establish a trust relationship and create"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q245" }
+    },
+    {
+      "id": "n-u10-q113",
+      "stem": "A drugstore chain buys smart cards for its pharmacists and wants the network to check a card before the pharmacist's laptop can join. Which of the following must the network support for this kind of sign-in?",
+      "choices": [
+        { "id": "a", "text": "Extensible Authentication Protocol (EAP)" },
+        { "id": "b", "text": "Lightweight Directory Access Protocol (LDAP)" },
+        { "id": "c", "text": "Security Assertion Markup Language (SAML)" },
+        { "id": "d", "text": "Simple Network Management Protocol (SNMP)" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.5",
+        "title": "Extensible Authentication Protocol and IEEE 802.1X",
+        "quote": "",
+        "find": "to perform smart card authentication without"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q241" }
+    },
+    {
+      "id": "n-u10-q114",
+      "stem": "At a power plant, each operator puts a smart card into a laptop to join the network and never types a password. Which of the following lets the network confirm who the operator is?",
+      "choices": [
+        { "id": "a", "text": "A shared secret" },
+        { "id": "b", "text": "A MAC address" },
+        { "id": "c", "text": "An attestation report" },
+        { "id": "d", "text": "A digital certificate" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.5",
+        "title": "Extensible Authentication Protocol and IEEE 802.1X",
+        "quote": "",
+        "find": "smart card authentication without a user"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q249" }
+    },
+    {
+      "id": "n-u10-q115",
+      "stem": "A cannery's workers plug their laptops in at a different desk each day, and the desks connect to 45 access switches. Which of the following would let each worker join the network from any desk with the worker's own account?",
+      "choices": [
+        { "id": "a", "text": "DHCP snooping that trusts each worker's port" },
+        { "id": "b", "text": "802.1X that sends credentials to a RADIUS server" },
+        { "id": "c", "text": "Port security that learns one address on each port" },
+        { "id": "d", "text": "SNMPv3 that asks for a username on each switch" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.5",
+        "title": "Extensible Authentication Protocol and IEEE 802.1X",
+        "quote": "",
+        "find": "server stores (or can obtain) account"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q234" }
+    },
+    {
+      "id": "n-u10-q116",
+      "stem": "An intruder unplugs a PC at a design firm, gives a laptop the same MAC address as the PC, and plugs it into the PC's wall jack. Which of the following would BEST keep the laptop off the network?",
+      "choices": [
+        { "id": "a", "text": "Port security that allows only the PC's address" },
+        { "id": "b", "text": "A policy that disables every unused wall jack" },
+        { "id": "c", "text": "802.1X that asks for the user's credentials" },
+        { "id": "d", "text": "Port mirroring that copies the jack's traffic" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.5",
+        "title": "Extensible Authentication Protocol and IEEE 802.1X",
+        "quote": "",
+        "find": "authenticated before the device is allowed"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q228" }
+    },
+    {
+      "id": "n-u10-q117",
+      "stem": "A coach's tablet joins a stadium's Wi-Fi through an access point, which sends the sign-in to a RADIUS server that looks up the account on a directory server. Which of the following is the supplicant in this 802.1X sign-in?",
+      "choices": [
+        { "id": "a", "text": "The directory server" },
+        { "id": "b", "text": "The tablet" },
+        { "id": "c", "text": "The access point" },
+        { "id": "d", "text": "The RADIUS server" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.5",
+        "title": "Extensible Authentication Protocol and IEEE 802.1X",
+        "quote": "",
+        "find": "The user's device (supplicant) connects to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q77" }
+    },
+    {
+      "id": "n-u10-q118",
+      "stem": "After a technician turns on 802.1X for every switch port at a garden center, an old label printer that does not support 802.1X can no longer be reached. Which of the following BEST explains why the switch keeps the printer off the network?",
+      "choices": [
+        { "id": "a", "text": "The printer cannot answer the switch's request to sign in" },
+        { "id": "b", "text": "The printer cannot check sign-in data for the switch" },
+        { "id": "c", "text": "The printer cannot store the RADIUS server's shared secret" },
+        { "id": "d", "text": "The printer cannot open its port after an Access-Accept" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.5",
+        "title": "Extensible Authentication Protocol and IEEE 802.1X",
+        "quote": "",
+        "find": "supplicant to begin authentication"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q212" }
+    },
+    {
+      "id": "n-u10-q119",
+      "stem": "A thief steals an access switch that an auction house used for 802.1X sign-ins with a RADIUS server. Which of the following will the thief NOT find in the switch's settings?",
+      "choices": [
+        { "id": "a", "text": "The address of the RADIUS server" },
+        { "id": "b", "text": "The VLAN assigned to each port" },
+        { "id": "c", "text": "The shared secret for the server" },
+        { "id": "d", "text": "The password of each employee" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.5",
+        "title": "Extensible Authentication Protocol and IEEE 802.1X",
+        "quote": "",
+        "find": "switch does not have to store"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q101" }
+    },
+    {
+      "id": "n-u10-q120",
+      "stem": "One morning, 802.1X sign-ins are refused at all 12 of an amusement park's access switches, though no passwords have changed. If each switch is still passing the sign-in data on, which of the following should a technician check NEXT?",
+      "choices": [
+        { "id": "a", "text": "The RADIUS server" },
+        { "id": "b", "text": "The users' laptops" },
+        { "id": "c", "text": "The DHCP server" },
+        { "id": "d", "text": "The switches' trusted ports" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.5",
+        "title": "Extensible Authentication Protocol and IEEE 802.1X",
+        "quote": "",
+        "find": "account details and can validate authentication"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q216" }
+    },
+    {
+      "id": "n-u10-q121",
+      "stem": "A technician captures the packets on the cable between a PC and its switch while the PC signs in through 802.1X. Which of the following protocols carries the sign-in data on this cable?",
+      "choices": [
+        { "id": "a", "text": "RADIUS" },
+        { "id": "b", "text": "LDAP" },
+        { "id": "c", "text": "EAPoL" },
+        { "id": "d", "text": "SNMP" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.5",
+        "title": "Extensible Authentication Protocol and IEEE 802.1X",
+        "quote": "",
+        "find": "transmits EAP authentication data via EAPoL"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 3383" }
+    },
+    {
+      "id": "n-u10-q122",
+      "stem": "A trainee writes down the steps of an 802.1X sign-in. Based on the notes shown, which of the following changes puts the steps in the correct order?",
+      "exhibit": { "type": "text", "text": "1. Laptop connects\n2. Switch sends data\n   to RADIUS server\n3. Laptop sends EAP\n   data to switch\n4. Server sends back\n   an Access-Accept\n5. Switch opens port" },
+      "choices": [
+        { "id": "a", "text": "Swap steps 1 and 2" },
+        { "id": "b", "text": "Swap steps 2 and 3" },
+        { "id": "c", "text": "Swap steps 3 and 4" },
+        { "id": "d", "text": "Swap steps 4 and 5" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.5",
+        "title": "Extensible Authentication Protocol and IEEE 802.1X",
+        "quote": "",
+        "find": "forwards it to the RADIUS server"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q205" }
+    },
+    {
+      "id": "n-u10-q123",
+      "stem": "A moving company's laptops must get onto the network overnight for updates, when no one is there to sign in. Which of the following should the company's basic NAC system check on each laptop?",
+      "choices": [
+        { "id": "a", "text": "A machine certificate" },
+        { "id": "b", "text": "A DHCP lease" },
+        { "id": "c", "text": "An attestation report" },
+        { "id": "d", "text": "A user password" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.5",
+        "title": "Extensible Authentication Protocol and IEEE 802.1X",
+        "quote": "",
+        "find": "basis of machine certificates and/or user"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q225" }
+    },
+    {
+      "id": "n-u10-q124",
+      "stem": "An employee signs in with the correct password, but the company's network access control (NAC) refuses the laptop because it fails the health policy. Which of the following did NAC MOST likely find?",
+      "choices": [
+        { "id": "a", "text": "A MAC address missing from the port's list" },
+        { "id": "b", "text": "A machine certificate that has expired" },
+        { "id": "c", "text": "An operating system with missing patches" },
+        { "id": "d", "text": "A shared secret that differs from the server's" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.5",
+        "title": "Extensible Authentication Protocol and IEEE 802.1X",
+        "quote": "",
+        "find": "patches and security scanner configurations"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q206" }
+    },
+    {
+      "id": "n-u10-q125",
+      "stem": "A technician turns on dynamic ARP inspection (DAI) on a switch that serves a floor of PCs. Which of the following does the switch need before it can tell a true ARP reply from a false one?",
+      "choices": [
+        { "id": "a", "text": "A digital certificate from each PC" },
+        { "id": "b", "text": "A limit on the MAC addresses for each port" },
+        { "id": "c", "text": "The shared secret of a RADIUS server" },
+        { "id": "d", "text": "A trusted list of IP-to-MAC mappings" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.3"],
+      "units": ["10.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.6",
+        "title": "Port Guards",
+        "quote": "",
+        "find": "ARP inspection maintains a trusted database"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q244" }
+    },
+    {
+      "id": "n-u10-q126",
+      "stem": "The PCs on one floor of a recording studio have saved an attacker's MAC address as the MAC address of their default gateway. Which of the following switch features would have kept the PCs from saving it?",
+      "choices": [
+        { "id": "a", "text": "Bridge Protocol Data Unit (BPDU) Guard" },
+        { "id": "b", "text": "Dynamic ARP inspection (DAI)" },
+        { "id": "c", "text": "Switched port analyzer (SPAN)" },
+        { "id": "d", "text": "Link Layer Discovery Protocol (LLDP)" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.3"],
+      "units": ["10.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.6",
+        "title": "Port Guards",
+        "quote": "",
+        "find": "dynamic ARP inspection (DAI) prevents a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q217" }
+    },
+    {
+      "id": "n-u10-q127",
+      "stem": "A technician has four open tickets at a bowling alley. Which of the following would be fixed by turning on DHCP snooping?",
+      "choices": [
+        { "id": "a", "text": "PCs get a wrong gateway from a home router under a desk" },
+        { "id": "b", "text": "PCs get no lease because the scope has no free addresses" },
+        { "id": "c", "text": "PCs lose their connection because two switches form a loop" },
+        { "id": "d", "text": "PCs get the same address as a printer that was set by hand" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.3"],
+      "units": ["10.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.6",
+        "title": "Port Guards",
+        "quote": "",
+        "find": "also be used to prevent rogue"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q236" }
+    },
+    {
+      "id": "n-u10-q128",
+      "stem": "A technician is reviewing the DHCP snooping settings on a ski lodge's switch. Based on the list shown, which of the following should the technician change?",
+      "exhibit": { "type": "text", "text": "PORT USE         TRUST\n1    DHCP server yes\n2    desk PC     no\n3    lobby jack  yes\n4    printer     no" },
+      "choices": [
+        { "id": "a", "text": "Set port 1 to untrusted" },
+        { "id": "b", "text": "Set port 2 to trusted" },
+        { "id": "c", "text": "Set port 3 to untrusted" },
+        { "id": "d", "text": "Set port 4 to trusted" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.3"],
+      "units": ["10.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.6",
+        "title": "Port Guards",
+        "quote": "",
+        "find": "configured as trusted are allowed"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q234" }
+    },
+    {
+      "id": "n-u10-q129",
+      "stem": "Soon after a technician turns on DHCP snooping at a candy maker, every PC that restarts comes up with a 169.254.x.x address. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The ports that lead to the PCs are untrusted" },
+        { "id": "b", "text": "The DHCP server has no free addresses left" },
+        { "id": "c", "text": "The PCs got their leases from a rogue server" },
+        { "id": "d", "text": "The port that leads to the DHCP server is untrusted" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.3"],
+      "units": ["10.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.6",
+        "title": "Port Guards",
+        "quote": "",
+        "find": "With DHCP snooping, only DHCP offers"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q236" }
+    },
+    {
+      "id": "n-u10-q130",
+      "stem": "An attacker plugs in a device that acts like a switch, and the access port it uses turns itself into a trunk. Which of the following would have prevented this?",
+      "choices": [
+        { "id": "a", "text": "Setting each trunk port as trusted for DHCP snooping" },
+        { "id": "b", "text": "Setting the same native VLAN on both ends of a trunk" },
+        { "id": "c", "text": "Setting in advance which ports are allowed to be trunks" },
+        { "id": "d", "text": "Setting each trunk port to copy its traffic to a sensor" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.3"],
+      "units": ["10.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.6",
+        "title": "Port Guards",
+        "quote": "",
+        "find": "access ports are not allowed to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q208" }
+    },
+    {
+      "id": "n-u10-q131",
+      "stem": "A network team wants its core switch to stay at the top of the spanning tree, even if someone connects a switch with a lower priority value. Which of the following should the team turn on?",
+      "choices": [
+        { "id": "a", "text": "Root guard" },
+        { "id": "b", "text": "DHCP snooping" },
+        { "id": "c", "text": "IGMP snooping" },
+        { "id": "d", "text": "Dynamic ARP inspection (DAI)" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.3"],
+      "units": ["10.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.6",
+        "title": "Port Guards",
+        "quote": "",
+        "find": "attempt to change the root bridge"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q197" }
+    },
+    {
+      "id": "n-u10-q132",
+      "stem": "After someone connects a rogue DHCP server at a middle school, a technician decides to use DHCP snooping. Which of the following devices should the technician set it up on?",
+      "choices": [
+        { "id": "a", "text": "The switches that the PCs plug into" },
+        { "id": "b", "text": "The school's own DHCP server" },
+        { "id": "c", "text": "The router that leads to the Internet" },
+        { "id": "d", "text": "The PCs that got bad leases" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.3"],
+      "units": ["10.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.6",
+        "title": "Port Guards",
+        "quote": "",
+        "find": "causes the switch to inspect DHCP"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q135" }
+    },
+    {
+      "id": "n-u10-q133",
+      "stem": "A technician turns on BPDU Guard on each switch port that leads to a desk. Which of the following does this help prevent?",
+      "choices": [
+        { "id": "a", "text": "A home router at a desk gives out IP addresses" },
+        { "id": "b", "text": "A switch at a desk takes over as the root bridge" },
+        { "id": "c", "text": "A laptop at a desk sends false ARP replies" },
+        { "id": "d", "text": "A laptop at a desk changes the spanning tree with false messages" },
+        { "id": "e", "text": "A laptop at a desk uses an approved PC's MAC address" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["4.3"],
+      "units": ["10.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.6",
+        "title": "Port Guards",
+        "quote": "",
+        "find": "meant to change the root bridge"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 6 Q40" }
+    },
+    {
+      "id": "n-u10-q134",
+      "stem": "A security team plans to mirror the busiest ports on a core switch to a new analyzer. Which of the following is the BEST reason to try the setup on a test network first?",
+      "choices": [
+        { "id": "a", "text": "Mirroring can erase the VLANs that are set on the switch" },
+        { "id": "b", "text": "Mirroring can take enough processing to crash the switch" },
+        { "id": "c", "text": "Mirroring can send users' packets to the wrong hosts" },
+        { "id": "d", "text": "Mirroring can stop spanning tree from blocking loops" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["10.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.8",
+        "title": "Port Mirroring",
+        "quote": "",
+        "find": "the switch hardware becoming overloaded and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q238" }
+    },
+    {
+      "id": "n-u10-q135",
+      "stem": "After a company moves its ACL from a stateful firewall to a stateless one, outside clients' requests still reach its web server, but the clients get no answer. Which of the following does the new firewall MOST likely need?",
+      "choices": [
+        { "id": "a", "text": "A rule that allows the server's replies" },
+        { "id": "b", "text": "A rule that logs the clients' requests" },
+        { "id": "c", "text": "A state table that lists the clients" },
+        { "id": "d", "text": "A deny all rule below the rule for the server" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["10.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.1",
+        "title": "Security Rules and ACL Configuration",
+        "quote": "",
+        "find": "an explicit rule would have to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q272" }
+    },
+    {
+      "id": "n-u10-q136",
+      "stem": "The billing PCs at an eye clinic must reach one insurance company's website over HTTPS and need no other access to the Internet. Which of the following firewall rules BEST follows the principle of least access?",
+      "choices": [
+        { "id": "a", "text": "Allow HTTPS from the billing subnet to any website" },
+        { "id": "b", "text": "Allow all traffic from the billing subnet to that website" },
+        { "id": "c", "text": "Allow HTTPS from the billing subnet to that website" },
+        { "id": "d", "text": "Allow HTTPS from all of the clinic's subnets to that website" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.3", "4.3.d"],
+      "units": ["10.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.1",
+        "title": "Security Rules and ACL Configuration",
+        "quote": "",
+        "find": "only allow the minimum amount"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q301" }
+    },
+    {
+      "id": "n-u10-q137",
+      "stem": "An administrator wrote the ACL shown so that a support vendor at 198.51.100.7 can open SSH sessions (TCP port 22) on the server at 10.3.0.9. Which of the following will the firewall do when the vendor tries to connect?",
+      "exhibit": { "type": "text", "text": "1 BLOCK\n  from any\n  to 10.3.0.9\n  port 22\n2 ALLOW\n  from 198.51.100.7\n  to 10.3.0.9\n  port 22\n3 BLOCK\n  all other traffic" },
+      "choices": [
+        { "id": "a", "text": "Allow the session, because rule 2 names the vendor" },
+        { "id": "b", "text": "Block the session, because rule 1 matches it first" },
+        { "id": "c", "text": "Block the session, because it matches only rule 3" },
+        { "id": "d", "text": "Allow the session, because the last match decides" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.3", "4.3.d"],
+      "units": ["10.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.1",
+        "title": "Security Rules and ACL Configuration",
+        "quote": "",
+        "find": "matches traffic to a rule"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 4675" }
+    },
+    {
+      "id": "n-u10-q138",
+      "stem": "Malware that uses TCP port 4444 gets into a marina's network from the Internet, although the firewall's ACL denies eight risky services and ends with a rule that permits all other traffic. Which of the following changes to the ACL would have kept it out?",
+      "choices": [
+        { "id": "a", "text": "Adding a deny all rule below the last rule" },
+        { "id": "b", "text": "Moving the last rule above the rules for the services" },
+        { "id": "c", "text": "Logging the traffic that the last rule permits" },
+        { "id": "d", "text": "Permitting only needed services, then denying the rest" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.3", "4.3.d"],
+      "units": ["10.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.1",
+        "title": "Security Rules and ACL Configuration",
+        "quote": "",
+        "find": "required for the operation of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q271" }
+    },
+    {
+      "id": "n-u10-q139",
+      "stem": "After a company installs a firewall whose only rule blocks one outside address that sends spam, none of the company's customers can open its website. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "No explicit deny all rule has been added at the end" },
+        { "id": "b", "text": "The implicit deny drops traffic that matches no rule" },
+        { "id": "c", "text": "The firewall reads its rules from the bottom to the top" },
+        { "id": "d", "text": "The first rule in an ACL applies to all traffic" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.3", "4.3.d"],
+      "units": ["10.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.1",
+        "title": "Security Rules and ACL Configuration",
+        "quote": "",
+        "find": "to block the traffic by default"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q300" }
+    },
+    {
+      "id": "n-u10-q140",
+      "stem": "Before a new firewall rule starts to block an old file transfer service, an administrator wants a week's record of the PCs that still use the service. Which of the following should the administrator do?",
+      "choices": [
+        { "id": "a", "text": "Have the rule only log its matches for the week" },
+        { "id": "b", "text": "Have the rule allow its matches for the week" },
+        { "id": "c", "text": "Keep the rule below a deny all rule for the week" },
+        { "id": "d", "text": "Keep the rule last in the ACL for the week" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.3", "4.3.d"],
+      "units": ["10.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.1",
+        "title": "Security Rules and ACL Configuration",
+        "quote": "",
+        "find": "used as a means of testing"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q273" }
+    },
+    {
+      "id": "n-u10-q141",
+      "stem": "A file server's firewall reads the rules shown from top to bottom and has an implicit deny at the end. Which of the following rules could be deleted without changing what the firewall lets through?",
+      "exhibit": { "type": "text", "text": "1 Deny  10.1.1.50\n2 Allow 10.1.1.0/24\n3 Allow 10.1.2.7\n4 Deny  10.1.3.0/24" },
+      "choices": [
+        { "id": "a", "text": "Rule 1" },
+        { "id": "b", "text": "Rule 2" },
+        { "id": "c", "text": "Rule 3" },
+        { "id": "d", "text": "Rule 4" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.3", "4.3.d"],
+      "units": ["10.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.1",
+        "title": "Security Rules and ACL Configuration",
+        "quote": "",
+        "find": "traffic does not match any rule"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q62" }
+    },
+    {
+      "id": "n-u10-q142",
+      "stem": "An insurance office has a network firewall and now adds a proxy server for its staff's web access. Which of the following BEST describes how the proxy will treat a web request differently from the firewall?",
+      "choices": [
+        { "id": "a", "text": "It will compare the request with a list of rules" },
+        { "id": "b", "text": "It will inspect the request as it passes through" },
+        { "id": "c", "text": "It will take the request apart and send a new one" },
+        { "id": "d", "text": "It will drop the request if its port is blocked" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["10.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.2",
+        "title": "Proxy Servers",
+        "quote": "",
+        "find": "rebuilds the packet and forwards it"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q287" }
+    },
+    {
+      "id": "n-u10-q143",
+      "stem": "A newspaper office sets up a forward proxy server. Which of the following requests will this proxy handle?",
+      "choices": [
+        { "id": "a", "text": "A home reader's request for the newspaper's website" },
+        { "id": "b", "text": "An outside mail server's request to deliver mail" },
+        { "id": "c", "text": "An office PC's request for a file on an office server" },
+        { "id": "d", "text": "An office PC's request for another company's website" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["10.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.2",
+        "title": "Proxy Servers",
+        "quote": "",
+        "find": "enables hosts on a private network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q253" }
+    },
+    {
+      "id": "n-u10-q144",
+      "stem": "A factory's proxy server works well for web browsing, but a machine control program that uses its own protocol gets only error messages from it. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The proxy accepts connections only from outside clients" },
+        { "id": "b", "text": "The proxy cannot understand the program's protocol" },
+        { "id": "c", "text": "The proxy stores the program's data instead of sending it" },
+        { "id": "d", "text": "The proxy has no certificate for the program's protocol" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["10.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.2",
+        "title": "Proxy Servers",
+        "quote": "",
+        "find": "must understand the application it is"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q288" }
+    },
+    {
+      "id": "n-u10-q145",
+      "stem": "A technician adds a nontransparent proxy server to a travel agency's network, but the PCs' web traffic still goes straight to the Internet. Which of the following does the technician MOST likely still need to do?",
+      "choices": [
+        { "id": "a", "text": "Publish each PC's browser through the proxy" },
+        { "id": "b", "text": "Give each PC an enterprise certificate for the proxy" },
+        { "id": "c", "text": "Add each PC's address to the proxy's URL filter" },
+        { "id": "d", "text": "Enter the proxy's address and port on each PC" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["10.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.2",
+        "title": "Proxy Servers",
+        "quote": "",
+        "find": "configured with the proxy server address"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q270" }
+    },
+    {
+      "id": "n-u10-q146",
+      "stem": "The browsers on a credit union's PCs all use a web proxy at 10.2.0.9. In a capture of the traffic from the PCs to that address, which of the following destination ports is a technician MOST likely to see?",
+      "choices": [
+        { "id": "a", "text": "53" },
+        { "id": "b", "text": "80" },
+        { "id": "c", "text": "443" },
+        { "id": "d", "text": "8080" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["10.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.2",
+        "title": "Proxy Servers",
+        "quote": "",
+        "find": "proxy server accepts client connections"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q323" }
+    },
+    {
+      "id": "n-u10-q147",
+      "stem": "Members will use a gym's class booking app from home, but the gym does not want any outside host to connect directly to the server that runs the app. Which of the following should the gym deploy?",
+      "choices": [
+        { "id": "a", "text": "Reverse proxy" },
+        { "id": "b", "text": "Forward proxy" },
+        { "id": "c", "text": "Stateful firewall" },
+        { "id": "d", "text": "Content filter" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["10.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.2",
+        "title": "Proxy Servers",
+        "quote": "",
+        "find": "you can deploy a reverse proxy"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q324" }
+    },
+    {
+      "id": "n-u10-q148",
+      "stem": "A bakery puts a reverse proxy in front of the server that runs its online shop and lets the proxy take over every job that it can. Which of the following jobs will the server itself still do?",
+      "choices": [
+        { "id": "a", "text": "Encrypting and decrypting customers' sessions" },
+        { "id": "b", "text": "Recording and processing customers' orders" },
+        { "id": "c", "text": "Storing copies of often requested images" },
+        { "id": "d", "text": "Checking customers' user names and passwords" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["10.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.2",
+        "title": "Proxy Servers",
+        "quote": "",
+        "find": "reducing the overhead on those servers"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q303" }
+    },
+    {
+      "id": "n-u10-q149",
+      "stem": "A resort's plan lists four things that a new proxy server will do for its 300 office PCs. Which of the following items in the plan is a mistake?",
+      "choices": [
+        { "id": "a", "text": "Send web requests on behalf of the PCs" },
+        { "id": "b", "text": "Keep copies of webpages that staff open often" },
+        { "id": "c", "text": "Give each PC its IP address" },
+        { "id": "d", "text": "Give managers one point where web use can be controlled" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["10.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.2",
+        "title": "Proxy Servers",
+        "quote": "",
+        "find": "clients connect to a specified point"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 6 Q35" }
+    },
+    {
+      "id": "n-u10-q150",
+      "stem": "A technician lists devices by the OSI layer that each one works at, highest layer first. Which of the following belongs FIRST on the list?",
+      "choices": [
+        { "id": "a", "text": "A media converter that joins copper and fiber links" },
+        { "id": "b", "text": "A switch that forwards frames by MAC address" },
+        { "id": "c", "text": "A router that forwards packets by IP address" },
+        { "id": "d", "text": "A proxy server that reads and checks HTTP requests" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["10.5.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.3",
+        "title": "Content Filtering",
+        "quote": "",
+        "find": "applying Application layer filters based"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q53" }
+    },
+    {
+      "id": "n-u10-q151",
+      "stem": "Students in a school's computer lab need the web for research, but many of them play games on gaming sites instead. Which of the following should a technician set up to stop this?",
+      "choices": [
+        { "id": "a", "text": "An ACL that denies HTTP and HTTPS to the lab" },
+        { "id": "b", "text": "A log-only rule for the lab's web traffic" },
+        { "id": "c", "text": "A content filter on the lab's web access" },
+        { "id": "d", "text": "A reverse proxy in front of the lab's PCs" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.3", "4.3.d"],
+      "units": ["10.5.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.3",
+        "title": "Content Filtering",
+        "quote": "",
+        "find": "users from accessing malicious or inappropriate"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q177" }
+    },
+    {
+      "id": "n-u10-q152",
+      "stem": "A technician blocks a video site's IP address at the firewall, but this also blocks a supplier's website that is hosted at the same address. Which of the following would block only the video site?",
+      "choices": [
+        { "id": "a", "text": "A URL filter rule that matches the site's domain name" },
+        { "id": "b", "text": "A stateful rule that matches the site's address" },
+        { "id": "c", "text": "A deny all rule at the end of the firewall's ACL" },
+        { "id": "d", "text": "A reverse proxy that publishes the supplier's website" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.3", "4.3.d"],
+      "units": ["10.5.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.3",
+        "title": "Content Filtering",
+        "quote": "",
+        "find": "scan the URL embedded in"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q296" }
+    },
+    {
+      "id": "n-u10-q153",
+      "stem": "A training center's URL filter must block http://learn.example/games but still allow http://learn.example/math. Which part of the URL must the filter's rule match to do this?",
+      "choices": [
+        { "id": "a", "text": "Protocol" },
+        { "id": "b", "text": "Domain name" },
+        { "id": "c", "text": "Server path" },
+        { "id": "d", "text": "Query parameters" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.3", "4.3.d"],
+      "units": ["10.5.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.3",
+        "title": "Content Filtering",
+        "quote": "",
+        "find": "keywords or path and query parameters"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q257" }
+    },
+    {
+      "id": "n-u10-q154",
+      "stem": "A popular recipe site is hacked and starts to spread malware, and by the next day a company's content filter blocks the site, although no one has changed the filter's settings. Which of the following filter features MOST likely did this?",
+      "choices": [
+        { "id": "a", "text": "Time-of-day rules" },
+        { "id": "b", "text": "Reputation scores" },
+        { "id": "c", "text": "Site categories" },
+        { "id": "d", "text": "Keyword patterns" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.3", "4.3.d"],
+      "units": ["10.5.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.3",
+        "title": "Content Filtering",
+        "quote": "",
+        "find": "score websites based on their observed"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q286" }
+    },
+    {
+      "id": "n-u10-q155",
+      "stem": "A library's content filter blocks social networking sites with a long list of URLs, but new sites keep getting through, and the director wants the block lifted every day at 5 PM. Which of the following changes should the administrator make?",
+      "choices": [
+        { "id": "a", "text": "Block TCP port 443 for all of the library's PCs" },
+        { "id": "b", "text": "Move the list of URLs to the top of the firewall's ACL" },
+        { "id": "c", "text": "Block a category of sites in place of the list of URLs" },
+        { "id": "d", "text": "Give the filter an enterprise certificate for each site" },
+        { "id": "e", "text": "Add a time-of-day restriction to the filter's rule" }
+      ],
+      "answer": ["c", "e"],
+      "objectives": ["4.3", "4.3.d"],
+      "units": ["10.5.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.3",
+        "title": "Content Filtering",
+        "quote": "",
+        "find": "Allowing or denying each category provides"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q293" }
+    },
+    {
+      "id": "n-u10-q156",
+      "stem": "After most websites moved from HTTP to HTTPS, a law office's old content filter began to miss pages that it used to block. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "Sites that use HTTPS have no reputation scores" },
+        { "id": "b", "text": "TLS keeps the filter from reading the page data" },
+        { "id": "c", "text": "The filter can match only one rule to each page" },
+        { "id": "d", "text": "Sites that use HTTPS cannot be sorted into categories" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.3", "4.3.d"],
+      "units": ["10.5.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.3",
+        "title": "Content Filtering",
+        "quote": "",
+        "find": "poses major issues for proxies"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q316" }
+    },
+    {
+      "id": "n-u10-q157",
+      "stem": "On a company's PCs, the certificate for every outside HTTPS site was issued by the company's own certificate authority (CA), but on home PCs the same sites show other issuers. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "A proxy is performing TLS inspection" },
+        { "id": "b", "text": "A reverse proxy is publishing the sites" },
+        { "id": "c", "text": "A URL filter is scanning the sites' addresses" },
+        { "id": "d", "text": "A caching proxy is storing copies of the sites" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.3", "4.3.d"],
+      "units": ["10.5.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.3",
+        "title": "Content Filtering",
+        "quote": "",
+        "find": "generate an enterprise certificate for each"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q283" }
+    },
+    {
+      "id": "n-u10-q158",
+      "stem": "A hotel stops paying for the databases that its web filter downloads each day. Which of the following filter rules will keep working as well as before?",
+      "choices": [
+        { "id": "a", "text": "Block sites in the gambling category" },
+        { "id": "b", "text": "Block two music sites by their URLs" },
+        { "id": "c", "text": "Block sites with a poor reputation score" },
+        { "id": "d", "text": "Block sites in the file sharing category" },
+        { "id": "e", "text": "Block URLs that contain the word casino" }
+      ],
+      "answer": ["b", "e"],
+      "objectives": ["4.3", "4.3.d"],
+      "units": ["10.5.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.3",
+        "title": "Content Filtering",
+        "quote": "",
+        "find": "databases that score websites based on"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q147" }
+    },
+    {
+      "id": "n-u10-q159",
+      "stem": "During a late-night change, an administrator makes four errors in a firewall's ACL. Which of the following errors is the help desk MOST likely to hear about first?",
+      "choices": [
+        { "id": "a", "text": "A rule lets any outside host use Telnet to a router" },
+        { "id": "b", "text": "A rule blocks the address of a server that was removed" },
+        { "id": "c", "text": "A rule blocks the port that the payroll app uses" },
+        { "id": "d", "text": "A rule still allows a partner whose contract has ended" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.3", "5.3.a"],
+      "units": ["10.5.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.4",
+        "title": "Misconfigured Firewall and ACL Issues",
+        "quote": "",
+        "find": "as users will report incidents connected"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q308" }
+    },
+    {
+      "id": "n-u10-q160",
+      "stem": "PCs can ping a new server but cannot open its web app, although the app opens in a browser on the server itself and the network firewall's log shows no blocked traffic. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The app's service has stopped on the server" },
+        { "id": "b", "text": "The server's host firewall blocks the app's port" },
+        { "id": "c", "text": "The network firewall's ACL blocks the app's port" },
+        { "id": "d", "text": "The server has the wrong default gateway address" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.3", "5.3.a"],
+      "units": ["10.5.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.4",
+        "title": "Misconfigured Firewall and ACL Issues",
+        "quote": "",
+        "find": "There could be a host firewall"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q148" }
+    },
+    {
+      "id": "n-u10-q161",
+      "stem": "Branch office PCs can open a web page on a main office server but cannot connect to its database, even when the server's host firewall is turned off for a test. Which of the following should a technician check NEXT?",
+      "choices": [
+        { "id": "a", "text": "The ACL on the network firewall between the offices" },
+        { "id": "b", "text": "The rules in the server's own host firewall" },
+        { "id": "c", "text": "The route from the branch office to the main office" },
+        { "id": "d", "text": "The cable that connects the server to its switch" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.3", "5.3.a"],
+      "units": ["10.5.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.4",
+        "title": "Misconfigured Firewall and ACL Issues",
+        "quote": "",
+        "find": "investigate the network firewall ACL first"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q297" }
+    },
+    {
+      "id": "n-u10-q162",
+      "stem": "A store's backup to the head office fails at 2:10 AM but runs without trouble at 8 AM. Which of the following would BEST show whether a firewall rule blocked the first try?",
+      "choices": [
+        { "id": "a", "text": "The firewall's state table" },
+        { "id": "b", "text": "The order of the firewall's rules" },
+        { "id": "c", "text": "A test with the host firewall turned off" },
+        { "id": "d", "text": "The firewall's log files" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.3", "5.3.a"],
+      "units": ["10.5.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.4",
+        "title": "Misconfigured Firewall and ACL Issues",
+        "quote": "",
+        "find": "inspect the firewall's log files"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q305" }
+    },
+    {
+      "id": "n-u10-q163",
+      "stem": "An administrator finds two errors in a firewall's rules: staff cannot open a supplier's website, and outside hosts can reach a server that holds tax records. Which of the following should be fixed FIRST, and why?",
+      "choices": [
+        { "id": "a", "text": "The website error, because it is the harder one to notice" },
+        { "id": "b", "text": "The website error, because it opens the network to attack" },
+        { "id": "c", "text": "The server error, because it is the one that users report" },
+        { "id": "d", "text": "The server error, because it opens the network to attack" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.3", "5.3.a"],
+      "units": ["10.5.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.4",
+        "title": "Misconfigured Firewall and ACL Issues",
+        "quote": "",
+        "find": "This is a more serious outcome"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q298" }
+    },
+    {
+      "id": "n-u10-q164",
+      "stem": "A tester finds that a firewall has let Telnet in from the Internet for two years, and no one at the company had noticed. Which of the following would MOST likely have caught this sooner?",
+      "choices": [
+        { "id": "a", "text": "Auditing the firewall's rules on a regular schedule" },
+        { "id": "b", "text": "Checking the firewall's log for blocked traffic" },
+        { "id": "c", "text": "Counting the help desk's reports of failed connections" },
+        { "id": "d", "text": "Testing connections with each host firewall turned off" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.3", "5.3.a"],
+      "units": ["10.5.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.4",
+        "title": "Misconfigured Firewall and ACL Issues",
+        "quote": "",
+        "find": "underlines the need for regular"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q285" }
+    },
+    {
+      "id": "n-u10-q165",
+      "stem": "No one at a veterinary clinic can open a drug maker's website, and a technician suspects a new rule in the clinic's firewall. Which of the following tests would BEST show whether the firewall is the cause?",
+      "choices": [
+        { "id": "a", "text": "Opening the site over a phone's cellular connection" },
+        { "id": "b", "text": "Opening the site from a different PC at the clinic" },
+        { "id": "c", "text": "Opening a different site from a PC at the clinic" },
+        { "id": "d", "text": "Pinging the clinic's firewall from one of its PCs" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.3", "5.3.a"],
+      "units": ["10.5.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.5.4",
+        "title": "Misconfigured Firewall and ACL Issues",
+        "quote": "",
+        "find": "connects from outside the firewall but"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 10.0 Q157" }
+    }
+  ]
+}

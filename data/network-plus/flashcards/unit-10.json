@@ -1,0 +1,430 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-10", "title": "Unit 10.0 Applying Network Security Features", "reviewed": false },
+  "flashcards": [
+    {
+      "id": "n-u10-f001",
+      "term": "IAM (identity and access management)",
+      "definition": "The system that controls who may use network resources, through four processes: identification, authentication, authorization, and accounting.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.1"],
+      "reference": { "source": "certmaster", "section": "10.1.1", "title": "Access Control" }
+    },
+    {
+      "id": "n-u10-f002",
+      "term": "Authentication",
+      "definition": "The IAM process of proving that a person or system is who or what it claims to be, such as with a password or certificate.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.1", "10.1.2"],
+      "reference": { "source": "certmaster", "section": "10.1.1", "title": "Access Control" }
+    },
+    {
+      "id": "n-u10-f003",
+      "term": "Accounting",
+      "definition": "The IAM process of tracking what each user does with resources and rights, and alerting when unauthorized use is detected or attempted.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.1"],
+      "reference": { "source": "certmaster", "section": "10.1.1", "title": "Access Control" }
+    },
+    {
+      "id": "n-u10-f004",
+      "term": "MFA (multifactor authentication)",
+      "definition": "Signing in with two or more different types of credentials, such as a smart card plus a PIN; two passwords are only one type.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.2"],
+      "reference": { "source": "certmaster", "section": "10.1.2", "title": "Authentication Methods" }
+    },
+    {
+      "id": "n-u10-f005",
+      "term": "Knowledge factor (something you know)",
+      "definition": "The type of credential a user memorizes, such as a password or PIN.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.2"],
+      "reference": { "source": "certmaster", "section": "10.1.2", "title": "Authentication Methods" }
+    },
+    {
+      "id": "n-u10-f006",
+      "term": "Ownership factor (something you have)",
+      "definition": "The type of credential that is a physical item the user carries, such as a smart card.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.2"],
+      "reference": { "source": "certmaster", "section": "10.1.2", "title": "Authentication Methods" }
+    },
+    {
+      "id": "n-u10-f007",
+      "term": "Biometric factor (something you are)",
+      "definition": "The type of credential taken from a physical trait of the user's body, such as a fingerprint.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.2"],
+      "reference": { "source": "certmaster", "section": "10.1.2", "title": "Authentication Methods" }
+    },
+    {
+      "id": "n-u10-f008",
+      "term": "Behavioral factor (something you do)",
+      "definition": "The type of credential based on the way a user performs an action, such as making a finger gesture on a screen.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.2"],
+      "reference": { "source": "certmaster", "section": "10.1.2", "title": "Authentication Methods" }
+    },
+    {
+      "id": "n-u10-f009",
+      "term": "Location factor (somewhere you are)",
+      "definition": "The type of credential based on the place a user signs in from, as when geofencing allows logins only at the office.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.2"],
+      "reference": { "source": "certmaster", "section": "10.1.2", "title": "Authentication Methods" }
+    },
+    {
+      "id": "n-u10-f010",
+      "term": "Time-based authentication (time factor)",
+      "definition": "The type of credential that depends on when a user signs in, such as only during work hours or before an access token expires.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.2"],
+      "reference": { "source": "certmaster", "section": "10.1.2", "title": "Authentication Methods" }
+    },
+    {
+      "id": "n-u10-f011",
+      "term": "Onboarding",
+      "definition": "The identity management process for a new user: checking who they are, issuing credentials securely, and giving the right permissions.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.2"],
+      "reference": { "source": "certmaster", "section": "10.1.2", "title": "Authentication Methods" }
+    },
+    {
+      "id": "n-u10-f012",
+      "term": "Offboarding",
+      "definition": "The identity management process for a user who changes roles or leaves: adjusting permissions, or disabling or deleting the account.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.2"],
+      "reference": { "source": "certmaster", "section": "10.1.2", "title": "Authentication Methods" }
+    },
+    {
+      "id": "n-u10-f013",
+      "term": "Local authentication",
+      "definition": "Signing in directly at a computer that checks the credentials against its own stored accounts, so no network is needed.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.3", "10.1.8"],
+      "reference": { "source": "certmaster", "section": "10.1.3", "title": "Local Authentication" }
+    },
+    {
+      "id": "n-u10-f014",
+      "term": "SSO (single sign-on)",
+      "definition": "Lets a user enter credentials once and then use many servers and services without entering them again.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.4"],
+      "reference": { "source": "certmaster", "section": "10.1.4", "title": "Single Sign-On and Kerberos" }
+    },
+    {
+      "id": "n-u10-f015",
+      "term": "Kerberos",
+      "definition": "The protocol Active Directory uses to sign users in; it issues tickets that let them reach servers without signing in again.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.4"],
+      "reference": { "source": "certmaster", "section": "10.1.4", "title": "Single Sign-On and Kerberos" }
+    },
+    {
+      "id": "n-u10-f016",
+      "term": "Public key",
+      "definition": "The half of an asymmetric encryption pair that you give to others, who use it to encrypt messages to you and to verify your digital signatures.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.5"],
+      "reference": { "source": "certmaster", "section": "10.1.5", "title": "Digital Certificates and PKI" }
+    },
+    {
+      "id": "n-u10-f017",
+      "term": "Private key",
+      "definition": "The half of an asymmetric encryption pair that only its owner holds, used to decrypt messages sent to the owner and to create digital signatures.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.5"],
+      "reference": { "source": "certmaster", "section": "10.1.5", "title": "Digital Certificates and PKI" }
+    },
+    {
+      "id": "n-u10-f018",
+      "term": "Certificate (digital certificate)",
+      "definition": "A signed wrapper for a public key that names the key's owner, such as a person or a web server, and the issuer that guarantees it.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.5"],
+      "reference": { "source": "certmaster", "section": "10.1.5", "title": "Digital Certificates and PKI" }
+    },
+    {
+      "id": "n-u10-f019",
+      "term": "PKI (public key infrastructure)",
+      "definition": "The system in which a certificate authority (CA) guarantees digital certificates, to prove that their owners are who they say they are.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.5"],
+      "reference": { "source": "certmaster", "section": "10.1.5", "title": "Digital Certificates and PKI" }
+    },
+    {
+      "id": "n-u10-f020",
+      "term": "Digital signature",
+      "definition": "Proof of who sent data and that it was not changed, made with the sender's private key and verified with the public key.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.5"],
+      "reference": { "source": "certmaster", "section": "10.1.5", "title": "Digital Certificates and PKI" }
+    },
+    {
+      "id": "n-u10-f021",
+      "term": "Self-signed certificate",
+      "definition": "A certificate with no certificate authority (CA) behind it, so browsers mark it as untrusted; it suits test systems.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.5"],
+      "reference": { "source": "certmaster", "section": "10.1.5", "title": "Digital Certificates and PKI" }
+    },
+    {
+      "id": "n-u10-f022",
+      "term": "Smart card",
+      "definition": "An item a user carries to sign in, programmed with an encryption key pair and a digital certificate from the domain.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.5"],
+      "reference": { "source": "certmaster", "section": "10.1.5", "title": "Digital Certificates and PKI" }
+    },
+    {
+      "id": "n-u10-f023",
+      "term": "Key management",
+      "definition": "Overseeing each stage in the life of the values that encrypt and decrypt data: generation, storage, revocation, expiration, and renewal.",
+      "objectives": ["4.3", "4.3.c"],
+      "units": ["10.1.6"],
+      "reference": { "source": "certmaster", "section": "10.1.6", "title": "Key Management" }
+    },
+    {
+      "id": "n-u10-f024",
+      "term": "SAML (Security Assertion Markup Language)",
+      "definition": "The standard that lets a service trust another organization's accounts: an identity provider (IdP) vouches for users with signed XML claims.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.7"],
+      "reference": { "source": "certmaster", "section": "10.1.7", "title": "Federated Identity and SAML" }
+    },
+    {
+      "id": "n-u10-f025",
+      "term": "AAA (authentication, authorization, and accounting)",
+      "definition": "The design in which a RADIUS or TACACS+ server checks who users are, sets their rights, and tracks what they do.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.8"],
+      "reference": { "source": "certmaster", "section": "10.1.8", "title": "Remote Authentication" }
+    },
+    {
+      "id": "n-u10-f026",
+      "term": "Supplicant",
+      "definition": "The 802.1X role of the device asking to join the network, such as a user's PC or laptop.",
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.1.8", "10.4.5"],
+      "reference": { "source": "certmaster", "section": "10.1.8", "title": "Remote Authentication" }
+    },
+    {
+      "id": "n-u10-f027",
+      "term": "Authenticator (AAA client)",
+      "definition": "The 802.1X role of the switch or access point, which relays the user's sign-in data to the RADIUS server but does not check it.",
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.1.8", "10.4.5"],
+      "reference": { "source": "certmaster", "section": "10.1.8", "title": "Remote Authentication" }
+    },
+    {
+      "id": "n-u10-f028",
+      "term": "Authentication server (AAA server)",
+      "definition": "The 802.1X role, usually filled by RADIUS, that checks the credentials of the device or user asking to join the network.",
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.1.8", "10.4.5"],
+      "reference": { "source": "certmaster", "section": "10.1.8", "title": "Remote Authentication" }
+    },
+    {
+      "id": "n-u10-f029",
+      "term": "RADIUS (Remote Authentication Dial-in User Service)",
+      "definition": "The AAA protocol widely used for end user devices, such as laptops joining over a VPN; it runs on UDP.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.8", "10.4.5"],
+      "reference": { "source": "certmaster", "section": "10.1.8", "title": "Remote Authentication" }
+    },
+    {
+      "id": "n-u10-f030",
+      "term": "TACACS+ (Terminal Access Controller Access Control System Plus)",
+      "definition": "The AAA protocol often used for administrators who sign in to routers and switches; it can authorize each command and runs on TCP.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.8"],
+      "reference": { "source": "certmaster", "section": "10.1.8", "title": "Remote Authentication" }
+    },
+    {
+      "id": "n-u10-f031",
+      "term": "Authorization",
+      "definition": "The IAM process of deciding what rights a signed-in account has on networks, computers, and data, and enforcing them.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.2.1", "10.1.1"],
+      "reference": { "source": "certmaster", "section": "10.2.1", "title": "Authorization and Role-Based Access Control" }
+    },
+    {
+      "id": "n-u10-f032",
+      "term": "RBAC (role-based access control)",
+      "definition": "The authorization model that groups the permissions each job needs into a set; users get rights by being assigned to that set, not directly.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.2.1", "10.3.2"],
+      "reference": { "source": "certmaster", "section": "10.2.1", "title": "Authorization and Role-Based Access Control" }
+    },
+    {
+      "id": "n-u10-f033",
+      "term": "Least privilege",
+      "definition": "Giving each user only the rights needed to do the job and no more, which limits the harm if the account is compromised.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.2.2"],
+      "reference": { "source": "certmaster", "section": "10.2.2", "title": "Privileged Access Management" }
+    },
+    {
+      "id": "n-u10-f034",
+      "term": "Defense in depth",
+      "definition": "Layers of different security controls throughout the network, such as segmentation and honeypots, instead of only a firewall at its border.",
+      "objectives": ["4.1"],
+      "units": ["10.3.1"],
+      "reference": { "source": "certmaster", "section": "10.3.1", "title": "Defense in Depth" }
+    },
+    {
+      "id": "n-u10-f035",
+      "term": "Device hardening",
+      "definition": "Setting up a system in a secure configuration, such as by disabling unused ports and services and changing default passwords.",
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["10.3.2"],
+      "reference": { "source": "certmaster", "section": "10.3.2", "title": "Device and Service Hardening" }
+    },
+    {
+      "id": "n-u10-f036",
+      "term": "Change default passwords",
+      "definition": "Replacing the factory login, such as admin, on a switch, router, or access point when it is installed.",
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["10.3.2"],
+      "reference": { "source": "certmaster", "section": "10.3.2", "title": "Device and Service Hardening" }
+    },
+    {
+      "id": "n-u10-f037",
+      "term": "Password complexity",
+      "definition": "A sign-in policy that requires a mix of uppercase and lowercase letters, digits, and symbols, not just a certain length.",
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["10.3.2"],
+      "reference": { "source": "certmaster", "section": "10.3.2", "title": "Device and Service Hardening" }
+    },
+    {
+      "id": "n-u10-f038",
+      "term": "Disable unused ports and services",
+      "definition": "Turning off switch connections and network protocols that nobody needs, to shrink the attack surface: what an attacker could exploit.",
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["10.3.2", "10.4.1"],
+      "reference": { "source": "certmaster", "section": "10.3.2", "title": "Device and Service Hardening" }
+    },
+    {
+      "id": "n-u10-f039",
+      "term": "NAC (network access control)",
+      "definition": "The system that authenticates endpoints before they fully connect and can check their patches and security software; it includes port security, 802.1X, and MAC filtering.",
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.1", "10.4.5"],
+      "reference": { "source": "certmaster", "section": "10.4.1", "title": "Network Access Control and Port Security" }
+    },
+    {
+      "id": "n-u10-f040",
+      "term": "Port security",
+      "definition": "The switch feature that limits how many MAC addresses one interface accepts; on a violation it can drop frames or shut the interface down.",
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.1"],
+      "reference": { "source": "certmaster", "section": "10.4.1", "title": "Network Access Control and Port Security" }
+    },
+    {
+      "id": "n-u10-f041",
+      "term": "MAC filtering (Media Access Control filtering)",
+      "definition": "Checking each device's hardware address against a list of permitted ones, and refusing any device that is not on the list.",
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.1"],
+      "reference": { "source": "certmaster", "section": "10.4.1", "title": "Network Access Control and Port Security" }
+    },
+    {
+      "id": "n-u10-f042",
+      "term": "802.1X (IEEE Port-Based Network Access Control)",
+      "definition": "The standard that makes a device sign in through EAP and an AAA server before a switch or access point passes its traffic.",
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.5"],
+      "reference": { "source": "certmaster", "section": "10.4.5", "title": "Extensible Authentication Protocol and IEEE 802.1X" }
+    },
+    {
+      "id": "n-u10-f043",
+      "term": "EAP (Extensible Authentication Protocol)",
+      "definition": "The framework 802.1X uses to support many sign-in methods, such as certificates and smart cards, without requiring any one of them.",
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.5"],
+      "reference": { "source": "certmaster", "section": "10.4.5", "title": "Extensible Authentication Protocol and IEEE 802.1X" }
+    },
+    {
+      "id": "n-u10-f044",
+      "term": "DAI (dynamic ARP inspection)",
+      "definition": "The switch feature that stops cache poisoning and on-path attacks by checking IP-to-MAC mappings against a trusted table.",
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.6"],
+      "reference": { "source": "certmaster", "section": "10.4.6", "title": "Port Guards" }
+    },
+    {
+      "id": "n-u10-f045",
+      "term": "DHCP snooping",
+      "definition": "The switch feature that allows IP lease offers only from trusted ports, so rogue servers cannot hand out addresses.",
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.6"],
+      "reference": { "source": "certmaster", "section": "10.4.6", "title": "Port Guards" }
+    },
+    {
+      "id": "n-u10-f046",
+      "term": "BPDU guard (Bridge Protocol Data Unit guard)",
+      "definition": "The switch feature that cuts off a port linked to a computer if spanning tree messages, which only switches should send, arrive on it.",
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.6"],
+      "reference": { "source": "certmaster", "section": "10.4.6", "title": "Port Guards" }
+    },
+    {
+      "id": "n-u10-f047",
+      "term": "Root guard",
+      "definition": "The switch feature that keeps each port in its assigned spanning tree role, so that a rogue switch cannot take over as the tree's main bridge.",
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["10.4.6"],
+      "reference": { "source": "certmaster", "section": "10.4.6", "title": "Port Guards" }
+    },
+    {
+      "id": "n-u10-f048",
+      "term": "Security rules",
+      "definition": "The settings that say what traffic a firewall permits or blocks, made with ACLs, URL filtering, and content filtering.",
+      "objectives": ["4.3", "4.3.d"],
+      "units": ["10.5.1", "10.5.3"],
+      "reference": { "source": "certmaster", "section": "10.5.1", "title": "Security Rules and ACL Configuration" }
+    },
+    {
+      "id": "n-u10-f049",
+      "term": "Implicit deny",
+      "definition": "The firewall default that blocks any traffic matching none of its rules, even though no rule says to block it.",
+      "objectives": ["4.3", "4.3.d"],
+      "units": ["10.5.1"],
+      "reference": { "source": "certmaster", "section": "10.5.1", "title": "Security Rules and ACL Configuration" }
+    },
+    {
+      "id": "n-u10-f050",
+      "term": "Proxy (proxy server)",
+      "definition": "A go-between that sends requests and returns replies for its clients; the forward type handles outbound traffic, the reverse type inbound.",
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["10.5.2"],
+      "reference": { "source": "certmaster", "section": "10.5.2", "title": "Proxy Servers" }
+    },
+    {
+      "id": "n-u10-f051",
+      "term": "Content filtering",
+      "definition": "Blocking websites by category or reputation score at the Application layer, not just by addresses and ports.",
+      "objectives": ["4.3", "4.3.d"],
+      "units": ["10.5.3"],
+      "reference": { "source": "certmaster", "section": "10.5.3", "title": "Content Filtering" }
+    },
+    {
+      "id": "n-u10-f052",
+      "term": "URL (Uniform Resource Locator) filtering",
+      "definition": "Allowing or blocking a web request by the address in it, matching its domain, path, or keywords.",
+      "objectives": ["4.3", "4.3.d"],
+      "units": ["10.5.3"],
+      "reference": { "source": "certmaster", "section": "10.5.3", "title": "Content Filtering" }
+    },
+    {
+      "id": "n-u10-f053",
+      "term": "Host-based firewall (personal firewall)",
+      "definition": "A firewall that runs as software on one client or server and protects only that computer, not the rest of the network.",
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["10.5.4"],
+      "reference": { "source": "certmaster", "section": "10.5.4", "title": "Misconfigured Firewall and ACL Issues" }
+    }
+  ]
+}
