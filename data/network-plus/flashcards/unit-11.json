@@ -1,0 +1,174 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-11", "title": "Unit 11.0 Supporting Network Security Design", "reviewed": false },
+  "flashcards": [
+    {
+      "id": "n-u11-f001",
+      "term": "Zones (security zones)",
+      "definition": "Parts of a network, each with hosts that share one level of trust and the same security settings. A firewall or proxy limits traffic between them.",
+      "objectives": ["4.3", "4.3.e"],
+      "units": ["11.1.1"],
+      "reference": { "source": "certmaster", "section": "11.1.1", "title": "Network Security Zones" }
+    },
+    {
+      "id": "n-u11-f002",
+      "term": "Trusted zone",
+      "definition": "A closely managed and monitored network area that permits only strictly defined traffic, so its attack surface is small.",
+      "objectives": ["4.3", "4.3.e"],
+      "units": ["11.1.1"],
+      "reference": { "source": "certmaster", "section": "11.1.1", "title": "Network Security Zones" }
+    },
+    {
+      "id": "n-u11-f003",
+      "term": "Untrusted zone",
+      "definition": "A network area for devices the organization does not manage, such as the public Internet or a guest network; its hosts may have a large attack surface.",
+      "objectives": ["4.3", "4.3.e"],
+      "units": ["11.1.1"],
+      "reference": { "source": "certmaster", "section": "11.1.1", "title": "Network Security Zones" }
+    },
+    {
+      "id": "n-u11-f004",
+      "term": "Guest (guest zone)",
+      "definition": "A network area where visitors' unmanaged devices may connect, with some restrictions and no access to trusted networks.",
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.1.1"],
+      "reference": { "source": "certmaster", "section": "11.1.1", "title": "Network Security Zones" }
+    },
+    {
+      "id": "n-u11-f005",
+      "term": "Network segmentation enforcement",
+      "definition": "Dividing a network into VLANs and subnets, with firewalls between them, so an attack on guest, IoT, or industrial devices cannot easily spread.",
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.1.1", "11.2.4"],
+      "reference": { "source": "certmaster", "section": "11.1.1", "title": "Network Security Zones" }
+    },
+    {
+      "id": "n-u11-f006",
+      "term": "Screened subnet (perimeter network)",
+      "definition": "An area between the Internet and the LAN, often with a firewall on each side, for public servers such as web and email; also called a DMZ.",
+      "objectives": ["4.3", "4.3.e"],
+      "units": ["11.1.4", "11.1.3"],
+      "reference": { "source": "certmaster", "section": "11.1.4", "title": "Screened Subnets" }
+    },
+    {
+      "id": "n-u11-f007",
+      "term": "IDS (intrusion detection system)",
+      "definition": "The security appliance that compares traffic with known attack patterns and, on a match, only logs it and raises an alert.",
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["11.1.7"],
+      "reference": { "source": "certmaster", "section": "11.1.7", "title": "Intrusion Detection and Prevention Systems" }
+    },
+    {
+      "id": "n-u11-f008",
+      "term": "IPS (intrusion prevention system)",
+      "definition": "The security appliance that compares traffic with known attack patterns and, on a match, acts by itself to stop the attack.",
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["11.1.7"],
+      "reference": { "source": "certmaster", "section": "11.1.7", "title": "Intrusion Detection and Prevention Systems" }
+    },
+    {
+      "id": "n-u11-f009",
+      "term": "Signature-based detection",
+      "definition": "The IDS method that flags traffic matching a pattern of known malicious activity, so its patterns must be kept up to date.",
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["11.1.7"],
+      "reference": { "source": "certmaster", "section": "11.1.7", "title": "Intrusion Detection and Prevention Systems" }
+    },
+    {
+      "id": "n-u11-f010",
+      "term": "Anomaly-based detection",
+      "definition": "The IDS method that flags anything outside a baseline of normal traffic as malicious activity, so false positives are common.",
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["11.1.7"],
+      "reference": { "source": "certmaster", "section": "11.1.7", "title": "Intrusion Detection and Prevention Systems" }
+    },
+    {
+      "id": "n-u11-f011",
+      "term": "IoT (Internet of Things)",
+      "definition": "The global network of everyday items, such as home appliances, personal devices, and vehicles, equipped with sensors and software.",
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.1", "11.2.3", "11.2.4"],
+      "reference": { "source": "certmaster", "section": "11.2.1", "title": "IoT Devices" }
+    },
+    {
+      "id": "n-u11-f012",
+      "term": "IIoT (Industrial Internet of Things)",
+      "definition": "Networked devices with sensors and software, used in energy, mining, manufacturing, and logistics rather than in homes.",
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.2"],
+      "reference": { "source": "certmaster", "section": "11.2.2", "title": "Industrial Embedded Systems" }
+    },
+    {
+      "id": "n-u11-f013",
+      "term": "ICS (industrial control system)",
+      "definition": "A system that automates machinery in a plant or in critical infrastructure, such as a power company; one with many sites is run by SCADA.",
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.2", "11.2.4"],
+      "reference": { "source": "certmaster", "section": "11.2.2", "title": "Industrial Embedded Systems" }
+    },
+    {
+      "id": "n-u11-f014",
+      "term": "SCADA (supervisory control and data acquisition)",
+      "definition": "Software that runs industrial machinery at many sites, gathering data from the equipment at each, usually over WAN links.",
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.2", "11.2.4"],
+      "reference": { "source": "certmaster", "section": "11.2.2", "title": "Industrial Embedded Systems" }
+    },
+    {
+      "id": "n-u11-f015",
+      "term": "OT (operational technology)",
+      "definition": "The side of an organization's network that runs industrial machinery, as opposed to the IT side, which carries ordinary data.",
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.3", "11.2.4"],
+      "reference": { "source": "certmaster", "section": "11.2.3", "title": "IoT Networks" }
+    },
+    {
+      "id": "n-u11-f016",
+      "term": "Physical security",
+      "definition": "Guarding buildings and equipment against intruders, with locks to keep them out and cameras to spot any who get in.",
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["11.3.1", "11.3.2"],
+      "reference": { "source": "certmaster", "section": "11.3.1", "title": "Locks" }
+    },
+    {
+      "id": "n-u11-f017",
+      "term": "Locks (electronic locks)",
+      "definition": "Hardware on doors and gates that keeps intruders out and opens only for users who authenticate, such as by badge or fingerprint.",
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["11.3.1"],
+      "reference": { "source": "certmaster", "section": "11.3.1", "title": "Locks" }
+    },
+    {
+      "id": "n-u11-f018",
+      "term": "Badge reader",
+      "definition": "The type of electronic lock that a user opens by inserting an ID card or holding the card close to it.",
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["11.3.1"],
+      "reference": { "source": "certmaster", "section": "11.3.1", "title": "Locks" }
+    },
+    {
+      "id": "n-u11-f019",
+      "term": "Biometric lock",
+      "definition": "The type of door hardware that scans a user's fingerprint, iris, or retina and opens only if the scan matches a stored template.",
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["11.3.1"],
+      "reference": { "source": "certmaster", "section": "11.3.1", "title": "Locks" }
+    },
+    {
+      "id": "n-u11-f020",
+      "term": "Camera (security camera)",
+      "definition": "A video device that detects and records intruders; it shows who got in, while locks are what keep people out.",
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["11.3.2"],
+      "reference": { "source": "certmaster", "section": "11.3.2", "title": "Cameras" }
+    },
+    {
+      "id": "n-u11-f021",
+      "term": "Geofencing",
+      "definition": "Creating a virtual boundary around a real place, such as an office, so that a device's location decides which rules apply to it.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["11.3.3"],
+      "reference": { "source": "certmaster", "section": "11.3.3", "title": "Geofencing" }
+    }
+  ]
+}

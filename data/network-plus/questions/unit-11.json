@@ -1,0 +1,1255 @@
+{
+  "$schema": "../../../schemas/question-pack.schema.json",
+  "pack": { "id": "unit-11", "title": "Unit 11.0 Supporting Network Security Design", "reviewed": false },
+  "questions": [
+    {
+      "id": "n-u11-q001",
+      "stem": "An art museum is setting up a guest zone so that visitors can use the Internet on their own phones and laptops. Which of the following should the museum's firewall do with traffic from this zone?",
+      "choices": [
+        { "id": "a", "text": "Let it reach every zone, and log each connection" },
+        { "id": "b", "text": "Let it reach the Internet and the staff zone, but block it from the server zone" },
+        { "id": "c", "text": "Let it reach the Internet and the server zone, but block it from the staff zone" },
+        { "id": "d", "text": "Let it reach the Internet, but block it from the staff and server zones" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.1",
+        "title": "Network Security Zones",
+        "quote": "",
+        "find": "would not be allowed access"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q54" }
+    },
+    {
+      "id": "n-u11-q002",
+      "stem": "A firewall protects each zone in the network shown, and a worm infects SRV3. Which of the following hosts is the worm MOST likely to infect next?",
+      "exhibit": { "type": "text", "text": "ZONE     HOSTS\nPayroll  SRV1, SRV2\nSales    SRV3, SRV4\nWeb      SRV5, SRV6\nRecords  SRV7, SRV8" },
+      "choices": [
+        { "id": "a", "text": "SRV1" },
+        { "id": "b", "text": "SRV4" },
+        { "id": "c", "text": "SRV5" },
+        { "id": "d", "text": "SRV7" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.1",
+        "title": "Network Security Zones",
+        "quote": "",
+        "find": "pass through the firewall protecting each"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 11.0 Q54" }
+    },
+    {
+      "id": "n-u11-q003",
+      "stem": "A college has bought several firewalls and must decide where to place them and what rules each one needs. Which of the following should the network administrator do FIRST?",
+      "choices": [
+        { "id": "a", "text": "Write a set of rules for each firewall" },
+        { "id": "b", "text": "Turn on intrusion prevention in the firewalls" },
+        { "id": "c", "text": "Place a firewall in front of the servers" },
+        { "id": "d", "text": "Divide the network into security zones" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.3", "4.3.e"],
+      "units": ["11.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.1",
+        "title": "Network Security Zones",
+        "quote": "",
+        "find": "depends on segmenting the network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q20" }
+    },
+    {
+      "id": "n-u11-q004",
+      "stem": "An administrator is dividing a credit union's network into zones. Which of the following pairs of hosts should be in the same zone?",
+      "choices": [
+        { "id": "a", "text": "The payroll server and the loan server, which share strict security settings" },
+        { "id": "b", "text": "The payroll server and the public web server, which share a rack" },
+        { "id": "c", "text": "A visitor's laptop and a teller's PC, which share an access point" },
+        { "id": "d", "text": "A teller's PC and the public web server, which share an operating system" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.3", "4.3.e"],
+      "units": ["11.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.1",
+        "title": "Network Security Zones",
+        "quote": "",
+        "find": "security configuration is the same"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q40" }
+    },
+    {
+      "id": "n-u11-q005",
+      "stem": "A hospital has just bought a clinic and linked the clinic's network to its own, but the hospital's IT staff cannot see or control any of the clinic's devices yet. Which of the following is the BEST way to treat the clinic's network for now?",
+      "choices": [
+        { "id": "a", "text": "As a trusted zone, because the hospital now owns it" },
+        { "id": "b", "text": "As an untrusted zone, because it is in another building" },
+        { "id": "c", "text": "As an untrusted zone, because the hospital does not manage it" },
+        { "id": "d", "text": "As a trusted zone, because its users are now employees" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.3", "4.3.e"],
+      "units": ["11.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.1",
+        "title": "Network Security Zones",
+        "quote": "",
+        "find": "Trust largely depends on the extent"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q42" }
+    },
+    {
+      "id": "n-u11-q006",
+      "stem": "An auditor is rating the attack surface of each zone in a shipping company's network. Which of the following zones MOST likely has the largest attack surface?",
+      "choices": [
+        { "id": "a", "text": "The backup zone, whose servers copy files from one file server" },
+        { "id": "b", "text": "The records zone, whose servers take requests from one application" },
+        { "id": "c", "text": "The logging zone, whose servers accept entries from two firewalls" },
+        { "id": "d", "text": "The portal zone, whose servers answer staff, guests, and the Internet" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.3", "4.3.e"],
+      "units": ["11.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.1",
+        "title": "Network Security Zones",
+        "quote": "",
+        "find": "need to establish diverse connections"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q19" }
+    },
+    {
+      "id": "n-u11-q007",
+      "stem": "A technician puts a law firm's new payroll server in the private client network, the zone that holds the staff's PCs. Which of the following BEST explains why this zone is a poor choice for the server?",
+      "choices": [
+        { "id": "a", "text": "Its devices accept connections from the public" },
+        { "id": "b", "text": "Its devices are never monitored" },
+        { "id": "c", "text": "Its devices are not managed by the firm" },
+        { "id": "d", "text": "Its devices may also use public networks" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.3", "4.3.e"],
+      "units": ["11.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.1",
+        "title": "Network Security Zones",
+        "quote": "",
+        "find": "permissions to use public networks"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q28" }
+    },
+    {
+      "id": "n-u11-q008",
+      "stem": "An insurance company is adding a remote access server that its own staff, and no one else, will use to sign in from home. Which of the following is the BEST place for the server?",
+      "choices": [
+        { "id": "a", "text": "The screened subnet, because it accepts connections from the Internet" },
+        { "id": "b", "text": "The private client zone, because it serves the staff's PCs" },
+        { "id": "c", "text": "The private server zone, because customers will never use it" },
+        { "id": "d", "text": "The guest zone, because the staff's home PCs are unmanaged" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.3", "4.3.e"],
+      "units": ["11.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.3",
+        "title": "Perimeter Networks",
+        "quote": "",
+        "find": "Internet-facing hosts are placed in"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q15" }
+    },
+    {
+      "id": "n-u11-q009",
+      "stem": "A pet supply company keeps its public web and mail servers in a screened subnet. Based on the firewall rules shown, which of the following should the administrator remove because it defeats the purpose of the screened subnet?",
+      "exhibit": { "type": "text", "text": "ALLOWED TRAFFIC\nNO FROM     TO   PORT\n1  Internet Web  443\n2  Internet Mail 25\n3  Internet LAN  3389\n4  LAN      Web  443" },
+      "choices": [
+        { "id": "a", "text": "Rule 1" },
+        { "id": "b", "text": "Rule 2" },
+        { "id": "c", "text": "Rule 3" },
+        { "id": "d", "text": "Rule 4" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.3", "4.3.e"],
+      "units": ["11.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.3",
+        "title": "Perimeter Networks",
+        "quote": "",
+        "find": "traffic cannot pass through it directly"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q24" }
+    },
+    {
+      "id": "n-u11-q010",
+      "stem": "An attacker breaks into a theater's public ticket server and then copies files from a staff file server on the same LAN. Which of the following changes would BEST protect the file server if the ticket server is broken into again?",
+      "choices": [
+        { "id": "a", "text": "Give the ticket server a private IP address" },
+        { "id": "b", "text": "Move the ticket server to a screened subnet" },
+        { "id": "c", "text": "Move both servers to the same screened subnet" },
+        { "id": "d", "text": "Add an intrusion detection system (IDS) to the LAN" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.3", "4.3.e"],
+      "units": ["11.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.3",
+        "title": "Perimeter Networks",
+        "quote": "",
+        "find": "the security of the internal network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q27" }
+    },
+    {
+      "id": "n-u11-q011",
+      "stem": "A consultant finds two servers in a gym's screened subnet: the web server that members use to sign up, and a database server that only the web server contacts. Which of the following should the consultant recommend?",
+      "choices": [
+        { "id": "a", "text": "Move the database server to the LAN, and leave the web server in place" },
+        { "id": "b", "text": "Move the web server to the LAN, and leave the database server in place" },
+        { "id": "c", "text": "Move both servers to the LAN, behind the inner firewall" },
+        { "id": "d", "text": "Leave both servers in place, but on separate switches" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.3", "4.3.e"],
+      "units": ["11.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.3",
+        "title": "Perimeter Networks",
+        "quote": "",
+        "find": "provide public access services should"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q29" }
+    },
+    {
+      "id": "n-u11-q012",
+      "stem": "A zoo's website runs on a server in a screened subnet between two firewalls, and staff on the LAN can open the site, but people on the Internet cannot. Which of the following should a technician check FIRST?",
+      "choices": [
+        { "id": "a", "text": "The rules on the inner (choke) firewall" },
+        { "id": "b", "text": "The rules on the outer (screening) firewall" },
+        { "id": "c", "text": "The settings of the web service on the server" },
+        { "id": "d", "text": "The VLAN settings on the LAN's switch" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.3", "4.3.e"],
+      "units": ["11.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.4",
+        "title": "Screened Subnets",
+        "quote": "",
+        "find": "firewall restricts traffic on the external/public"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q1" }
+    },
+    {
+      "id": "n-u11-q013",
+      "stem": "A bookstore has one firewall appliance with three network interfaces, and it wants the public to reach its web server but not its LAN. To which of the following should a technician connect the three interfaces?",
+      "choices": [
+        { "id": "a", "text": "The Internet, the LAN, and a subnet for the web server" },
+        { "id": "b", "text": "The Internet, the LAN, and a backup Internet link" },
+        { "id": "c", "text": "The LAN, the guest Wi-Fi, and a subnet for the web server" },
+        { "id": "d", "text": "The Internet, the office PCs, and the stockroom PCs" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.3", "4.3.e"],
+      "units": ["11.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.4",
+        "title": "Screened Subnets",
+        "quote": "",
+        "find": "the third connects to the LAN"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q50" }
+    },
+    {
+      "id": "n-u11-q014",
+      "stem": "A new technician sees several servers in an area labeled DMZ (demilitarized zone) on a company's network diagram. Which of the following should the technician expect to be true of these servers?",
+      "choices": [
+        { "id": "a", "text": "Internet users can reach them with no filtering" },
+        { "id": "b", "text": "The company and its ISP manage them together" },
+        { "id": "c", "text": "Internet users can reach them through a firewall" },
+        { "id": "d", "text": "Only staff on the company's LAN can reach them" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.3", "4.3.e"],
+      "units": ["11.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.4",
+        "title": "Screened Subnets",
+        "quote": "",
+        "find": "Filtered public access is permitted"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q2" }
+    },
+    {
+      "id": "n-u11-q015",
+      "stem": "An auditor must check every server in a water company's screened subnet. Based on the technicians' notes shown, which of the following servers should the auditor check?",
+      "exhibit": { "type": "text", "text": "SERVER: LOCATION\nAsh: DMZ\nElm: staff LAN\nFir: guest zone\nOak: perimeter network\nYew: screened subnet" },
+      "choices": [
+        { "id": "a", "text": "Ash" },
+        { "id": "b", "text": "Elm" },
+        { "id": "c", "text": "Fir" },
+        { "id": "d", "text": "Oak" },
+        { "id": "e", "text": "Yew" }
+      ],
+      "answer": ["a", "d", "e"],
+      "objectives": ["4.3", "4.3.e"],
+      "units": ["11.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.4",
+        "title": "Screened Subnets",
+        "quote": "",
+        "find": "popularly referred to as a demilitarized"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 4 Q105" }
+    },
+    {
+      "id": "n-u11-q016",
+      "stem": "A school's new security appliance has both firewall rules and an intrusion prevention system (IPS). For which of the following jobs does the administrator need the IPS?",
+      "choices": [
+        { "id": "a", "text": "Keeping Telnet sessions from the Internet out of the LAN" },
+        { "id": "b", "text": "Blocking every packet from a former partner's subnet" },
+        { "id": "c", "text": "Letting only HTTPS traffic reach the web server" },
+        { "id": "d", "text": "Stopping web requests that contain a known attack" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["11.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.7",
+        "title": "Intrusion Detection and Prevention Systems",
+        "quote": "",
+        "find": "Each pattern represents a known type"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q23" }
+    },
+    {
+      "id": "n-u11-q017",
+      "stem": "A worm that was first reported in June spreads through a furniture factory's network in November, but the factory's intrusion detection system (IDS) raises no alert. Based on the status shown, which of the following should a technician do?",
+      "exhibit": { "type": "text", "text": "IDS SENSOR STATUS\nState: running\nLocation: LAN side\nSource: mirrored port\nSensor IP: none\nSignatures from: Mar 9" },
+      "choices": [
+        { "id": "a", "text": "Give the sensor an IP address" },
+        { "id": "b", "text": "Take the sensor off the mirrored port" },
+        { "id": "c", "text": "Update the sensor's signature patterns" },
+        { "id": "d", "text": "Move the sensor outside the firewall" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["11.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.7",
+        "title": "Intrusion Detection and Prevention Systems",
+        "quote": "",
+        "find": "must be kept up to date"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q43" }
+    },
+    {
+      "id": "n-u11-q018",
+      "stem": "A bank's intrusion detection system (IDS) compares traffic only with signature patterns, and it missed an attack so new that no vendor had a pattern for it yet. Which of the following would BEST help the IDS notice attacks like this one?",
+      "choices": [
+        { "id": "a", "text": "Turning on anomaly-based detection" },
+        { "id": "b", "text": "Updating its signature-based detection every hour" },
+        { "id": "c", "text": "Loading a list of known attackers' IP addresses" },
+        { "id": "d", "text": "Reading traffic from a test access point (TAP)" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["11.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.7",
+        "title": "Intrusion Detection and Prevention Systems",
+        "quote": "",
+        "find": "looks for anything that falls outside"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q49" }
+    },
+    {
+      "id": "n-u11-q019",
+      "stem": "A county's only network technician checks every alert from the intrusion detection system (IDS) by hand and is about to turn on the system's anomaly-based detection. Which of the following should the technician plan for?",
+      "choices": [
+        { "id": "a", "text": "A slowdown in network traffic" },
+        { "id": "b", "text": "A rise in false positives" },
+        { "id": "c", "text": "An end to signature updates" },
+        { "id": "d", "text": "A move to an inline sensor" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["11.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.7",
+        "title": "Intrusion Detection and Prevention Systems",
+        "quote": "",
+        "find": "generates high levels of false positives"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q17" }
+    },
+    {
+      "id": "n-u11-q020",
+      "stem": "An intrusion detection system (IDS) sensor on the Internet side of a publisher's firewall raises hundreds of alerts a day, nearly all for attacks that the firewall then blocks. Which of the following should the security team do to get alerts only for the attacks that are NOT blocked?",
+      "choices": [
+        { "id": "a", "text": "Update the sensor's signature patterns" },
+        { "id": "b", "text": "Turn on the sensor's anomaly-based detection" },
+        { "id": "c", "text": "Add intrusion prevention to the firewall" },
+        { "id": "d", "text": "Move the sensor behind the firewall" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["11.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.7",
+        "title": "Intrusion Detection and Prevention Systems",
+        "quote": "",
+        "find": "suspicious traffic that the firewall has"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q48" }
+    },
+    {
+      "id": "n-u11-q021",
+      "stem": "A stock exchange wants all traffic to its trading servers checked for signs of attack, but it will not allow any device that could delay the traffic. Which of the following BEST meets these needs?",
+      "choices": [
+        { "id": "a", "text": "An intrusion detection system (IDS) on a mirrored switch port" },
+        { "id": "b", "text": "An intrusion prevention system (IPS) on the link to the servers" },
+        { "id": "c", "text": "A proxy server that checks each request for the servers" },
+        { "id": "d", "text": "A stateful firewall between the switch and the servers" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["11.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.7",
+        "title": "Intrusion Detection and Prevention Systems",
+        "quote": "",
+        "find": "does not slow down traffic"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q8" }
+    },
+    {
+      "id": "n-u11-q022",
+      "stem": "At 2 AM on a Sunday, a ski shop's intrusion detection system (IDS) raised an alert about an attack, and the attack went on until the staff came in on Monday. Which of the following would have stopped the attack before the staff arrived?",
+      "choices": [
+        { "id": "a", "text": "A host-based intrusion detection system on each server" },
+        { "id": "b", "text": "Anomaly-based detection in the shop's IDS" },
+        { "id": "c", "text": "An intrusion prevention system (IPS) in place of the IDS" },
+        { "id": "d", "text": "A second IDS sensor on the shop's LAN" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["11.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.7",
+        "title": "Intrusion Detection and Prevention Systems",
+        "quote": "",
+        "find": "can provide an active response"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q9" }
+    },
+    {
+      "id": "n-u11-q023",
+      "stem": "Malware changes files on a bakery chain's accounting server but sends nothing over the network, so the chain's network-based intrusion detection system (IDS) raises no alert. Which of the following should the chain add to catch changes like these?",
+      "choices": [
+        { "id": "a", "text": "A second network-based IDS behind the firewall" },
+        { "id": "b", "text": "A host-based IDS that runs on the server" },
+        { "id": "c", "text": "An intrusion prevention system (IPS) in front of the server" },
+        { "id": "d", "text": "A test access point (TAP) on the server's network cable" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["11.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.7",
+        "title": "Intrusion Detection and Prevention Systems",
+        "quote": "",
+        "find": "run as agents on end systems"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q30" }
+    },
+    {
+      "id": "n-u11-q024",
+      "stem": "An intrusion detection system (IDS) uses both signature-based and anomaly-based detection. Based on the log shown, which of the following alerts came from anomaly-based detection?",
+      "exhibit": { "type": "text", "text": "IDS ALERTS\n1 known worm pattern\n2 DNS traffic 8x usual\n3 port never used here\n4 known exploit string\n5 matches pattern 2041" },
+      "choices": [
+        { "id": "a", "text": "Alert 1" },
+        { "id": "b", "text": "Alert 2" },
+        { "id": "c", "text": "Alert 3" },
+        { "id": "d", "text": "Alert 4" },
+        { "id": "e", "text": "Alert 5" }
+      ],
+      "answer": ["b", "c"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["11.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.7",
+        "title": "Intrusion Detection and Prevention Systems",
+        "quote": "",
+        "find": "looks for anything that falls outside"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q42" }
+    },
+    {
+      "id": "n-u11-q025",
+      "stem": "An optician's only security device is an intrusion detection system (IDS) sensor, and the optician plans to replace it with a firewall that has a built-in intrusion prevention system (IPS). Which of the following is a new risk that the change brings?",
+      "choices": [
+        { "id": "a", "text": "The device could miss an attack that has no known pattern" },
+        { "id": "b", "text": "The device's failure could cut off all Internet access" },
+        { "id": "c", "text": "The device's signature patterns could go out of date" },
+        { "id": "d", "text": "The device could flag harmless traffic as malicious" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["11.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.7",
+        "title": "Intrusion Detection and Prevention Systems",
+        "quote": "",
+        "find": "meaning that all traffic passes through"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 11.1 slide 22" }
+    },
+    {
+      "id": "n-u11-q026",
+      "stem": "A jewelry warehouse bought its door locks, intruder alarms, and cameras from three vendors, and its guards have no single place to monitor them all. Which of the following would BEST solve this problem?",
+      "choices": [
+        { "id": "a", "text": "An intrusion detection system (IDS)" },
+        { "id": "b", "text": "A network access control (NAC) system" },
+        { "id": "c", "text": "A distributed control system (DCS)" },
+        { "id": "d", "text": "A physical access control system (PACS)" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["11.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.1",
+        "title": "IoT Devices",
+        "quote": "",
+        "find": "a network of monitored locks, intruder"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q88" }
+    },
+    {
+      "id": "n-u11-q027",
+      "stem": "A laundromat's new security rule puts every embedded system on a network segment of its own. Which of the following does the rule cover?",
+      "choices": [
+        { "id": "a", "text": "The office PC, which runs payroll, email, and a web browser" },
+        { "id": "b", "text": "The owner's tablet, which runs any app the owner installs" },
+        { "id": "c", "text": "The file server, which also hosts the laundromat's website" },
+        { "id": "d", "text": "The washer controller, which does nothing but run wash cycles" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.1",
+        "title": "IoT Devices",
+        "quote": "",
+        "find": "designed to perform a specific, dedicated"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q89" }
+    },
+    {
+      "id": "n-u11-q028",
+      "stem": "A technician installs 20 smart light bulbs and their phone app at a daycare, but the app cannot find any of the bulbs. Which of the following does the technician MOST likely need to add?",
+      "choices": [
+        { "id": "a", "text": "A communications hub" },
+        { "id": "b", "text": "A terminal interface on each bulb" },
+        { "id": "c", "text": "A programmable logic controller (PLC)" },
+        { "id": "d", "text": "A human-machine interface (HMI)" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.1",
+        "title": "IoT Devices",
+        "quote": "",
+        "find": "usually require a communications hub to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q68" }
+    },
+    {
+      "id": "n-u11-q029",
+      "stem": "A law firm's partners discuss private cases in one meeting room. Which of the following smart devices is it MOST important to keep out of that room?",
+      "choices": [
+        { "id": "a", "text": "A thermostat that senses the temperature" },
+        { "id": "b", "text": "A speaker that answers spoken commands" },
+        { "id": "c", "text": "A light that turns on when people come in" },
+        { "id": "d", "text": "A clock that sets itself over Wi-Fi" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.1",
+        "title": "IoT Devices",
+        "quote": "",
+        "find": "cameras or microphones could be compromised"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q65" }
+    },
+    {
+      "id": "n-u11-q030",
+      "stem": "The lights on an empty floor of a smart building stay on all night, and a technician finds nothing wrong with the lights or the programmable logic controller (PLC) that runs them. Which of the following should the technician check NEXT?",
+      "choices": [
+        { "id": "a", "text": "The floor's temperature sensor" },
+        { "id": "b", "text": "The floor's occupancy sensor" },
+        { "id": "c", "text": "The floor's humidity sensor" },
+        { "id": "d", "text": "The floor's air pressure sensor" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.1",
+        "title": "IoT Devices",
+        "quote": "",
+        "find": "temperature, air pressure, humidity, room occupancy"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q75" }
+    },
+    {
+      "id": "n-u11-q031",
+      "stem": "A technician is listing the Internet of Things (IoT) devices in a model home. Which of the following belong on the list?",
+      "choices": [
+        { "id": "a", "text": "A sprinkler that checks a weather website before it starts" },
+        { "id": "b", "text": "An oven that beeps when its timer reaches zero" },
+        { "id": "c", "text": "A doorbell that sends video of visitors to a phone" },
+        { "id": "d", "text": "A night light that turns on when its sensor finds the room dark" },
+        { "id": "e", "text": "A water meter that sends its reading to the city each hour" }
+      ],
+      "answer": ["a", "c", "e"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.1",
+        "title": "IoT Devices",
+        "quote": "",
+        "find": "sensors, software, and network connectivity"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 6 Q18" }
+    },
+    {
+      "id": "n-u11-q032",
+      "stem": "An oil refinery finds four problems in its industrial control system (ICS) and will fix them in the usual order of importance for industrial systems. Which of the following problems should be fixed LAST?",
+      "choices": [
+        { "id": "a", "text": "Sensors send wrong tank pressures to the controllers" },
+        { "id": "b", "text": "A controller shuts down several times a day" },
+        { "id": "c", "text": "Outsiders can read the company's secret formulas" },
+        { "id": "d", "text": "Operators keep losing their connection to the pumps" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["11.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.2",
+        "title": "Industrial Embedded Systems",
+        "quote": "",
+        "find": "prioritize availability and integrity over"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 11.0 Q79" }
+    },
+    {
+      "id": "n-u11-q033",
+      "stem": "A sawmill's security policy locks every screen after two idle minutes, but unlocking the screen that controls a saw would slow down an emergency stop. Which of the following should a technician do with the saw's screen?",
+      "choices": [
+        { "id": "a", "text": "Lock it, because confidentiality comes first in industrial systems" },
+        { "id": "b", "text": "Lock it, because industrial and office systems have the same priorities" },
+        { "id": "c", "text": "Leave it unlocked, because safety comes first in industrial systems" },
+        { "id": "d", "text": "Leave it unlocked, because attackers have no interest in industrial systems" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.2",
+        "title": "Industrial Embedded Systems",
+        "quote": "",
+        "find": "safety is the overriding priority"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q79" }
+    },
+    {
+      "id": "n-u11-q034",
+      "stem": "An alert says that malware has gotten into a power company's industrial control system (ICS). Which of the following should the company check for problems FIRST?",
+      "choices": [
+        { "id": "a", "text": "The circuit breakers that switch its lines on and off" },
+        { "id": "b", "text": "The heating system that warms its head office" },
+        { "id": "c", "text": "The website where its customers pay their bills" },
+        { "id": "d", "text": "The database that holds its payroll records" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.2",
+        "title": "Industrial Embedded Systems",
+        "quote": "",
+        "find": "machinery used in critical infrastructure, such"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q83" }
+    },
+    {
+      "id": "n-u11-q035",
+      "stem": "An engineer at a glass factory wants to compare how hot a furnace ran on each night of last month. Which of the following parts of the industrial control system (ICS) should the engineer use?",
+      "choices": [
+        { "id": "a", "text": "Human-machine interface (HMI)" },
+        { "id": "b", "text": "Programmable logic controller (PLC)" },
+        { "id": "c", "text": "Temperature sensor" },
+        { "id": "d", "text": "Data historian" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.2",
+        "title": "Industrial Embedded Systems",
+        "quote": "",
+        "find": "a database of all the information"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q67" }
+    },
+    {
+      "id": "n-u11-q036",
+      "stem": "A dairy that runs one plant is buying four more in other states, and it wants one office to monitor and manage the machinery in all five. Which of the following does it need?",
+      "choices": [
+        { "id": "a", "text": "Building automation system (BAS)" },
+        { "id": "b", "text": "Distributed control system (DCS)" },
+        { "id": "c", "text": "Supervisory control and data acquisition (SCADA)" },
+        { "id": "d", "text": "Physical access control system (PACS)" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.2",
+        "title": "Industrial Embedded Systems",
+        "quote": "",
+        "find": "large-scale, multiple-site ICSs"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q81" }
+    },
+    {
+      "id": "n-u11-q037",
+      "stem": "A mining company installs updates on its Industrial Internet of Things (IIoT) devices only during planned shutdowns, and on all of its other devices every week. Which of the following should a technician update only during a planned shutdown?",
+      "choices": [
+        { "id": "a", "text": "The vibration sensor on a rock crusher" },
+        { "id": "b", "text": "The smart speaker in the miners' break room" },
+        { "id": "c", "text": "The video doorbell at the mine's front gate" },
+        { "id": "d", "text": "The smart thermostat in the mine manager's office" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.2",
+        "title": "Industrial Embedded Systems",
+        "quote": "",
+        "find": "mining and refining raw materials"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 11.2-11.3 slide 7" }
+    },
+    {
+      "id": "n-u11-q038",
+      "stem": "A car factory's manager asks why its welding robots need an operational technology (OT) network when the office network has room for them. Which of the following is an OT network designed to do?",
+      "choices": [
+        { "id": "a", "text": "Deliver the robots' commands in real time" },
+        { "id": "b", "text": "Keep the robots' data more secret than office data" },
+        { "id": "c", "text": "Send the robots' data a long way on low power" },
+        { "id": "d", "text": "Give the robots faster access to the Internet" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.3",
+        "title": "IoT Networks",
+        "quote": "",
+        "find": "optimized for real-time, deterministic transfers"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q63" }
+    },
+    {
+      "id": "n-u11-q039",
+      "stem": "A dental office is choosing between smart locks made for homes and a well-designed smart building system. Which of the following is the BEST reason to choose the smart building system?",
+      "choices": [
+        { "id": "a", "text": "Locks made for homes usually lack a Wi-Fi connection" },
+        { "id": "b", "text": "Locks made for homes often have weak default settings" },
+        { "id": "c", "text": "A smart building system rarely needs security patches" },
+        { "id": "d", "text": "A smart building system can safely share the office's main network" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.4",
+        "title": "IoT Network Security",
+        "quote": "",
+        "find": "devices can suffer from weak defaults"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q60" }
+    },
+    {
+      "id": "n-u11-q040",
+      "stem": "An insurance agent joins the company's VPN from a laptop at home, where a baby monitor and a smart plug are on the same Wi-Fi. Which of the following is the MOST important reason for the company to worry about those two devices?",
+      "choices": [
+        { "id": "a", "text": "The VPN could give both devices addresses on the company's network" },
+        { "id": "b", "text": "The devices' makers could read what the laptop sends through the VPN" },
+        { "id": "c", "text": "An attacker could break into one of them and then attack the laptop" },
+        { "id": "d", "text": "The devices could slow down the laptop's connection to the VPN" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.4",
+        "title": "IoT Network Security",
+        "quote": "",
+        "find": "at risk of being exploited as"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q69" }
+    },
+    {
+      "id": "n-u11-q041",
+      "stem": "At a travel agency, any employee can change the smart thermostat's settings, and its software has not been updated in two years. Which of the following would BEST fix both problems?",
+      "choices": [
+        { "id": "a", "text": "Give every employee a password for the thermostat" },
+        { "id": "b", "text": "Assign one IT role to manage the thermostat" },
+        { "id": "c", "text": "Return the thermostat to its default settings" },
+        { "id": "d", "text": "Move the thermostat to the guest Wi-Fi" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.4",
+        "title": "IoT Network Security",
+        "quote": "",
+        "find": "configuration and management is assigned to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q98" }
+    },
+    {
+      "id": "n-u11-q042",
+      "stem": "An attacker breaks into a hotel's network through a smart TV whose firmware is three years old. Based on the report shown, which of the following BEST explains why the hotel's latest patch audit found nothing wrong?",
+      "exhibit": { "type": "text", "text": "PATCH AUDIT, JUNE\nServers    12 of 12 OK\nLaptops    40 of 40 OK\nSwitches     6 of 6 OK\nMissing patches: 0" },
+      "choices": [
+        { "id": "a", "text": "The audit leaves out smart devices" },
+        { "id": "b", "text": "The audit is run too few times a year" },
+        { "id": "c", "text": "The audit is run by the hotel, not the smart TV's maker" },
+        { "id": "d", "text": "The audit looks only for missing patches" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.4",
+        "title": "IoT Network Security",
+        "quote": "",
+        "find": "Include all IoT devices in patch"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q73" }
+    },
+    {
+      "id": "n-u11-q043",
+      "stem": "A college's new smart building system has its door locks, lights, and heating controls on a network segment of their own. On which of the following segments should a technician put the PC that staff in the front office will use to manage the system?",
+      "choices": [
+        { "id": "a", "text": "The segment with the office PCs" },
+        { "id": "b", "text": "The segment with the guest devices" },
+        { "id": "c", "text": "The segment with the locks and lights" },
+        { "id": "d", "text": "A segment open to the Internet" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.4",
+        "title": "IoT Network Security",
+        "quote": "",
+        "find": "performed over isolated network segments"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q87" }
+    },
+    {
+      "id": "n-u11-q044",
+      "stem": "A bottling plant's control network is supposed to be completely separate from its office network. Which of the following audit findings is the MOST serious?",
+      "choices": [
+        { "id": "a", "text": "The control network has switches of its own" },
+        { "id": "b", "text": "The data historian sits on the control network" },
+        { "id": "c", "text": "Office PCs cannot open the operators' screens" },
+        { "id": "d", "text": "One engineer's PC has a cable to each network" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.4",
+        "title": "IoT Network Security",
+        "quote": "",
+        "find": "and bridging hosts have been exploited"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q62" }
+    },
+    {
+      "id": "n-u11-q045",
+      "stem": "Managers at a brewery need live production numbers on their office PCs, so the operational technology (OT) network must stay linked to the office network. Which of the following should a technician do about the link?",
+      "choices": [
+        { "id": "a", "text": "Keep it open to all traffic, but only in work hours" },
+        { "id": "b", "text": "Limit what may cross it, and watch its traffic closely" },
+        { "id": "c", "text": "Hide it from employees, and leave its settings alone" },
+        { "id": "d", "text": "Give it more bandwidth, and patch only the office PCs" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.4",
+        "title": "IoT Network Security",
+        "quote": "",
+        "find": "monitored and subject to access controls"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q95" }
+    },
+    {
+      "id": "n-u11-q046",
+      "stem": "An office installs badge readers on its doors, but one employee's photo ID badge will not open any of them. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "The badge has an old photo that the readers cannot match" },
+        { "id": "b", "text": "The badge has no fingerprint for the readers to scan" },
+        { "id": "c", "text": "The badge has no access level printed on it" },
+        { "id": "d", "text": "The badge has no chip for the readers to check" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["11.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.3.1",
+        "title": "Locks",
+        "quote": "",
+        "find": "comes with an integrated chip and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q129" }
+    },
+    {
+      "id": "n-u11-q047",
+      "stem": "A lab's biometric lock opens for every chemist except the one who started today. Which of the following did the technician MOST likely forget to do?",
+      "choices": [
+        { "id": "a", "text": "Give the new chemist a PIN for the lock" },
+        { "id": "b", "text": "Give the new chemist a badge with a chip" },
+        { "id": "c", "text": "Record a scan of the new chemist's finger" },
+        { "id": "d", "text": "Print the new chemist's photo on an ID badge" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["11.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.3.1",
+        "title": "Locks",
+        "quote": "",
+        "find": "biometric is recorded as a template"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q104" }
+    },
+    {
+      "id": "n-u11-q048",
+      "stem": "Eight technicians open the same server rack each day, but only two of them may touch one of the devices in it. Which of the following would BEST protect that device?",
+      "choices": [
+        { "id": "a", "text": "A lock on the door of the rack" },
+        { "id": "b", "text": "A cage around the rack" },
+        { "id": "c", "text": "A badge reader on the room's door" },
+        { "id": "d", "text": "A locking drawer inside the rack" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["11.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.3.1",
+        "title": "Locks",
+        "quote": "",
+        "find": "protect or isolate individual elements within"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q113" }
+    },
+    {
+      "id": "n-u11-q049",
+      "stem": "Ice keeps jamming the card slot in the door lock at a frozen food warehouse, and the workers must keep their gloves on. Which of the following would let the workers unlock the door?",
+      "choices": [
+        { "id": "a", "text": "Fingerprint scans" },
+        { "id": "b", "text": "Contactless smart badges" },
+        { "id": "c", "text": "Contact smart badges" },
+        { "id": "d", "text": "Iris scans" },
+        { "id": "e", "text": "Photo ID badges with no chip" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["11.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.3.1",
+        "title": "Locks",
+        "quote": "",
+        "find": "contactless, meaning that data is transferred"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 2 Q165" }
+    },
+    {
+      "id": "n-u11-q050",
+      "stem": "A museum wants one control that keeps visitors out of its storage room and another that shows if someone gets in anyway. Which of the following pairs BEST meets these needs?",
+      "choices": [
+        { "id": "a", "text": "A biometric lock and a badge reader" },
+        { "id": "b", "text": "A fixed camera and a pan-tilt-zoom (PTZ) camera" },
+        { "id": "c", "text": "A badge reader and a fixed camera" },
+        { "id": "d", "text": "A locked cabinet and a biometric lock" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["11.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.3.2",
+        "title": "Cameras",
+        "quote": "",
+        "find": "Detection-based controls provide an important additional"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q128" }
+    },
+    {
+      "id": "n-u11-q051",
+      "stem": "Twice this month, hard drives have gone missing from a server room that only six employees can enter. Which of the following would BEST show who is taking them?",
+      "choices": [
+        { "id": "a", "text": "A stronger lock on the room's door" },
+        { "id": "b", "text": "A camera inside the room" },
+        { "id": "c", "text": "A camera at the building's entrance" },
+        { "id": "d", "text": "Locking doors on the server racks" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["11.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.3.2",
+        "title": "Cameras",
+        "quote": "",
+        "find": "within security zones themselves"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q122" }
+    },
+    {
+      "id": "n-u11-q052",
+      "stem": "A freight yard has six gates, and its manager wants every gate watched day and night at the lowest cost. Which of the following plans should the manager choose?",
+      "choices": [
+        { "id": "a", "text": "One guard at each gate on every shift" },
+        { "id": "b", "text": "One guard who walks from gate to gate" },
+        { "id": "c", "text": "A camera at each gate and one guard at the screens" },
+        { "id": "d", "text": "A badge reader at each gate and no guards" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["11.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.3.2",
+        "title": "Cameras",
+        "quote": "",
+        "find": "a cheaper means of monitoring than"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q108" }
+    },
+    {
+      "id": "n-u11-q053",
+      "stem": "A gym wants a clear picture of each person who comes through its only entrance, and a salesperson recommends a pan-tilt-zoom (PTZ) camera. Which of the following should a technician tell the gym's owner?",
+      "choices": [
+        { "id": "a", "text": "A fixed camera is enough, because it has just one doorway to cover" },
+        { "id": "b", "text": "A fixed camera is enough, because a guard can turn it and zoom in" },
+        { "id": "c", "text": "A PTZ camera is needed, because a fixed camera cannot record faces" },
+        { "id": "d", "text": "A PTZ camera is needed, because a fixed camera cannot work indoors" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["11.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.3.2",
+        "title": "Cameras",
+        "quote": "",
+        "find": "the doorway will be perfectly adequate"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q123" }
+    },
+    {
+      "id": "n-u11-q054",
+      "stem": "A bank branch is replacing its old closed-circuit television (CCTV) cameras with IP cameras. Which of the following should a technician run from each new camera?",
+      "choices": [
+        { "id": "a", "text": "Coaxial cable to a multiplexer" },
+        { "id": "b", "text": "Coaxial cable to a network switch" },
+        { "id": "c", "text": "Twisted pair cable to a multiplexer" },
+        { "id": "d", "text": "Twisted pair cable to a network switch" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["11.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.3.2",
+        "title": "Cameras",
+        "quote": "",
+        "find": "linked in an IP network, using"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q117" }
+    },
+    {
+      "id": "n-u11-q055",
+      "stem": "A hospital uses geofencing on its phones, but the phones cannot get a satellite signal in its basement. Which of the following should a technician add there so that the phones can find their position?",
+      "choices": [
+        { "id": "a", "text": "Occupancy sensors" },
+        { "id": "b", "text": "Bluetooth beacons" },
+        { "id": "c", "text": "Global Positioning System (GPS) sensors" },
+        { "id": "d", "text": "Pan-tilt-zoom (PTZ) cameras" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["11.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.3.3",
+        "title": "Geofencing",
+        "quote": "",
+        "find": "proximity to other radio sources, such"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q130" }
+    },
+    {
+      "id": "n-u11-q056",
+      "stem": "A delivery company's geofencing policy locks its tablets whenever they leave the company's parking lot, but the tablets also lock at the far end of the lot. Which of the following should the administrator change?",
+      "choices": [
+        { "id": "a", "text": "The VLAN that the tablets join" },
+        { "id": "b", "text": "The hours when the policy applies" },
+        { "id": "c", "text": "The boundary that the policy uses" },
+        { "id": "d", "text": "The MAC addresses that the policy allows" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["11.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.3.3",
+        "title": "Geofencing",
+        "quote": "",
+        "find": "a virtual boundary based on real-world"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q111" }
+    },
+    {
+      "id": "n-u11-q057",
+      "stem": "A carmaker's employees may carry their phones everywhere, but the phones' cameras must shut off inside the design studio. Which of the following should the carmaker set up?",
+      "choices": [
+        { "id": "a", "text": "Video surveillance" },
+        { "id": "b", "text": "Role-based access control" },
+        { "id": "c", "text": "Badge readers" },
+        { "id": "d", "text": "Geofencing" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["11.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.3.3",
+        "title": "Geofencing",
+        "quote": "",
+        "find": "controlling the use of camera or"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q101" }
+    },
+    {
+      "id": "n-u11-q058",
+      "stem": "A clinic's tablets have a geofencing rule for its old building, and the clinic has just moved. Which of the following should a technician use to change the rule?",
+      "choices": [
+        { "id": "a", "text": "The tablets' location services" },
+        { "id": "b", "text": "The mobile device management (MDM) software" },
+        { "id": "c", "text": "The new building's badge readers" },
+        { "id": "d", "text": "The new building's Wi-Fi access points" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["11.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.3.3",
+        "title": "Geofencing",
+        "quote": "",
+        "find": "policies and enforcement are facilitated by"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q109" }
+    },
+    {
+      "id": "n-u11-q059",
+      "stem": "An auditor says that one item in the physical security section of a drug maker's plan is really a logical control. Which of the following is it?",
+      "choices": [
+        { "id": "a", "text": "A geofence around the lab" },
+        { "id": "b", "text": "A biometric lock on the lab" },
+        { "id": "c", "text": "A fixed camera in the lab" },
+        { "id": "d", "text": "A locked cabinet in the lab" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["11.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.3.3",
+        "title": "Geofencing",
+        "quote": "",
+        "find": "logical security control as the permissions"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 11.0 Q118" }
+    }
+  ]
+}
