@@ -1370,6 +1370,478 @@
         "find": "revealed by blocked content indicators"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q364" }
+    },
+    {
+      "id": "s-u13-q065",
+      "stem": "An analyst at a violin maker is checking for concurrent session usage. Based on the sign-ins shown, which of the following accounts should the analyst look into?",
+      "exhibit": { "type": "text", "text": "Sign-ins, Tuesday\nUser   PC     In    Out\nadiaz  WOOD-2 08:05 11:50\nadiaz  WOOD-7 12:40 16:30\nbkim   SHOP-1 08:10 16:45\ncwong  GLUE-3 09:00 15:20\ncwong  DESK-5 10:30 15:10\ndross  SHOP-4 22:10 23:55" },
+      "choices": [
+        { "id": "a", "text": "adiaz" },
+        { "id": "b", "text": "bkim" },
+        { "id": "c", "text": "cwong" },
+        { "id": "d", "text": "dross" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.g"],
+      "units": ["13.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.9",
+        "title": "Malicious Activity Indicators",
+        "quote": "",
+        "find": "threat actor has obtained the account"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Harder Q17" }
+    },
+    {
+      "id": "s-u13-q066",
+      "stem": "Ransomware has encrypted the shared folder that holds every show plan at a fireworks company, and none of the crews can open the files. Which of the following indicators does this BEST show?",
+      "choices": [
+        { "id": "a", "text": "Resource consumption" },
+        { "id": "b", "text": "Blocked content" },
+        { "id": "c", "text": "Account lockout" },
+        { "id": "d", "text": "Resource inaccessibility" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.g"],
+      "units": ["13.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.9",
+        "title": "Malicious Activity Indicators",
+        "quote": "",
+        "find": "Resource inaccessibility means that a network"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Q27" }
+    },
+    {
+      "id": "s-u13-q067",
+      "stem": "Crypto-ransomware has hit every PC in a maple syrup maker's office. Which of the following backups can the office MOST likely still use?",
+      "choices": [
+        { "id": "a", "text": "A copy on a shared network drive" },
+        { "id": "b", "text": "A copy on a drive kept unplugged in a cabinet" },
+        { "id": "c", "text": "A copy in a second folder on each PC" },
+        { "id": "d", "text": "A copy on a USB drive left in one of the PCs" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["13.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.7",
+        "title": "Ransomware, Crypto-Malware, and Logic Bombs",
+        "quote": "",
+        "find": "encrypt data files on any fixed"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Q36" }
+    },
+    {
+      "id": "s-u13-q068",
+      "stem": "A driver at a limousine company stayed home all Tuesday night and had the company badge there too. Which of the following attacks MOST likely explains the door log shown for that badge?",
+      "exhibit": { "type": "text", "text": "Door log, badge 4471\nTue 08:58 Garage   IN\nTue 17:04 Garage   OUT\nWed 02:16 Garage   IN\nWed 02:19 Key room IN\nWed 02:41 Garage   OUT" },
+      "choices": [
+        { "id": "a", "text": "RFID cloning attack" },
+        { "id": "b", "text": "Evil twin attack" },
+        { "id": "c", "text": "Brute force physical attack" },
+        { "id": "d", "text": "Environmental attack" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["13.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.1",
+        "title": "Physical Attacks",
+        "quote": "",
+        "find": "suspicious location or time of day"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Q85" }
+    },
+    {
+      "id": "s-u13-q069",
+      "stem": "A crane company's web server is hit by a reflected DDoS attack: a flood of SYN/ACK packets from thousands of web servers that have no malware on them. Which of the following did the attacker MOST likely do to cause this?",
+      "choices": [
+        { "id": "a", "text": "Left thousands of handshakes with the company's server unfinished" },
+        { "id": "b", "text": "Sent those servers requests using the company's IP address" },
+        { "id": "c", "text": "Took control of those servers and turned them into bots" },
+        { "id": "d", "text": "Changed the DNS records of those servers to point to the company" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.3",
+        "title": "Distributed Denial of Service Attacks",
+        "quote": "",
+        "find": "the threat actor spoofs the"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Q87" }
+    },
+    {
+      "id": "s-u13-q070",
+      "stem": "During an attack on 198.51.100.7, an observatory's public time server records the traffic shown. Which of the following attacks does this traffic MOST likely show?",
+      "exhibit": { "type": "text", "text": "Time server, one minute\nFrom: 198.51.100.7\nRequests in:     9,000\nSize of each:      8 B\nReplies out:     9,000\nSize of each:  4,460 B" },
+      "choices": [
+        { "id": "a", "text": "SYN flood attack" },
+        { "id": "b", "text": "On-path attack" },
+        { "id": "c", "text": "Amplified DDoS attack" },
+        { "id": "d", "text": "Credential replay attack" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.3",
+        "title": "Distributed Denial of Service Attacks",
+        "quote": "",
+        "find": "respond with a large amount of"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Harder Q52" }
+    },
+    {
+      "id": "s-u13-q071",
+      "stem": "Malware on a PC in a circus ticket office poses as a second domain controller and asks the real one for a copy of every user account and its password hash. Which of the following BEST describes this activity?",
+      "choices": [
+        { "id": "a", "text": "Credential replay" },
+        { "id": "b", "text": "Credential dumping" },
+        { "id": "c", "text": "Persistence" },
+        { "id": "d", "text": "Lateral movement" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.10",
+        "title": "Malicious Code Indicators",
+        "quote": "",
+        "find": "attempts to trick a domain controller"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Q103" }
+    },
+    {
+      "id": "s-u13-q072",
+      "stem": "An analyst is building a timeline of an attack on a chain of barber shops. Which of the following events is an example of lateral movement?",
+      "choices": [
+        { "id": "a", "text": "The front desk PC ran commands on the accounting server" },
+        { "id": "b", "text": "The front desk PC sent an hourly signal to an outside server" },
+        { "id": "c", "text": "An email attachment put a hidden program on the front desk PC" },
+        { "id": "d", "text": "The hidden program added itself to the front desk PC's startup list" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.10",
+        "title": "Malicious Code Indicators",
+        "quote": "",
+        "find": "execute a process remotely"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Harder Q61" }
+    },
+    {
+      "id": "s-u13-q073",
+      "stem": "A technician at a soap maker ends a malicious process on an office PC, but the process comes back each time the PC restarts. Which of the following should the technician look for FIRST?",
+      "choices": [
+        { "id": "a", "text": "A new rule in the PC's firewall" },
+        { "id": "b", "text": "A new key in the PC's registry" },
+        { "id": "c", "text": "A new account in the PC's user list" },
+        { "id": "d", "text": "A new file in the PC's shared folder" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.10",
+        "title": "Malicious Code Indicators",
+        "quote": "",
+        "find": "use AutoRun keys in the registry"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Harder Q62" }
+    },
+    {
+      "id": "s-u13-q074",
+      "stem": "No one has used PC-06 at a drum shop all day, and the shop does no business in the country where 203.0.113.80 is located. Which of the following do the connections shown MOST likely indicate?",
+      "exhibit": { "type": "text", "text": "PC-06 outbound, HTTPS\nTime  To            Size\n13:00 203.0.113.80 312 B\n13:05 203.0.113.80 312 B\n13:10 203.0.113.80 312 B\n13:15 203.0.113.80 312 B" },
+      "choices": [
+        { "id": "a", "text": "Reconnaissance" },
+        { "id": "b", "text": "Credential harvesting" },
+        { "id": "c", "text": "Command and control" },
+        { "id": "d", "text": "Denial of service" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.2",
+        "title": "Network Attacks",
+        "quote": "",
+        "find": "disguise the incoming command and outgoing"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Harder Q37" }
+    },
+    {
+      "id": "s-u13-q075",
+      "stem": "A music school runs two wireless networks, Music-Guest and Music-Staff, and both use WPA3. Based on the lobby survey shown, which of the following networks is MOST likely an evil twin?",
+      "exhibit": { "type": "text", "text": "Wi-Fi survey, lobby\nNetwork       Security\nMusic-Guest   WPA3\nMusic-Staff   WPA3\nMusic-Guests  Open\nCornerCafe    Open\nPrinter-4C    Open" },
+      "choices": [
+        { "id": "a", "text": "Music-Staff" },
+        { "id": "b", "text": "CornerCafe" },
+        { "id": "c", "text": "Printer-4C" },
+        { "id": "d", "text": "Music-Guests" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.6",
+        "title": "Wireless Attacks",
+        "quote": "",
+        "find": "make the rogue network name appear"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Harder Q56" }
+    },
+    {
+      "id": "s-u13-q076",
+      "stem": "At an archery range, one security camera keeps getting disconnected from the Wi-Fi, while the laptops next to it stay online with a strong signal. Which of the following attacks is MOST likely occurring?",
+      "choices": [
+        { "id": "a", "text": "Jamming attack" },
+        { "id": "b", "text": "SYN flood attack" },
+        { "id": "c", "text": "ARP poisoning attack" },
+        { "id": "d", "text": "Disassociation attack" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.6",
+        "title": "Wireless Attacks",
+        "quote": "",
+        "find": "the MAC address of a single"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Harder Q45" }
+    },
+    {
+      "id": "s-u13-q077",
+      "stem": "A threat actor makes billions of versions of a harmless program and billions of versions of a harmful program, then finds a harmless version and a harmful version with the same hash value. Which of the following attacks is this?",
+      "choices": [
+        { "id": "a", "text": "Birthday attack" },
+        { "id": "b", "text": "Dictionary attack" },
+        { "id": "c", "text": "Downgrade attack" },
+        { "id": "d", "text": "Pass the hash attack" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.e"],
+      "units": ["13.2.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.9",
+        "title": "Cryptographic Attacks",
+        "quote": "",
+        "find": "creates multiple malicious and benign documents"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Harder Q50" }
+    },
+    {
+      "id": "s-u13-q078",
+      "stem": "On a ballet company's network, 10.0.5.1 is the default gateway, and 10.0.5.23 is an unknown laptop. Based on the ARP cache shown, which of the following can the laptop's user MOST likely do?",
+      "exhibit": { "type": "text", "text": "ARP cache, PC-14\nIP address   MAC ends in\n10.0.5.1     c8:1d\n10.0.5.23    c8:1d\n10.0.5.40    91:c2" },
+      "choices": [
+        { "id": "a", "text": "Open the files stored on PC-14's drive" },
+        { "id": "b", "text": "Sign in to PC-14 with its owner's password" },
+        { "id": "c", "text": "See the traffic PC-14 sends to other networks" },
+        { "id": "d", "text": "Change the records on the company's DNS server" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.4",
+        "title": "On-Path Attacks",
+        "quote": "",
+        "find": "all traffic destined for remote networks"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Q89" }
+    },
+    {
+      "id": "s-u13-q079",
+      "stem": "A wireless scan at a flower wholesaler finds that a salesperson turned on a laptop's hotspot by accident, so the laptop is sharing the wired office network over Wi-Fi. Which of the following BEST describes the laptop?",
+      "choices": [
+        { "id": "a", "text": "An evil twin" },
+        { "id": "b", "text": "A guest access point" },
+        { "id": "c", "text": "A jamming device" },
+        { "id": "d", "text": "A rogue access point" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.6",
+        "title": "Wireless Attacks",
+        "quote": "",
+        "find": "installed on the network without authorization"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Harder Q55" }
+    },
+    {
+      "id": "s-u13-q080",
+      "stem": "An assessment finds that a racetrack's file servers accept a stolen password hash as if it were the password. Which of the following would BEST fix this weakness?",
+      "choices": [
+        { "id": "a", "text": "Requiring longer passwords on every account" },
+        { "id": "b", "text": "Locking accounts after five failed sign-ins" },
+        { "id": "c", "text": "Encrypting the files stored on the servers" },
+        { "id": "d", "text": "Turning off NTLM authentication on the servers" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["13.2.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.8",
+        "title": "Credential Replay Attacks",
+        "quote": "",
+        "find": "that still allows NTLM authentication"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Harder Q59" }
+    },
+    {
+      "id": "s-u13-q081",
+      "stem": "A penetration tester runs a brute force attack that tries every possible combination against four stolen password hashes. Which of the following passwords will it MOST likely find FIRST?",
+      "choices": [
+        { "id": "a", "text": "vR7#q" },
+        { "id": "b", "text": "blue-river-maple-drum" },
+        { "id": "c", "text": "Basketball2026" },
+        { "id": "d", "text": "T9!mZ4$xLw2" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.f"],
+      "units": ["13.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.7",
+        "title": "Password Attacks",
+        "quote": "",
+        "find": "most effective at cracking short passwords"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Harder Q46" }
+    },
+    {
+      "id": "s-u13-q082",
+      "stem": "An analyst reviews a process log from a trophy shop's front desk PC. Based on the log shown, which of the following MOST likely happened?",
+      "exhibit": { "type": "text", "text": "Process log, DESK-07\n10:14 labels.exe\n  Started by: jlee\n  Rights: Standard\n10:15 cmd.exe\n  Started by: labels.exe\n  Rights: SYSTEM" },
+      "choices": [
+        { "id": "a", "text": "Privilege escalation" },
+        { "id": "b", "text": "Directory traversal" },
+        { "id": "c", "text": "Session replay" },
+        { "id": "d", "text": "Lateral movement" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.1",
+        "title": "Application Attacks",
+        "quote": "",
+        "find": "allows the arbitrary code to run"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Q129" }
+    },
+    {
+      "id": "s-u13-q083",
+      "stem": "After signing in to a sailing club's website, a member changes the member number in the page's web address and sees another member's bills. Which of the following BEST describes this?",
+      "choices": [
+        { "id": "a", "text": "Vertical privilege escalation" },
+        { "id": "b", "text": "Horizontal privilege escalation" },
+        { "id": "c", "text": "Directory traversal" },
+        { "id": "d", "text": "Server-side request forgery" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.1",
+        "title": "Application Attacks",
+        "quote": "",
+        "find": "accesses functionality or data that is"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Harder Q93" }
+    },
+    {
+      "id": "s-u13-q084",
+      "stem": "A customer never placed the toy store order shown. Based on the log entry, which of the following attacks MOST likely took place?",
+      "exhibit": { "type": "text", "text": "Order 5521, web log\nAccount:  rlopez\nSession:  valid\nFrom:     rlopez's PC\nRequest sent by page:\n  free-prizes.example" },
+      "choices": [
+        { "id": "a", "text": "Server-side request forgery" },
+        { "id": "b", "text": "Session replay" },
+        { "id": "c", "text": "Cross-site request forgery" },
+        { "id": "d", "text": "On-path attack" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.3",
+        "title": "Forgery Attacks",
+        "quote": "",
+        "find": "then pass an HTTP request to"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Harder Q96" }
+    },
+    {
+      "id": "s-u13-q085",
+      "stem": "A bridal shop's website previews any link a visitor enters, and its payroll server, 10.0.0.12, cannot be reached from the Internet. Which of the following attacks does the log shown MOST likely reveal?",
+      "exhibit": { "type": "text", "text": "Web server log\nFrom: 203.0.113.9\nGET /preview?link=\nhttp://10.0.0.12/payroll\nStatus: 200" },
+      "choices": [
+        { "id": "a", "text": "Cross-site request forgery" },
+        { "id": "b", "text": "Directory traversal" },
+        { "id": "c", "text": "Command injection" },
+        { "id": "d", "text": "Server-side request forgery" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.3",
+        "title": "Forgery Attacks",
+        "quote": "",
+        "find": "causing the public server to execute"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Q134" }
+    },
+    {
+      "id": "s-u13-q086",
+      "stem": "A web administrator at a mushroom farm finds the log entries shown, all from one visitor to the company's website. Which of the following is the visitor MOST likely doing?",
+      "exhibit": { "type": "text", "text": "198.51.100.23, one minute\nGET /admin     404\nGET /backup    404\nGET /old       404\nGET /test      404\nGET /config    404\n(380 more like these)" },
+      "choices": [
+        { "id": "a", "text": "Searching the site for folders and files that exist" },
+        { "id": "b", "text": "Trying to guess the administrator's password" },
+        { "id": "c", "text": "Sending enough traffic to take the site offline" },
+        { "id": "d", "text": "Reusing another visitor's session on the site" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.d"],
+      "units": ["13.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.7",
+        "title": "Web Server Logs",
+        "quote": "",
+        "find": "scanning activity generates multiple 404 errors"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Q140" }
     }
   ]
 }
