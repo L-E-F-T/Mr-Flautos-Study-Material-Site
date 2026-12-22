@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/flashcard-pack.schema.json",
-  "pack": { "id": "unit-12", "title": "Unit 12.0 Explain Incident Response and Monitoring Concepts", "reviewed": false, "notes": "Needs revision: written hands-off; Mr. Flauto has not checked it yet. WIP: written without class materials; needs a pass once they are made." },
+  "pack": { "id": "unit-12", "title": "Unit 12.0 Explain Incident Response and Monitoring Concepts", "reviewed": false, "notes": "Needs revision: written hands-off; Mr. Flauto has not checked it yet." },
   "flashcards": [
     {
       "id": "s-u12-f001",
@@ -29,7 +29,7 @@
     {
       "id": "s-u12-f004",
       "term": "Infrastructure (monitoring computing resources)",
-      "definition": "Collecting data about network appliances such as switches, routers, access points, and firewalls, rather than about their traffic, possibly over SNMP: CPU and memory load, temperature, link use and errors, and a heartbeat message showing each is available.",
+      "definition": "Using a network monitor to collect data, possibly with SNMP, about switches, routers, access points, and firewalls, not their traffic: CPU and memory load, temperature, link use and errors, and a heartbeat message showing each device is available.",
       "objectives": ["4.4", "4.4.a"],
       "units": ["12.4.4"],
       "reference": { "source": "certmaster", "section": "12.4.4", "title": "Monitoring Infrastructure" }
@@ -85,7 +85,7 @@
     {
       "id": "s-u12-f011",
       "term": "Alert tuning",
-      "definition": "Adjusting SIEM rules, for example by adding correlation factors or muting a noisy rule to log-only, to reduce false positives, which waste analysts' time and can make them miss one high-impact event; cutting rules, though, raises the risk of false negatives.",
+      "definition": "Adjusting SIEM rules, for example by adding correlation factors or muting a noisy rule to log-only, to reduce false positives and the alert fatigue that makes analysts miss a high-impact alert; cutting rules, though, raises the risk of false negatives.",
       "objectives": ["4.4", "4.4.b"],
       "units": ["12.4.3"],
       "reference": { "source": "certmaster", "section": "12.4.3", "title": "Alert Tuning" }
@@ -109,7 +109,7 @@
     {
       "id": "s-u12-f014",
       "term": "Agents/agentless (SIEM collection)",
-      "definition": "Two of the ways a central server can take in event data: a service installed on each computer that processes its logs before sending them, or nothing installed, with devices such as switches, routers, and firewalls pushing their logs to the server.",
+      "definition": "Two of the ways a central server can take in event data: a service installed on each computer that processes its logs before sending them, or nothing installed, with switches, routers, and firewalls pushing their logs to a listener/collector.",
       "objectives": ["4.4", "4.4.c"],
       "units": ["12.4.1"],
       "reference": { "source": "certmaster", "section": "12.4.1", "title": "Security Information and Event Management" }
