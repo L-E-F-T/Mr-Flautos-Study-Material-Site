@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schemas/command-pack.schema.json",
+  "pack": { "id": "unit-03-extra", "title": "Unit 3.0 Configuring Interfaces and Switches", "set": "extra", "reviewed": false, "lastCommand": 7, "lastVersion": 7 },
+  "commands": [
+    {
+      "id": "n-u03-c007",
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q126" },
+      "system": "switch",
+      "task": "A coworker changed a setting on a museum's switch this morning without saving it or writing it down. Which command lists the full set of settings the switch is using right now, not the older saved copy?",
+      "accept": [
+        { "lines": ["show running-config"] }
+      ],
+      "alsoWorks": ["show running-config all", "show running-config full", "show running-config view full", "show running-config linenum"],
+      "versions": [
+        {
+          "id": "n-u03-v007",
+          "outputs": [
+            { "text": "Building configuration...\n\nCurrent configuration :\n  2094 bytes\n!\nversion 15.2\n!\nhostname Museum-SW1\n!\ninterface FastEthernet0/1\n description Gift shop\n switchport access vlan 8" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.c"],
+      "units": ["3.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.4.3",
+        "title": "Switch Show Commands",
+        "quote": "",
+        "find": "different from the running configuration"
+      }
+    }
+  ]
+}

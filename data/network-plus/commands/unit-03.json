@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/command-pack.schema.json",
-  "pack": { "id": "unit-03", "title": "Unit 3.0 Configuring Interfaces and Switches", "reviewed": false, "lastCommand": 4, "lastVersion": 4 },
+  "pack": { "id": "unit-03", "title": "Unit 3.0 Configuring Interfaces and Switches", "reviewed": false, "lastCommand": 7, "lastVersion": 7 },
   "commands": [
     {
       "id": "n-u03-c001",
@@ -106,6 +106,61 @@
         "title": "Power Over Ethernet Issues",
         "quote": "",
         "find": "the power budget and power consumption"
+      }
+    },
+    {
+      "id": "n-u03-c005",
+      "typedFormOf": ["n-u03-q040"],
+      "system": "switch",
+      "task": "A technician must set up a library's new storage server to match one of the two link aggregation groups on a switch. Which command, run on the switch, reports only those groups, with the protocol each one uses (such as LACP) and its number of ports?",
+      "accept": [
+        { "lines": ["show etherchannel"] }
+      ],
+      "alsoWorks": ["show etherchannel summary", "show etherchannel detail", "show etherchannel port-channel", "show etherchannel brief"],
+      "versions": [
+        {
+          "id": "n-u03-v005",
+          "outputs": [
+            { "text": "Channel-group listing:\n----------------------\nGroup: 1\n----------\nGroup state = L2\nPorts: 2   Maxports = 16\nProtocol:   LACP\nGroup: 2\n----------\nGroup state = L2\nPorts: 3   Maxports = 16\nProtocol:   LACP" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.c"],
+      "units": ["3.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.4.3",
+        "title": "Switch Show Commands",
+        "quote": "",
+        "find": "to investigate the cause"
+      }
+    },
+    {
+      "id": "n-u03-c006",
+      "help": false,
+      "typedFormOf": ["n-u03-q089"],
+      "system": "switch",
+      "task": "At a sports arena, an administrator added a second cable between two switches as a backup. Which command, run on one switch, reports whether each of its ports is forwarding or blocked, and also identifies the root bridge?",
+      "accept": [
+        { "lines": ["show spanning-tree"] }
+      ],
+      "alsoWorks": ["show spanning-tree detail", "show spanning-tree active"],
+      "versions": [
+        {
+          "id": "n-u03-v006",
+          "outputs": [
+            { "text": "VLAN0040\nRoot ID   Priority 24616\n  Address 0021.a1c4.5e80\n  Cost 4\n  Port 25\n  (GigabitEthernet0/1)\nBridge ID Priority 32808\n  Address 0024.97d2.3b00\nInterface Role Sts Cost\nFa0/8     Desg FWD 19\nGi0/1     Root FWD 4\nGi0/2     Altn BLK 4" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.c"],
+      "units": ["3.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.4",
+        "title": "Spanning Tree Protocol Configuration",
+        "quote": "",
+        "find": "to report the current"
       }
     }
   ]
