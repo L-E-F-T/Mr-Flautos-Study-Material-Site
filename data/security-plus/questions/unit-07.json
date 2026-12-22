@@ -1,0 +1,1789 @@
+{
+  "$schema": "../../../schemas/question-pack.schema.json",
+  "pack": { "id": "unit-07", "title": "Unit 7.0 Explain Resiliency and Site Security Concepts", "reviewed": false, "notes": "Needs revision: written hands-off; Mr. Flauto has not checked it yet." },
+  "questions": [
+    {
+      "id": "s-u07-q001",
+      "stem": "A jam maker will use its new tablets from 2027 through 2032 and wants them well protected the whole time. Based on the list shown, which of the following models should it choose?",
+      "exhibit": { "type": "text", "text": "        Secure Patches\nModel   boot   until  GB\nLark 3  Yes    2028   256\nWren 6  No     2034   512\nFinch 2 Yes    2033   128\nHeron 9 Yes    2026   512" },
+      "choices": [
+        { "id": "a", "text": "Lark 3" },
+        { "id": "b", "text": "Wren 6" },
+        { "id": "c", "text": "Finch 2" },
+        { "id": "d", "text": "Heron 9" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["7.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.1",
+        "title": "Asset Tracking",
+        "quote": "",
+        "find": "secure boot mechanisms, and regular updates"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q636" }
+    },
+    {
+      "id": "s-u07-q002",
+      "stem": "A tree falls on a campground's office during a storm, and the reservation records are lost for good, although the owner had made a backup the night before. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "The backup was not protected with a key" },
+        { "id": "b", "text": "The backup was kept in the same office" },
+        { "id": "c", "text": "The backup was almost a day old" },
+        { "id": "d", "text": "The backup was started by hand" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.4", "3.4.h"],
+      "units": ["7.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.3",
+        "title": "Data Backups",
+        "quote": "",
+        "find": "transferring data to a remote location"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q582" }
+    },
+    {
+      "id": "s-u07-q003",
+      "stem": "All of a music company's backups sit in a storage center across the country. Which of the following would the company gain by also keeping a set of backups in its own building?",
+      "choices": [
+        { "id": "a", "text": "It could still recover if its building burned down" },
+        { "id": "b", "text": "It could work right through a server failure" },
+        { "id": "c", "text": "It could stop thieves from reading the files" },
+        { "id": "d", "text": "It could get damaged files back much sooner" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.4", "3.4.h"],
+      "units": ["7.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.3",
+        "title": "Data Backups",
+        "quote": "",
+        "find": "to provide rapid access"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 7.0 Q64" }
+    },
+    {
+      "id": "s-u07-q004",
+      "stem": "The security team turns down a supplier's offer on door cameras because the manufacturer stopped fixing flaws in that model last year. At which of the following stages of asset management did the team act?",
+      "choices": [
+        { "id": "a", "text": "Monitoring/asset tracking" },
+        { "id": "b", "text": "Assignment/accounting" },
+        { "id": "c", "text": "Acquisition/procurement" },
+        { "id": "d", "text": "Disposal/decommissioning" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["7.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.1",
+        "title": "Asset Tracking",
+        "quote": "",
+        "find": "prioritize security and provide ongoing support"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q638" }
+    },
+    {
+      "id": "s-u07-q005",
+      "stem": "A whale-watching company can afford to lose at most one hour of new bookings, but its encrypted backup runs nightly and is sent to another city, where it is kept for 90 days. Which of the following parts of the backup plan should change?",
+      "choices": [
+        { "id": "a", "text": "How often the copies are made" },
+        { "id": "b", "text": "How the copies are encrypted" },
+        { "id": "c", "text": "Where the copies are stored" },
+        { "id": "d", "text": "How long the copies are kept" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.4", "3.4.h"],
+      "units": ["7.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.3",
+        "title": "Data Backups",
+        "quote": "",
+        "find": "may opt for more frequent backups"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q577" }
+    },
+    {
+      "id": "s-u07-q006",
+      "stem": "For eight months, nobody patched the order server at a hat maker, because the web group and the network group each believed that the other was doing it. Which of the following steps did the company MOST likely skip?",
+      "choices": [
+        { "id": "a", "text": "Enumerating the server" },
+        { "id": "b", "text": "Checking the vendor's support for the server" },
+        { "id": "c", "text": "Scanning the network for servers" },
+        { "id": "d", "text": "Assigning the server an owner" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["7.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.1",
+        "title": "Asset Tracking",
+        "quote": "",
+        "find": "clear chain of accountability"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 7.0 Harder Q68" }
+    },
+    {
+      "id": "s-u07-q007",
+      "stem": "An analyst compares the inventory record shown with today's network scan, which finds the printer at work in the packing room. Which of the following tasks has been neglected?",
+      "exhibit": { "type": "text", "text": "Asset tag  PR-0412\nType       Label printer\nOwner      Shipping team\nLocation   Storage closet\nStatus     Not in use" },
+      "choices": [
+        { "id": "a", "text": "Acquisition/procurement" },
+        { "id": "b", "text": "Assignment/accounting" },
+        { "id": "c", "text": "Monitoring/asset tracking" },
+        { "id": "d", "text": "Disposal/decommissioning" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.c"],
+      "units": ["7.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.1",
+        "title": "Asset Tracking",
+        "quote": "",
+        "find": "Regularly updating and verifying the asset"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 7.0 Q10" }
+    },
+    {
+      "id": "s-u07-q008",
+      "stem": "An auditor finds that a soccer fan club encrypts its member database but not the nightly backups of it. Which of the following could happen because of this gap?",
+      "choices": [
+        { "id": "a", "text": "Ransomware locks the data in a backup" },
+        { "id": "b", "text": "An error damages the data in a backup" },
+        { "id": "c", "text": "Someone reads the data in a stolen backup" },
+        { "id": "d", "text": "The data in a backup outgrows its drive" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.4", "3.4.h"],
+      "units": ["7.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.4",
+        "title": "Advanced Data Protection",
+        "quote": "",
+        "find": "sensitive data remains unreadable without"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 7.0 Harder Q67" }
+    },
+    {
+      "id": "s-u07-q009",
+      "stem": "A lantern maker sorts its assets by the day each one arrived, so its payroll server gets no more protection than its lobby TV. Which of the following should it sort each asset by instead?",
+      "choices": [
+        { "id": "a", "text": "How much harm its loss would do" },
+        { "id": "b", "text": "Which room it is in" },
+        { "id": "c", "text": "Which department uses it" },
+        { "id": "d", "text": "Who made it and which model it is" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["7.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.1",
+        "title": "Asset Tracking",
+        "quote": "",
+        "find": "their value, sensitivity, or criticality"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q641" }
+    },
+    {
+      "id": "s-u07-q010",
+      "stem": "Ten minutes after a faulty update crashed a virtual server, the server is back as it was that morning, with the same programs open and the same settings. Which of the following did the administrator MOST likely use?",
+      "choices": [
+        { "id": "a", "text": "A snapshot" },
+        { "id": "b", "text": "A load balancer" },
+        { "id": "c", "text": "A file backup" },
+        { "id": "d", "text": "A journal" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.4", "3.4.h"],
+      "units": ["7.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.4",
+        "title": "Advanced Data Protection",
+        "quote": "",
+        "find": "including its memory, storage, and configuration"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C38" }
+    },
+    {
+      "id": "s-u07-q011",
+      "stem": "A clerk at a rafting company deletes the whole guest list by mistake, and the mirrored database loses it a second later. Which of the following would have let the company get the list back?",
+      "choices": [
+        { "id": "a", "text": "A second mirror in another city" },
+        { "id": "b", "text": "An hourly snapshot of the database" },
+        { "id": "c", "text": "A faster link between the two databases" },
+        { "id": "d", "text": "A cluster of servers for the database" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.4", "3.4.h"],
+      "units": ["7.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.4",
+        "title": "Advanced Data Protection",
+        "quote": "",
+        "find": "recover accidentally deleted files"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 7.0 Harder Q29" }
+    },
+    {
+      "id": "s-u07-q012",
+      "stem": "A fish hatchery has just finished classifying its assets. Which of the following results should it expect from this work?",
+      "choices": [
+        { "id": "a", "text": "Similar assets get the same controls" },
+        { "id": "b", "text": "The most critical assets are updated first" },
+        { "id": "c", "text": "Every asset has someone who answers for it" },
+        { "id": "d", "text": "Security money goes where it matters most" },
+        { "id": "e", "text": "Assets that nobody knew about are found" }
+      ],
+      "answer": ["a", "b", "d"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["7.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.1",
+        "title": "Asset Tracking",
+        "quote": "",
+        "find": "effective prioritization for maintenance and updates"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q642" }
+    },
+    {
+      "id": "s-u07-q013",
+      "stem": "After a failed drive stops seat sales for a day, a scenic railway wants its sales database back within a minute of any such failure, with every sale up to that moment. Which of the following should the railway use?",
+      "choices": [
+        { "id": "a", "text": "Journaling" },
+        { "id": "b", "text": "Off-site backups" },
+        { "id": "c", "text": "Snapshots" },
+        { "id": "d", "text": "Replication" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.4", "3.4.h"],
+      "units": ["7.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.4",
+        "title": "Advanced Data Protection",
+        "quote": "",
+        "find": "changes made to the primary database"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q15" }
+    },
+    {
+      "id": "s-u07-q014",
+      "stem": "Someone trips over the power cord of a go-kart track's server while it is saving a large booking. If the server's database uses journaling, which of the following can the server do when it is turned back on?",
+      "choices": [
+        { "id": "a", "text": "Let a second server take over its work" },
+        { "id": "b", "text": "Undo any change that was not completed" },
+        { "id": "c", "text": "Stay on the next time the power fails" },
+        { "id": "d", "text": "Remove any data that was saved twice" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.4", "3.4.h"],
+      "units": ["7.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.4",
+        "title": "Advanced Data Protection",
+        "quote": "",
+        "find": "undo any incomplete transactions"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A29" }
+    },
+    {
+      "id": "s-u07-q015",
+      "stem": "A basket maker's office has two desktop PCs, a printer, and a router, and no money for new software. Which of the following is the BEST way to record where each item is and who looks after it?",
+      "choices": [
+        { "id": "a", "text": "Configuration management database (CMDB)" },
+        { "id": "b", "text": "Asset management software" },
+        { "id": "c", "text": "Network scanning" },
+        { "id": "d", "text": "Manual inventory" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.c"],
+      "units": ["7.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.1",
+        "title": "Asset Tracking",
+        "quote": "",
+        "find": "inventory of assets may be feasible"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q644" }
+    },
+    {
+      "id": "s-u07-q016",
+      "stem": "The timeline shows how a houseboat company lost two days of rental records. Which of the following would have saved those records if the company had used it?",
+      "exhibit": { "type": "text", "text": "Sun  Full backup made\nMon  14 rentals added\nTue  21 rentals added\nWed  Database corrupted\nThu  Sunday copy loaded" },
+      "choices": [
+        { "id": "a", "text": "Deduplication" },
+        { "id": "b", "text": "Encryption" },
+        { "id": "c", "text": "Journaling" },
+        { "id": "d", "text": "Backup auditing" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.4", "3.4.h"],
+      "units": ["7.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.4",
+        "title": "Advanced Data Protection",
+        "quote": "",
+        "find": "occurred after the full system backup"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q583" }
+    },
+    {
+      "id": "s-u07-q017",
+      "stem": "At a growing sock maker, new desktop PCs and app licenses are added every week, and the spreadsheet that lists them is always out of date. Which of the following would BEST keep the list correct with little effort?",
+      "choices": [
+        { "id": "a", "text": "Network scanning" },
+        { "id": "b", "text": "Asset management software" },
+        { "id": "c", "text": "Cloud asset discovery" },
+        { "id": "d", "text": "Mobile device management (MDM)" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.c"],
+      "units": ["7.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.1",
+        "title": "Asset Tracking",
+        "quote": "",
+        "find": "automatically discover, track, and catalog"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q645" }
+    },
+    {
+      "id": "s-u07-q018",
+      "stem": "A hot-air balloon company's server fails, and only then do the staff learn that its backups have held no data since June. Which of the following would have warned the company in time?",
+      "choices": [
+        { "id": "a", "text": "Restoring some files from a backup each month" },
+        { "id": "b", "text": "Checking the server for new updates each month" },
+        { "id": "c", "text": "Storing the backups on two types of drives" },
+        { "id": "d", "text": "Keeping every backup for at least a year" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.4", "3.4.h"],
+      "units": ["7.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.3",
+        "title": "Data Backups",
+        "quote": "",
+        "find": "by testing backups and making necessary"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q16" }
+    },
+    {
+      "id": "s-u07-q019",
+      "stem": "A vendor announces a flaw in one laptop model, and a company's IT team cannot say how many of that model it has, where they are, or which ones are fixed. Which of the following should the team have had in place?",
+      "choices": [
+        { "id": "a", "text": "A policy on how soon to install patches" },
+        { "id": "b", "text": "A support contract with the laptop vendor" },
+        { "id": "c", "text": "An up-to-date inventory of its devices" },
+        { "id": "d", "text": "Full disk encryption on all of its laptops" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.c"],
+      "units": ["7.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.1",
+        "title": "Asset Tracking",
+        "quote": "",
+        "find": "patch deployment, and security incident response"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 7.0 Q11" }
+    },
+    {
+      "id": "s-u07-q020",
+      "stem": "Attackers have wiped two of a laser tag chain's servers, and the IT team has a backup from last week. Before the team relies on it, which of the following would BEST prove that the backup works without putting the other servers at risk?",
+      "choices": [
+        { "id": "a", "text": "Restore a few files from it to a working server" },
+        { "id": "b", "text": "Compare its size with that of last month's backup" },
+        { "id": "c", "text": "Make a new backup of the servers that still work" },
+        { "id": "d", "text": "Rebuild a server from it on a separate network" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.4", "3.4.h"],
+      "units": ["7.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.3",
+        "title": "Data Backups",
+        "quote": "",
+        "find": "involves restoring an entire system"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q578" }
+    },
+    {
+      "id": "s-u07-q021",
+      "stem": "An intern is told to enumerate the server in a branch office. Which of the following will the intern MOST likely write down?",
+      "choices": [
+        { "id": "a", "text": "Its serial number, make, and model" },
+        { "id": "b", "text": "The team and manager in charge of it" },
+        { "id": "c", "text": "The value and sensitivity of its data" },
+        { "id": "d", "text": "The date and size of its last backup" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.c"],
+      "units": ["7.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.1",
+        "title": "Asset Tracking",
+        "quote": "",
+        "find": "serial numbers, make and model"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A66" }
+    },
+    {
+      "id": "s-u07-q022",
+      "stem": "Someone took half of the memory out of a PC at a glove maker, and the IT team noticed within a week, although the PC still worked and nobody complained. Which of the following routines MOST likely made this possible?",
+      "choices": [
+        { "id": "a", "text": "Installing the newest patches on each PC weekly" },
+        { "id": "b", "text": "Checking each PC's files for changes every night" },
+        { "id": "c", "text": "Logging who signs in to each PC and when" },
+        { "id": "d", "text": "Comparing each PC's parts with last week's list" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.c"],
+      "units": ["7.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.1",
+        "title": "Asset Tracking",
+        "quote": "",
+        "find": "monitoring changes, and generating reports"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B71" }
+    },
+    {
+      "id": "s-u07-q023",
+      "stem": "Next month, a Christmas tree farm will move the hard disk drives from its retired PCs into other PCs. Which of the following should it do to the drives beforehand, so that the old files can never be recovered?",
+      "choices": [
+        { "id": "a", "text": "Crush them in a metal press" },
+        { "id": "b", "text": "Overwrite them with wiping software" },
+        { "id": "c", "text": "Run a quick format on each one" },
+        { "id": "d", "text": "Delete the user accounts on them" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.d"],
+      "units": ["7.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.5",
+        "title": "Secure Data Destruction",
+        "quote": "",
+        "find": "standard method of sanitizing an HDD"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q652" }
+    },
+    {
+      "id": "s-u07-q024",
+      "stem": "A technician ran a standard format on a PC's hard disk drive, yet a free recovery tool could still open most of the old files. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "The drive kept a hidden second copy of every file" },
+        { "id": "b", "text": "The format works only on files made by the system" },
+        { "id": "c", "text": "The format cleared only the references to the files" },
+        { "id": "d", "text": "The files were saved in the drive's memory chips" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.d"],
+      "units": ["7.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.5",
+        "title": "Secure Data Destruction",
+        "quote": "",
+        "find": "will only remove references to files"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 7.0 Q50" }
+    },
+    {
+      "id": "s-u07-q025",
+      "stem": "An alpaca farm must return a rented PC, and the rental company may have tools that can read traces of old data on the PC's hard disk drive. Which of the following is the MOST secure way for the farm to clear the drive?",
+      "choices": [
+        { "id": "a", "text": "Write zeros over the whole drive one time" },
+        { "id": "b", "text": "Delete all of the files and empty the trash" },
+        { "id": "c", "text": "Delete every partition, then make a new one" },
+        { "id": "d", "text": "Write zeros, then ones, then a random pattern" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.d"],
+      "units": ["7.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.5",
+        "title": "Secure Data Destruction",
+        "quote": "",
+        "find": "then a pass of all ones"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q653" }
+    },
+    {
+      "id": "s-u07-q026",
+      "stem": "A failed hard disk drive holds payroll files, and no computer can detect it anymore. Which of the following would make sure that nobody can ever read the files?",
+      "choices": [
+        { "id": "a", "text": "Running the drive's own erase command" },
+        { "id": "b", "text": "Feeding it into an industrial shredder" },
+        { "id": "c", "text": "Overwriting it with three patterns" },
+        { "id": "d", "text": "Burning it in a high-heat furnace" },
+        { "id": "e", "text": "Reinstalling the operating system on it" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["4.2", "4.2.d"],
+      "units": ["7.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.5",
+        "title": "Secure Data Destruction",
+        "quote": "",
+        "find": "Physical destruction methods include shredding"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q655" }
+    },
+    {
+      "id": "s-u07-q027",
+      "stem": "A stranger claims to have a hard drive full of a tulip farm's customer records, but the farm had an outside firm shred all of its old drives in 2023. Which of the following documents would BEST support the farm's side?",
+      "choices": [
+        { "id": "a", "text": "Certificate of destruction" },
+        { "id": "b", "text": "Data destruction policy" },
+        { "id": "c", "text": "Asset inventory report" },
+        { "id": "d", "text": "Signed service contract" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.d"],
+      "units": ["7.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.5",
+        "title": "Secure Data Destruction",
+        "quote": "",
+        "find": "obtaining a certificate of destruction"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q657" }
+    },
+    {
+      "id": "s-u07-q028",
+      "stem": "A pickle maker has never deleted a customer order, and its oldest ones date from 1998. Which of the following problems would a data retention policy help to solve?",
+      "choices": [
+        { "id": "a", "text": "Old orders take up most of its storage space" },
+        { "id": "b", "text": "Its newest orders would be lost if a drive failed" },
+        { "id": "c", "text": "A breach would expose decades of old orders" },
+        { "id": "d", "text": "Everyone in the office can open every order" },
+        { "id": "e", "text": "A privacy law limits how long it may keep them" }
+      ],
+      "answer": ["a", "c", "e"],
+      "objectives": ["4.2", "4.2.d"],
+      "units": ["7.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.5",
+        "title": "Secure Data Destruction",
+        "quote": "",
+        "find": "internal policies and external regulations"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q658" }
+    },
+    {
+      "id": "s-u07-q029",
+      "stem": "It is 2027, and a records manager at a potato farm is reading the retention schedule shown. Which of the following kinds of records should be destroyed now?",
+      "exhibit": { "type": "text", "text": "Records      Year   Keep\nOrder forms  2018   12 yr\nVisitor logs 2023   3 yr\nTax papers   2021   7 yr\nCrop photos  2024   5 yr" },
+      "choices": [
+        { "id": "a", "text": "Order forms" },
+        { "id": "b", "text": "Visitor logs" },
+        { "id": "c", "text": "Tax papers" },
+        { "id": "d", "text": "Crop photos" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.d"],
+      "units": ["7.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.5",
+        "title": "Secure Data Destruction",
+        "quote": "",
+        "find": "end of a data retention period"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 7.0 Q45" }
+    },
+    {
+      "id": "s-u07-q030",
+      "stem": "At 2:10 PM on Tuesday, ransomware encrypts every file on a film festival's main server, the only system that it reaches. Based on the list shown, which of the following copies of that server should the staff restore to lose as little work as possible?",
+      "exhibit": { "type": "text", "text": "Copy  When copied\nA     Tue 3:00 PM\nB     Tue 1:00 PM\nC     Mirrors each change\nD     Sun 11:00 PM" },
+      "choices": [
+        { "id": "a", "text": "Copy A" },
+        { "id": "b", "text": "Copy B" },
+        { "id": "c", "text": "Copy C" },
+        { "id": "d", "text": "Copy D" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.4", "3.4.h"],
+      "units": ["7.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.1.3",
+        "title": "Data Backups",
+        "quote": "",
+        "find": "cyberattacks such as ransomware"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C76" }
+    },
+    {
+      "id": "s-u07-q031",
+      "stem": "A new manager at an insurance company is reading all of its plans for the first time. Which of the following should the manager expect to find in the continuity of operations (COOP) plan?",
+      "choices": [
+        { "id": "a", "text": "How to keep up with a larger number of claims next year" },
+        { "id": "b", "text": "How to keep old claims for as long as the law requires" },
+        { "id": "c", "text": "How to keep paying claims while half the staff are sick" },
+        { "id": "d", "text": "How to keep staff out of claims they have no need to see" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.4", "3.4.e"],
+      "units": ["7.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.1",
+        "title": "Continuity of Operations",
+        "quote": "",
+        "find": "quickly resume its critical functions"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A26" }
+    },
+    {
+      "id": "s-u07-q032",
+      "stem": "Minutes after a gas leak closed a town hall, its systems were running at a second site, but no one knew who was in charge or what each team should do. Which of the following did the town MOST likely lack?",
+      "choices": [
+        { "id": "a", "text": "A failover test of its servers" },
+        { "id": "b", "text": "A continuity of operations plan" },
+        { "id": "c", "text": "A hot site in another building" },
+        { "id": "d", "text": "A capacity plan for next year" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.4", "3.4.e"],
+      "units": ["7.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.1",
+        "title": "Continuity of Operations",
+        "quote": "",
+        "find": "understand their roles and responsibilities"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q557" }
+    },
+    {
+      "id": "s-u07-q033",
+      "stem": "A passport office has decided to write a continuity of operations (COOP) plan. Which of the following should the office do FIRST?",
+      "choices": [
+        { "id": "a", "text": "Hold a drill to look for gaps in the plan" },
+        { "id": "b", "text": "Decide which of its services matter most" },
+        { "id": "c", "text": "Teach the staff their emergency duties" },
+        { "id": "d", "text": "Compare the cost of a hot and a warm site" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.4", "3.4.e"],
+      "units": ["7.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.1",
+        "title": "Continuity of Operations",
+        "quote": "",
+        "find": "COOP plan include identifying critical business"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q19" }
+    },
+    {
+      "id": "s-u07-q034",
+      "stem": "During a blizzard that closed the roads for a week, an accounting firm's employees could not open the shared files from their laptops, and each team picked a different chat app. Which of the following would BEST have prepared the firm?",
+      "choices": [
+        { "id": "a", "text": "A warm site across town" },
+        { "id": "b", "text": "A cross-training program" },
+        { "id": "c", "text": "A backup chain of command" },
+        { "id": "d", "text": "A remote work plan" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.4", "3.4.e"],
+      "units": ["7.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.2",
+        "title": "Capacity Planning Risks",
+        "quote": "",
+        "find": "Remote work plans define communication channels"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q12" }
+    },
+    {
+      "id": "s-u07-q035",
+      "stem": "Every election night, a county's results page gets fifty times its normal traffic. Which of the following should the web team do FIRST to get ready for the next one?",
+      "choices": [
+        { "id": "a", "text": "Compare past peaks with what the servers can handle" },
+        { "id": "b", "text": "Order twice as many servers as the page uses now" },
+        { "id": "c", "text": "Copy the page's data to a site in another state" },
+        { "id": "d", "text": "Hold a tabletop exercise about an attack on the page" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.4", "3.4.f"],
+      "units": ["7.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.1",
+        "title": "Continuity of Operations",
+        "quote": "",
+        "find": "forecast future resource requirements by understanding"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q568" }
+    },
+    {
+      "id": "s-u07-q036",
+      "stem": "The system that tracks cases at a social services office keeps getting slower, as shown, although no attack or broken part has been found. Which of the following is the MOST likely cause?",
+      "exhibit": { "type": "text", "text": "Year Users Wait per page\n1      210         1 sec\n2      390         3 sec\n3      640         9 sec\n4      880       crashes" },
+      "choices": [
+        { "id": "a", "text": "Its backups have never been tested" },
+        { "id": "b", "text": "Its recovery site is too far away" },
+        { "id": "c", "text": "Its servers were never matched to its growth" },
+        { "id": "d", "text": "Its servers all run the same operating system" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.4", "3.4.f"],
+      "units": ["7.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.2",
+        "title": "Capacity Planning Risks",
+        "quote": "",
+        "find": "Overloaded systems resulting from inadequate capacity"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q22" }
+    },
+    {
+      "id": "s-u07-q037",
+      "stem": "An IT manager proposes four projects for next year. Which of the following projects is the BEST example of capacity planning?",
+      "choices": [
+        { "id": "a", "text": "Encrypting the drive in every laptop" },
+        { "id": "b", "text": "Setting up failover for the web server" },
+        { "id": "c", "text": "Copying the data to a site in another state" },
+        { "id": "d", "text": "Adding web servers before the tourist season" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.4", "3.4.f"],
+      "units": ["7.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.1",
+        "title": "Continuity of Operations",
+        "quote": "",
+        "find": "support anticipated growth, changes in demand"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C65" }
+    },
+    {
+      "id": "s-u07-q038",
+      "stem": "When a parcel service's main site went down, the only employee who knew how to start the recovery site was in the hospital. Which of the following would BEST reduce this risk?",
+      "choices": [
+        { "id": "a", "text": "Put the employee on call every weekend" },
+        { "id": "b", "text": "Teach the same steps to two coworkers" },
+        { "id": "c", "text": "Open a second recovery site in another city" },
+        { "id": "d", "text": "Name a backup manager to make decisions" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.4", "3.4.f"],
+      "units": ["7.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.2",
+        "title": "Capacity Planning Risks",
+        "quote": "",
+        "find": "multiple individuals can perform critical tasks"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 7.0 Harder Q72" }
+    },
+    {
+      "id": "s-u07-q039",
+      "stem": "An unemployment office expects twice as many visitors next year and sorts its needs into people, technology, and infrastructure. Which of the following needs belongs under infrastructure?",
+      "choices": [
+        { "id": "a", "text": "Stronger cooling for the server room" },
+        { "id": "b", "text": "Faster laptops for the front desk" },
+        { "id": "c", "text": "Extra training for the interviewers" },
+        { "id": "d", "text": "Better software for tracking claims" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.4", "3.4.f"],
+      "units": ["7.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.1",
+        "title": "Continuity of Operations",
+        "quote": "",
+        "find": "considerations for power, cooling, and connectivity"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 7.0 Q84" }
+    },
+    {
+      "id": "s-u07-q040",
+      "stem": "A state's license renewal website must stay open when any one web server or any one database server stops. Which of the following would BEST meet this need?",
+      "choices": [
+        { "id": "a", "text": "Load balancing for the web servers" },
+        { "id": "b", "text": "Nightly snapshots for the web servers" },
+        { "id": "c", "text": "Clustering for the database servers" },
+        { "id": "d", "text": "Journaling for the database servers" },
+        { "id": "e", "text": "A cold site for all of the servers" }
+      ],
+      "answer": ["a", "c"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["7.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.4",
+        "title": "Clustering",
+        "quote": "",
+        "find": "managing web traffic whereas clusters are"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q554" }
+    },
+    {
+      "id": "s-u07-q041",
+      "stem": "A city clerk's records system runs on an active/active cluster of two busy servers. If one of the servers fails, which of the following will MOST likely happen?",
+      "choices": [
+        { "id": "a", "text": "The system works as fast as it did before" },
+        { "id": "b", "text": "The system is down for about half of the users" },
+        { "id": "c", "text": "The system stays down until the server is fixed" },
+        { "id": "d", "text": "The system stays up but responds more slowly" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["7.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.4",
+        "title": "Clustering",
+        "quote": "",
+        "find": "higher and performance is degraded"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q13" }
+    },
+    {
+      "id": "s-u07-q042",
+      "stem": "A court's website runs on five web servers behind one load balancer. Which of the following should the court add so that no single failed device can take the website down?",
+      "choices": [
+        { "id": "a", "text": "A second load balancer" },
+        { "id": "b", "text": "A sixth web server" },
+        { "id": "c", "text": "A UPS for each web server" },
+        { "id": "d", "text": "A snapshot of each web server" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["7.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.4",
+        "title": "Clustering",
+        "quote": "",
+        "find": "if one fails, the other can"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B18" }
+    },
+    {
+      "id": "s-u07-q043",
+      "stem": "Each time the roller coaster at an amusement park starts up, the whole office goes dark for two seconds and every server restarts. Which of the following would BEST prevent the restarts?",
+      "choices": [
+        { "id": "a", "text": "Surge protector for each server" },
+        { "id": "b", "text": "Uninterruptible power supply (UPS)" },
+        { "id": "c", "text": "Generator with an automatic switch" },
+        { "id": "d", "text": "Redundant power supply units (PSUs)" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.4", "3.4.i"],
+      "units": ["7.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.5",
+        "title": "Power Redundancy",
+        "quote": "",
+        "find": "UPS is always required to protect"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q444" }
+    },
+    {
+      "id": "s-u07-q044",
+      "stem": "A new administrator finds four servers that handle the same service. Which of the following would show that they are a cluster instead of a load-balanced pool?",
+      "choices": [
+        { "id": "a", "text": "They each handle some of the requests" },
+        { "id": "b", "text": "They can grow in number when demand rises" },
+        { "id": "c", "text": "They share their data with one another" },
+        { "id": "d", "text": "They sit together in the same server rack" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["7.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.4",
+        "title": "Clustering",
+        "quote": "",
+        "find": "processing nodes that share data with"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 7.0 Harder Q98" }
+    },
+    {
+      "id": "s-u07-q045",
+      "stem": "The power at a jazz club will be out until tomorrow, and a battery backup with 20 minutes left is all that keeps its servers on. Which of the following is the administrator's BEST next step?",
+      "choices": [
+        { "id": "a", "text": "Plug the network switches into the battery too" },
+        { "id": "b", "text": "Leave the servers on and watch the battery level" },
+        { "id": "c", "text": "Restart the servers one after the other" },
+        { "id": "d", "text": "Save any open work and shut the servers down" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.4", "3.4.i"],
+      "units": ["7.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.5",
+        "title": "Power Redundancy",
+        "quote": "",
+        "find": "at least shut down the server"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q17" }
+    },
+    {
+      "id": "s-u07-q046",
+      "stem": "No IT staff work nights at a poison control hotline, yet its phone system must keep working without a break if the main server stops. Which of the following should the hotline set up?",
+      "choices": [
+        { "id": "a", "text": "Automatic hourly backups to another city" },
+        { "id": "b", "text": "Automatic failover to a redundant server" },
+        { "id": "c", "text": "Automatic alerts to the phones of IT staff" },
+        { "id": "d", "text": "Automatic load tests of the server each night" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["7.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.3",
+        "title": "High Availability",
+        "quote": "",
+        "find": "automatic failover from a primary server"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q570" }
+    },
+    {
+      "id": "s-u07-q047",
+      "stem": "Winter storms can leave a remote fishing lodge without power for four days, and its computers cannot be off for more than an hour. Which of the following does the lodge need MOST?",
+      "choices": [
+        { "id": "a", "text": "A UPS for each computer" },
+        { "id": "b", "text": "Dual power supplies" },
+        { "id": "c", "text": "A standby generator" },
+        { "id": "d", "text": "An hourly off-site backup" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.4", "3.4.i"],
+      "units": ["7.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.5",
+        "title": "Power Redundancy",
+        "quote": "",
+        "find": "power to the whole building, often"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q587" }
+    },
+    {
+      "id": "s-u07-q048",
+      "stem": "An administrator reads the power log shown after a weekend outage. Which of the following is MOST likely power source B?",
+      "exhibit": { "type": "text", "text": "Fri 21:14  City power off\nFri 21:14  A on\nFri 21:15  B on\nFri 21:16  A off\nSun 08:40  City power on\nSun 08:41  B off" },
+      "choices": [
+        { "id": "a", "text": "Backup power generator" },
+        { "id": "b", "text": "Rooftop solar panels" },
+        { "id": "c", "text": "Power distribution unit (PDU)" },
+        { "id": "d", "text": "Uninterruptible power supply (UPS)" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.4", "3.4.i"],
+      "units": ["7.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.5",
+        "title": "Power Redundancy",
+        "quote": "",
+        "find": "an alternative power source, such as"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q18" }
+    },
+    {
+      "id": "s-u07-q049",
+      "stem": "After a disaster, a mapping office could go two months without its systems, and it can spend very little each year to prepare for one. Which of the following recovery sites BEST fits these limits?",
+      "choices": [
+        { "id": "a", "text": "Hot site" },
+        { "id": "b", "text": "Warm site" },
+        { "id": "c", "text": "Second active site" },
+        { "id": "d", "text": "Cold site" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["7.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.3",
+        "title": "High Availability",
+        "quote": "",
+        "find": "cold site takes longer to set"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q559" }
+    },
+    {
+      "id": "s-u07-q050",
+      "stem": "On Monday one server stopped when its old PSU wore out, and on Thursday every server stopped when the electricity went out for a minute. Which of the following, used together, would have prevented both failures?",
+      "choices": [
+        { "id": "a", "text": "A generator for the building" },
+        { "id": "b", "text": "A UPS for the server room" },
+        { "id": "c", "text": "Dual network cards in each server" },
+        { "id": "d", "text": "Dual power supplies in each server" },
+        { "id": "e", "text": "A managed PDU in each rack" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["3.4", "3.4.i"],
+      "units": ["7.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.5",
+        "title": "Power Redundancy",
+        "quote": "",
+        "find": "two or more power supply units"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q9" }
+    },
+    {
+      "id": "s-u07-q051",
+      "stem": "A fire forces an embassy to move to its cold site. Which of the following will the IT staff MOST likely have to do FIRST there?",
+      "choices": [
+        { "id": "a", "text": "Load the latest data onto the servers" },
+        { "id": "b", "text": "Set up the equipment that its systems need" },
+        { "id": "c", "text": "Send users to the systems running there" },
+        { "id": "d", "text": "Sign an agreement to use the building" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["7.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.3",
+        "title": "High Availability",
+        "quote": "",
+        "find": "install whatever equipment is required when"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q560" }
+    },
+    {
+      "id": "s-u07-q052",
+      "stem": "During a test of the backup power, a water park's servers run on the UPS for 6 minutes, go dark for 4 minutes, and then run on the generator. Which of the following changes would close the gap?",
+      "choices": [
+        { "id": "a", "text": "A generator that starts sooner" },
+        { "id": "b", "text": "A generator with a larger fuel tank" },
+        { "id": "c", "text": "A PDU in each server rack" },
+        { "id": "d", "text": "A UPS with a longer battery life" },
+        { "id": "e", "text": "A second PSU in each server" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["3.4", "3.4.i"],
+      "units": ["7.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.5",
+        "title": "Power Redundancy",
+        "quote": "",
+        "find": "The UPS must be sized"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B39" }
+    },
+    {
+      "id": "s-u07-q053",
+      "stem": "A customs office must be running again within a day of a disaster, and it can pay up to $10,000 a month. Based on the offers shown, which of the following types of recovery site should it choose?",
+      "exhibit": { "type": "text", "text": "Offer Ready in  Per month\n1     4 minutes   $30,000\n2     10 hours     $8,000\n3     5 weeks      $1,500" },
+      "choices": [
+        { "id": "a", "text": "A warm site" },
+        { "id": "b", "text": "A cold site" },
+        { "id": "c", "text": "A second active site" },
+        { "id": "d", "text": "A hot site" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["7.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.3",
+        "title": "High Availability",
+        "quote": "",
+        "find": "requirement that the latest data set"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q561" }
+    },
+    {
+      "id": "s-u07-q054",
+      "stem": "A ski resort has money for one more purchase for its server room, and its only goal is high availability. Which of the following purchases serves this goal BEST?",
+      "choices": [
+        { "id": "a", "text": "Encryption for the backup drives" },
+        { "id": "b", "text": "A honeypot beside the web server" },
+        { "id": "c", "text": "Wiping software for old drives" },
+        { "id": "d", "text": "A UPS for the main server rack" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.4", "3.4.i"],
+      "units": ["7.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.5",
+        "title": "Power Redundancy",
+        "quote": "",
+        "find": "any interruption to computer services"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C28" }
+    },
+    {
+      "id": "s-u07-q055",
+      "stem": "A company wants to turn its warm site into a hot site. Which of the following changes would do this?",
+      "choices": [
+        { "id": "a", "text": "Running a full recovery drill there twice a year" },
+        { "id": "b", "text": "Installing faster servers and switches there" },
+        { "id": "c", "text": "Keeping its copy of the data current at all times" },
+        { "id": "d", "text": "Moving it closer to the company's main office" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["7.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.3",
+        "title": "High Availability",
+        "quote": "",
+        "find": "kept updated with a live data"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 7.0 Harder Q133" }
+    },
+    {
+      "id": "s-u07-q056",
+      "stem": "The department heads of a safari park meet to talk through what would happen if a flood hit the main office. Which of the following problems is this meeting MOST likely to reveal?",
+      "choices": [
+        { "id": "a", "text": "A backup from last week is damaged" },
+        { "id": "b", "text": "A manager does not know whom to call" },
+        { "id": "c", "text": "A spare server fails to start" },
+        { "id": "d", "text": "A full restore takes longer than planned" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.4", "3.4.g"],
+      "units": ["7.2.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.8",
+        "title": "Testing Resiliency",
+        "quote": "",
+        "find": "knowledge, communication, and coordination gaps"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q569" }
+    },
+    {
+      "id": "s-u07-q057",
+      "stem": "A sea rescue service cannot be offline for more than a few minutes, even if a hurricane shuts down the whole coast. Which of the following describe the second site that it needs?",
+      "choices": [
+        { "id": "a", "text": "A cold site" },
+        { "id": "b", "text": "A site in another region" },
+        { "id": "c", "text": "A warm site" },
+        { "id": "d", "text": "A site on the same coast" },
+        { "id": "e", "text": "A hot site" }
+      ],
+      "answer": ["b", "e"],
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["7.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.3",
+        "title": "High Availability",
+        "quote": "",
+        "find": "hot site can failover almost immediately"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q558" }
+    },
+    {
+      "id": "s-u07-q058",
+      "stem": "A crossword puzzle website has a spare Internet line that should take over by itself whenever the main line goes down. Which of the following would BEST prove that it does?",
+      "choices": [
+        { "id": "a", "text": "Unplugging the main line to see what happens" },
+        { "id": "b", "text": "Comparing its speed with that of the main line" },
+        { "id": "c", "text": "Talking through each step with the whole team" },
+        { "id": "d", "text": "Using it together with the main line for a day" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.4", "3.4.g"],
+      "units": ["7.2.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.8",
+        "title": "Testing Resiliency",
+        "quote": "",
+        "find": "intentionally causing the failure of a"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 7.0 Harder Q138" }
+    },
+    {
+      "id": "s-u07-q059",
+      "stem": "Using one software flaw, an attacker took down all twelve of a company's servers within an hour. Which of the following would BEST have limited the damage?",
+      "choices": [
+        { "id": "a", "text": "Servers split between two distant data centers" },
+        { "id": "b", "text": "Twelve more servers kept as identical spares" },
+        { "id": "c", "text": "A load balancer placed in front of the servers" },
+        { "id": "d", "text": "Servers built on a mix of operating systems" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.4", "3.4.c"],
+      "units": ["7.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.6",
+        "title": "Diversity and Defense in Depth",
+        "quote": "",
+        "find": "other parts of the system remain"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 7.0 Harder Q139" }
+    },
+    {
+      "id": "s-u07-q060",
+      "stem": "A bowling alley must learn whether its new backup server can handle a busy night's lane bookings, but no customer may be kept waiting by the test. Which of the following fits this need BEST?",
+      "choices": [
+        { "id": "a", "text": "Backup audit" },
+        { "id": "b", "text": "Failover test" },
+        { "id": "c", "text": "Parallel processing test" },
+        { "id": "d", "text": "Partial recovery test" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.4", "3.4.g"],
+      "units": ["7.2.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.8",
+        "title": "Testing Resiliency",
+        "quote": "",
+        "find": "running primary and backup systems simultaneously"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 7.0 Harder Q137" }
+    },
+    {
+      "id": "s-u07-q061",
+      "stem": "An emergency aid agency's website was offline for six hours when its cloud provider failed in every region at once. Which of the following would BEST have kept the website open?",
+      "choices": [
+        { "id": "a", "text": "Nightly backups of the website stored at its office" },
+        { "id": "b", "text": "More servers for the website at the same provider" },
+        { "id": "c", "text": "A copy of the website running at another provider" },
+        { "id": "d", "text": "A UPS for all of the equipment in the agency's office" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.4", "3.4.d"],
+      "units": ["7.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.6",
+        "title": "Diversity and Defense in Depth",
+        "quote": "",
+        "find": "using another for backup and disaster"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q562" }
+    },
+    {
+      "id": "s-u07-q062",
+      "stem": "A cyberattack shut down a travel magazine for four days, and the owner expects that another attack will get through some day. Which of the following would BEST shorten the next outage?",
+      "choices": [
+        { "id": "a", "text": "A rule that passwords must be longer" },
+        { "id": "b", "text": "A schedule that gets patches installed sooner" },
+        { "id": "c", "text": "A second site that can take over the work" },
+        { "id": "d", "text": "A filter that stops more suspicious email" },
+        { "id": "e", "text": "A response plan that the staff have practiced" }
+      ],
+      "answer": ["c", "e"],
+      "objectives": ["3.4", "3.4.b", "3.4.g"],
+      "units": ["7.2.8", "7.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.8",
+        "title": "Testing Resiliency",
+        "quote": "",
+        "find": "response procedures may fail to perform"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q8" }
+    },
+    {
+      "id": "s-u07-q063",
+      "stem": "Although a company is happy with its only cloud provider, a manager wants to move some of its systems to a second one. Which of the following is the BEST reason to do this?",
+      "choices": [
+        { "id": "a", "text": "It could leave either provider if prices went up" },
+        { "id": "b", "text": "It could stop making backups of its data" },
+        { "id": "c", "text": "It could manage fewer systems than before" },
+        { "id": "d", "text": "It could hand its security to the new provider" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.4", "3.4.d"],
+      "units": ["7.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.6",
+        "title": "Diversity and Defense in Depth",
+        "quote": "",
+        "find": "independence, reducing the risk of vendor"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 7.0 Harder Q140" }
+    },
+    {
+      "id": "s-u07-q064",
+      "stem": "An unpatched server full of made-up bookings sits on the Internet, and the security team that put it there does nothing when strangers break in. Which of the following is the team's MOST likely goal?",
+      "choices": [
+        { "id": "a", "text": "To try out patches before real servers get them" },
+        { "id": "b", "text": "To practice how its staff respond to a break-in" },
+        { "id": "c", "text": "To check whether its firewall blocks strangers" },
+        { "id": "d", "text": "To learn which methods intruders commonly use" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.g"],
+      "units": ["7.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.7",
+        "title": "Deception Technologies",
+        "quote": "",
+        "find": "gather information about their tactics and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q66" }
+    },
+    {
+      "id": "s-u07-q065",
+      "stem": "No employee has been told about the honeypot on a company's internal network or been given a login for it. Which of the following is the MOST likely explanation when someone signs in to it?",
+      "choices": [
+        { "id": "a", "text": "An intruder is exploring the network" },
+        { "id": "b", "text": "A customer has opened the wrong website" },
+        { "id": "c", "text": "A real server has failed over to it" },
+        { "id": "d", "text": "The nightly backup has started early" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.g"],
+      "units": ["7.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.7",
+        "title": "Deception Technologies",
+        "quote": "",
+        "find": "allow security teams to monitor attacker"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A87" }
+    },
+    {
+      "id": "s-u07-q066",
+      "stem": "With one honeypot already running, an analyst now wants to watch how intruders move from one computer to the next. Which of the following should the analyst set up?",
+      "choices": [
+        { "id": "a", "text": "Honeyfile" },
+        { "id": "b", "text": "Honeynet" },
+        { "id": "c", "text": "Honeytoken" },
+        { "id": "d", "text": "DNS sinkhole" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.g"],
+      "units": ["7.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.7",
+        "title": "Deception Technologies",
+        "quote": "",
+        "find": "honeypots that simulate an entire network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q68" }
+    },
+    {
+      "id": "s-u07-q067",
+      "stem": "In a spot where only an intruder would look, a developer leaves a made-up access key for a cloud account, and any use of it alerts the security team. Which of the following has the developer planted?",
+      "choices": [
+        { "id": "a", "text": "Honeynet" },
+        { "id": "b", "text": "Honeyfile" },
+        { "id": "c", "text": "Honeytoken" },
+        { "id": "d", "text": "Honeypot" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.g"],
+      "units": ["7.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.7",
+        "title": "Deception Technologies",
+        "quote": "",
+        "find": "Honeytokens are false credentials"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q69" }
+    },
+    {
+      "id": "s-u07-q068",
+      "stem": "The organizers of a book prize believe that someone in the office is searching the shared folders for the winner's name. Which of the following would BEST show when this happens?",
+      "choices": [
+        { "id": "a", "text": "A fake file that sends an alert when it is opened" },
+        { "id": "b", "text": "A decoy web server that sends an alert when attacked" },
+        { "id": "c", "text": "A program that sends an alert when a file changes" },
+        { "id": "d", "text": "A filter that sends an alert when a file is emailed" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.g"],
+      "units": ["7.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.2.7",
+        "title": "Deception Technologies",
+        "quote": "",
+        "find": "Honeyfiles are fake files that appear"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 7.0 Harder Q135" }
+    },
+    {
+      "id": "s-u07-q069",
+      "stem": "A driver hit the gas by mistake, and the car went through the glass front of a salsa maker's shop. Which of the following would BEST have prevented this and still let customers walk up from every side?",
+      "choices": [
+        { "id": "a", "text": "Fencing" },
+        { "id": "b", "text": "Lighting" },
+        { "id": "c", "text": "Video surveillance" },
+        { "id": "d", "text": "Bollards" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.3.2",
+        "title": "Site Layout, Fencing, and Lighting",
+        "quote": "",
+        "find": "preventing vehicles from entering restricted areas"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q60" }
+    },
+    {
+      "id": "s-u07-q070",
+      "stem": "A farmers market puts bollards around its busy square. Which of the following needs can they meet?",
+      "choices": [
+        { "id": "a", "text": "Keep thieves from climbing in at night" },
+        { "id": "b", "text": "Let a delivery truck in early each morning" },
+        { "id": "c", "text": "Fit in with the statues that stand there" },
+        { "id": "d", "text": "Check the badge of each stall owner" },
+        { "id": "e", "text": "Keep a runaway car away from the shoppers" }
+      ],
+      "answer": ["b", "c", "e"],
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.3.2",
+        "title": "Site Layout, Fencing, and Lighting",
+        "quote": "",
+        "find": "models can be raised or lowered"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q58" }
+    },
+    {
+      "id": "s-u07-q071",
+      "stem": "By day, hikers wander out of the woods into a bell maker's yard, and delivery trucks park right against its walls. Which of the following should the company add to stop both problems?",
+      "choices": [
+        { "id": "a", "text": "Fencing" },
+        { "id": "b", "text": "Access control vestibule" },
+        { "id": "c", "text": "Motion detection alarm" },
+        { "id": "d", "text": "Bollards" },
+        { "id": "e", "text": "Lighting" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.3.2",
+        "title": "Site Layout, Fencing, and Lighting",
+        "quote": "",
+        "find": "channel people through defined entry"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C82" }
+    },
+    {
+      "id": "s-u07-q072",
+      "stem": "A lavender farm needs a fence that is hard to get past, and the guards who walk the grounds at night must be able to see anyone who tries. Which of the following fences would BEST meet both needs?",
+      "choices": [
+        { "id": "a", "text": "Tall steel mesh topped with razor wire" },
+        { "id": "b", "text": "Solid steel panels topped with razor wire" },
+        { "id": "c", "text": "Waist-high steel mesh with a locked gate" },
+        { "id": "d", "text": "Tall plastic netting on wooden posts" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.3.2",
+        "title": "Site Layout, Fencing, and Lighting",
+        "quote": "",
+        "find": "so guards can see any attempt"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q62" }
+    },
+    {
+      "id": "s-u07-q073",
+      "stem": "After strong lamps went up beside the cameras at a pumpkin farm's gate, faces show as white spots in the video, and the path behind the gate looks black. Which of the following would BEST fix the picture?",
+      "choices": [
+        { "id": "a", "text": "Put stronger bulbs in all of the lamps" },
+        { "id": "b", "text": "Add two more cameras close to the gate" },
+        { "id": "c", "text": "Aim the lamps so that the light is even" },
+        { "id": "d", "text": "Turn the lamps on an hour earlier" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.3.2",
+        "title": "Site Layout, Fencing, and Lighting",
+        "quote": "",
+        "find": "avoid areas of shadow"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 7.0 Q160" }
+    },
+    {
+      "id": "s-u07-q074",
+      "stem": "A badge opens the side door of a drum maker's workshop, but two or three people often walk in before the door swings shut. Which of the following would BEST make sure that only the badge holder gets in?",
+      "choices": [
+        { "id": "a", "text": "Biometric lock" },
+        { "id": "b", "text": "Access control vestibule" },
+        { "id": "c", "text": "Fencing" },
+        { "id": "d", "text": "Motion detection alarm" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.3.3",
+        "title": "Gateways and Locks",
+        "quote": "",
+        "find": "guarantees only one person can enter"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A27" }
+    },
+    {
+      "id": "s-u07-q075",
+      "stem": "A delivery box keeps the outer door of an access control vestibule from closing while a worker is inside. Which of the following happens when the worker holds a badge up to the inner door's reader?",
+      "choices": [
+        { "id": "a", "text": "The inner door opens, and an alarm warns about the box" },
+        { "id": "b", "text": "The inner door opens after a delay of a few seconds" },
+        { "id": "c", "text": "The inner door stays locked until a second badge is used" },
+        { "id": "d", "text": "The inner door stays locked until the box is moved" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.3.3",
+        "title": "Gateways and Locks",
+        "quote": "",
+        "find": "only when the first door is"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 7.0 Q167" }
+    },
+    {
+      "id": "s-u07-q076",
+      "stem": "Temporary workers at a granola maker may open the packing room but not the recipe lab beside it, and lab staff must see at a glance who belongs there. Which of the following would BEST meet both needs?",
+      "choices": [
+        { "id": "a", "text": "Access badges" },
+        { "id": "b", "text": "Video surveillance" },
+        { "id": "c", "text": "Access control vestibule" },
+        { "id": "d", "text": "Motion sensors" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.3.3",
+        "title": "Gateways and Locks",
+        "quote": "",
+        "find": "serve as a form of identification"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q63" }
+    },
+    {
+      "id": "s-u07-q077",
+      "stem": "After dark, strangers come to a horse farm's gate with all sorts of stories: a flat tire, a lost dog, a wrong turn. Which of the following controls would handle these visits BEST?",
+      "choices": [
+        { "id": "a", "text": "Video surveillance" },
+        { "id": "b", "text": "Access control vestibule" },
+        { "id": "c", "text": "Security guard" },
+        { "id": "d", "text": "Access badge" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.3.4",
+        "title": "Security Guards and Cameras",
+        "quote": "",
+        "find": "knowledge and intuition to potential security"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 7.0 Harder Q168" }
+    },
+    {
+      "id": "s-u07-q078",
+      "stem": "Cameras recorded a theft at a candle factory from start to finish, yet nobody acted until the next morning. Which of the following changes would MOST likely have brought a faster response?",
+      "choices": [
+        { "id": "a", "text": "Keeping the recorded video for a longer time" },
+        { "id": "b", "text": "Assigning staff to watch the live video" },
+        { "id": "c", "text": "Adding cameras to cover more of the building" },
+        { "id": "d", "text": "Replacing the cameras with sharper models" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.3.4",
+        "title": "Security Guards and Cameras",
+        "quote": "",
+        "find": "monitor the camera feeds"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 7.0 Q176" }
+    },
+    {
+      "id": "s-u07-q079",
+      "stem": "Each morning, the sun warms a patch of floor in a wind chime maker's empty showroom, and the motion alarm goes off. Which of the following types of sensor is the alarm MOST likely using?",
+      "choices": [
+        { "id": "a", "text": "Ultrasonic" },
+        { "id": "b", "text": "Pressure" },
+        { "id": "c", "text": "Infrared" },
+        { "id": "d", "text": "Microwave" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.3.5",
+        "title": "Alarm Systems and Sensors",
+        "quote": "",
+        "find": "They detect changes in heat"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q59" }
+    },
+    {
+      "id": "s-u07-q080",
+      "stem": "People walk past a glass case in a music box maker's shop all day long. Which of the following would BEST sound an alarm only when someone stands within arm's reach of it?",
+      "choices": [
+        { "id": "a", "text": "Microwave sensors" },
+        { "id": "b", "text": "Video surveillance" },
+        { "id": "c", "text": "Access badges" },
+        { "id": "d", "text": "Pressure sensors" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.3.5",
+        "title": "Alarm Systems and Sensors",
+        "quote": "",
+        "find": "mats and are activated by weight"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q64" }
+    },
+    {
+      "id": "s-u07-q081",
+      "stem": "Before ordering a detector, a security manager reads the data sheet shown. Which of the following does the data sheet describe?",
+      "exhibit": { "type": "text", "text": "Model     Tarn 40\nDetects   Motion\nUse       Large open lots\nSends     Radio pulses\nMeasures  Pulses that\n          bounce back" },
+      "choices": [
+        { "id": "a", "text": "Microwave sensor" },
+        { "id": "b", "text": "Infrared sensor" },
+        { "id": "c", "text": "Ultrasonic sensor" },
+        { "id": "d", "text": "Circuit alarm" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.3.5",
+        "title": "Alarm Systems and Sensors",
+        "quote": "",
+        "find": "measure the reflection off a moving"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C64" }
+    },
+    {
+      "id": "s-u07-q082",
+      "stem": "The dogs at a sheep farm became restless when a new detector went up in the barn, although the workers hear nothing from it. Which of the following did the farm MOST likely install?",
+      "choices": [
+        { "id": "a", "text": "Infrared sensor" },
+        { "id": "b", "text": "Ultrasonic sensor" },
+        { "id": "c", "text": "Pressure sensor" },
+        { "id": "d", "text": "Noise detector" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.3.5",
+        "title": "Alarm Systems and Sensors",
+        "quote": "",
+        "find": "above the range of human hearing"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 7.0 Q183" }
+    },
+    {
+      "id": "s-u07-q083",
+      "stem": "Anyone who gets past the front desk of a broom maker can walk straight to the server room. Which of the following would BEST close this gap?",
+      "choices": [
+        { "id": "a", "text": "Add a stricter check at each inner door" },
+        { "id": "b", "text": "Put a much stronger lock on the front door" },
+        { "id": "c", "text": "Place a camera in the hall to the server room" },
+        { "id": "d", "text": "Post a sign that bars visitors from that room" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.3.1",
+        "title": "Physical Security Controls",
+        "quote": "",
+        "find": "each zone should be increasingly restrictive"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 7.0 Q23" }
+    },
+    {
+      "id": "s-u07-q084",
+      "stem": "To save money, a company wants to switch off the lamps around its building at night. Which of the following controls would this weaken MOST?",
+      "choices": [
+        { "id": "a", "text": "Bollards" },
+        { "id": "b", "text": "Pressure sensors" },
+        { "id": "c", "text": "Access badges" },
+        { "id": "d", "text": "Video surveillance" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.3.2",
+        "title": "Site Layout, Fencing, and Lighting",
+        "quote": "",
+        "find": "surveillance (whether by camera or guard)"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A2" }
+    }
+  ]
+}

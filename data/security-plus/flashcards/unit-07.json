@@ -1,0 +1,438 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-07", "title": "Unit 7.0 Explain Resiliency and Site Security Concepts", "reviewed": false, "notes": "Needs revision: written hands-off; Mr. Flauto has not checked it yet." },
+  "flashcards": [
+    {
+      "id": "s-u07-f001",
+      "term": "Acquisition/procurement process (assets)",
+      "definition": "Choosing and buying hardware and software with security in mind: strong built-in protections and reputable vendors with ongoing support.",
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["7.1.1"],
+      "reference": { "source": "certmaster", "section": "7.1.1", "title": "Asset Tracking" }
+    },
+    {
+      "id": "s-u07-f002",
+      "term": "Ownership (asset ownership)",
+      "definition": "Making a specific person or team accountable for an asset's security, maintenance, and ongoing management.",
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["7.1.1"],
+      "reference": { "source": "certmaster", "section": "7.1.1", "title": "Asset Tracking" }
+    },
+    {
+      "id": "s-u07-f003",
+      "term": "Classification (asset classification)",
+      "definition": "Sorting assets by how valuable, sensitive, or critical they are, so each group consistently gets the security controls it needs.",
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["7.1.1"],
+      "reference": { "source": "certmaster", "section": "7.1.1", "title": "Asset Tracking" }
+    },
+    {
+      "id": "s-u07-f004",
+      "term": "Monitoring/asset tracking",
+      "definition": "The ongoing part of managing hardware, software, and data: listing every item and watching its performance, security, and use.",
+      "objectives": ["4.2", "4.2.c"],
+      "units": ["7.1.1"],
+      "reference": { "source": "certmaster", "section": "7.1.1", "title": "Asset Tracking" }
+    },
+    {
+      "id": "s-u07-f005",
+      "term": "Inventory (asset inventory)",
+      "definition": "The complete, regularly updated list of an organization's assets, with each one's location, owner, and status.",
+      "objectives": ["4.2", "4.2.c"],
+      "units": ["7.1.1"],
+      "reference": { "source": "certmaster", "section": "7.1.1", "title": "Asset Tracking" }
+    },
+    {
+      "id": "s-u07-f006",
+      "term": "Enumeration (asset enumeration)",
+      "definition": "Finding each asset and recording its details, such as make, model, and serial number, to build and update the inventory.",
+      "objectives": ["4.2", "4.2.c"],
+      "units": ["7.1.1"],
+      "reference": { "source": "certmaster", "section": "7.1.1", "title": "Asset Tracking" }
+    },
+    {
+      "id": "s-u07-f007",
+      "term": "Sanitization",
+      "definition": "Permanently removing sensitive data from a storage device, such as by wiping, so the device can safely be reused or donated.",
+      "objectives": ["4.2", "4.2.d"],
+      "units": ["7.1.5"],
+      "reference": { "source": "certmaster", "section": "7.1.5", "title": "Secure Data Destruction" }
+    },
+    {
+      "id": "s-u07-f008",
+      "term": "Destruction (of storage media)",
+      "definition": "Shredding, crushing, or incinerating a device that holds data, so neither the device nor its data can ever be used again.",
+      "objectives": ["4.2", "4.2.d"],
+      "units": ["7.1.5"],
+      "reference": { "source": "certmaster", "section": "7.1.5", "title": "Secure Data Destruction" }
+    },
+    {
+      "id": "s-u07-f009",
+      "term": "Certification (of data destruction)",
+      "definition": "Documented proof, often from an outside company, that a device was securely wiped or shredded to meet industry standards and regulations.",
+      "objectives": ["4.2", "4.2.d"],
+      "units": ["7.1.5"],
+      "reference": { "source": "certmaster", "section": "7.1.5", "title": "Secure Data Destruction" }
+    },
+    {
+      "id": "s-u07-f010",
+      "term": "Data retention",
+      "definition": "Keeping information for as long as the organization's policies and outside regulations require, and destroying it only after that.",
+      "objectives": ["4.2", "4.2.d"],
+      "units": ["7.1.5"],
+      "reference": { "source": "certmaster", "section": "7.1.5", "title": "Secure Data Destruction" }
+    },
+    {
+      "id": "s-u07-f011",
+      "term": "High availability (HA)",
+      "definition": "Keeping systems up and reachable with as little downtime as possible, using redundancy such as load balancing and clustering.",
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["7.2.3"],
+      "reference": { "source": "certmaster", "section": "7.2.3", "title": "High Availability" }
+    },
+    {
+      "id": "s-u07-f012",
+      "term": "Load balancing",
+      "definition": "Spreading client requests across a pool of servers that each work independently, generally to manage web traffic.",
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["7.2.4"],
+      "reference": { "source": "certmaster", "section": "7.2.4", "title": "Clustering" }
+    },
+    {
+      "id": "s-u07-f013",
+      "term": "Clustering",
+      "definition": "Linking redundant servers that share data, so clients see them as one server; if one stops working, another takes its connections.",
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["7.2.4"],
+      "reference": { "source": "certmaster", "section": "7.2.4", "title": "Clustering" }
+    },
+    {
+      "id": "s-u07-f014",
+      "term": "Hot site",
+      "definition": "A recovery location with working computers and live, up-to-date data, so it can take over almost immediately.",
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["7.2.3"],
+      "reference": { "source": "certmaster", "section": "7.2.3", "title": "High Availability" }
+    },
+    {
+      "id": "s-u07-f015",
+      "term": "Warm site",
+      "definition": "A recovery location with equipment already in place, but the latest data must be loaded before it can take over.",
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["7.2.3"],
+      "reference": { "source": "certmaster", "section": "7.2.3", "title": "High Availability" }
+    },
+    {
+      "id": "s-u07-f016",
+      "term": "Cold site",
+      "definition": "A recovery location that may be just an empty building where equipment must still be installed, so it takes the longest to set up.",
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["7.2.3"],
+      "reference": { "source": "certmaster", "section": "7.2.3", "title": "High Availability" }
+    },
+    {
+      "id": "s-u07-f017",
+      "term": "Geographic dispersion",
+      "definition": "Placing recovery sites in locations far enough apart that a single regional disaster is unlikely to affect all of them.",
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["7.2.3"],
+      "reference": { "source": "certmaster", "section": "7.2.3", "title": "High Availability" }
+    },
+    {
+      "id": "s-u07-f018",
+      "term": "Platform diversity",
+      "definition": "Using a mix of operating systems, hardware, and software, so one vulnerability or attack is less likely to affect everything.",
+      "objectives": ["3.4", "3.4.c"],
+      "units": ["7.2.6"],
+      "reference": { "source": "certmaster", "section": "7.2.6", "title": "Diversity and Defense in Depth" }
+    },
+    {
+      "id": "s-u07-f019",
+      "term": "Multi-cloud systems",
+      "definition": "Spreading workloads across several online hosting providers, so a breach or outage at one is less likely to take everything down.",
+      "objectives": ["3.4", "3.4.d"],
+      "units": ["7.2.6"],
+      "reference": { "source": "certmaster", "section": "7.2.6", "title": "Diversity and Defense in Depth" }
+    },
+    {
+      "id": "s-u07-f020",
+      "term": "Continuity of operations (COOP)",
+      "definition": "Keeping an organization's critical functions going during a disruption, or quickly resuming them: the immediate, short-term response.",
+      "objectives": ["3.4", "3.4.e"],
+      "units": ["7.2.1"],
+      "reference": { "source": "certmaster", "section": "7.2.1", "title": "Continuity of Operations" }
+    },
+    {
+      "id": "s-u07-f021",
+      "term": "Capacity planning",
+      "definition": "Forecasting the people, technology, and infrastructure an organization will need to keep up with growth and changes in demand.",
+      "objectives": ["3.4", "3.4.f"],
+      "units": ["7.2.1"],
+      "reference": { "source": "certmaster", "section": "7.2.1", "title": "Continuity of Operations" }
+    },
+    {
+      "id": "s-u07-f022",
+      "term": "People (capacity planning)",
+      "definition": "The area of capacity planning that covers staff: how many there are, what skills they have, and whether to train or hire more.",
+      "objectives": ["3.4", "3.4.f"],
+      "units": ["7.2.1"],
+      "reference": { "source": "certmaster", "section": "7.2.1", "title": "Continuity of Operations" }
+    },
+    {
+      "id": "s-u07-f023",
+      "term": "Technology (capacity planning)",
+      "definition": "The area of capacity planning that covers hardware, software, and network resources, not the buildings that house them.",
+      "objectives": ["3.4", "3.4.f"],
+      "units": ["7.2.1"],
+      "reference": { "source": "certmaster", "section": "7.2.1", "title": "Continuity of Operations" }
+    },
+    {
+      "id": "s-u07-f024",
+      "term": "Infrastructure (capacity planning)",
+      "definition": "The area of capacity planning that covers buildings such as datacenters and offices, plus their power, cooling, and connectivity.",
+      "objectives": ["3.4", "3.4.f"],
+      "units": ["7.2.1"],
+      "reference": { "source": "certmaster", "section": "7.2.1", "title": "Continuity of Operations" }
+    },
+    {
+      "id": "s-u07-f025",
+      "term": "Fail over (failover test)",
+      "definition": "Taking down the primary system on purpose to check that work moves automatically to the secondary, redundant one.",
+      "objectives": ["3.4", "3.4.g"],
+      "units": ["7.2.8"],
+      "reference": { "source": "certmaster", "section": "7.2.8", "title": "Testing Resiliency" }
+    },
+    {
+      "id": "s-u07-f026",
+      "term": "Simulation (resilience testing)",
+      "definition": "A controlled experiment that copies a real event, such as a cyberattack, to see how systems and staff respond under realistic conditions.",
+      "objectives": ["3.4", "3.4.g"],
+      "units": ["7.2.8"],
+      "reference": { "source": "certmaster", "section": "7.2.8", "title": "Testing Resiliency" }
+    },
+    {
+      "id": "s-u07-f027",
+      "term": "Parallel processing (parallel processing test)",
+      "definition": "Running the backup system at the same time as the primary, without disrupting normal work, to check that it can handle the same workload.",
+      "objectives": ["3.4", "3.4.g"],
+      "units": ["7.2.8"],
+      "reference": { "source": "certmaster", "section": "7.2.8", "title": "Testing Resiliency" }
+    },
+    {
+      "id": "s-u07-f028",
+      "term": "Backups",
+      "definition": "Copies of important data, stored securely as a safety net against hardware failure, corruption, or cyberattacks such as ransomware.",
+      "objectives": ["3.4", "3.4.h"],
+      "units": ["7.1.3"],
+      "reference": { "source": "certmaster", "section": "7.1.3", "title": "Data Backups" }
+    },
+    {
+      "id": "s-u07-f029",
+      "term": "On-site backup",
+      "definition": "A copy of data kept in the same location as the systems it protects, so it can be reached and restored quickly after data loss.",
+      "objectives": ["3.4", "3.4.h"],
+      "units": ["7.1.3"],
+      "reference": { "source": "certmaster", "section": "7.1.3", "title": "Data Backups" }
+    },
+    {
+      "id": "s-u07-f030",
+      "term": "Off-site backup",
+      "definition": "A copy of data kept at a remote location, so it survives a natural disaster, theft, or other physical threat to the local systems.",
+      "objectives": ["3.4", "3.4.h"],
+      "units": ["7.1.3"],
+      "reference": { "source": "certmaster", "section": "7.1.3", "title": "Data Backups" }
+    },
+    {
+      "id": "s-u07-f031",
+      "term": "Frequency (backup frequency)",
+      "definition": "How often backups are made: more often for data that changes a lot or falls under strict regulations, less often for stable data.",
+      "objectives": ["3.4", "3.4.h"],
+      "units": ["7.1.3"],
+      "reference": { "source": "certmaster", "section": "7.1.3", "title": "Data Backups" }
+    },
+    {
+      "id": "s-u07-f032",
+      "term": "Encryption (backup encryption)",
+      "definition": "Making backups unreadable to anyone without the right key, so sensitive data stays protected even if a copy is stolen.",
+      "objectives": ["3.4", "3.4.h"],
+      "units": ["7.1.4"],
+      "reference": { "source": "certmaster", "section": "7.1.4", "title": "Advanced Data Protection" }
+    },
+    {
+      "id": "s-u07-f033",
+      "term": "Snapshots",
+      "definition": "Captures of a system's state at one point in time, such as a virtual machine's, so it can be rolled back if something goes wrong later.",
+      "objectives": ["3.4", "3.4.h"],
+      "units": ["7.1.4"],
+      "reference": { "source": "certmaster", "section": "7.1.4", "title": "Advanced Data Protection" }
+    },
+    {
+      "id": "s-u07-f034",
+      "term": "Recovery (backup recovery)",
+      "definition": "Restoring files or a whole system from a backup after data is lost.",
+      "objectives": ["3.4", "3.4.h"],
+      "units": ["7.1.3"],
+      "reference": { "source": "certmaster", "section": "7.1.3", "title": "Data Backups" }
+    },
+    {
+      "id": "s-u07-f035",
+      "term": "Replication",
+      "definition": "Keeping identical copies of data on other storage systems or at other locations, updated automatically as the original changes.",
+      "objectives": ["3.4", "3.4.h"],
+      "units": ["7.1.4"],
+      "reference": { "source": "certmaster", "section": "7.1.4", "title": "Advanced Data Protection" }
+    },
+    {
+      "id": "s-u07-f036",
+      "term": "Journaling",
+      "definition": "Recording data changes in a separate log, so after a crash the system can undo incomplete ones or replay those made since the last backup.",
+      "objectives": ["3.4", "3.4.h"],
+      "units": ["7.1.4"],
+      "reference": { "source": "certmaster", "section": "7.1.4", "title": "Advanced Data Protection" }
+    },
+    {
+      "id": "s-u07-f037",
+      "term": "Generators",
+      "definition": "Fuel-burning machines that can power a whole building, often for days, but cannot come online fast enough to cover the start of an outage.",
+      "objectives": ["3.4", "3.4.i"],
+      "units": ["7.2.5"],
+      "reference": { "source": "certmaster", "section": "7.2.5", "title": "Power Redundancy" }
+    },
+    {
+      "id": "s-u07-f038",
+      "term": "Uninterruptible power supply (UPS)",
+      "definition": "Batteries that keep equipment running for minutes or hours in an outage, until a generator takes over or systems are shut down properly.",
+      "objectives": ["3.4", "3.4.i"],
+      "units": ["7.2.5"],
+      "reference": { "source": "certmaster", "section": "7.2.5", "title": "Power Redundancy" }
+    },
+    {
+      "id": "s-u07-f039",
+      "term": "Bollards",
+      "definition": "Short, sturdy posts set at intervals around an entrance or perimeter to keep vehicles from driving into a restricted area.",
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.2"],
+      "reference": { "source": "certmaster", "section": "7.3.2", "title": "Site Layout, Fencing, and Lighting" }
+    },
+    {
+      "id": "s-u07-f040",
+      "term": "Access control vestibule",
+      "definition": "Two interlocking doors that let one person through at a time: the second opens only after the first is shut, which prevents tailgating.",
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.3"],
+      "reference": { "source": "certmaster", "section": "7.3.3", "title": "Gateways and Locks" }
+    },
+    {
+      "id": "s-u07-f041",
+      "term": "Fencing",
+      "definition": "A tall barrier around a building that is hard to cut or climb, yet see-through so guards can spot anyone trying to get past it.",
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.2"],
+      "reference": { "source": "certmaster", "section": "7.3.2", "title": "Site Layout, Fencing, and Lighting" }
+    },
+    {
+      "id": "s-u07-f042",
+      "term": "Video surveillance",
+      "definition": "Cameras that watch and record movement; cheaper than posting guards at every gateway, but with slower response times.",
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.4"],
+      "reference": { "source": "certmaster", "section": "7.3.4", "title": "Security Guards and Cameras" }
+    },
+    {
+      "id": "s-u07-f043",
+      "term": "Security guard",
+      "definition": "A person posted at a location who checks ID, allows or denies entry, and uses judgment; a strong deterrent, but expensive.",
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.4"],
+      "reference": { "source": "certmaster", "section": "7.3.4", "title": "Security Guards and Cameras" }
+    },
+    {
+      "id": "s-u07-f044",
+      "term": "Access badge",
+      "definition": "A plastic card, issued in place of a key, that is swiped or tapped at a reader to unlock a door and shows the holder's name and photo.",
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.3"],
+      "reference": { "source": "certmaster", "section": "7.3.3", "title": "Gateways and Locks" }
+    },
+    {
+      "id": "s-u07-f045",
+      "term": "Lighting",
+      "definition": "Brightening an area at night so people feel safe, intruders are discouraged, and cameras and guards can see more easily.",
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.2"],
+      "reference": { "source": "certmaster", "section": "7.3.2", "title": "Site Layout, Fencing, and Lighting" }
+    },
+    {
+      "id": "s-u07-f046",
+      "term": "Infrared sensor",
+      "definition": "A motion detector that picks up changes in heat patterns, such as those caused by a person moving through the area.",
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.5"],
+      "reference": { "source": "certmaster", "section": "7.3.5", "title": "Alarm Systems and Sensors" }
+    },
+    {
+      "id": "s-u07-f047",
+      "term": "Pressure sensor",
+      "definition": "A detector installed inside a floor or mat that is set off by weight, such as when an intruder steps on it.",
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.5"],
+      "reference": { "source": "certmaster", "section": "7.3.5", "title": "Alarm Systems and Sensors" }
+    },
+    {
+      "id": "s-u07-f048",
+      "term": "Microwave sensor",
+      "definition": "A motion detector that sends out radio pulses and measures their reflection off a moving object; useful in large outdoor areas.",
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.5"],
+      "reference": { "source": "certmaster", "section": "7.3.5", "title": "Alarm Systems and Sensors" }
+    },
+    {
+      "id": "s-u07-f049",
+      "term": "Ultrasonic sensor",
+      "definition": "A detector that sends out sound waves too high for people to hear and measures how long they take to bounce back from an object.",
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["7.3.5"],
+      "reference": { "source": "certmaster", "section": "7.3.5", "title": "Alarm Systems and Sensors" }
+    },
+    {
+      "id": "s-u07-f050",
+      "term": "Deception and disruption technology",
+      "definition": "Decoy systems, networks, files, and credentials used to detect attackers, learn their methods, and raise the cost of an attack.",
+      "objectives": ["1.2", "1.2.g"],
+      "units": ["7.2.7"],
+      "reference": { "source": "certmaster", "section": "7.2.7", "title": "Deception Technologies" }
+    },
+    {
+      "id": "s-u07-f051",
+      "term": "Honeypot",
+      "definition": "A single decoy system that mimics a real one, so the security team can watch attackers and learn about their tactics and tools.",
+      "objectives": ["1.2", "1.2.g"],
+      "units": ["7.2.7"],
+      "reference": { "source": "certmaster", "section": "7.2.7", "title": "Deception Technologies" }
+    },
+    {
+      "id": "s-u07-f052",
+      "term": "Honeynet",
+      "definition": "Several connected decoy systems that together give attackers a larger, more realistic environment to explore than a single decoy.",
+      "objectives": ["1.2", "1.2.g"],
+      "units": ["7.2.7"],
+      "reference": { "source": "certmaster", "section": "7.2.7", "title": "Deception Technologies" }
+    },
+    {
+      "id": "s-u07-f053",
+      "term": "Honeyfile",
+      "definition": "A fake document that appears to hold sensitive information, used to catch anyone who tries to open or steal it.",
+      "objectives": ["1.2", "1.2.g"],
+      "units": ["7.2.7"],
+      "reference": { "source": "certmaster", "section": "7.2.7", "title": "Deception Technologies" }
+    },
+    {
+      "id": "s-u07-f054",
+      "term": "Honeytoken",
+      "definition": "False login credentials or other fake data planted to distract attackers, set off alerts, and show what the attackers are doing.",
+      "objectives": ["1.2", "1.2.g"],
+      "units": ["7.2.7"],
+      "reference": { "source": "certmaster", "section": "7.2.7", "title": "Deception Technologies" }
+    }
+  ]
+}
