@@ -1,0 +1,374 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-03", "title": "Unit 3.0 Explain Cryptographic Solutions", "reviewed": false, "notes": "Needs revision: written hands-off; Mr. Flauto has not checked it yet." },
+  "flashcards": [
+    {
+      "id": "s-u03-f001",
+      "term": "PKI (public key infrastructure)",
+      "definition": "The whole system of authorities and certificates that proves the owner of a key pair is who they claim to be.",
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["3.2.1"],
+      "reference": { "source": "certmaster", "section": "3.2.1", "title": "Certificate Authorities" }
+    },
+    {
+      "id": "s-u03-f002",
+      "term": "Public key",
+      "definition": "The half of a key pair the owner can give to anyone: others use it to encrypt messages to the owner, but it cannot decrypt them.",
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["3.1.4"],
+      "reference": { "source": "certmaster", "section": "3.1.4", "title": "Asymmetric Encryption" }
+    },
+    {
+      "id": "s-u03-f003",
+      "term": "Private key",
+      "definition": "The half of a key pair its owner keeps secret; it is the only key that can decrypt a message encrypted with the other half.",
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["3.1.4"],
+      "reference": { "source": "certmaster", "section": "3.1.4", "title": "Asymmetric Encryption" }
+    },
+    {
+      "id": "s-u03-f004",
+      "term": "Key escrow",
+      "definition": "Keeping a copy of a key with an independent third party, so encrypted data can still be recovered if the key is lost or damaged.",
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["3.2.9"],
+      "reference": { "source": "certmaster", "section": "3.2.9", "title": "Key Escrow" }
+    },
+    {
+      "id": "s-u03-f005",
+      "term": "Encryption",
+      "definition": "Scrambling data so only someone with the right key can read it, which keeps it confidential even if it is stolen or intercepted.",
+      "objectives": ["1.4", "1.4.b", "3.3", "3.3.d"],
+      "units": ["3.3.1"],
+      "reference": { "source": "certmaster", "section": "3.3.1", "title": "Encryption Supporting Confidentiality" }
+    },
+    {
+      "id": "s-u03-f006",
+      "term": "Full-disk encryption (FDE)",
+      "definition": "Encrypts everything on a storage device, even free space and metadata, mainly to protect the data if the device is physically stolen.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.3.2"],
+      "reference": { "source": "certmaster", "section": "3.3.2", "title": "Disk and File Encryption" }
+    },
+    {
+      "id": "s-u03-f007",
+      "term": "Partition encryption",
+      "definition": "Encrypts only chosen logical sections of a drive, such as the one holding data, and can leave the boot and system sections unencrypted.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.3.2"],
+      "reference": { "source": "certmaster", "section": "3.3.2", "title": "Disk and File Encryption" }
+    },
+    {
+      "id": "s-u03-f008",
+      "term": "File encryption",
+      "definition": "Software that encrypts individual documents or folders, instead of everything on a drive or in one of its sections.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.3.2"],
+      "reference": { "source": "certmaster", "section": "3.3.2", "title": "Disk and File Encryption" }
+    },
+    {
+      "id": "s-u03-f009",
+      "term": "Volume encryption",
+      "definition": "Software that encrypts any storage the OS sees as one file system, whether a removable disk, part of a drive, or a RAID array.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.3.2"],
+      "reference": { "source": "certmaster", "section": "3.3.2", "title": "Disk and File Encryption" }
+    },
+    {
+      "id": "s-u03-f010",
+      "term": "Database encryption (database-level encryption)",
+      "definition": "Encrypts every table and log as it is written to disk, then decrypts the data as it is loaded back into memory.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.3.3"],
+      "reference": { "source": "certmaster", "section": "3.3.3", "title": "Database Encryption" }
+    },
+    {
+      "id": "s-u03-f011",
+      "term": "Record encryption (record-level encryption)",
+      "definition": "Encrypts each row of a table with its own key pair, such as one pair per customer, for finer control over how the data is accessed.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.3.3"],
+      "reference": { "source": "certmaster", "section": "3.3.3", "title": "Database Encryption" }
+    },
+    {
+      "id": "s-u03-f012",
+      "term": "Transport/communication encryption",
+      "definition": "Encrypts data while it crosses a network: for example, WPA for Wi-Fi, IPsec for a VPN, and TLS for web and email data.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.3.4"],
+      "reference": { "source": "certmaster", "section": "3.3.4", "title": "Transport Encryption and Key Exchange" }
+    },
+    {
+      "id": "s-u03-f013",
+      "term": "Asymmetric encryption",
+      "definition": "Uses two related keys, one to encrypt and the other to decrypt. It takes a lot of computing, so it does not suit large amounts of data.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.1.4"],
+      "reference": { "source": "certmaster", "section": "3.1.4", "title": "Asymmetric Encryption" }
+    },
+    {
+      "id": "s-u03-f014",
+      "term": "Symmetric encryption",
+      "definition": "Uses the same secret key to encrypt and decrypt. It is fast, so it suits large amounts of data, but sharing the key safely is hard.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.1.2"],
+      "reference": { "source": "certmaster", "section": "3.1.2", "title": "Symmetric Encryption" }
+    },
+    {
+      "id": "s-u03-f015",
+      "term": "Key exchange",
+      "definition": "A safe way for a sender and recipient to share a secret session key over a network, such as encrypting it with the recipient's public key.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.3.4"],
+      "reference": { "source": "certmaster", "section": "3.3.4", "title": "Transport Encryption and Key Exchange" }
+    },
+    {
+      "id": "s-u03-f016",
+      "term": "Algorithm (cipher)",
+      "definition": "The method for encrypting and decrypting messages; even someone who knows it cannot read a message without the key.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.1.1", "3.1.3"],
+      "reference": { "source": "certmaster", "section": "3.1.1", "title": "Cryptographic Concepts" }
+    },
+    {
+      "id": "s-u03-f017",
+      "term": "AES (Advanced Encryption Standard)",
+      "definition": "The most widely used symmetric cipher, fast enough to protect large amounts of data, such as files and network traffic.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.1.3", "3.3.1"],
+      "reference": { "source": "certmaster", "section": "3.1.3", "title": "Key Length" }
+    },
+    {
+      "id": "s-u03-f018",
+      "term": "RSA (Rivest, Shamir, Adleman)",
+      "definition": "An asymmetric cipher that needs a far longer private key than ECC to reach the same level of security.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.1.4"],
+      "reference": { "source": "certmaster", "section": "3.1.4", "title": "Asymmetric Encryption" }
+    },
+    {
+      "id": "s-u03-f019",
+      "term": "ECC (Elliptic Curve Cryptography)",
+      "definition": "An asymmetric cipher that reaches the same level of security as RSA with a much shorter private key.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.1.4"],
+      "reference": { "source": "certmaster", "section": "3.1.4", "title": "Asymmetric Encryption" }
+    },
+    {
+      "id": "s-u03-f020",
+      "term": "Key length",
+      "definition": "How many bits a key has. More bits give more possible values, so the key is harder to brute force but takes more computing.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.1.3"],
+      "reference": { "source": "certmaster", "section": "3.1.3", "title": "Key Length" }
+    },
+    {
+      "id": "s-u03-f021",
+      "term": "TPM (Trusted Platform Module)",
+      "definition": "A cryptoprocessor built into one computer, such as a laptop, that creates and stores its keys and validates the computer's security.",
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["3.2.8"],
+      "reference": { "source": "certmaster", "section": "3.2.8", "title": "Cryptoprocessors and Secure Enclaves" }
+    },
+    {
+      "id": "s-u03-f022",
+      "term": "HSM (hardware security module)",
+      "definition": "A separate or removable cryptoprocessor, such as a rack appliance or USB device, that stores keys for many hosts or lets people carry them.",
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["3.2.8"],
+      "reference": { "source": "certmaster", "section": "3.2.8", "title": "Cryptoprocessors and Secure Enclaves" }
+    },
+    {
+      "id": "s-u03-f023",
+      "term": "Key management system",
+      "definition": "A central tool, such as a dedicated server, that creates and stores an organization's keys; apps and devices contact it to use them.",
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["3.2.7"],
+      "reference": { "source": "certmaster", "section": "3.2.7", "title": "Key Management" }
+    },
+    {
+      "id": "s-u03-f024",
+      "term": "Secure enclave",
+      "definition": "A protected area of memory where decrypted data cannot be read by unauthorized processes, even those with root or system privileges.",
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["3.2.8"],
+      "reference": { "source": "certmaster", "section": "3.2.8", "title": "Cryptoprocessors and Secure Enclaves" }
+    },
+    {
+      "id": "s-u03-f025",
+      "term": "Obfuscation",
+      "definition": "Keeping a message or data hard to find (security by obscurity), with methods such as steganography, data masking, and tokenization.",
+      "objectives": ["1.4", "1.4.d", "3.3", "3.3.d"],
+      "units": ["3.3.8"],
+      "reference": { "source": "certmaster", "section": "3.3.8", "title": "Obfuscation" }
+    },
+    {
+      "id": "s-u03-f026",
+      "term": "Steganography",
+      "definition": "Hiding a message inside something no one would expect to hold it, such as a picture or another document.",
+      "objectives": ["1.4", "1.4.d"],
+      "units": ["3.3.8"],
+      "reference": { "source": "certmaster", "section": "3.3.8", "title": "Obfuscation" }
+    },
+    {
+      "id": "s-u03-f027",
+      "term": "Tokenization",
+      "definition": "Replacing a database value with a random stand-in; the original is kept in a separate vault, where an authorized app can get it back.",
+      "objectives": ["1.4", "1.4.d", "3.3", "3.3.d"],
+      "units": ["3.3.8"],
+      "reference": { "source": "certmaster", "section": "3.3.8", "title": "Obfuscation" }
+    },
+    {
+      "id": "s-u03-f028",
+      "term": "Data masking",
+      "definition": "Redacting all or part of a database field, such as by replacing everything after the dialing prefix of a phone number with x.",
+      "objectives": ["1.4", "1.4.d", "3.3", "3.3.d"],
+      "units": ["3.3.8"],
+      "reference": { "source": "certmaster", "section": "3.3.8", "title": "Obfuscation" }
+    },
+    {
+      "id": "s-u03-f029",
+      "term": "Hashing",
+      "definition": "Turning data of any length into a fixed-length digest that cannot be reversed; if a new digest does not match, the data was changed.",
+      "objectives": ["1.4", "1.4.e", "3.3", "3.3.d"],
+      "units": ["3.1.5", "12.2.5"],
+      "reference": { "source": "certmaster", "section": "3.1.5", "title": "Hashing" }
+    },
+    {
+      "id": "s-u03-f030",
+      "term": "Salting",
+      "definition": "Adding a random value, unique to each account, to a password before hashing it, so attackers' precomputed tables of hashes are useless.",
+      "objectives": ["1.4", "1.4.f"],
+      "units": ["3.3.6"],
+      "reference": { "source": "certmaster", "section": "3.3.6", "title": "Salting and Key Stretching" }
+    },
+    {
+      "id": "s-u03-f031",
+      "term": "Digital signatures",
+      "definition": "Proof of who sent a message and that it is unchanged, made from its hash with the sender's private key and checked with the sender's public key.",
+      "objectives": ["1.4", "1.4.g"],
+      "units": ["3.1.6"],
+      "reference": { "source": "certmaster", "section": "3.1.6", "title": "Digital Signatures" }
+    },
+    {
+      "id": "s-u03-f032",
+      "term": "Key stretching",
+      "definition": "Running a key made from a password through round after round of hashing, so each guess costs an attacker far more processing.",
+      "objectives": ["1.4", "1.4.h"],
+      "units": ["3.3.6"],
+      "reference": { "source": "certmaster", "section": "3.3.6", "title": "Salting and Key Stretching" }
+    },
+    {
+      "id": "s-u03-f033",
+      "term": "Blockchain",
+      "definition": "A growing list of transaction records in which each one holds the hash of the one before it, so a change to an old one would show.",
+      "objectives": ["1.4", "1.4.i"],
+      "units": ["3.3.7"],
+      "reference": { "source": "certmaster", "section": "3.3.7", "title": "Blockchain" }
+    },
+    {
+      "id": "s-u03-f034",
+      "term": "Open public ledger",
+      "definition": "The shared record that holds a blockchain: it is spread across a peer-to-peer network, and every user can view every transaction.",
+      "objectives": ["1.4", "1.4.j"],
+      "units": ["3.3.7"],
+      "reference": { "source": "certmaster", "section": "3.3.7", "title": "Blockchain" }
+    },
+    {
+      "id": "s-u03-f035",
+      "term": "Certificates (digital certificates)",
+      "definition": "A wrapper for a public key, signed by its issuer, that shows which person or server the key belongs to and who issued it.",
+      "objectives": ["1.4", "1.4.k"],
+      "units": ["3.2.2"],
+      "reference": { "source": "certmaster", "section": "3.2.2", "title": "Digital Certificates" }
+    },
+    {
+      "id": "s-u03-f036",
+      "term": "CA (certificate authority)",
+      "definition": "The trusted issuer of certificates: it checks who each applicant is, guarantees that the certificate is valid, and can later revoke it.",
+      "objectives": ["1.4", "1.4.k"],
+      "units": ["3.2.1"],
+      "reference": { "source": "certmaster", "section": "3.2.1", "title": "Certificate Authorities" }
+    },
+    {
+      "id": "s-u03-f037",
+      "term": "CRL (certificate revocation list)",
+      "definition": "A file a CA publishes at set times that shows all its canceled and suspended certificates, so the latest changes may be missing.",
+      "objectives": ["1.4", "1.4.k"],
+      "units": ["3.2.6"],
+      "reference": { "source": "certmaster", "section": "3.2.6", "title": "Certificate Revocation" }
+    },
+    {
+      "id": "s-u03-f038",
+      "term": "OCSP (Online Certificate Status Protocol)",
+      "definition": "A way to ask a server whether one certificate is still valid, usually in real time, without getting a CA's full list of canceled ones.",
+      "objectives": ["1.4", "1.4.k"],
+      "units": ["3.2.6"],
+      "reference": { "source": "certmaster", "section": "3.2.6", "title": "Certificate Revocation" }
+    },
+    {
+      "id": "s-u03-f039",
+      "term": "Self-signed certificate",
+      "definition": "A certificate that a machine issues for its own use, so operating systems and browsers mark it untrusted; it suits testing, not critical hosts.",
+      "objectives": ["1.4", "1.4.k"],
+      "units": ["3.2.3"],
+      "reference": { "source": "certmaster", "section": "3.2.3", "title": "Root of Trust" }
+    },
+    {
+      "id": "s-u03-f040",
+      "term": "Third-party certificate",
+      "definition": "A certificate from an outside CA, so clients beyond the organization trust it; one from a private CA is trusted only inside.",
+      "objectives": ["1.4", "1.4.k"],
+      "units": ["3.2.1"],
+      "reference": { "source": "certmaster", "section": "3.2.1", "title": "Certificate Authorities" }
+    },
+    {
+      "id": "s-u03-f041",
+      "term": "Root of trust",
+      "definition": "The CA at the top, whose own certificate vouches for all the others: each certificate can be traced back to it.",
+      "objectives": ["1.4", "1.4.k"],
+      "units": ["3.2.3"],
+      "reference": { "source": "certmaster", "section": "3.2.3", "title": "Root of Trust" }
+    },
+    {
+      "id": "s-u03-f042",
+      "term": "CSR (certificate signing request)",
+      "definition": "The file an applicant makes after generating a key pair and sends to a CA to get a certificate; it holds their details and public key.",
+      "objectives": ["1.4", "1.4.k"],
+      "units": ["3.2.4"],
+      "reference": { "source": "certmaster", "section": "3.2.4", "title": "Certificate Signing Requests" }
+    },
+    {
+      "id": "s-u03-f043",
+      "term": "Wildcard certificate",
+      "definition": "One certificate for all the subdomains one level under a domain, such as *.example.com, so a new subdomain does not need its own.",
+      "objectives": ["1.4", "1.4.k"],
+      "units": ["3.2.5"],
+      "reference": { "source": "certmaster", "section": "3.2.5", "title": "Subject Name Attributes" }
+    },
+    {
+      "id": "s-u03-f044",
+      "term": "Data at rest",
+      "definition": "The state of data kept in persistent storage, such as on a drive, rather than being sent over a network or loaded in memory.",
+      "objectives": ["3.3", "3.3.c"],
+      "units": ["3.3.1"],
+      "reference": { "source": "certmaster", "section": "3.3.1", "title": "Encryption Supporting Confidentiality" }
+    },
+    {
+      "id": "s-u03-f045",
+      "term": "Data in transit",
+      "definition": "The state of data while it is being sent over a network, where someone could intercept it on the way.",
+      "objectives": ["3.3", "3.3.c"],
+      "units": ["3.3.1"],
+      "reference": { "source": "certmaster", "section": "3.3.1", "title": "Encryption Supporting Confidentiality" }
+    },
+    {
+      "id": "s-u03-f046",
+      "term": "Data in use",
+      "definition": "The state of data while it is loaded in volatile memory, such as RAM or CPU registers, so it can be processed.",
+      "objectives": ["3.3", "3.3.c"],
+      "units": ["3.3.1"],
+      "reference": { "source": "certmaster", "section": "3.3.1", "title": "Encryption Supporting Confidentiality" }
+    }
+  ]
+}

@@ -1,0 +1,1652 @@
+{
+  "$schema": "../../../schemas/question-pack.schema.json",
+  "pack": { "id": "unit-03", "title": "Unit 3.0 Explain Cryptographic Solutions", "reviewed": false, "notes": "Needs revision: written hands-off; Mr. Flauto has not checked it yet." },
+  "questions": [
+    {
+      "id": "s-u03-q001",
+      "stem": "An auditor asks an earthquake lab which algorithm it used to protect a file. Which of the following values from the lab's encryption record should the lab report?",
+      "choices": [
+        { "id": "a", "text": "shake7.enc" },
+        { "id": "b", "text": "256 bits" },
+        { "id": "c", "text": "5D9A...41F7" },
+        { "id": "d", "text": "AES-256" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.1",
+        "title": "Cryptographic Concepts",
+        "quote": "",
+        "find": "process used to encrypt and decrypt"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q8" }
+    },
+    {
+      "id": "s-u03-q002",
+      "stem": "After copying an encryption key at one of a company's two offices, a thief can read the files that each office sends to the other. Which of the following methods is the company MOST likely using?",
+      "choices": [
+        { "id": "a", "text": "Digital signatures" },
+        { "id": "b", "text": "Asymmetric encryption" },
+        { "id": "c", "text": "Hashing" },
+        { "id": "d", "text": "Symmetric encryption" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.2",
+        "title": "Symmetric Encryption",
+        "quote": "",
+        "find": "both performed by the same secret"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B77" }
+    },
+    {
+      "id": "s-u03-q003",
+      "stem": "A yearbook design firm plans to encrypt its finished pages with AES, email them to a printing company, and send the key in a second email. Which of the following BEST describes the problem with this plan?",
+      "choices": [
+        { "id": "a", "text": "Whoever reads both emails can decrypt the pages" },
+        { "id": "b", "text": "AES would take days to encrypt the pages" },
+        { "id": "c", "text": "An AES key is too long to send in an email" },
+        { "id": "d", "text": "The printing company must decrypt with another key" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.2",
+        "title": "Symmetric Encryption",
+        "quote": "",
+        "find": "If Mallory intercepts the key and"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 3.0 Q5" }
+    },
+    {
+      "id": "s-u03-q004",
+      "stem": "A DNA lab must encrypt a report so that nobody but the judge in the case can open it, not even the lab itself. If the lab and the judge each have a key pair, which of the following should the lab use?",
+      "choices": [
+        { "id": "a", "text": "The judge's private key" },
+        { "id": "b", "text": "The lab's public key" },
+        { "id": "c", "text": "The lab's private key" },
+        { "id": "d", "text": "The judge's public key" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["3.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.4",
+        "title": "Asymmetric Encryption",
+        "quote": "",
+        "find": "only the paired private key can"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q106" }
+    },
+    {
+      "id": "s-u03-q005",
+      "stem": "Customers of a flood insurance office encrypt photos of the damage before sending them in. Which of the following events would force the office to make a new key pair?",
+      "choices": [
+        { "id": "a", "text": "The public key was emailed to a rival company by mistake" },
+        { "id": "b", "text": "The private key was emailed to every worker by mistake" },
+        { "id": "c", "text": "A visitor learned which server holds the private key" },
+        { "id": "d", "text": "An outsider recorded an encrypted photo on its way in" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["3.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.4",
+        "title": "Asymmetric Encryption",
+        "quote": "",
+        "find": "keeps the private key secret"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 3.0 Q20" }
+    },
+    {
+      "id": "s-u03-q006",
+      "stem": "At a cartoon channel, a script has spent a full day encrypting the video library directly with RSA and is less than 1% done. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "RSA turns video into text before it encrypts it" },
+        { "id": "b", "text": "RSA makes a new key pair for each file it encrypts" },
+        { "id": "c", "text": "RSA sends each file to a certificate authority first" },
+        { "id": "d", "text": "RSA is asymmetric and needs far more computing than AES" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.4",
+        "title": "Asymmetric Encryption",
+        "quote": "",
+        "find": "involves substantial computing overhead compared to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q121" }
+    },
+    {
+      "id": "s-u03-q007",
+      "stem": "Hikers use a key from a bird research lab's website to encrypt reports of rare owls, but the same key cannot decrypt a report afterward. Which of the following types of encryption is the lab using?",
+      "choices": [
+        { "id": "a", "text": "Asymmetric encryption" },
+        { "id": "b", "text": "Database encryption" },
+        { "id": "c", "text": "Symmetric encryption" },
+        { "id": "d", "text": "Full-disk encryption" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.4",
+        "title": "Asymmetric Encryption",
+        "quote": "",
+        "find": "performed by two different but"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q2" }
+    },
+    {
+      "id": "s-u03-q008",
+      "stem": "Hundreds of inventors will send a patent office their drawings, and the office has never been in touch with any of them. Which of the following is the BEST reason to use asymmetric instead of symmetric encryption?",
+      "choices": [
+        { "id": "a", "text": "A large drawing can be encrypted in less time" },
+        { "id": "b", "text": "The office has no key that must be kept secret" },
+        { "id": "c", "text": "No secret key has to be handed out beforehand" },
+        { "id": "d", "text": "The keys are shorter, so they are easier to send" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.4",
+        "title": "Asymmetric Encryption",
+        "quote": "",
+        "find": "anyone they want to receive secure"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B19" }
+    },
+    {
+      "id": "s-u03-q009",
+      "stem": "Sensors on an ocean research ship have little memory, so they need key pairs that are much shorter than their RSA key pairs but just as strong. Which of the following should replace RSA?",
+      "choices": [
+        { "id": "a", "text": "AES" },
+        { "id": "b", "text": "ECC" },
+        { "id": "c", "text": "MD5" },
+        { "id": "d", "text": "PBKDF2" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.4",
+        "title": "Asymmetric Encryption",
+        "quote": "",
+        "find": "a level of security equivalent to"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 3.1.4 (ECC keys against RSA keys)" }
+    },
+    {
+      "id": "s-u03-q010",
+      "stem": "A company changes its file encryption from AES-128 to AES-256. Against which of the following attacks will this change help the MOST?",
+      "choices": [
+        { "id": "a", "text": "Tricking a worker into reading a key aloud" },
+        { "id": "b", "text": "Copying a key from the memory of a running PC" },
+        { "id": "c", "text": "Guessing the short password that unlocks the key" },
+        { "id": "d", "text": "Trying every possible key until one works" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.3",
+        "title": "Key Length",
+        "quote": "",
+        "find": "significantly more resistant to brute force"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q9" }
+    },
+    {
+      "id": "s-u03-q011",
+      "stem": "After an update, a company's scanners still encrypt and sign each page with the same algorithms, but with much shorter keys. Which of the following results should the company expect?",
+      "choices": [
+        { "id": "a", "text": "Each page takes less processor time" },
+        { "id": "b", "text": "The digest of each page gets shorter" },
+        { "id": "c", "text": "A signature can be checked without a key" },
+        { "id": "d", "text": "An attacker needs fewer tries to find a key" },
+        { "id": "e", "text": "Each page has to be signed a second time" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.3",
+        "title": "Key Length",
+        "quote": "",
+        "find": "must use more memory and processor"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q134" }
+    },
+    {
+      "id": "s-u03-q012",
+      "stem": "A database stores a digest of each file, and each digest so far has taken up 256 bits. Which of the following will be the size of the digest for a new file that is 1,000 times larger than the rest?",
+      "choices": [
+        { "id": "a", "text": "128 bits" },
+        { "id": "b", "text": "256 bits" },
+        { "id": "c", "text": "512 bits" },
+        { "id": "d", "text": "256,000 bits" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.e"],
+      "units": ["3.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.5",
+        "title": "Hashing",
+        "quote": "",
+        "find": "produces a fixed-length string of bits"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q108" }
+    },
+    {
+      "id": "s-u03-q013",
+      "stem": "A trivia website saves only a hash of each player's password, never the password itself. Which of the following does the website do when a player signs in?",
+      "choices": [
+        { "id": "a", "text": "It hashes the typed password and compares the two hashes" },
+        { "id": "b", "text": "It decrypts the saved hash and compares the two passwords" },
+        { "id": "c", "text": "It compares the typed password itself to the saved hash" },
+        { "id": "d", "text": "It uses the saved hash as a key to unlock the password" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.3", "3.3.d"],
+      "units": ["3.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.5",
+        "title": "Hashing",
+        "quote": "",
+        "find": "digest to the hash value"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q543" }
+    },
+    {
+      "id": "s-u03-q014",
+      "stem": "Every night, a program at a food safety lab hashes each report in a database and compares the digests with those from the night before. Which of the following events will this comparison reveal?",
+      "choices": [
+        { "id": "a", "text": "A worker read a report without permission" },
+        { "id": "b", "text": "A worker moved a decimal point in a report" },
+        { "id": "c", "text": "A worker copied the reports to a USB drive" },
+        { "id": "d", "text": "A worker signed in with a coworker's password" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.e"],
+      "units": ["3.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.5",
+        "title": "Hashing",
+        "quote": "",
+        "find": "algorithm is used to prove integrity"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q123" }
+    },
+    {
+      "id": "s-u03-q015",
+      "stem": "A security analyst finds that a photo website still checks its pictures against saved MD5 digests. Which of the following should the analyst recommend instead?",
+      "choices": [
+        { "id": "a", "text": "AES-256" },
+        { "id": "b", "text": "DSA" },
+        { "id": "c", "text": "SHA256" },
+        { "id": "d", "text": "RSA" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.e"],
+      "units": ["3.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.5",
+        "title": "Hashing",
+        "quote": "",
+        "find": "as safe for use as SHA256"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 3.0 Q14" }
+    },
+    {
+      "id": "s-u03-q016",
+      "stem": "A volcano watch center sends out a false alarm because of an email that carries its director's valid digital signature, but the director never sent that email. Which of the following MOST likely happened?",
+      "choices": [
+        { "id": "a", "text": "Someone else used the director's private key" },
+        { "id": "b", "text": "Someone else used the director's public key" },
+        { "id": "c", "text": "Someone else read the email on its way" },
+        { "id": "d", "text": "Someone else signed it with their own key" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.g"],
+      "units": ["3.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.6",
+        "title": "Digital Signatures",
+        "quote": "",
+        "find": "they control a private key that"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C31" }
+    },
+    {
+      "id": "s-u03-q017",
+      "stem": "While a digitally signed bill is on its way to a customer, an attacker changes one number in it. Which of the following will happen when the customer's program checks the signature?",
+      "choices": [
+        { "id": "a", "text": "The bill will open with the old number" },
+        { "id": "b", "text": "The bill will be locked and unreadable" },
+        { "id": "c", "text": "The two digests it compares will not match" },
+        { "id": "d", "text": "The sender's public key will stop working" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.g"],
+      "units": ["3.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.6",
+        "title": "Digital Signatures",
+        "quote": "",
+        "find": "If either the data had changed"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A21" }
+    },
+    {
+      "id": "s-u03-q018",
+      "stem": "A testing company digitally signs next month's exam and emails it to a school, but takes no other step to protect it. Which of the following could a student who intercepts the email still do?",
+      "choices": [
+        { "id": "a", "text": "Change a question without being noticed" },
+        { "id": "b", "text": "See all of the questions before exam day" },
+        { "id": "c", "text": "Sign a fake exam in the company's name" },
+        { "id": "d", "text": "Prove that the company never sent the exam" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.g"],
+      "units": ["3.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.6",
+        "title": "Digital Signatures",
+        "quote": "",
+        "find": "Encryption can be used to ensure"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 3.1 Review slide 12" }
+    },
+    {
+      "id": "s-u03-q019",
+      "stem": "An ad agency's software will soon check the digital signatures on contracts from a new client. Which of the following does the agency need from the client?",
+      "choices": [
+        { "id": "a", "text": "The client's public key" },
+        { "id": "b", "text": "The password to each contract" },
+        { "id": "c", "text": "The client's private key" },
+        { "id": "d", "text": "The AES key for each contract" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.g"],
+      "units": ["3.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.1.6",
+        "title": "Digital Signatures",
+        "quote": "",
+        "find": "Bob verifies the signature using Alice's"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 3.0 Q16" }
+    },
+    {
+      "id": "s-u03-q020",
+      "stem": "An attacker can change every message between a taxpayer's browser and a state tax website, and swaps the site's public key for a different one. Which of the following would let the browser notice the swap?",
+      "choices": [
+        { "id": "a", "text": "A hash of the key, sent by the site along with it" },
+        { "id": "b", "text": "A certificate for the key, signed by a trusted CA" },
+        { "id": "c", "text": "A public key that is twice as long as the usual one" },
+        { "id": "d", "text": "A new public key for each visitor to the website" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["3.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.1",
+        "title": "Certificate Authorities",
+        "quote": "",
+        "find": "publish it in a digital certificate"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q10" }
+    },
+    {
+      "id": "s-u03-q021",
+      "stem": "A highway department wants to give each of its 3,000 traffic cameras a certificate that proves which camera it is and can be canceled if the camera is stolen. Which of the following should the department set up to do all of this?",
+      "choices": [
+        { "id": "a", "text": "Key escrow with a third party" },
+        { "id": "b", "text": "Certificate revocation list (CRL)" },
+        { "id": "c", "text": "Public key infrastructure (PKI)" },
+        { "id": "d", "text": "Blockchain with a public ledger" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["3.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.1",
+        "title": "Certificate Authorities",
+        "quote": "",
+        "find": "aims to prove that the owners"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q98" }
+    },
+    {
+      "id": "s-u03-q022",
+      "stem": "A company had four problems with its keys and certificates last year. Which of the following problems would key escrow have solved?",
+      "choices": [
+        { "id": "a", "text": "The only key to an encrypted folder was lost in a fire" },
+        { "id": "b", "text": "The key to an encrypted folder was copied by a thief" },
+        { "id": "c", "text": "The key to an encrypted folder was short enough to guess" },
+        { "id": "d", "text": "The certificate of a web server expired over a weekend" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["3.2.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.9",
+        "title": "Key Escrow",
+        "quote": "",
+        "find": "ciphertexts cannot be recovered unless a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q109" }
+    },
+    {
+      "id": "s-u03-q023",
+      "stem": "So that encrypted files can still be opened after a worker loses a key, a health department leaves copies of its workers' keys with an outside company. Which of the following would make this plan useless?",
+      "choices": [
+        { "id": "a", "text": "Making the copies before any keys are lost" },
+        { "id": "b", "text": "Splitting each key between two companies" },
+        { "id": "c", "text": "Letting the workers keep their own keys too" },
+        { "id": "d", "text": "Giving the company only the public keys" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["3.2.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.9",
+        "title": "Key Escrow",
+        "quote": "",
+        "find": "If a private or secret key"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A68" }
+    },
+    {
+      "id": "s-u03-q024",
+      "stem": "A trusted CA starts to sign a certificate for anyone who fills in the request form correctly. Which of the following problems will this MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "Fake sites will have certificates that browsers trust" },
+        { "id": "b", "text": "Browsers will be unable to check the CA's signature" },
+        { "id": "c", "text": "The CA will learn the private key of each website" },
+        { "id": "d", "text": "All of the websites will share the same public key" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.k"],
+      "units": ["3.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.1",
+        "title": "Certificate Authorities",
+        "quote": "",
+        "find": "the identity of those applying for"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q124" }
+    },
+    {
+      "id": "s-u03-q025",
+      "stem": "A motor vehicle office runs its own private CA. For which of the following should the office get a certificate from a third-party CA instead?",
+      "choices": [
+        { "id": "a", "text": "The payroll site that its own office PCs open" },
+        { "id": "b", "text": "The booking site that drivers open on their phones" },
+        { "id": "c", "text": "The file server that its managers use at work" },
+        { "id": "d", "text": "The staff site that office laptops open from home" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.k"],
+      "units": ["3.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.1",
+        "title": "Certificate Authorities",
+        "quote": "",
+        "find": "a third-party CA can be used"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q117" }
+    },
+    {
+      "id": "s-u03-q026",
+      "stem": "Anyone can type a CA's name into the Issuer field of a fake certificate. Which of the following values in the certificate shown lets a browser confirm that the CA really issued it?",
+      "exhibit": { "type": "text", "text": "Subject: exams.example\nIssuer: Example CA 7\nValid from: 10/1/2026\nValid to: 3/1/2027\nPublic key: 3082 010A\nSignature: 7CE1 5B08" },
+      "choices": [
+        { "id": "a", "text": "exams.example" },
+        { "id": "b", "text": "3/1/2027" },
+        { "id": "c", "text": "7CE1 5B08" },
+        { "id": "d", "text": "3082 010A" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.k"],
+      "units": ["3.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.2",
+        "title": "Digital Certificates",
+        "quote": "",
+        "find": "is digitally signed to prove that"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A75" }
+    },
+    {
+      "id": "s-u03-q027",
+      "stem": "A blood bank set up its own CA and issued certificates to all of its internal sites, but now every staff laptop warns about every site. Which of the following should a technician install on the laptops to stop this?",
+      "choices": [
+        { "id": "a", "text": "The CA's root certificate" },
+        { "id": "b", "text": "The CA's private key" },
+        { "id": "c", "text": "The CA's newest CRL" },
+        { "id": "d", "text": "A wildcard certificate" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.k"],
+      "units": ["3.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.3",
+        "title": "Root of Trust",
+        "quote": "",
+        "find": "hosts will automatically trust any certificates"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B55" }
+    },
+    {
+      "id": "s-u03-q028",
+      "stem": "Before a browser opens a web page, it runs four checks on the site's certificate. Which of the following checks relies on the root of trust?",
+      "choices": [
+        { "id": "a", "text": "Has the certificate's end date already passed?" },
+        { "id": "b", "text": "Has the CA revoked the certificate early?" },
+        { "id": "c", "text": "Does the chain end at a CA the device knows?" },
+        { "id": "d", "text": "Does the site's name match the certificate?" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.k"],
+      "units": ["3.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.3",
+        "title": "Root of Trust",
+        "quote": "",
+        "find": "can be traced to the root"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q148" }
+    },
+    {
+      "id": "s-u03-q029",
+      "stem": "An administrator can trace all four of the certificates shown back to one root. Which of the following certificates is the root?",
+      "exhibit": { "type": "text", "text": "Subject    Issuer\nCoral      Jade\nIvory      Coral\nJade       Jade\nAmber      Coral" },
+      "choices": [
+        { "id": "a", "text": "Amber" },
+        { "id": "b", "text": "Coral" },
+        { "id": "c", "text": "Ivory" },
+        { "id": "d", "text": "Jade" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.k"],
+      "units": ["3.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.3",
+        "title": "Root of Trust",
+        "quote": "",
+        "find": "The root certificate is self-signed"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 3.0 Q30" }
+    },
+    {
+      "id": "s-u03-q030",
+      "stem": "To save money, a medical school will let one of its servers sign its own certificate instead of buying one from a CA. Which of the following servers would be the BEST choice?",
+      "choices": [
+        { "id": "a", "text": "One where patients book their next visits" },
+        { "id": "b", "text": "One where visitors look up the cafeteria menu" },
+        { "id": "c", "text": "One where two developers try out new code" },
+        { "id": "d", "text": "One where only doctors open patients' charts" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.k"],
+      "units": ["3.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.3",
+        "title": "Root of Trust",
+        "quote": "",
+        "find": "useful in development and test environments"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 3.0 Q45" }
+    },
+    {
+      "id": "s-u03-q031",
+      "stem": "An eye doctor's office wants a CA to issue a certificate for its new mail server. Which of the following should the office send to the CA?",
+      "choices": [
+        { "id": "a", "text": "A CSR that holds the server's public key" },
+        { "id": "b", "text": "A CSR that holds the server's private key" },
+        { "id": "c", "text": "A self-signed certificate from the server" },
+        { "id": "d", "text": "An encrypted file with the server's two keys" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.k"],
+      "units": ["3.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.4",
+        "title": "Certificate Signing Requests",
+        "quote": "",
+        "find": "the certificate, including its public key"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q14" }
+    },
+    {
+      "id": "s-u03-q032",
+      "stem": "A technician has just installed a web server and must now get a certificate for it from a CA. Which of the following should the technician do FIRST?",
+      "choices": [
+        { "id": "a", "text": "Submit a CSR to the CA" },
+        { "id": "b", "text": "Have the CA check the CSR" },
+        { "id": "c", "text": "Generate a key pair on the server" },
+        { "id": "d", "text": "Install the certificate on the server" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.k"],
+      "units": ["3.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.4",
+        "title": "Certificate Signing Requests",
+        "quote": "",
+        "find": "it first generates a key pair"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 3.2.1-3.2.6 slide 36" }
+    },
+    {
+      "id": "s-u03-q033",
+      "stem": "A state's vaccine program gives each town its own subdomain and adds another town every month. Which of the following types of certificate would also cover the subdomains that are added later?",
+      "choices": [
+        { "id": "a", "text": "Code-signing" },
+        { "id": "b", "text": "Email" },
+        { "id": "c", "text": "Root" },
+        { "id": "d", "text": "Wildcard" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.k"],
+      "units": ["3.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.5",
+        "title": "Subject Name Attributes",
+        "quote": "",
+        "find": "be accepted as valid for all"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q99" }
+    },
+    {
+      "id": "s-u03-q034",
+      "stem": "A city uses one certificate, issued for *.lakecity.example, on all of its websites. Which of the following addresses will cause a browser warning?",
+      "choices": [
+        { "id": "a", "text": "www.lakecity.example" },
+        { "id": "b", "text": "map.parks.lakecity.example" },
+        { "id": "c", "text": "map-parks.lakecity.example" },
+        { "id": "d", "text": "parks2027.lakecity.example" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.k"],
+      "units": ["3.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.5",
+        "title": "Subject Name Attributes",
+        "quote": "",
+        "find": "subdomains (to a single level)"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 3.0 Q38" }
+    },
+    {
+      "id": "s-u03-q035",
+      "stem": "The private key for a website's certificate is stolen, so the CA cancels the certificate two months before it expires. Which of the following does the CA publish so that browsers can refuse the certificate?",
+      "choices": [
+        { "id": "a", "text": "A new CRL" },
+        { "id": "b", "text": "A new CSR" },
+        { "id": "c", "text": "A new root certificate" },
+        { "id": "d", "text": "A new wildcard certificate" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.k"],
+      "units": ["3.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.6",
+        "title": "Certificate Revocation",
+        "quote": "",
+        "find": "maintain a certificate revocation list (CRL)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q15" }
+    },
+    {
+      "id": "s-u03-q036",
+      "stem": "A browser uses the CA's CRL, not OCSP, to check certificates. Based on the CA's record shown, at which of the following times can the browser FIRST refuse this certificate?",
+      "exhibit": { "type": "text", "text": "Certificate 4417\nRevoked: Tue 11 PM\nExpires: Fri 8 AM\nNew CRL: daily at 9 PM" },
+      "choices": [
+        { "id": "a", "text": "Tuesday at 11 PM" },
+        { "id": "b", "text": "Wednesday at 9 PM" },
+        { "id": "c", "text": "Wednesday at 11 PM" },
+        { "id": "d", "text": "Friday at 8 AM" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.k"],
+      "units": ["3.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.6",
+        "title": "Certificate Revocation",
+        "quote": "",
+        "find": "might be revoked but still accepted"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q16" }
+    },
+    {
+      "id": "s-u03-q037",
+      "stem": "To learn whether a site's certificate has been revoked, visiting nurses' phones on slow connections need one short answer, not a large download. Which of the following should the phones use?",
+      "choices": [
+        { "id": "a", "text": "CRL" },
+        { "id": "b", "text": "KMIP" },
+        { "id": "c", "text": "OCSP" },
+        { "id": "d", "text": "SAN" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.k"],
+      "units": ["3.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.6",
+        "title": "Certificate Revocation",
+        "quote": "",
+        "find": "Rather than return a whole CRL"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 3.0 Q42" }
+    },
+    {
+      "id": "s-u03-q038",
+      "stem": "A CA revokes the certificate on a firefighter's lost smart card, and that night the card turns up at home. Which of the following must the CA do before the card can be used again?",
+      "choices": [
+        { "id": "a", "text": "Issue a new certificate to replace the old one" },
+        { "id": "b", "text": "Send out a new copy of the old certificate" },
+        { "id": "c", "text": "Suspend the old certificate, then enable it" },
+        { "id": "d", "text": "Wait until the old certificate has expired" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.k"],
+      "units": ["3.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.6",
+        "title": "Certificate Revocation",
+        "quote": "",
+        "find": "revoked certificate is no longer valid"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 3.2.1-3.2.6 slide 30" }
+    },
+    {
+      "id": "s-u03-q039",
+      "stem": "Every laptop that a nursing school buys must have a chip on its motherboard that makes and stores the laptop's encryption keys. Which of the following should the school look for?",
+      "choices": [
+        { "id": "a", "text": "Hardware security module (HSM)" },
+        { "id": "b", "text": "Key recovery agent (KRA)" },
+        { "id": "c", "text": "Self-encrypting drive (SED)" },
+        { "id": "d", "text": "Trusted Platform Module (TPM)" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["3.2.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.8",
+        "title": "Cryptoprocessors and Secure Enclaves",
+        "quote": "",
+        "find": "implemented as a module for a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q101" }
+    },
+    {
+      "id": "s-u03-q040",
+      "stem": "To hold the signing keys of a state court system's 60 servers in one place, a technician suggests a TPM. Which of the following makes an HSM a better choice?",
+      "choices": [
+        { "id": "a", "text": "A TPM can hold the keys of ten servers at most" },
+        { "id": "b", "text": "A TPM serves only the computer that it is part of" },
+        { "id": "c", "text": "A TPM can store certificates but cannot store keys" },
+        { "id": "d", "text": "A TPM sends its keys over the network unencrypted" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["3.2.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.8",
+        "title": "Cryptoprocessors and Secure Enclaves",
+        "quote": "",
+        "find": "the security of a discrete computing"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A79" }
+    },
+    {
+      "id": "s-u03-q041",
+      "stem": "A doctor digitally signs prescriptions at three urgent care centers, always with the same private key, and no computer there may ever get a copy of that key. Which of the following fits BEST?",
+      "choices": [
+        { "id": "a", "text": "A TPM in one computer at each center" },
+        { "id": "b", "text": "A shared folder that all three centers can open" },
+        { "id": "c", "text": "A small HSM that plugs into a USB port" },
+        { "id": "d", "text": "A USB drive with the key in an encrypted file" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["3.2.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.8",
+        "title": "Cryptoprocessors and Secure Enclaves",
+        "quote": "",
+        "find": "portable key storage that people can"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q102" }
+    },
+    {
+      "id": "s-u03-q042",
+      "stem": "A college's server digitally signs each transcript with a key that is kept in an HSM, and an attacker has taken full control of the server. Which of the following can the attacker still NOT do?",
+      "choices": [
+        { "id": "a", "text": "Copy the signed transcripts to another computer" },
+        { "id": "b", "text": "Stop the program that uses the signing key" },
+        { "id": "c", "text": "Delete the record of sign-ins to the server" },
+        { "id": "d", "text": "Copy the signing key to another computer" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["3.2.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.8",
+        "title": "Cryptoprocessors and Secure Enclaves",
+        "quote": "",
+        "find": "the key material never leaves the"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 3.0 Q56" }
+    },
+    {
+      "id": "s-u03-q043",
+      "stem": "Each of a company's 200 apps makes and stores encryption keys in its own way, and the security team wants one dedicated server to do this for all of them. Which of the following should the team set up?",
+      "choices": [
+        { "id": "a", "text": "Key escrow" },
+        { "id": "b", "text": "Key management system" },
+        { "id": "c", "text": "Key recovery agent" },
+        { "id": "d", "text": "Secure enclave" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["3.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.7",
+        "title": "Key Management",
+        "quote": "",
+        "find": "is used to generate and store"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C7" }
+    },
+    {
+      "id": "s-u03-q044",
+      "stem": "A state scholarship office must keep malware from reading students' test scores while a program has them open in memory, even if the malware runs with full system rights. Which of the following is designed for this?",
+      "choices": [
+        { "id": "a", "text": "Full-disk encryption" },
+        { "id": "b", "text": "Hardware security module" },
+        { "id": "c", "text": "Key escrow" },
+        { "id": "d", "text": "Secure enclave" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["3.2.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.8",
+        "title": "Cryptoprocessors and Secure Enclaves",
+        "quote": "",
+        "find": "even processes with root or system"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q131" }
+    },
+    {
+      "id": "s-u03-q045",
+      "stem": "A board game maker encrypts all of its data at rest and nothing else. Which of the following does this encryption protect?",
+      "choices": [
+        { "id": "a", "text": "An order on its way from a shopper's browser" },
+        { "id": "b", "text": "Overtime pay that a program is adding up" },
+        { "id": "c", "text": "New artwork that is saved on a file server" },
+        { "id": "d", "text": "A price list that a store's browser is loading" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.3", "3.3.c"],
+      "units": ["3.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.1",
+        "title": "Encryption Supporting Confidentiality",
+        "quote": "",
+        "find": "some sort of persistent storage media"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 3.3 slide 9" }
+    },
+    {
+      "id": "s-u03-q046",
+      "stem": "A travel writer takes a photo with a phone, and the photo is later edited, posted, and backed up. At which of the following moments is it data in transit?",
+      "choices": [
+        { "id": "a", "text": "An app has it open to brighten the sky" },
+        { "id": "b", "text": "A blog is receiving it over the hotel's Wi-Fi" },
+        { "id": "c", "text": "The phone keeps it beside older photos" },
+        { "id": "d", "text": "A drive in a locked safe holds a copy of it" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.3", "3.3.c"],
+      "units": ["3.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.1",
+        "title": "Encryption Supporting Confidentiality",
+        "quote": "",
+        "find": "data is transmitted over a network"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C40" }
+    },
+    {
+      "id": "s-u03-q047",
+      "stem": "Malware on a subway ticket gate copies each card number out of memory while the gate checks the card. Which of the following did the malware steal?",
+      "choices": [
+        { "id": "a", "text": "Data in transit" },
+        { "id": "b", "text": "Data at rest" },
+        { "id": "c", "text": "Masked data" },
+        { "id": "d", "text": "Data in use" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.3", "3.3.c"],
+      "units": ["3.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.1",
+        "title": "Encryption Supporting Confidentiality",
+        "quote": "",
+        "find": "data is present in volatile memory"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q21" }
+    },
+    {
+      "id": "s-u03-q048",
+      "stem": "An administrator at a satellite map service must encrypt 30 TB of new pictures overnight and decrypt them later for customers. Which of the following algorithms BEST fits this job?",
+      "choices": [
+        { "id": "a", "text": "RSA" },
+        { "id": "b", "text": "SHA256" },
+        { "id": "c", "text": "AES" },
+        { "id": "d", "text": "ECC" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.1",
+        "title": "Encryption Supporting Confidentiality",
+        "quote": "",
+        "find": "symmetric cipher, such as AES"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q4" }
+    },
+    {
+      "id": "s-u03-q049",
+      "stem": "The only copy of a skateboard company's new designs was on an encrypted drive that a thief has just stolen. Which of the following does the encryption still protect?",
+      "choices": [
+        { "id": "a", "text": "Availability" },
+        { "id": "b", "text": "Confidentiality" },
+        { "id": "c", "text": "Authentication" },
+        { "id": "d", "text": "Accounting" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.3", "3.3.d"],
+      "units": ["3.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.1",
+        "title": "Encryption Supporting Confidentiality",
+        "quote": "",
+        "find": "fulfills the goal of confidentiality"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q6" }
+    },
+    {
+      "id": "s-u03-q050",
+      "stem": "Two telescope sites that share no secret key must send each other huge files every night. Which of the following plans is fast and also keeps the files private?",
+      "choices": [
+        { "id": "a", "text": "Encrypt the files with a symmetric key, and encrypt that key with the other site's public key" },
+        { "id": "b", "text": "Encrypt the files with the other site's public key, and sign each file before sending it" },
+        { "id": "c", "text": "Encrypt the files with a symmetric key, and attach that key to the first file each night" },
+        { "id": "d", "text": "Encrypt the files with a symmetric key, and sign that key before sending it to the other site" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.1",
+        "title": "Encryption Supporting Confidentiality",
+        "quote": "",
+        "find": "use both symmetric and asymmetric encryption"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q1" }
+    },
+    {
+      "id": "s-u03-q051",
+      "stem": "An email program at a marriage license office receives a form in a digital envelope, which uses both symmetric and asymmetric encryption. Which of the following must the program use FIRST to open the form?",
+      "choices": [
+        { "id": "a", "text": "The session key in the envelope" },
+        { "id": "b", "text": "The sender's public key" },
+        { "id": "c", "text": "A new session key the office makes" },
+        { "id": "d", "text": "The office's private key" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.4",
+        "title": "Transport Encryption and Key Exchange",
+        "quote": "",
+        "find": "Bob uses their private key to"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 3.0 Q81" }
+    },
+    {
+      "id": "s-u03-q052",
+      "stem": "After recording a web server's encrypted traffic for a year, an attacker steals the server's private key, but that key does not decrypt any of the recordings. Which of the following BEST explains why?",
+      "choices": [
+        { "id": "a", "text": "The server's certificate was a wildcard certificate" },
+        { "id": "b", "text": "The sessions were over before the key was stolen" },
+        { "id": "c", "text": "The sessions used temporary keys from Diffie-Hellman" },
+        { "id": "d", "text": "The server's private key was longer than usual" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.5",
+        "title": "Perfect Forward Secrecy",
+        "quote": "",
+        "find": "create ephemeral session keys without using"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q25" }
+    },
+    {
+      "id": "s-u03-q053",
+      "stem": "All of a company's laptops use full-disk encryption. Which of the following would still let an attacker read a laptop's files?",
+      "choices": [
+        { "id": "a", "text": "Moving the drive into another computer" },
+        { "id": "b", "text": "Stealing the laptop while it is turned off" },
+        { "id": "c", "text": "Running malware while the user is signed in" },
+        { "id": "d", "text": "Searching a thrown-out drive for deleted files" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.2",
+        "title": "Disk and File Encryption",
+        "quote": "",
+        "find": "primarily protects against physical theft"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q22" }
+    },
+    {
+      "id": "s-u03-q054",
+      "stem": "A crayon factory turns off a server and ships it to a repair shop in another state. Which of the following can protect the server's data during the trip?",
+      "choices": [
+        { "id": "a", "text": "A VPN that encrypts traffic between the two sites" },
+        { "id": "b", "text": "A program that encrypts a whole volume" },
+        { "id": "c", "text": "An app that encrypts single files and folders" },
+        { "id": "d", "text": "A web server that encrypts its pages with TLS" },
+        { "id": "e", "text": "A tool that encrypts one partition of a disk" }
+      ],
+      "answer": ["b", "c", "e"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.2",
+        "title": "Disk and File Encryption",
+        "quote": "",
+        "find": "encompasses a great many storage mechanisms"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q119" }
+    },
+    {
+      "id": "s-u03-q055",
+      "stem": "A sandwich shop's PC has one drive, which is split into an area for the operating system and an area for customer data. Which of the following would encrypt everything in the customer area, even its free space, and nothing else?",
+      "choices": [
+        { "id": "a", "text": "Full-disk encryption" },
+        { "id": "b", "text": "File encryption" },
+        { "id": "c", "text": "Record encryption" },
+        { "id": "d", "text": "Partition encryption" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.2",
+        "title": "Disk and File Encryption",
+        "quote": "",
+        "find": "encrypt these partitions selectively"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 3.0 Q74" }
+    },
+    {
+      "id": "s-u03-q056",
+      "stem": "On a server, four disks are joined in a RAID array that the operating system treats as one drive. Which of the following would let a program encrypt that drive as a single unit?",
+      "choices": [
+        { "id": "a", "text": "Volume encryption" },
+        { "id": "b", "text": "Partition encryption" },
+        { "id": "c", "text": "File encryption" },
+        { "id": "d", "text": "Record encryption" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.2",
+        "title": "Disk and File Encryption",
+        "quote": "",
+        "find": "volume is the way the OS"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 3.3.2 (a volume is what the OS sees as one file system)" }
+    },
+    {
+      "id": "s-u03-q057",
+      "stem": "Thirty security guards at a battery factory take turns on one PC and save their reports in the same folder. Which of the following would BEST make each report readable only to the guard who wrote it?",
+      "choices": [
+        { "id": "a", "text": "Partition encryption" },
+        { "id": "b", "text": "Database encryption" },
+        { "id": "c", "text": "File encryption" },
+        { "id": "d", "text": "Full-disk encryption" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.2",
+        "title": "Disk and File Encryption",
+        "quote": "",
+        "find": "applies encryption to individual files"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q19" }
+    },
+    {
+      "id": "s-u03-q058",
+      "stem": "The program that manages a noodle company's order tables must itself encrypt every table and log that it writes to disk. Which of the following levels of encryption BEST meets this requirement?",
+      "choices": [
+        { "id": "a", "text": "Database-level encryption" },
+        { "id": "b", "text": "Partition-level encryption" },
+        { "id": "c", "text": "Record-level encryption" },
+        { "id": "d", "text": "File-level encryption" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.3",
+        "title": "Database Encryption",
+        "quote": "",
+        "find": "all the records are encrypted while"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q23" }
+    },
+    {
+      "id": "s-u03-q059",
+      "stem": "A roller rink will encrypt its member database, and a stolen key must never open more than one member's data. Which of the following would limit the damage this way?",
+      "choices": [
+        { "id": "a", "text": "Volume encryption" },
+        { "id": "b", "text": "Full-disk encryption" },
+        { "id": "c", "text": "Database-level encryption" },
+        { "id": "d", "text": "Record-level encryption" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.3",
+        "title": "Database Encryption",
+        "quote": "",
+        "find": "records separately protected by different keys"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 3.0 Q76" }
+    },
+    {
+      "id": "s-u03-q060",
+      "stem": "The database administrator at a toothpaste factory must maintain the staff table but must never be able to read the pay in it. Which of the following should the factory do to meet both needs?",
+      "choices": [
+        { "id": "a", "text": "Encrypt the whole disk that stores the database's files" },
+        { "id": "b", "text": "Encrypt the pay column and keep its key outside the database" },
+        { "id": "c", "text": "Encrypt the pay column and keep its key in the same table" },
+        { "id": "d", "text": "Encrypt every connection to the database with TLS" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.3",
+        "title": "Database Encryption",
+        "quote": "",
+        "find": "database administrator cannot decrypt the data"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 3.3.3 (secrets that the database administrator must not know)" }
+    },
+    {
+      "id": "s-u03-q061",
+      "stem": "Everything a comedy club stores is encrypted, but its ticket order page uses plain HTTP. Which of the following does the club still need?",
+      "choices": [
+        { "id": "a", "text": "Full-disk encryption" },
+        { "id": "b", "text": "Transport encryption" },
+        { "id": "c", "text": "Database encryption" },
+        { "id": "d", "text": "Record encryption" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["3.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.4",
+        "title": "Transport Encryption and Key Exchange",
+        "quote": "",
+        "find": "Transport/communication encryption protects"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 3.3 slide 18" }
+    },
+    {
+      "id": "s-u03-q062",
+      "stem": "A thief steals the password file shown from a volleyball league's website and learns something about two of the users right away. Which of the following would have kept this hidden?",
+      "exhibit": { "type": "text", "text": "User      Stored hash\nuser01    9c41e07b\nuser02    58d2f3aa\nuser03    e6170bc4\nuser04    9c41e07b" },
+      "choices": [
+        { "id": "a", "text": "Sending each password to the site over TLS" },
+        { "id": "b", "text": "Using a hash function with a longer digest" },
+        { "id": "c", "text": "Keeping a hash of the password file itself" },
+        { "id": "d", "text": "Adding a random salt to each password" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.f"],
+      "units": ["3.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.6",
+        "title": "Salting and Key Stretching",
+        "quote": "",
+        "find": "there would be identical hash values"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A74" }
+    },
+    {
+      "id": "s-u03-q063",
+      "stem": "Many members of an online karaoke club use common passwords, yet none of their stolen hashes appears in an attacker's ready-made table of a billion password hashes. Which of the following MOST likely caused the table to fail?",
+      "choices": [
+        { "id": "a", "text": "Each hash was made from a password plus a random value" },
+        { "id": "b", "text": "Each hash cannot be turned back into a password" },
+        { "id": "c", "text": "Each hash has the same length as all of the others" },
+        { "id": "d", "text": "Each hash was signed with the club's own private key" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.f"],
+      "units": ["3.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.6",
+        "title": "Salting and Key Stretching",
+        "quote": "",
+        "find": "cannot use precomputed tables of hashes"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q26" }
+    },
+    {
+      "id": "s-u03-q064",
+      "stem": "A new engineer reads how a website stores its passwords. Which of the following should the engineer report as a weakness?",
+      "choices": [
+        { "id": "a", "text": "The salt is the same for every account on the site" },
+        { "id": "b", "text": "The salt is kept in the same file as the hashes" },
+        { "id": "c", "text": "The salt was made by a random number generator" },
+        { "id": "d", "text": "The salt is added before the password is hashed" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.f"],
+      "units": ["3.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.6",
+        "title": "Salting and Key Stretching",
+        "quote": "",
+        "find": "should be generated for each user"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 3.0 Q90" }
+    },
+    {
+      "id": "s-u03-q065",
+      "stem": "An app now runs each new password through 100,000 rounds of hashing before saving it, and signing in takes a moment longer. Which of the following is the BEST reason to accept this delay?",
+      "choices": [
+        { "id": "a", "text": "Users can no longer choose weak passwords" },
+        { "id": "b", "text": "The app can now recover a lost password" },
+        { "id": "c", "text": "A thief can test far fewer guesses each day" },
+        { "id": "d", "text": "Hashes stolen from the app soon stop working" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.h"],
+      "units": ["3.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.6",
+        "title": "Salting and Key Stretching",
+        "quote": "",
+        "find": "It does slow the attack down"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 3.0 Q92" }
+    },
+    {
+      "id": "s-u03-q066",
+      "stem": "A website salts its users' passwords and then hashes each one only once. Which of the following should the developer use to add key stretching?",
+      "choices": [
+        { "id": "a", "text": "Diffie-Hellman" },
+        { "id": "b", "text": "MD5" },
+        { "id": "c", "text": "RSA" },
+        { "id": "d", "text": "PBKDF2" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.h"],
+      "units": ["3.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.6",
+        "title": "Salting and Key Stretching",
+        "quote": "",
+        "find": "Function 2 (PBKDF2)"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 1.0-6.0 Review slide 40" }
+    },
+    {
+      "id": "s-u03-q067",
+      "stem": "An analyst checks part of a blockchain by computing each block's hash again. From the results shown, which of the following blocks was MOST likely edited after it joined the chain?",
+      "exhibit": { "type": "text", "text": "Block 61\nSaved hash of 60: a7c2\nOwn hash now:     9e10\nBlock 62\nSaved hash of 61: 9e10\nOwn hash now:     55bd\nBlock 63\nSaved hash of 62: 31f8\nOwn hash now:     c06a\nBlock 64\nSaved hash of 63: c06a\nOwn hash now:     e7d4" },
+      "choices": [
+        { "id": "a", "text": "Block 61" },
+        { "id": "b", "text": "Block 62" },
+        { "id": "c", "text": "Block 63" },
+        { "id": "d", "text": "Block 64" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.i"],
+      "units": ["3.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.7",
+        "title": "Blockchain",
+        "quote": "",
+        "find": "Each block validates the hash of"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 3.0 Q93" }
+    },
+    {
+      "id": "s-u03-q068",
+      "stem": "Boxers, promoters, and arena owners do not trust one another, but they need one shared history of their contracts that nobody can secretly change. Which of the following technologies would BEST provide it?",
+      "choices": [
+        { "id": "a", "text": "Key escrow" },
+        { "id": "b", "text": "Tokenization" },
+        { "id": "c", "text": "Blockchain" },
+        { "id": "d", "text": "Database encryption" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.i"],
+      "units": ["3.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.7",
+        "title": "Blockchain",
+        "quote": "",
+        "find": "can ensure the integrity and transparency"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A57" }
+    },
+    {
+      "id": "s-u03-q069",
+      "stem": "A supplier negotiates a different discount with each store, and a manager wants to record them all on a blockchain that the supplier and the stores share. Which of the following is the BEST argument against this plan?",
+      "choices": [
+        { "id": "a", "text": "Every user could change each discount" },
+        { "id": "b", "text": "Every user would need the supplier's private key" },
+        { "id": "c", "text": "Every user could see each discount" },
+        { "id": "d", "text": "Every user would have to trust one server" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.j"],
+      "units": ["3.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.7",
+        "title": "Blockchain",
+        "quote": "",
+        "find": "has the same ability to view"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C86" }
+    },
+    {
+      "id": "s-u03-q070",
+      "stem": "An encrypted drive unlocks without a password when a school's front desk PC starts, but it stays locked after a thief moves it to a PC of the same model. Which of the following MOST likely stores the drive's key?",
+      "choices": [
+        { "id": "a", "text": "The boot partition of the drive" },
+        { "id": "b", "text": "The TPM of the school's PC" },
+        { "id": "c", "text": "The memory of the school's PC" },
+        { "id": "d", "text": "The certificate of the school's CA" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["3.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.2",
+        "title": "Disk and File Encryption",
+        "quote": "",
+        "find": "locked by keys stored in the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q17" }
+    },
+    {
+      "id": "s-u03-q071",
+      "stem": "Forty olive oil makers record their sales on a blockchain with an open public ledger, and a fire destroys the whole office of one of them. Which of the following BEST explains why no sales records are lost?",
+      "choices": [
+        { "id": "a", "text": "The other makers' computers hold the ledger too" },
+        { "id": "b", "text": "The makers' ledger was left with an escrow provider" },
+        { "id": "c", "text": "The makers' records can be rebuilt from their hashes" },
+        { "id": "d", "text": "A certificate authority backs up the makers' ledger" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.j"],
+      "units": ["3.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.7",
+        "title": "Blockchain",
+        "quote": "",
+        "find": "The ledger is distributed across a"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 3.3 slide 27" }
+    },
+    {
+      "id": "s-u03-q072",
+      "stem": "A shift leader at a cereal factory protects a list of door codes only by naming the file old-fonts.txt and moving it deep into the system folders. Which of the following is the leader relying on?",
+      "choices": [
+        { "id": "a", "text": "Key escrow" },
+        { "id": "b", "text": "Obfuscation" },
+        { "id": "c", "text": "Encryption" },
+        { "id": "d", "text": "Key stretching" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.d"],
+      "units": ["3.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.8",
+        "title": "Obfuscation",
+        "quote": "",
+        "find": "making a message or data difficult"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B61" }
+    },
+    {
+      "id": "s-u03-q073",
+      "stem": "A hot sauce brand's logo looks normal on a website, but the picture file is ten times its usual size, and an investigator recovers a stolen customer list from it. Which of the following methods did the attacker use?",
+      "choices": [
+        { "id": "a", "text": "Data masking" },
+        { "id": "b", "text": "Key stretching" },
+        { "id": "c", "text": "Tokenization" },
+        { "id": "d", "text": "Steganography" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.d"],
+      "units": ["3.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.8",
+        "title": "Obfuscation",
+        "quote": "",
+        "find": "a message hidden in a picture"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q27" }
+    },
+    {
+      "id": "s-u03-q074",
+      "stem": "Riders on a cycling team get their race plans inside ordinary music files, but a rival team has learned to pull the plans out. Which of the following would keep the rival from reading the plans it finds?",
+      "choices": [
+        { "id": "a", "text": "Encrypting each plan before it goes into a file" },
+        { "id": "b", "text": "Signing each music file with a private key" },
+        { "id": "c", "text": "Publishing a hash of each finished music file" },
+        { "id": "d", "text": "Spreading each plan over several larger files" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.d"],
+      "units": ["3.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.8",
+        "title": "Obfuscation",
+        "quote": "",
+        "find": "encrypted by some mechanism before embedding"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 3.0 Q94" }
+    },
+    {
+      "id": "s-u03-q075",
+      "stem": "A clerk at a haunted house attraction opens the booking record shown. Which of the following was done to the phone number?",
+      "exhibit": { "type": "text", "text": "Booking  5518\nDate     Oct 14\nPhone    555-xxx-xxxx\nCard     Kq7vR2m9Zt4b\nGuests   12" },
+      "choices": [
+        { "id": "a", "text": "Tokenization" },
+        { "id": "b", "text": "Steganography" },
+        { "id": "c", "text": "Data masking" },
+        { "id": "d", "text": "Encryption" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.d"],
+      "units": ["3.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.8",
+        "title": "Obfuscation",
+        "quote": "",
+        "find": "substituting all character strings with"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B23" }
+    },
+    {
+      "id": "s-u03-q076",
+      "stem": "Researchers want to count a table tennis league's players by birth year, but the league must not reveal anyone's birthday. Which of the following should the league do?",
+      "choices": [
+        { "id": "a", "text": "Mask some of the characters in each birth date" },
+        { "id": "b", "text": "Replace each birth date with a random token" },
+        { "id": "c", "text": "Encrypt the list and give the researchers the key" },
+        { "id": "d", "text": "Sign the list with the league's private key" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.3", "3.3.d"],
+      "units": ["3.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.8",
+        "title": "Obfuscation",
+        "quote": "",
+        "find": "might be partially redacted to preserve"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q545" }
+    },
+    {
+      "id": "s-u03-q077",
+      "stem": "The passport numbers in a night train company's booking database are protected by tokenization, and an attacker has copied the database. Which of the following would the attacker also need in order to learn the numbers?",
+      "choices": [
+        { "id": "a", "text": "The key that decrypts each stored value into a number" },
+        { "id": "b", "text": "The salt that was added to each number" },
+        { "id": "c", "text": "The digits that were blanked out of each number" },
+        { "id": "d", "text": "The server that matches each stored value to a number" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.d"],
+      "units": ["3.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.8",
+        "title": "Obfuscation",
+        "quote": "",
+        "find": "stored with the original value on"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q133" }
+    },
+    {
+      "id": "s-u03-q078",
+      "stem": "Once a month, a paintball park's billing app needs each member's real bank account number, but the park's own database must not contain these numbers. Which of the following methods would BEST allow this?",
+      "choices": [
+        { "id": "a", "text": "Hashing" },
+        { "id": "b", "text": "Tokenization" },
+        { "id": "c", "text": "Key escrow" },
+        { "id": "d", "text": "Data masking" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.3", "3.3.d"],
+      "units": ["3.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.3.8",
+        "title": "Obfuscation",
+        "quote": "",
+        "find": "if necessary, so tokenization is reversible"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B43" }
+    }
+  ]
+}
