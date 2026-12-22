@@ -1502,6 +1502,556 @@
         "find": "XCCDF provides a machine-readable format"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q728" }
+    },
+    {
+      "id": "s-u12-q072",
+      "stem": "A credit bureau's CIRT confirms several incidents at the same time, and only one responder is free. Which of the following should the responder handle FIRST?",
+      "choices": [
+        { "id": "a", "text": "Adware is opening pop-up ads on 340 office laptops" },
+        { "id": "b", "text": "A virus is filling up the disks of 90 training PCs" },
+        { "id": "c", "text": "A trojan is corrupting loan histories on 2 servers" },
+        { "id": "d", "text": "Spyware is tracking the pages viewed on 1 lobby kiosk" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["12.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.4",
+        "title": "Analysis",
+        "quote": "",
+        "find": "most important factor in prioritizing incidents"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Harder Q13" }
+    },
+    {
+      "id": "s-u12-q073",
+      "stem": "An attacker has gained administrator rights on all of a harbor pilot office's computer systems, and the CIRT is planning how to shut the attacker out. Which of the following is the BEST way for the responders to share the plan with each other?",
+      "choices": [
+        { "id": "a", "text": "A hidden folder on the office's file share" },
+        { "id": "b", "text": "A new office mailbox that only the team can open" },
+        { "id": "c", "text": "A private channel in the office's chat app" },
+        { "id": "d", "text": "A group call on the team's own cell phones" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["12.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.2",
+        "title": "Preparation",
+        "quote": "",
+        "find": "communication method that cannot be intercepted"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Q43" }
+    },
+    {
+      "id": "s-u12-q074",
+      "stem": "Malware has infected nine artists' PCs at a video game studio, and the studio's incident response plan calls for segmentation-based containment. Which of the following actions follows the plan?",
+      "choices": [
+        { "id": "a", "text": "Disable the switch ports that the PCs connect to" },
+        { "id": "b", "text": "Put the PCs on their own VLAN behind firewall ACLs" },
+        { "id": "c", "text": "Create an air gap by unplugging the PCs' cables" },
+        { "id": "d", "text": "Disable the user accounts of the nine artists" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["12.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.5",
+        "title": "Containment",
+        "quote": "",
+        "find": "Segmentation uses VLANs, routing/subnets"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Harder Q3" }
+    },
+    {
+      "id": "s-u12-q075",
+      "stem": "The lessons learned report from a skate park company's last breach says that the responders had no written procedures and no private way to talk to each other. During which phase of the incident response process should the team fix these problems?",
+      "choices": [
+        { "id": "a", "text": "Preparation" },
+        { "id": "b", "text": "Detection" },
+        { "id": "c", "text": "Analysis" },
+        { "id": "d", "text": "Recovery" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["12.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.1",
+        "title": "Incident Response Processes",
+        "quote": "",
+        "find": "writing policies and procedures"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Review 12.0 slide 5" }
+    },
+    {
+      "id": "s-u12-q076",
+      "stem": "After student records were stolen from a test prep company's new web server, the review team kept asking why and wrote down each answer. Which of the following answers is the root cause of the theft?",
+      "choices": [
+        { "id": "a", "text": "The attacker used a known flaw in the software" },
+        { "id": "b", "text": "The new server was not on the patch schedule" },
+        { "id": "c", "text": "The web software was missing a security patch" },
+        { "id": "d", "text": "The patch schedule had no one in charge of it" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.8", "4.8.d"],
+      "units": ["12.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.7",
+        "title": "Lessons Learned",
+        "quote": "",
+        "find": "drill down to root causes"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Harder Q14" }
+    },
+    {
+      "id": "s-u12-q077",
+      "stem": "After an intrusion at an apple orchard, an investigator has already captured the CPU cache and RAM of a sales laptop. Which of the following lists the rest of the evidence in order from MOST to LEAST volatile?",
+      "choices": [
+        { "id": "a", "text": "Remote monitoring data, hibernation file, network topology" },
+        { "id": "b", "text": "Hibernation file, remote monitoring data, network topology" },
+        { "id": "c", "text": "Hibernation file, network topology, remote monitoring data" },
+        { "id": "d", "text": "Remote monitoring data, network topology, hibernation file" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.8", "4.8.f"],
+      "units": ["12.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.2",
+        "title": "Acquisition",
+        "quote": "",
+        "find": "Remote logging and monitoring data"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Harder Q32" }
+    },
+    {
+      "id": "s-u12-q078",
+      "stem": "In a fraud case at an egg farm, an investigator imaged one PC's drive while the PC was running and a second PC's drive after shutting it down. Which of the following BEST explains why a court might accept only the second image?",
+      "choices": [
+        { "id": "a", "text": "The first drive's data changed during the copy" },
+        { "id": "b", "text": "The first drive also held the operating system" },
+        { "id": "c", "text": "The first PC's memory was lost during the copy" },
+        { "id": "d", "text": "The first image held less data than the second" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.8", "4.8.f"],
+      "units": ["12.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.4",
+        "title": "Disk Image Acquisition",
+        "quote": "",
+        "find": "actual disks will have changed"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Harder Q36" }
+    },
+    {
+      "id": "s-u12-q079",
+      "stem": "Police seize a glass maker's desktop PC while it is still running, and the malware on it is known to erase its own traces whenever Windows shuts down. Which of the following would BEST preserve the drive for imaging?",
+      "choices": [
+        { "id": "a", "text": "Shutting the PC down from the Start menu" },
+        { "id": "b", "text": "Putting the PC into hibernation mode" },
+        { "id": "c", "text": "Unplugging the PC from the wall outlet" },
+        { "id": "d", "text": "Restarting the PC from a forensic USB drive" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.8", "4.8.f"],
+      "units": ["12.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.4",
+        "title": "Disk Image Acquisition",
+        "quote": "",
+        "find": "most likely to preserve the storage"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Harder Q58" }
+    },
+    {
+      "id": "s-u12-q080",
+      "stem": "When an examiner connected a drive seized from a climbing gym to a forensic workstation, the workstation immediately changed the access times of several files. Which of the following would have prevented this?",
+      "choices": [
+        { "id": "a", "text": "An imaging utility" },
+        { "id": "b", "text": "An antistatic bag" },
+        { "id": "c", "text": "A hash of the drive" },
+        { "id": "d", "text": "A write blocker" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.8", "4.8.f"],
+      "units": ["12.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.5",
+        "title": "Preservation",
+        "quote": "",
+        "find": "prevents any data on the disk"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Harder Q54" }
+    },
+    {
+      "id": "s-u12-q081",
+      "stem": "A forensic examiner analyzed a county library server's drive and logs to learn how its catalog files were deleted. Which of the following conclusions should be left out of the examiner's report?",
+      "choices": [
+        { "id": "a", "text": "The files were deleted at 9:20 PM, since the log gives that time" },
+        { "id": "b", "text": "The command came from another PC, since the log lists its address" },
+        { "id": "c", "text": "An employee is to blame, since one was fired earlier that day" },
+        { "id": "d", "text": "Some files can be recovered, since free space still holds them" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.8", "4.8.f"],
+      "units": ["12.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.6",
+        "title": "Reporting",
+        "quote": "",
+        "find": "opinions should be formed only from"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Q73" }
+    },
+    {
+      "id": "s-u12-q082",
+      "stem": "A phishing email with an attached invoice reached a pilot at a helicopter tour company, and an analyst wants to know whether the message passed through the company's mail security gateway. Which of the following would BEST show this?",
+      "choices": [
+        { "id": "a", "text": "The Internet header of the message" },
+        { "id": "b", "text": "The metadata of the attached file" },
+        { "id": "c", "text": "The From line shown in the message" },
+        { "id": "d", "text": "The antivirus log of the pilot's PC" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["12.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.7",
+        "title": "Metadata",
+        "quote": "",
+        "find": "servers handling transmission of the message"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Harder Q83" }
+    },
+    {
+      "id": "s-u12-q083",
+      "stem": "Managers at a chain of horse stables must decide whether last year's new security controls are worth keeping, but all they get from the SIEM is a stream of alerts. Which of the following should the SIEM administrator give them instead?",
+      "choices": [
+        { "id": "a", "text": "Only the alerts with the highest severity level" },
+        { "id": "b", "text": "The raw logs that the new controls write each day" },
+        { "id": "c", "text": "Status reports that track incidents over time" },
+        { "id": "d", "text": "Packet captures of the traffic behind each alert" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.9", "4.9.b"],
+      "units": ["12.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.1",
+        "title": "Data Sources, Dashboards, and Reports",
+        "quote": "",
+        "find": "Status reports communicate data about"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Harder Q63" }
+    },
+    {
+      "id": "s-u12-q084",
+      "stem": "An analyst at a brick maker suspects that a small computer hidden behind a desk and plugged into a wall jack keeps changing its MAC address. Which of the following logs would BEST show whether this is true?",
+      "choices": [
+        { "id": "a", "text": "The firewall's log" },
+        { "id": "b", "text": "The switch's log" },
+        { "id": "c", "text": "The DNS server's log" },
+        { "id": "d", "text": "The web proxy's log" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["12.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.5",
+        "title": "Network Data Sources",
+        "quote": "",
+        "find": "switch log might reveal an endpoint"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Harder Q82" }
+    },
+    {
+      "id": "s-u12-q085",
+      "stem": "The server team at a laundry service patched a flaw on the billing server on Monday, but on Tuesday the SIEM still lists the flaw for that server. Which of the following should an analyst check FIRST to find out why?",
+      "choices": [
+        { "id": "a", "text": "When the vendor released the patch" },
+        { "id": "b", "text": "When the flaw was first made public" },
+        { "id": "c", "text": "When the server was put into service" },
+        { "id": "d", "text": "When the server was last scanned" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.9", "4.9.b"],
+      "units": ["12.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.4",
+        "title": "Application and Endpoint Logs",
+        "quote": "",
+        "find": "the date of the last scan"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q930" }
+    },
+    {
+      "id": "s-u12-q086",
+      "stem": "Overnight, the firewall at a lighthouse museum logged the entries shown. Based on these entries, which of the following was MOST likely happening?",
+      "exhibit": { "type": "text", "text": "Action: DROP\nIn: WAN\nTo: 192.0.2.20\nTime     From        Port\n03:12:07 203.0.113.9 21\n03:12:07 203.0.113.9 22\n03:12:08 203.0.113.9 23\n03:12:08 203.0.113.9 25\n03:12:09 203.0.113.9 110\n03:12:10 203.0.113.9 135\n03:12:10 203.0.113.9 445\n03:12:11 203.0.113.9 3389" },
+      "choices": [
+        { "id": "a", "text": "An outside host was trying many ports to find an open one" },
+        { "id": "b", "text": "Many outside hosts were flooding one port with traffic" },
+        { "id": "c", "text": "An outside host was guessing passwords through one port" },
+        { "id": "d", "text": "An inside host was sending stolen data out on many ports" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["12.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.5",
+        "title": "Network Data Sources",
+        "quote": "",
+        "find": "firewall log might identify scanning activity"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Harder Q69" }
+    },
+    {
+      "id": "s-u12-q087",
+      "stem": "A technician finds that an art supply store's old checkout computers have been low on memory ever since the store's SIEM began collecting their event logs. Which of the following changes would BEST fix this while still getting the logs to the SIEM?",
+      "choices": [
+        { "id": "a", "text": "Replace the agent on each computer with a network sensor" },
+        { "id": "b", "text": "Have each computer push its logs instead of running an agent" },
+        { "id": "c", "text": "Have each computer's agent normalize the logs before sending them" },
+        { "id": "d", "text": "Move the computers' older logs from the SIEM to archive storage" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.4", "4.4.c"],
+      "units": ["12.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.1",
+        "title": "Security Information and Event Management",
+        "quote": "",
+        "find": "hosts can be configured to push"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q710" }
+    },
+    {
+      "id": "s-u12-q088",
+      "stem": "An intruder attacked servers at a cable TV company's New York, Denver, and Los Angeles offices, in that order, within 15 minutes, but the times in the SIEM show Los Angeles first and New York last, almost three hours apart. Which of the following SIEM functions MOST likely needs to be fixed?",
+      "choices": [
+        { "id": "a", "text": "Normalizing events during log aggregation" },
+        { "id": "b", "text": "Linking events with correlation rules" },
+        { "id": "c", "text": "Ranking events by criticality level" },
+        { "id": "d", "text": "Matching events to a threat intelligence feed" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.4", "4.4.b"],
+      "units": ["12.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.1",
+        "title": "Security Information and Event Management",
+        "quote": "",
+        "find": "normalize date/time zone differences"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q716" }
+    },
+    {
+      "id": "s-u12-q089",
+      "stem": "A cranberry grower's SIEM runs the correlation rule shown. Which of the following sets of events would trigger the rule?",
+      "exhibit": { "type": "text", "text": "Login.Type == VPN\nAND Login.Hour < 5\nAND Download.GB > 10" },
+      "choices": [
+        { "id": "a", "text": "A VPN login at 1 AM, then a 10 GB download" },
+        { "id": "b", "text": "An office login at 2 AM, then a 40 GB download" },
+        { "id": "c", "text": "A VPN login at 6 AM, then a 25 GB download" },
+        { "id": "d", "text": "A VPN login at 4 AM, then an 11 GB download" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.4", "4.4.b"],
+      "units": ["12.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.2",
+        "title": "Alerting and Monitoring Activities",
+        "quote": "",
+        "find": "These rules use logical expressions"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q722" }
+    },
+    {
+      "id": "s-u12-q090",
+      "stem": "An analyst at a clock maker compares a SIEM alert with the company's job schedule and threat feed, as shown. Which of the following should the analyst conclude about the alert?",
+      "exhibit": { "type": "text", "text": "SIEM ALERT\n2:04 AM Data theft\nFrom: FILES-1\nTo: 203.0.113.77\n\nJOB SCHEDULE\n2:00 AM Nightly backup\nFrom: FILES-1\nTo: BACKUP-1\n\nTHREAT FEED\n203.0.113.77 Malicious" },
+      "choices": [
+        { "id": "a", "text": "It is a false positive, because the nightly backup caused it" },
+        { "id": "b", "text": "It is a true positive, because no data should move at that hour" },
+        { "id": "c", "text": "It is a true positive, because the data went to a known bad address" },
+        { "id": "d", "text": "It is a false positive, because the data came from a company server" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.4", "4.4.b"],
+      "units": ["12.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.2",
+        "title": "Alerting and Monitoring Activities",
+        "quote": "",
+        "find": "Validation during the analysis process"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Harder Q110" }
+    },
+    {
+      "id": "s-u12-q091",
+      "stem": "A trampoline park's security team has confirmed that the SIEM alert shown is a true positive. Which of the following should the team quarantine?",
+      "exhibit": { "type": "text", "text": "ALERT: Password attack\nRaised by: Network IDS\nTarget: Booking server\nAttempts: 4,100\nSuccessful: 0\nSent from: Check-in kiosk\nCarried by: Lobby switch" },
+      "choices": [
+        { "id": "a", "text": "The check-in kiosk" },
+        { "id": "b", "text": "The network IDS" },
+        { "id": "c", "text": "The booking server" },
+        { "id": "d", "text": "The lobby switch" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.4", "4.4.b"],
+      "units": ["12.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.2",
+        "title": "Alerting and Monitoring Activities",
+        "quote": "",
+        "find": "isolating the source of indicators"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Harder Q101" }
+    },
+    {
+      "id": "s-u12-q092",
+      "stem": "An administrator at a stage lighting company sets up a SIEM report that lists every unpatched host, every after-hours sign-in, and the analyst assigned to every open case. Which of the following readers would this report serve BEST?",
+      "choices": [
+        { "id": "a", "text": "Executives who plan the security budget" },
+        { "id": "b", "text": "Regulators who enforce privacy laws" },
+        { "id": "c", "text": "Department leaders who make day-to-day decisions" },
+        { "id": "d", "text": "Board members who track risk from year to year" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.4", "4.4.b"],
+      "units": ["12.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.2",
+        "title": "Alerting and Monitoring Activities",
+        "quote": "",
+        "find": "department leaders with detailed information"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Harder Q93" }
+    },
+    {
+      "id": "s-u12-q093",
+      "stem": "Today a vendor published the IP addresses used in an attack that began eight months ago, and analysts at a saddle maker want to learn whether any of their hosts contacted those addresses back then. Which of the following must the company already have set up in its SIEM for the analysts to find out?",
+      "choices": [
+        { "id": "a", "text": "A threat intelligence feed" },
+        { "id": "b", "text": "A retention policy" },
+        { "id": "c", "text": "A correlation rule" },
+        { "id": "d", "text": "A trend report" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.4", "4.4.b"],
+      "units": ["12.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.2",
+        "title": "Alerting and Monitoring Activities",
+        "quote": "",
+        "find": "can enact a retention policy"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Review 12.0 slide 92" }
+    },
+    {
+      "id": "s-u12-q094",
+      "stem": "An umbrella maker's security team wants one SIEM rule to text the on-call responder the moment it matches, and another to put each match on a screen where an analyst decides whether to open a case. Which of the following criticality levels should the team assign to these rules?",
+      "choices": [
+        { "id": "a", "text": "Alert for the first rule and alarm for the second" },
+        { "id": "b", "text": "Alarm for the first rule and log only for the second" },
+        { "id": "c", "text": "Alert for the first rule and log only for the second" },
+        { "id": "d", "text": "Alarm for the first rule and alert for the second" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.4", "4.4.b"],
+      "units": ["12.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.3",
+        "title": "Alert Tuning",
+        "quote": "",
+        "find": "and a priority alarm is raised"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Harder Q92" }
+    },
+    {
+      "id": "s-u12-q095",
+      "stem": "To quiet a busy dashboard, a rug maker's security team turns off a third of the rules in its SIEM, and nearly all of the alerts that still appear turn out to be real. Which of the following problems will this change MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "Some attacks will not raise an alert" },
+        { "id": "b", "text": "Real alerts will be lost among harmless ones" },
+        { "id": "c", "text": "The SIEM will stop storing the logs those rules used" },
+        { "id": "d", "text": "The rules still on will raise more false alarms" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.4", "4.4.b"],
+      "units": ["12.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.3",
+        "title": "Alert Tuning",
+        "quote": "",
+        "find": "increases the risk of false negatives"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Harder Q96" }
+    },
+    {
+      "id": "s-u12-q096",
+      "stem": "At a zipline park, the network monitor stops getting heartbeat messages from the access point on the tallest tower but still gets them from every other device. Which of the following should the administrator check FIRST?",
+      "choices": [
+        { "id": "a", "text": "Whether any users are signed in to the access point" },
+        { "id": "b", "text": "Whether the access point has power and a network link" },
+        { "id": "c", "text": "Whether the network monitor is still running" },
+        { "id": "d", "text": "Whether the access point's log storage is almost full" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.4", "4.4.a"],
+      "units": ["12.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.4",
+        "title": "Monitoring Infrastructure",
+        "quote": "",
+        "find": "message to indicate availability"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Q159" }
+    },
+    {
+      "id": "s-u12-q097",
+      "stem": "A technician finds that a flag maker's web server fails a scan that compares it with a security benchmark. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "The server takes longer to respond than the others" },
+        { "id": "b", "text": "The server has a Trojan hidden on its disk" },
+        { "id": "c", "text": "The server lets every user change system files" },
+        { "id": "d", "text": "The server is under a password guessing attack" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.4", "4.4.c"],
+      "units": ["12.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.6",
+        "title": "Benchmarks",
+        "quote": "",
+        "find": "permissions compared to established benchmarks"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Q164" }
     }
   ]
 }

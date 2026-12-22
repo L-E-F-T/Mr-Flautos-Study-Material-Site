@@ -784,6 +784,304 @@
         "find": "protected from interception via eavesdropping"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q628" }
+    },
+    {
+      "id": "s-u11-q038",
+      "stem": "A technician finds that all of a canoe rental company's business services use TCP as the transport method. Which of the following services would benefit MOST from a move to UDP?",
+      "choices": [
+        { "id": "a", "text": "Card payments sent from the dock to the bank" },
+        { "id": "b", "text": "Nightly backups of the booking database" },
+        { "id": "c", "text": "Voice calls from the front desk to the dock" },
+        { "id": "d", "text": "Signed waivers uploaded to a file server" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.5", "4.5.e"],
+      "units": ["11.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.1",
+        "title": "Secure Protocols",
+        "quote": "",
+        "find": "video streaming, telephony, and gaming"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 11.0 Harder Q5" }
+    },
+    {
+      "id": "s-u11-q039",
+      "stem": "A piano maker's dealers order parts on an HTTPS website, and an administrator moves the site from TCP port 443 to TCP port 8443 without changing anything else. Which of the following will MOST likely happen?",
+      "choices": [
+        { "id": "a", "text": "Dealers' passwords will cross the network in clear text" },
+        { "id": "b", "text": "Dealers' browsers will find the new port on their own" },
+        { "id": "c", "text": "Dealers' computers will stop trusting the site's certificate" },
+        { "id": "d", "text": "Dealers' saved links to the site will stop working" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.5", "4.5.e"],
+      "units": ["11.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.1",
+        "title": "Secure Protocols",
+        "quote": "",
+        "find": "cause potential accessibility issues"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 11.0 Q7" }
+    },
+    {
+      "id": "s-u11-q040",
+      "stem": "A greenhouse's online store must keep every customer's card number safe. Based on the web server settings shown, which of the following should the administrator do?",
+      "exhibit": { "type": "text", "text": "Web server settings\nPort: 443\nCertificate: trusted CA\nTLS 1.3: on\nTLS 1.2: on\nSSL 3.0: on" },
+      "choices": [
+        { "id": "a", "text": "Turn off SSL 3.0" },
+        { "id": "b", "text": "Turn off TLS 1.3" },
+        { "id": "c", "text": "Turn off both TLS versions" },
+        { "id": "d", "text": "Leave all three versions on" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.5", "4.5.e"],
+      "units": ["11.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.2",
+        "title": "Transport Layer Security",
+        "quote": "",
+        "find": "versions are the only ones"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 11.0 Harder Q8" }
+    },
+    {
+      "id": "s-u11-q041",
+      "stem": "A cheese maker's security policy says that TLS must protect every part of a file transfer session, starting with the first command that the client sends. Which of the following should the administrator set up on the file server?",
+      "choices": [
+        { "id": "a", "text": "FTP" },
+        { "id": "b", "text": "FTPES" },
+        { "id": "c", "text": "FTPS" },
+        { "id": "d", "text": "SFTP" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.5", "4.5.e"],
+      "units": ["11.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.5",
+        "title": "File Transfer Services",
+        "quote": "",
+        "find": "before the exchange of any FTP"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 11.0 Harder Q10" }
+    },
+    {
+      "id": "s-u11-q042",
+      "stem": "In a packet capture of a candle maker's mail server sending a message to a supplier's mail server, an analyst can read the first few commands, but everything after them is encrypted, even the email addresses. Which of the following is the mail server MOST likely using?",
+      "choices": [
+        { "id": "a", "text": "SMTPS" },
+        { "id": "b", "text": "STARTTLS" },
+        { "id": "c", "text": "S/MIME" },
+        { "id": "d", "text": "IMAPS" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.5", "4.5.e"],
+      "units": ["11.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.6",
+        "title": "Email Services",
+        "quote": "",
+        "find": "upgrades an existing unsecure connection"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 11.0 Harder Q14" }
+    },
+    {
+      "id": "s-u11-q043",
+      "stem": "Two clerks at a dog kennel share one reservations mailbox, but each message appears only on the PC that downloads it first, and folders made on one PC never show up on the other. Which of the following protocols should both PCs use to fix this and keep their connections encrypted?",
+      "choices": [
+        { "id": "a", "text": "POP3S" },
+        { "id": "b", "text": "IMAP" },
+        { "id": "c", "text": "POP3" },
+        { "id": "d", "text": "IMAPS" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.5", "4.5.e"],
+      "units": ["11.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.6",
+        "title": "Email Services",
+        "quote": "",
+        "find": "multiple clients to the same mailbox"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 11.0 Harder Q44" }
+    },
+    {
+      "id": "s-u11-q044",
+      "stem": "An employee at a pottery studio clicks a link to a known phishing site, but the studio's DNS filter keeps the site from opening. At which of the following points does the filter stop the visit?",
+      "choices": [
+        { "id": "a", "text": "When the computer looks up the site's IP address" },
+        { "id": "b", "text": "When the computer opens a connection to the site" },
+        { "id": "c", "text": "When the browser checks the site's certificate" },
+        { "id": "d", "text": "When the browser loads the site's first page" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.5", "4.5.f"],
+      "units": ["11.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.1.9",
+        "title": "DNS Filtering",
+        "quote": "",
+        "find": "checks the request against a database"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 11.0 Harder Q21" }
+    },
+    {
+      "id": "s-u11-q045",
+      "stem": "A tester types several entries into the quantity field of a quarry's online order form and gets the results shown. Which of the following input validation methods is the form MOST likely using?",
+      "exhibit": { "type": "text", "text": "Entry     Result\n25        Accepted\npurple    Accepted\n?? ## !!  Accepted\n<script>  Rejected\n' OR 1=1  Rejected" },
+      "choices": [
+        { "id": "a", "text": "Allowlisting" },
+        { "id": "b", "text": "Blocklisting" },
+        { "id": "c", "text": "Data type check" },
+        { "id": "d", "text": "Encoding" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.1",
+        "title": "Secure Coding Techniques",
+        "quote": "",
+        "find": "This approach explicitly blocks known harmful"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 11.0 Q58" }
+    },
+    {
+      "id": "s-u11-q046",
+      "stem": "A tester turns off the checks that a food bank's donation form runs in the browser, and the server then saves a script typed in the name field. Which of the following should the developers do to BEST fix this?",
+      "choices": [
+        { "id": "a", "text": "Add stricter rules to the checks in the browser" },
+        { "id": "b", "text": "Send every entry to the server over HTTPS" },
+        { "id": "c", "text": "Check every entry on the server before accepting it" },
+        { "id": "d", "text": "Set the HttpOnly attribute on the form's cookies" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.2",
+        "title": "Application Protections",
+        "quote": "",
+        "find": "the input will still undergo"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 11.0 Harder Q93" }
+    },
+    {
+      "id": "s-u11-q047",
+      "stem": "A developer is reviewing the settings shown for a website's session cookie. Which of the following can still happen to the cookie?",
+      "exhibit": { "type": "text", "text": "Cookie: session_id\nSecure: on\nHttpOnly: off\nSameSite: Strict\nExpires: in 20 minutes" },
+      "choices": [
+        { "id": "a", "text": "An eavesdropper on the network can read it" },
+        { "id": "b", "text": "A request from another site can carry it" },
+        { "id": "c", "text": "The browser can keep it for several months" },
+        { "id": "d", "text": "A script running in the page can read it" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.1",
+        "title": "Secure Coding Techniques",
+        "quote": "",
+        "find": "scripts from accessing cookies"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 11.0 Harder Q56" }
+    },
+    {
+      "id": "s-u11-q048",
+      "stem": "While a student is signed in to a language school's website, an attacker's page makes the student's browser secretly send the school a request to cancel a class, along with the student's session cookie. Which of the following would BEST stop this attack?",
+      "choices": [
+        { "id": "a", "text": "Set the SameSite attribute on the session cookie" },
+        { "id": "b", "text": "Encrypt the session cookie in transit with TLS" },
+        { "id": "c", "text": "Block harmful characters in the site's forms" },
+        { "id": "d", "text": "Sign the site's code with a CA certificate" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.1",
+        "title": "Secure Coding Techniques",
+        "quote": "",
+        "find": "to limit when cookies are sent"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 11.0 Harder Q89" }
+    },
+    {
+      "id": "s-u11-q049",
+      "stem": "A tugboat company has moved its dispatch app to a cloud platform, and a security audit finds that the cloud infrastructure under the app needs hardening. Which of the following steps would BEST harden it?",
+      "choices": [
+        { "id": "a", "text": "Validate the input typed into the app's forms" },
+        { "id": "b", "text": "Run static code analysis on each app version" },
+        { "id": "c", "text": "Encrypt the traffic between the app's servers" },
+        { "id": "d", "text": "Copy the app's servers to a second region" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["11.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.2",
+        "title": "Application Protections",
+        "quote": "",
+        "find": "Encryption protects data in transit"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 11.0 Q81" }
+    },
+    {
+      "id": "s-u11-q050",
+      "stem": "A radiology office's X-ray app counts the images that each account downloads, and its developers are adding a real-time alert to warn of a possible breach. Based on the counts shown, which of the following accounts should set off the alert?",
+      "exhibit": { "type": "text", "text": "Images downloaded per day\nAccount    Usual   Today\nbackup     3,000   3,010\nclerk4        10     900\ndoctor2       40      46\ntech1        150     138" },
+      "choices": [
+        { "id": "a", "text": "backup" },
+        { "id": "b", "text": "clerk4" },
+        { "id": "c", "text": "doctor2" },
+        { "id": "d", "text": "tech1" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.h"],
+      "units": ["11.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.2",
+        "title": "Application Protections",
+        "quote": "",
+        "find": "login attempts or unusual data transfers"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 11.0 Harder Q71" }
+    },
+    {
+      "id": "s-u11-q051",
+      "stem": "Customers' computers warn that the publisher of a comic book store's new app cannot be verified, even though the store's programmer signed the app before releasing it. Which of the following should the programmer do to stop the warnings?",
+      "choices": [
+        { "id": "a", "text": "Sign the app with a longer private key" },
+        { "id": "b", "text": "Post a hash of the app on the download site" },
+        { "id": "c", "text": "Move the download site from HTTP to HTTPS" },
+        { "id": "d", "text": "Sign the app with a certificate from a trusted CA" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["11.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "11.2.1",
+        "title": "Secure Coding Techniques",
+        "quote": "",
+        "find": "certificate is valid and issued by"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 11.0 Harder Q62" }
     }
   ]
 }
