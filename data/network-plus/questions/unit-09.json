@@ -2635,6 +2635,386 @@
         "find": "refers to a collection of techniques"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q278" }
+    },
+    {
+      "id": "n-u09-q126",
+      "stem": "A manager at a pharmacy chain wants to cancel this year's compliance audit, since last month's internal audit found every control working. Which of the following BEST explains why the internal audit cannot take its place?",
+      "choices": [
+        { "id": "a", "text": "External auditors must verify that the chain meets its regulations" },
+        { "id": "b", "text": "External auditors must repeat every internal audit the chain runs" },
+        { "id": "c", "text": "Internal audits are not allowed to assess the chain's risk factors" },
+        { "id": "d", "text": "Internal audits cover only threats that come from employees" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.e"],
+      "units": ["9.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.3",
+        "title": "Regulatory Compliance",
+        "quote": "",
+        "find": "audit run by external auditors"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 9.0 Q16" }
+    },
+    {
+      "id": "n-u09-q127",
+      "stem": "A planetarium's gift shop processes its own credit card transactions, and its new online order form asks for each card's number, expiration date, CVV, and PIN. Which of the following should the shop do to follow the PCI DSS?",
+      "choices": [
+        { "id": "a", "text": "Keep all four fields, but encrypt the PINs that it stores" },
+        { "id": "b", "text": "Remove the CVV field, since a merchant must never handle a CVV" },
+        { "id": "c", "text": "Keep all four fields, but let only managers see the PINs" },
+        { "id": "d", "text": "Remove the PIN field, since a merchant must never handle a PIN" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.e"],
+      "units": ["9.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.3",
+        "title": "Regulatory Compliance",
+        "quote": "",
+        "find": "never be transmitted to or handled"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q74" }
+    },
+    {
+      "id": "n-u09-q128",
+      "stem": "A vendor's advisory lists four flaws in the database program that a catering company uses, and none of them has been exploited yet. Which of the following flaws is the MOST serious?",
+      "choices": [
+        { "id": "a", "text": "One that lets an attacker run arbitrary code on its server" },
+        { "id": "b", "text": "One that lets an attacker crash the program until it is restarted" },
+        { "id": "c", "text": "One that lets an attacker learn which version is in use" },
+        { "id": "d", "text": "One that lets an attacker read one table without signing in" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.5",
+        "title": "Vulnerability and Exploit Types",
+        "quote": "",
+        "find": "execute arbitrary code on the system"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q2" }
+    },
+    {
+      "id": "n-u09-q129",
+      "stem": "A vulnerability scan shows that all the software on a ski resort's database server is current, supported, and free of known flaws, yet the report still lists a serious vulnerability. Which of the following did the scan MOST likely find?",
+      "choices": [
+        { "id": "a", "text": "A zero-day flaw in the database software" },
+        { "id": "b", "text": "A missing patch for the operating system" },
+        { "id": "c", "text": "A default password on the administrator account" },
+        { "id": "d", "text": "A legacy version of the database software" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.5",
+        "title": "Vulnerability and Exploit Types",
+        "quote": "",
+        "find": "misconfigurations or poor practice"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 9.0 Harder Q32" }
+    },
+    {
+      "id": "n-u09-q130",
+      "stem": "A hockey arena's scoreboard PC has gone four years without a security update. Which of the following would show that it is a legacy system rather than an unpatched one?",
+      "choices": [
+        { "id": "a", "text": "The arena's staff turned off its automatic updates" },
+        { "id": "b", "text": "The software's vendor has stopped releasing fixes" },
+        { "id": "c", "text": "Attackers already know of flaws in its software" },
+        { "id": "d", "text": "Its settings differ from the arena's secure baseline" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["9.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.1.5",
+        "title": "Vulnerability and Exploit Types",
+        "quote": "",
+        "find": "vendor no longer provides support"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q51" }
+    },
+    {
+      "id": "n-u09-q131",
+      "stem": "A flood of traffic took down a game company's web server for two hours, and an investigation later showed that customer records were copied from a database server during those same hours. Which of the following is the MOST likely way that the flood helped the attacker?",
+      "choices": [
+        { "id": "a", "text": "It kept the database server from checking passwords" },
+        { "id": "b", "text": "It drew the security team's attention somewhere else" },
+        { "id": "c", "text": "It installed malware on the database server" },
+        { "id": "d", "text": "It carried the copied records out of the network" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["9.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.2",
+        "title": "Attack Types",
+        "quote": "",
+        "find": "by diverting attention and resources"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 9.0 Harder Q71" }
+    },
+    {
+      "id": "n-u09-q132",
+      "stem": "Traffic has overwhelmed a music school's web server, and a capture shows packets like these arriving thousands of times each second. Based on the capture shown, which of the following is MOST likely happening?",
+      "exhibit": { "type": "text", "text": "Source           Flags\n192.0.2.44:443   SYN,ACK\n198.51.100.7:80  SYN,ACK\n203.0.113.9:443  SYN,ACK\n203.0.113.80:80  SYN,ACK" },
+      "choices": [
+        { "id": "a", "text": "Other servers are answering SYN packets that spoofed this server's address" },
+        { "id": "b", "text": "Many hosts are starting handshakes with this server and not finishing them" },
+        { "id": "c", "text": "This server is resending SYN/ACK packets to clients that never answered" },
+        { "id": "d", "text": "One host is checking which of this server's ports accept connections" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["9.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.3",
+        "title": "Distributed DoS Attacks and Botnets",
+        "quote": "",
+        "find": "servers direct their SYN/ACK responses"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 9.0 Harder Q87" }
+    },
+    {
+      "id": "n-u09-q133",
+      "stem": "After finding bots on six office PCs, a seed company sets its firewall to block all traffic between its network and the botnet's C2 servers. Which of the following will this MOST likely do?",
+      "choices": [
+        { "id": "a", "text": "Remove the bot software from the six PCs" },
+        { "id": "b", "text": "Shut down the rest of the attacker's botnet" },
+        { "id": "c", "text": "Keep the attacker's orders from reaching the PCs" },
+        { "id": "d", "text": "Protect the company's website from the botnet's floods" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["9.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.3",
+        "title": "Distributed DoS Attacks and Botnets",
+        "quote": "",
+        "find": "command and control (C2 or C&C)"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 9.0 Harder Q76" }
+    },
+    {
+      "id": "n-u09-q134",
+      "stem": "Fileless malware was running only in the memory of a brewery's office PC, so a technician restarted the PC, but the malware was active again right after. Which of the following BEST explains how it came back?",
+      "choices": [
+        { "id": "a", "text": "It had written its program file to disk to be run at startup" },
+        { "id": "b", "text": "It had stayed in memory, which a restart does not clear" },
+        { "id": "c", "text": "It had added itself to the ARP cache to be loaded at startup" },
+        { "id": "d", "text": "It had changed registry values to be loaded at startup" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.l"],
+      "units": ["9.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.2.4",
+        "title": "Malware Attacks",
+        "quote": "",
+        "find": "values to achieve persistence"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 9.0 Harder Q83" }
+    },
+    {
+      "id": "n-u09-q135",
+      "stem": "Users at a marina keep losing their internet connection for a few seconds at a time, so a technician runs arp -a on a PC whose default gateway is 10.20.6.1. Based on the output shown, which of the following is MOST likely happening?",
+      "exhibit": { "type": "text", "text": "Interface: 10.20.6.52\nInternet Address  Type\n  Physical Address\n10.20.6.1         dynamic\n  00-1c-42-7a-10-e5\n10.20.6.14        dynamic\n  3c-52-82-0b-77-19\n10.20.6.37        dynamic\n  00-1c-42-7a-10-e5" },
+      "choices": [
+        { "id": "a", "text": "Two hosts on the subnet were given the same IP address" },
+        { "id": "b", "text": "A host on the subnet is posing as the default gateway" },
+        { "id": "c", "text": "A rogue DHCP server listed the wrong default gateway" },
+        { "id": "d", "text": "The switch's MAC address table has filled up" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.d"],
+      "units": ["9.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.3.1",
+        "title": "On-Path Attacks",
+        "quote": "",
+        "find": "mapping to the same MAC address"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 9.3-9.4 slide 26" }
+    },
+    {
+      "id": "n-u09-q136",
+      "stem": "The ARP cache on one PC at a theater company pairs the default gateway's correct IP address with a false MAC address, but a capture that ran all day shows no forged ARP replies on the subnet. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "Malware running on the PC put the pair there" },
+        { "id": "b", "text": "A rogue DHCP server gave the PC a false lease" },
+        { "id": "c", "text": "A false line in the PC's HOSTS file put the pair there" },
+        { "id": "d", "text": "A poisoned DNS server gave the PC a false record" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.d"],
+      "units": ["9.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.3.1",
+        "title": "On-Path Attacks",
+        "quote": "",
+        "find": "local host being infected with malware"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 9.0 Harder Q127" }
+    },
+    {
+      "id": "n-u09-q137",
+      "stem": "A trainer shows a class that one laptop's unsolicited (gratuitous) ARP replies can change the ARP caches of lab PCs, even though the PCs have strong passwords and current patches. Which of the following BEST explains why this works?",
+      "choices": [
+        { "id": "a", "text": "ARP encrypts each reply, so a PC cannot read who sent it" },
+        { "id": "b", "text": "ARP sends each reply through the gateway, which the PCs trust" },
+        { "id": "c", "text": "ARP gives a PC no way to check who really sent a reply" },
+        { "id": "d", "text": "ARP saves a reply only if it matches a request the PC sent" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.e"],
+      "units": ["9.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.3.1",
+        "title": "On-Path Attacks",
+        "quote": "",
+        "find": "Because ARP has no security"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 9.0 Harder Q114" }
+    },
+    {
+      "id": "n-u09-q138",
+      "stem": "Each packet in a flood against a toy maker's web server carries a different, false source IP address. Which of the following is the MOST likely reason that the attacker forged the addresses?",
+      "choices": [
+        { "id": "a", "text": "To make each reply larger than its request" },
+        { "id": "b", "text": "To make other servers aim their replies at the web server" },
+        { "id": "c", "text": "To learn which of the server's ports are open" },
+        { "id": "d", "text": "To make the attack harder to trace and block" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["9.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.3.1",
+        "title": "On-Path Attacks",
+        "quote": "",
+        "find": "mask the origin of the attack"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q176" }
+    },
+    {
+      "id": "n-u09-q139",
+      "stem": "A technician finds poisoned ARP entries for the default gateway on several of a coffee roaster's PCs, but no user has reported a problem, so a manager decides that the attack failed. Which of the following is the BEST response to the manager?",
+      "choices": [
+        { "id": "a", "text": "It has failed, since a poisoned entry cuts off a PC's internet access" },
+        { "id": "b", "text": "It may be working, since an attacker can read traffic and still pass it on" },
+        { "id": "c", "text": "It has failed, since an attacker must poison the router's ARP cache instead" },
+        { "id": "d", "text": "It may be working, since the switch floods the PCs' frames to the attacker" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.j"],
+      "units": ["9.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.3.1",
+        "title": "On-Path Attacks",
+        "quote": "",
+        "find": "forward them to the router"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 9.3-9.4 slide 6" }
+    },
+    {
+      "id": "n-u09-q140",
+      "stem": "To share large files faster, a publishing house's editors start keeping company documents in a free cloud storage service, and the network administrator learns of it months later from a firewall report. Which of the following BEST describes the editors' use of the service?",
+      "choices": [
+        { "id": "a", "text": "Grayware" },
+        { "id": "b", "text": "Live off the land" },
+        { "id": "c", "text": "Data sovereignty" },
+        { "id": "d", "text": "Shadow IT" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.h"],
+      "units": ["9.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.4.1",
+        "title": "Rogue Devices and Services",
+        "quote": "",
+        "find": "the concept of shadow IT"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q86" }
+    },
+    {
+      "id": "n-u09-q141",
+      "stem": "A rogue DHCP server has given bad leases to several of a boat dealer's PCs, and a technician plans to release and renew those leases while the rogue is still running. Which of the following BEST explains why this plan might fail?",
+      "choices": [
+        { "id": "a", "text": "A PC must get the rogue's approval to release its lease" },
+        { "id": "b", "text": "A PC keeps the rogue's lease until the lease time runs out" },
+        { "id": "c", "text": "A PC has no way to choose the real server over the rogue" },
+        { "id": "d", "text": "A PC that used the rogue is refused by the real server" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.h"],
+      "units": ["9.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.4.2",
+        "title": "Rogue DHCP",
+        "quote": "",
+        "find": "means of preferring a DHCP server"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 9.0 Harder Q145" }
+    },
+    {
+      "id": "n-u09-q142",
+      "stem": "An attacker connects a rogue DHCP server to a stadium's network and then starts a DHCP starvation attack against the real DHCP server. Which of the following BEST explains why the attacker uses both?",
+      "choices": [
+        { "id": "a", "text": "Hosts that need a lease will have to get it from the rogue" },
+        { "id": "b", "text": "Hosts that already have a lease will lose it right away" },
+        { "id": "c", "text": "The real server will start handing out the rogue's addresses" },
+        { "id": "d", "text": "The real server will pass each new request on to the rogue" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.h"],
+      "units": ["9.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.4.2",
+        "title": "Rogue DHCP",
+        "quote": "",
+        "find": "force legitimate hosts to obtain"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 9.0 Harder Q148" }
+    },
+    {
+      "id": "n-u09-q143",
+      "stem": "A rogue DHCP server at a ferry company gives office PCs leases with the correct subnet mask and default gateway, but each lease lists a DNS server that the attacker runs. Which of the following do these leases let the attacker do?",
+      "choices": [
+        { "id": "a", "text": "Capture every packet that users send to the internet" },
+        { "id": "b", "text": "Send users to a fake site for a name they look up" },
+        { "id": "c", "text": "Use up the addresses that the real server can lease" },
+        { "id": "d", "text": "Make the switch flood frames out of all its ports" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.h"],
+      "units": ["9.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "9.4.4",
+        "title": "DNS Attacks",
+        "quote": "",
+        "find": "a DNS resolver controlled by"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 9.0 Q210" }
     }
   ]
 }
