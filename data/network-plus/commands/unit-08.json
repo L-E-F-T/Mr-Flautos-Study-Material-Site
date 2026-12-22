@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/command-pack.schema.json",
-  "pack": { "id": "unit-08", "title": "Unit 8.0 Supporting Network Management", "reviewed": false, "lastCommand": 9, "lastVersion": 9 },
+  "pack": { "id": "unit-08", "title": "Unit 8.0 Supporting Network Management", "reviewed": false, "lastCommand": 10, "lastVersion": 10 },
   "commands": [
     {
       "id": "n-u08-c001",
@@ -215,6 +215,32 @@
         "title": "tcpdump",
         "quote": "",
         "find": "The basic syntax of the command"
+      }
+    },
+    {
+      "id": "n-u08-c010",
+      "typedFormOf": ["n-u08-q207"],
+      "system": "linux",
+      "task": "A network engineer on a Linux workstation where Nmap has privileged access must scan every host on a zoo's camera subnet, 172.28.9.0/24, for open TCP ports. Which Nmap command uses a switch to ask for the fast half-open scan and leaves every other setting at its default?",
+      "accept": [
+        { "lines": ["nmap -sS 172.28.9.0/24"] }
+      ],
+      "versions": [
+        {
+          "id": "n-u08-v010",
+          "outputs": [
+            { "text": "Nmap scan report for\n  172.28.9.14\nHost is up\n  (0.0031s latency).\nPORT    STATE SERVICE\n443/tcp open  https\nNmap scan report for\n  172.28.9.52\nHost is up\n  (0.0028s latency).\nPORT   STATE SERVICE\n23/tcp open  telnet" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["8.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.2.3",
+        "title": "Nmap Port Scanning",
+        "quote": "",
+        "find": "referred to as half-open scanning"
       }
     }
   ]
