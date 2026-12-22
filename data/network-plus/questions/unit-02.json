@@ -1,0 +1,4159 @@
+{
+  "$schema": "../../../schemas/question-pack.schema.json",
+  "pack": { "id": "unit-02", "title": "Unit 2.0 Supporting Cabling and Physical Installations", "reviewed": false },
+  "questions": [
+    {
+      "id": "n-u02-q001",
+      "stem": "A technician is checking a chart that shows how each link at a school carries its data. Which of the following lines of the chart is incorrect?",
+      "choices": [
+        { "id": "a", "text": "Wi-Fi: radio waves" },
+        { "id": "b", "text": "Fiber optic cable: infrared light" },
+        { "id": "c", "text": "Twisted pair cable: electrical signals" },
+        { "id": "d", "text": "Coaxial cable: infrared light" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.2",
+        "title": "Ethernet Standards",
+        "quote": "",
+        "find": "Copper cable is used to transmit"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q9" }
+    },
+    {
+      "id": "n-u02-q002",
+      "stem": "A technician is sorting spools of cable onto a copper shelf and a fiber shelf. Which of the following spools belong on the copper shelf?",
+      "choices": [
+        { "id": "a", "text": "Cat 6 twisted pair" },
+        { "id": "b", "text": "OS2 single mode" },
+        { "id": "c", "text": "OM3 multimode" },
+        { "id": "d", "text": "RG6 coaxial" },
+        { "id": "e", "text": "OM1 multimode" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.2",
+        "title": "Ethernet Standards",
+        "quote": "",
+        "find": "two main types of copper cable"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q11" }
+    },
+    {
+      "id": "n-u02-q003",
+      "stem": "A planner for a new computer lab buys only cable and switches that meet an IEEE Ethernet standard. Which of the following does this tell the planner about the cable?",
+      "choices": [
+        { "id": "a", "text": "It is safe to run through spaces that carry air." },
+        { "id": "b", "text": "It can supply the bandwidth that programs need." },
+        { "id": "c", "text": "It is shielded against noise from motors and lights." },
+        { "id": "d", "text": "It can run for more than 100 meters without a repeater." }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.2",
+        "title": "Ethernet Standards",
+        "quote": "",
+        "find": "meet the bandwidth requirements of applications"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q43" }
+    },
+    {
+      "id": "n-u02-q004",
+      "stem": "An old switch's data sheet says that its ports are 100BASE-TX. Which of the following do the parts of this name tell a technician?",
+      "choices": [
+        { "id": "a", "text": "Which duplex mode the ports use" },
+        { "id": "b", "text": "How fast the ports can send data" },
+        { "id": "c", "text": "Which signal mode the ports use" },
+        { "id": "d", "text": "Which type of media the ports use" },
+        { "id": "e", "text": "How much power the ports can supply" }
+      ],
+      "answer": ["b", "c", "d"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.2",
+        "title": "Ethernet Standards",
+        "quote": "",
+        "find": "A designator for the media type"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q7" }
+    },
+    {
+      "id": "n-u02-q005",
+      "stem": "An administrator wants to set the PCs on an old hub to full duplex, but a technician says that this will never work. Which of the following BEST explains why?",
+      "choices": [
+        { "id": "a", "text": "The PCs must detect collisions, so they cannot send and receive at once." },
+        { "id": "b", "text": "The PCs are in separate collision domains, so they cannot share a signal." },
+        { "id": "c", "text": "The hub reads each frame's address, so it cannot repeat frames in time." },
+        { "id": "d", "text": "The PCs run at 10 Mbps, so they cannot change their duplex setting." }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.b"],
+      "units": ["2.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.3",
+        "title": "Media Access Control and Collision Domains",
+        "quote": "",
+        "find": "The collision detection mechanism means that"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1779" }
+    },
+    {
+      "id": "n-u02-q006",
+      "stem": "Every node on an old network shares the same media. Which of the following are jobs of the network's media access control method?",
+      "choices": [
+        { "id": "a", "text": "Deciding when each node may send" },
+        { "id": "b", "text": "Repeating each signal out of every port" },
+        { "id": "c", "text": "Picking the top speed that both ends support" },
+        { "id": "d", "text": "Dealing with two nodes that send at once" },
+        { "id": "e", "text": "Giving each adapter its hardware address" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["5.4", "5.4.a"],
+      "units": ["2.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.3",
+        "title": "Media Access Control and Collision Domains",
+        "quote": "",
+        "find": "when nodes can communicate on shared"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q25" }
+    },
+    {
+      "id": "n-u02-q007",
+      "stem": "A technician studying the traffic on a factory's old hub sees one PC broadcast a jam signal. Which of the following had the PC just detected?",
+      "choices": [
+        { "id": "a", "text": "Another node sending at the same time" },
+        { "id": "b", "text": "A frame that the hub had dropped" },
+        { "id": "c", "text": "A gap with no traffic on the media" },
+        { "id": "d", "text": "A faster speed at the far end of the link" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.4", "5.4.a"],
+      "units": ["2.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.3",
+        "title": "Media Access Control and Collision Domains",
+        "quote": "",
+        "find": "node broadcasts a jam signal"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q13" }
+    },
+    {
+      "id": "n-u02-q008",
+      "stem": "A PC on an old network built around a hub has data ready to send. Which of the following does its network adapter do FIRST?",
+      "choices": [
+        { "id": "a", "text": "Broadcasts a jam signal" },
+        { "id": "b", "text": "Checks whether another node is sending" },
+        { "id": "c", "text": "Starts to send, beginning with a preamble" },
+        { "id": "d", "text": "Waits for a random period" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.4", "5.4.a"],
+      "units": ["2.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.3",
+        "title": "Media Access Control and Collision Domains",
+        "quote": "",
+        "find": "checks the network to see if"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q71" }
+    },
+    {
+      "id": "n-u02-q009",
+      "stem": "A technician explains that the six PCs on an old hub are all in one collision domain. Which of the following does this mean?",
+      "choices": [
+        { "id": "a", "text": "If one PC loses its link, the other five lose theirs too." },
+        { "id": "b", "text": "If two of the PCs send at once, the hub holds one frame back." },
+        { "id": "c", "text": "If one PC sends a frame, only one other PC receives it." },
+        { "id": "d", "text": "If two of the PCs send at once, neither signal gets through." }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.4", "5.4.a"],
+      "units": ["2.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.3",
+        "title": "Media Access Control and Collision Domains",
+        "quote": "",
+        "find": "the signals are said to collide"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 2 Q28" }
+    },
+    {
+      "id": "n-u02-q010",
+      "stem": "Two PCs on a hub send at the same moment, so each one stops and waits for a random time before it tries again. Which of the following would MOST likely happen if both PCs waited for exactly the same amount of time?",
+      "choices": [
+        { "id": "a", "text": "Their signals would collide once more." },
+        { "id": "b", "text": "Their links would change to full duplex." },
+        { "id": "c", "text": "The hub would send only one of the two frames." },
+        { "id": "d", "text": "The hub would drop the links to both PCs." }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.4", "5.4.a"],
+      "units": ["2.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.3",
+        "title": "Media Access Control and Collision Domains",
+        "quote": "",
+        "find": "random interval before retrying their transmissions"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 2 Q49" }
+    },
+    {
+      "id": "n-u02-q011",
+      "stem": "A file server has its own switch port, but it stops sending each time it has data to receive. Which of the following changes should a technician make at both ends of the link?",
+      "choices": [
+        { "id": "a", "text": "Speed from 1 Gbps to 100 Mbps" },
+        { "id": "b", "text": "Duplex from full to half" },
+        { "id": "c", "text": "Autonegotiation from on to off" },
+        { "id": "d", "text": "Duplex from half to full" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.b"],
+      "units": ["2.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.4",
+        "title": "100BASE-TX Fast Ethernet Standards",
+        "quote": "",
+        "find": "node can transmit and receive simultaneously"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q5" }
+    },
+    {
+      "id": "n-u02-q012",
+      "stem": "A technician orders 1000BASE-SX transceivers to give a row of PCs 1 Gbps links to a switch, but the PCs' Cat 5e cables do not fit them. Which of the following types of transceivers should the technician order instead?",
+      "choices": [
+        { "id": "a", "text": "100BASE-FX" },
+        { "id": "b", "text": "100BASE-TX" },
+        { "id": "c", "text": "1000BASE-LX" },
+        { "id": "d", "text": "1000BASE-T" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.5",
+        "title": "Gigabit Ethernet Standards",
+        "quote": "",
+        "find": "When installed using Cat 5e or"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q39" }
+    },
+    {
+      "id": "n-u02-q013",
+      "stem": "After a clinic gets a new switch, one PC still connects at only 100 Mbps. Based on the parts shown, which of the following should a technician replace so that the PC can connect at 1 Gbps?",
+      "exhibit": { "type": "text", "text": "PC adapter: 10/100 Mbps\nPatch cords: Cat 6\nWall cable: Cat 6, 70 m\nSwitch: 10/100/1000 Mbps" },
+      "choices": [
+        { "id": "a", "text": "The patch cords" },
+        { "id": "b", "text": "The network adapter" },
+        { "id": "c", "text": "The switch" },
+        { "id": "d", "text": "The wall cable" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.5",
+        "title": "Gigabit Ethernet Standards",
+        "quote": "",
+        "find": "Cat 5e or better copper wire"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q30" }
+    },
+    {
+      "id": "n-u02-q014",
+      "stem": "A plan lists four new 1000BASE-T links, and each length counts the patch cords at both ends. Which of the following is the longest link that the standard allows?",
+      "choices": [
+        { "id": "a", "text": "180 feet" },
+        { "id": "b", "text": "280 feet" },
+        { "id": "c", "text": "320 feet" },
+        { "id": "d", "text": "400 feet" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.5",
+        "title": "Gigabit Ethernet Standards",
+        "quote": "",
+        "find": "maximum distance of 100 meters"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q40" }
+    },
+    {
+      "id": "n-u02-q015",
+      "stem": "A company can afford 10 GbE equipment for only part of its network. Which of the following are the BEST places to use it?",
+      "choices": [
+        { "id": "a", "text": "The links to the front desk's PCs" },
+        { "id": "b", "text": "The backbone between its main switches" },
+        { "id": "c", "text": "The links to its printers" },
+        { "id": "d", "text": "The links between its datacenter servers" },
+        { "id": "e", "text": "The links to its desk phones" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.5",
+        "title": "Gigabit Ethernet Standards",
+        "quote": "",
+        "find": "links between switches and routers"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q33" }
+    },
+    {
+      "id": "n-u02-q016",
+      "stem": "A company will connect 200 new desktop PCs to its switches at 1 Gbps, and it picks Cat 6 cable over multimode fiber because the copper costs less to install. Which of the following is another advantage of Cat 6 for these links?",
+      "choices": [
+        { "id": "a", "text": "It can link PCs that are farther from a switch." },
+        { "id": "b", "text": "It fits the ports that most PCs already have." },
+        { "id": "c", "text": "It leaves more room for faster speeds later." },
+        { "id": "d", "text": "It is less affected by electrical noise." }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.5",
+        "title": "Gigabit Ethernet Standards",
+        "quote": "",
+        "find": "far more hosts are installed with"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 5 Q81" }
+    },
+    {
+      "id": "n-u02-q017",
+      "stem": "A trainee learns that 10 Gbps Ethernet may not reach as far as 1 Gbps Ethernet over the same copper cable. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "10 Gbps Ethernet needs higher-frequency signals." },
+        { "id": "b", "text": "10 Gbps Ethernet uses fewer of the wire pairs." },
+        { "id": "c", "text": "10 Gbps Ethernet works only at half duplex." },
+        { "id": "d", "text": "10 Gbps Ethernet works only over stranded wire." }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.5",
+        "title": "Gigabit Ethernet Standards",
+        "quote": "",
+        "find": "of the higher frequencies required"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Domain 1.0 Review slide 48" }
+    },
+    {
+      "id": "n-u02-q018",
+      "stem": "A technician is moving four copper links between switches from 10GBASE-T to 40GBASE-T. Which of the following cables can stay in place?",
+      "choices": [
+        { "id": "a", "text": "A 10-meter Cat 6A cable" },
+        { "id": "b", "text": "A 15-meter Cat 7 cable" },
+        { "id": "c", "text": "A 25-meter Cat 8 cable" },
+        { "id": "d", "text": "A 45-meter Cat 8 cable" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.5",
+        "title": "Gigabit Ethernet Standards",
+        "quote": "",
+        "find": "S/FTP (Cat 8)"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q181" }
+    },
+    {
+      "id": "n-u02-q019",
+      "stem": "Attenuation is causing errors on a 150-meter, 1 Gbps copper link to a loading dock, so a technician will add a switch in one of the closets shown. Which of the following closets is the BEST place for the switch?",
+      "exhibit": { "type": "text", "text": "CLOSETS ALONG THE LINK\nCloset  From the start\nA        30 m\nB        45 m\nC        65 m\nD       110 m" },
+      "choices": [
+        { "id": "a", "text": "Closet A" },
+        { "id": "b", "text": "Closet B" },
+        { "id": "c", "text": "Closet C" },
+        { "id": "d", "text": "Closet D" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.5",
+        "title": "Gigabit Ethernet Standards",
+        "quote": "",
+        "find": "applies to cabling between the node"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q69" }
+    },
+    {
+      "id": "n-u02-q020",
+      "stem": "A factory is adding a large generator beside a cable tray that holds five network links. Which of the following links will the generator's electrical noise NOT affect?",
+      "choices": [
+        { "id": "a", "text": "The Cat 5e UTP link to the break room" },
+        { "id": "b", "text": "The multimode link to the storeroom" },
+        { "id": "c", "text": "The Cat 6 UTP link to the shipping desk" },
+        { "id": "d", "text": "The single mode link to the warehouse" },
+        { "id": "e", "text": "The Cat 6A UTP link to the access point" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.6",
+        "title": "Fiber Ethernet Standards",
+        "quote": "",
+        "find": "light signals are also not susceptible"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q14" }
+    },
+    {
+      "id": "n-u02-q021",
+      "stem": "An engineer is checking a work order for four new links, and each link must carry 10 Gbps. Which of the following links will work as planned?",
+      "choices": [
+        { "id": "a", "text": "90 meters of Cat 5e twisted pair" },
+        { "id": "b", "text": "110 meters of Cat 7 twisted pair" },
+        { "id": "c", "text": "130 meters of Cat 6A twisted pair" },
+        { "id": "d", "text": "180 meters of OM3 multimode fiber" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.6",
+        "title": "Fiber Ethernet Standards",
+        "quote": "",
+        "find": "bandwidth over longer links than copper"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q38" }
+    },
+    {
+      "id": "n-u02-q022",
+      "stem": "A water company needs a 1 Gbps Ethernet link between two pumping stations that are 3 km apart. Which of the following standards BEST fits this link?",
+      "choices": [
+        { "id": "a", "text": "1000BASE-T" },
+        { "id": "b", "text": "1000BASE-SX" },
+        { "id": "c", "text": "1000BASE-LX" },
+        { "id": "d", "text": "10GBASE-SR" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.6",
+        "title": "Fiber Ethernet Standards",
+        "quote": "",
+        "find": "5 km (3.1 miles)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1043" }
+    },
+    {
+      "id": "n-u02-q023",
+      "stem": "A telecom carrier is replacing the old proprietary equipment in its public data network with ordinary Ethernet switches and fiber links. Which of the following is the carrier building?",
+      "choices": [
+        { "id": "a", "text": "Fast Ethernet" },
+        { "id": "b", "text": "Metro Ethernet" },
+        { "id": "c", "text": "Power over Ethernet" },
+        { "id": "d", "text": "Fibre Channel" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.6",
+        "title": "Fiber Ethernet Standards",
+        "quote": "",
+        "find": "Ethernet switches (Metro Ethernet)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q20" }
+    },
+    {
+      "id": "n-u02-q024",
+      "stem": "A technician replaces the 10GBASE-LR transceivers at both ends of a fiber link with 10GBASE-SR transceivers. Which of the following must also change before the link can work?",
+      "choices": [
+        { "id": "a", "text": "The cable, from single mode to multimode" },
+        { "id": "b", "text": "The cable, from multimode to single mode" },
+        { "id": "c", "text": "The connectors, from LC to SC" },
+        { "id": "d", "text": "The switch ports, from 10 Gbps to 1 Gbps" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.6",
+        "title": "Fiber Ethernet Standards",
+        "quote": "",
+        "find": "33 m (108 feet)"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 2.1 slide 30" }
+    },
+    {
+      "id": "n-u02-q025",
+      "stem": "A 10 Gbps fiber link between two warehouses 900 meters apart drops often, even though its OM3 cable has no damage and its connectors are clean. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "Electrical noise is getting into the cable." },
+        { "id": "b", "text": "OM3 cable can carry only 1 Gbps." },
+        { "id": "c", "text": "The run is too long for multimode fiber." },
+        { "id": "d", "text": "The run is too long for single mode fiber." }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.1.6",
+        "title": "Fiber Ethernet Standards",
+        "quote": "",
+        "find": "400 m (1,312 feet)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q137" }
+    },
+    {
+      "id": "n-u02-q026",
+      "stem": "A contractor puts stranded Cat 6 cable inside an office's walls and makes the desks' patch cords from solid Cat 6 cable. Which of the following should an inspector conclude?",
+      "choices": [
+        { "id": "a", "text": "Both jobs use the right kind of conductor." },
+        { "id": "b", "text": "Both jobs need solid conductors." },
+        { "id": "c", "text": "Both jobs need stranded conductors." },
+        { "id": "d", "text": "Each job needs the other kind of conductor." }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.1",
+        "title": "Unshielded Twisted Pair Cable",
+        "quote": "",
+        "find": "used for cables that run behind"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q48" }
+    },
+    {
+      "id": "n-u02-q027",
+      "stem": "An office links its PCs to a switch with flat cable whose eight insulated wires lie side by side with no twists. Which of the following problems are these links MOST likely to have?",
+      "choices": [
+        { "id": "a", "text": "Shorts between the wires" },
+        { "id": "b", "text": "Crosstalk between the wires" },
+        { "id": "c", "text": "Interference from nearby lights" },
+        { "id": "d", "text": "Switch ports stuck at half duplex" },
+        { "id": "e", "text": "Plugs that slip out of their ports" }
+      ],
+      "answer": ["b", "c"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.1",
+        "title": "Unshielded Twisted Pair Cable",
+        "quote": "",
+        "find": "reduce external interference and crosstalk"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 7 Q17" }
+    },
+    {
+      "id": "n-u02-q028",
+      "stem": "A certifier shows that one Cat 6 run has much higher attenuation than the runs beside it, although all of them are 70 meters long. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "Its wires are thicker." },
+        { "id": "b", "text": "Its jacket is plenum rated." },
+        { "id": "c", "text": "Its wires are stranded." },
+        { "id": "d", "text": "Its ends are wired to T568A." }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.1",
+        "title": "Unshielded Twisted Pair Cable",
+        "quote": "",
+        "find": "stranded wire is higher than solid"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Unit 2.0 Blooket (Harder) Q51" }
+    },
+    {
+      "id": "n-u02-q029",
+      "stem": "At a bakery, noise from the mixer motors is causing errors on a Cat 6 UTP cable that must stay on its path beside them. Which of the following should a technician install in its place?",
+      "choices": [
+        { "id": "a", "text": "Shielded Cat 6 cable" },
+        { "id": "b", "text": "Cat 6A UTP cable" },
+        { "id": "c", "text": "Stranded Cat 6 cable" },
+        { "id": "d", "text": "Plenum-rated Cat 6 cable" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.2",
+        "title": "Shielded and Screened Twisted Pair Cable",
+        "quote": "",
+        "find": "Shielded cable is less susceptible to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q318" }
+    },
+    {
+      "id": "n-u02-q030",
+      "stem": "A technician must replace an old cable with the same type and, after stripping one end, finds foil around each of its four pairs and a braided screen around all of them. Which of the following types of cable should the technician order?",
+      "choices": [
+        { "id": "a", "text": "Screened twisted pair" },
+        { "id": "b", "text": "Coaxial cable" },
+        { "id": "c", "text": "Unshielded twisted pair" },
+        { "id": "d", "text": "Fully shielded twisted pair" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.2",
+        "title": "Shielded and Screened Twisted Pair Cable",
+        "quote": "",
+        "find": "Fully shielded cabling has a braided"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q47" }
+    },
+    {
+      "id": "n-u02-q031",
+      "stem": "A college orders twisted pair cable by category, so that it will get the quality it needs from any maker. Which of the following standards defines these categories?",
+      "choices": [
+        { "id": "a", "text": "IEEE 802.3" },
+        { "id": "b", "text": "IEEE 802.11" },
+        { "id": "c", "text": "ANSI/TIA/EIA 568" },
+        { "id": "d", "text": "National Electrical Code (NEC)" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.3",
+        "title": "Cat Cable Standards",
+        "quote": "",
+        "find": "are defined in the ANSI/TIA/EIA 568"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q79" }
+    },
+    {
+      "id": "n-u02-q032",
+      "stem": "A contract for an office in Spain says that its cabling must meet Class E of the ISO/IEC 11801 standard. Which of the following must an inspector test to check this rating?",
+      "choices": [
+        { "id": "a", "text": "An installed cable and its connections" },
+        { "id": "b", "text": "A sample of cable from the spool" },
+        { "id": "c", "text": "The connectors before they are attached" },
+        { "id": "d", "text": "The fire rating of the cable's jacket" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.3",
+        "title": "Cat Cable Standards",
+        "quote": "",
+        "find": "(incorporating both cable and termination)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q73" }
+    },
+    {
+      "id": "n-u02-q033",
+      "stem": "An intern makes patch cords from Cat 6 cable to connect PCs to a switch, but the plugs are too small for the Ethernet ports. Which of the following connectors should the intern have used?",
+      "choices": [
+        { "id": "a", "text": "BNC" },
+        { "id": "b", "text": "F-type" },
+        { "id": "c", "text": "RJ11" },
+        { "id": "d", "text": "RJ45" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["2.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.4",
+        "title": "Twisted Pair Connector Types",
+        "quote": "",
+        "find": "RJ45 is used for Ethernet twisted"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q87" }
+    },
+    {
+      "id": "n-u02-q034",
+      "stem": "A technician is picking RJ45 plugs out of a drawer of mixed connectors. Which of the following features should each of these plugs have?",
+      "choices": [
+        { "id": "a", "text": "Contacts for eight wires" },
+        { "id": "b", "text": "A threaded shell that screws on" },
+        { "id": "c", "text": "A plastic clip that locks it in place" },
+        { "id": "d", "text": "A metal collar that twists to lock" },
+        { "id": "e", "text": "A tip that holds a strand of glass" }
+      ],
+      "answer": ["a", "c"],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["2.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.4",
+        "title": "Twisted Pair Connector Types",
+        "quote": "",
+        "find": "RJ45 plugs have a plastic retaining"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q50" }
+    },
+    {
+      "id": "n-u02-q035",
+      "stem": "An inspector rejects general-purpose Cat 6 cable that was laid under a raised floor, because air for the building's cooling system moves through that space. Which of the following should the installer use there instead?",
+      "choices": [
+        { "id": "a", "text": "Shielded Cat 6 cable" },
+        { "id": "b", "text": "Riser-rated Cat 6 cable" },
+        { "id": "c", "text": "Plenum-rated Cat 6 cable" },
+        { "id": "d", "text": "General-purpose Cat 6A cable" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.5",
+        "title": "Plenum and Riser-Rated Cable",
+        "quote": "",
+        "find": "Therefore, building regulations require the use"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q52" }
+    },
+    {
+      "id": "n-u02-q036",
+      "stem": "A building owner asks why the general-purpose cable in an air space has to be replaced with plenum-rated cable. Which of the following should the technician tell the owner about the plenum-rated cable?",
+      "choices": [
+        { "id": "a", "text": "It gives off little smoke when it burns." },
+        { "id": "b", "text": "It carries more data per second." },
+        { "id": "c", "text": "It bends more easily around corners." },
+        { "id": "d", "text": "It puts itself out if it catches fire." },
+        { "id": "e", "text": "It blocks interference from lights." }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.5",
+        "title": "Plenum and Riser-Rated Cable",
+        "quote": "",
+        "find": "cable must not emit large amounts"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q86" }
+    },
+    {
+      "id": "n-u02-q037",
+      "stem": "A technician reads the print on the jacket of a spare cable, as shown. Which of the following parts of the print says that the cable may run through a space that carries cooling air?",
+      "exhibit": { "type": "text", "text": "CAT6A F/UTP 23AWG 4PR\nCMP 500MHZ 0412 FT" },
+      "choices": [
+        { "id": "a", "text": "CAT6A" },
+        { "id": "b", "text": "F/UTP" },
+        { "id": "c", "text": "23AWG" },
+        { "id": "d", "text": "CMP" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.5",
+        "title": "Plenum and Riser-Rated Cable",
+        "quote": "",
+        "find": "(NEC) is marked CMP"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q66" }
+    },
+    {
+      "id": "n-u02-q038",
+      "stem": "A school with three floors has no plenum spaces. Which of the following cable runs must be at least riser rated?",
+      "choices": [
+        { "id": "a", "text": "A run from a closet to a classroom on the same floor" },
+        { "id": "b", "text": "A run from the first-floor closet to the third-floor closet" },
+        { "id": "c", "text": "A cord from a wall port to a teacher's PC" },
+        { "id": "d", "text": "A cord from a patch panel to a switch" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.5",
+        "title": "Plenum and Riser-Rated Cable",
+        "quote": "",
+        "find": "Cabling that passes between two floors"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q58" }
+    },
+    {
+      "id": "n-u02-q039",
+      "stem": "An installer runs out of one type of cable and wants to finish the job with another type from the truck. Which of the following swaps do the fire safety rules allow?",
+      "choices": [
+        { "id": "a", "text": "General-purpose cable where the plan calls for riser-rated" },
+        { "id": "b", "text": "Plenum-rated cable where the plan calls for riser-rated" },
+        { "id": "c", "text": "Riser-rated cable where the plan calls for plenum-rated" },
+        { "id": "d", "text": "General-purpose cable where the plan calls for plenum-rated" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.5",
+        "title": "Plenum and Riser-Rated Cable",
+        "quote": "",
+        "find": "cables, but never use"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q53" }
+    },
+    {
+      "id": "n-u02-q040",
+      "stem": "An installer has one spool of Cat 6 left, and the print on its PVC jacket includes the mark CM. For which of the following runs may the installer use it?",
+      "choices": [
+        { "id": "a", "text": "Through a ceiling space that carries cooled air" },
+        { "id": "b", "text": "In a conduit that also holds power cables" },
+        { "id": "c", "text": "Up a shaft between two floors" },
+        { "id": "d", "text": "Inside the walls of a one-floor office" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.5",
+        "title": "Plenum and Riser-Rated Cable",
+        "quote": "",
+        "find": "General-purpose cables are marked CMG"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 6 Q42" }
+    },
+    {
+      "id": "n-u02-q041",
+      "stem": "A technician cuts into an unlabeled cable in an old building to find out what type it is. Which of the following would show that it is coaxial cable?",
+      "choices": [
+        { "id": "a", "text": "Two copper conductors at the center" },
+        { "id": "b", "text": "One copper conductor at the center" },
+        { "id": "c", "text": "Four color-coded pairs of wires" },
+        { "id": "d", "text": "A thin strand of glass at the center" },
+        { "id": "e", "text": "A wire mesh around a layer of plastic" }
+      ],
+      "answer": ["b", "e"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.6",
+        "title": "Coaxial and Twinaxial Cable and Connectors",
+        "quote": "",
+        "find": "wire mesh wrapped around the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q71" }
+    },
+    {
+      "id": "n-u02-q042",
+      "stem": "An installer's truck carries a spool of RG6. Which of the following jobs is the installer MOST likely to use it for?",
+      "choices": [
+        { "id": "a", "text": "Linking two servers in one rack at 10 GbE" },
+        { "id": "b", "text": "Bringing cable TV into an apartment" },
+        { "id": "c", "text": "Connecting an office phone to its wall jack" },
+        { "id": "d", "text": "Connecting a cable modem to a wall outlet" },
+        { "id": "e", "text": "Linking a PC to a switch" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.6",
+        "title": "Coaxial and Twinaxial Cable and Connectors",
+        "quote": "",
+        "find": "typically used as drop cable for"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q83" }
+    },
+    {
+      "id": "n-u02-q043",
+      "stem": "A theater's parts order lists RG6 for two jobs: the line to its cable modem and the lines to its closed-circuit television (CCTV) cameras. Which of the following changes would give each job its usual cable?",
+      "choices": [
+        { "id": "a", "text": "RG59 for the camera lines" },
+        { "id": "b", "text": "RG59 for the modem line" },
+        { "id": "c", "text": "Cat 6 for the modem line" },
+        { "id": "d", "text": "Twinaxial cable for the camera lines" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.6",
+        "title": "Coaxial and Twinaxial Cable and Connectors",
+        "quote": "",
+        "find": "flexible RG59 cable is used for"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q90" }
+    },
+    {
+      "id": "n-u02-q044",
+      "stem": "A bank has a box of 3-meter twinaxial cables left over from a network project. Which of the following were the cables MOST likely bought for?",
+      "choices": [
+        { "id": "a", "text": "Connecting the lobby's TV to its cable service" },
+        { "id": "b", "text": "Connecting the tellers' PCs to their wall ports" },
+        { "id": "c", "text": "Linking servers and switches in the datacenter at 10 GbE" },
+        { "id": "d", "text": "Linking the main office to a nearby branch at 10 GbE" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.6",
+        "title": "Coaxial and Twinaxial Cable and Connectors",
+        "quote": "",
+        "find": "up to about 5 meters for"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q54" }
+    },
+    {
+      "id": "n-u02-q045",
+      "stem": "A technician must link a server to a switch in the same rack through their SFP+ ports, but there are no transceiver modules in stock. Which of the following can make the link on its own?",
+      "choices": [
+        { "id": "a", "text": "A direct attach copper (DAC) cable" },
+        { "id": "b", "text": "A duplex multimode patch cord" },
+        { "id": "c", "text": "A Cat 6A patch cord with RJ45 plugs" },
+        { "id": "d", "text": "An RG6 cable with F-type connectors" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.6",
+        "title": "Coaxial and Twinaxial Cable and Connectors",
+        "quote": "",
+        "find": "At each end of the cable"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q92" }
+    },
+    {
+      "id": "n-u02-q046",
+      "stem": "A supplier's web page describes its cables only by their parts. Which of the following descriptions matches a direct attach copper (DAC) cable?",
+      "choices": [
+        { "id": "a", "text": "Coaxial cable with an SFP+ module on each end" },
+        { "id": "b", "text": "Twinaxial cable with an SFP+ module on each end" },
+        { "id": "c", "text": "Coaxial cable with an F-type connector on each end" },
+        { "id": "d", "text": "Cat 8 cable with an RJ45 plug on each end" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.6",
+        "title": "Coaxial and Twinaxial Cable and Connectors",
+        "quote": "",
+        "find": "Direct Attach Copper (DAC) twinaxial cable"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q198" }
+    },
+    {
+      "id": "n-u02-q047",
+      "stem": "The 40 Gbps ports on two switches in one rack use the 40GBASE-CR4 standard. Which of the following should a technician use to link the two switches?",
+      "choices": [
+        { "id": "a", "text": "Cat 8 cable" },
+        { "id": "b", "text": "Single mode fiber cable" },
+        { "id": "c", "text": "Twinaxial cable" },
+        { "id": "d", "text": "Multimode fiber cable" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.6",
+        "title": "Coaxial and Twinaxial Cable and Connectors",
+        "quote": "",
+        "find": "unofficially referred to as 10GBASE-CR"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Study Guide 2.0 Q34" }
+    },
+    {
+      "id": "n-u02-q048",
+      "stem": "A cable modem loses its signal each time its desk is bumped, and a technician finds that the cable's F-type connector is loose on the modem's port. Which of the following should the technician do?",
+      "choices": [
+        { "id": "a", "text": "Push the connector in until its clip clicks." },
+        { "id": "b", "text": "Screw the connector on until it is tight." },
+        { "id": "c", "text": "Twist the connector a quarter turn to lock it." },
+        { "id": "d", "text": "Fasten the connector with its two side screws." }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["2.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.6",
+        "title": "Coaxial and Twinaxial Cable and Connectors",
+        "quote": "",
+        "find": "are secured by screwing"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q31" }
+    },
+    {
+      "id": "n-u02-q049",
+      "stem": "The video ports on a store's CCTV recorder take coaxial plugs that push on and twist to lock. Which of the following connectors should a technician put on the cable from a new camera?",
+      "choices": [
+        { "id": "a", "text": "BNC" },
+        { "id": "b", "text": "F-type" },
+        { "id": "c", "text": "RJ45" },
+        { "id": "d", "text": "ST" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["2.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.2.6",
+        "title": "Coaxial and Twinaxial Cable and Connectors",
+        "quote": "",
+        "find": "BNC uses a twist-and-lock mechanism"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 6 Q25" }
+    },
+    {
+      "id": "n-u02-q050",
+      "stem": "A contractor is wiring a new office building to the ANSI/TIA/EIA 568 standard. Which of the following are parts of the building's structured cabling system?",
+      "choices": [
+        { "id": "a", "text": "The runs from the wall ports to the closet on each floor" },
+        { "id": "b", "text": "The network adapters inside the office PCs" },
+        { "id": "c", "text": "The backbone cables that run between floors" },
+        { "id": "d", "text": "The provider's cable under the street outside" },
+        { "id": "e", "text": "The closets that house the distribution frames" }
+      ],
+      "answer": ["a", "c", "e"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.1",
+        "title": "Structured Cabling System",
+        "quote": "",
+        "find": "locations or subsystems within a structured"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q124" }
+    },
+    {
+      "id": "n-u02-q051",
+      "stem": "In the wiring plan for a new office, several copper runs measure 97 m from the wall port to the patch panel in the floor's only IDF. Which of the following should the designer do?",
+      "choices": [
+        { "id": "a", "text": "Add a second IDF closer to those ports" },
+        { "id": "b", "text": "Give the desks at those ports longer patch cords" },
+        { "id": "c", "text": "Use stranded cable for those runs to the IDF" },
+        { "id": "d", "text": "Keep the plan, because copper runs can be 100 m" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.1",
+        "title": "Structured Cabling System",
+        "quote": "",
+        "find": "multiple IDFs must be provisioned"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q118" }
+    },
+    {
+      "id": "n-u02-q052",
+      "stem": "A closet on the third floor of an office building has a sign that says \"IDF.\" Which of the following would a technician expect to find inside?",
+      "choices": [
+        { "id": "a", "text": "The ends of the backbone cables from every floor" },
+        { "id": "b", "text": "The ends of the runs from that floor's wall ports" },
+        { "id": "c", "text": "The line that comes in from the Internet provider" },
+        { "id": "d", "text": "The cables that lead to other buildings nearby" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.1",
+        "title": "Structured Cabling System",
+        "quote": "",
+        "find": "termination point for the horizontal"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 2049" }
+    },
+    {
+      "id": "n-u02-q053",
+      "stem": "The plans for a new dormitory include a room labeled \"Entrance Facilities.\" Which of the following cables should run into this room?",
+      "choices": [
+        { "id": "a", "text": "The runs from the wall ports in the bedrooms" },
+        { "id": "b", "text": "The telephone company's line from the street" },
+        { "id": "c", "text": "The cords between each patch panel and its switch" },
+        { "id": "d", "text": "The fiber cable from the dining hall next door" },
+        { "id": "e", "text": "The cables that join two IDFs on the same floor" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.1",
+        "title": "Structured Cabling System",
+        "quote": "",
+        "find": "Entrance facilities are required to join"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q103" }
+    },
+    {
+      "id": "n-u02-q054",
+      "stem": "An Internet provider's line has just reached the outside wall of a new three-story courthouse. At which of the following places should a technician join the line to the building's own cabling?",
+      "choices": [
+        { "id": "a", "text": "The IDF on the first floor" },
+        { "id": "b", "text": "The MDF on the first floor" },
+        { "id": "c", "text": "The wall port closest to the street" },
+        { "id": "d", "text": "The backbone cable to the top floor" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.1",
+        "title": "Structured Cabling System",
+        "quote": "",
+        "find": "internal cabling, via the MDF"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 7 Q42" }
+    },
+    {
+      "id": "n-u02-q055",
+      "stem": "A one-floor dental office needs 12 wall ports, and the farthest is 40 m of cable from the room where the outside lines come in. Which of the following distribution frames does the office need at a minimum?",
+      "choices": [
+        { "id": "a", "text": "One MDF and no IDF" },
+        { "id": "b", "text": "One IDF and one MDF" },
+        { "id": "c", "text": "Two IDFs and one MDF" },
+        { "id": "d", "text": "One IDF and no MDF" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.1",
+        "title": "Structured Cabling System",
+        "quote": "",
+        "find": "terminated directly to a single main"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Unit 2.0 Blooket (Harder) Q77" }
+    },
+    {
+      "id": "n-u02-q056",
+      "stem": "A company is adding a fifth floor to its office building, and the cabling plan shows one new backbone cable. Which of the following should this cable link together?",
+      "choices": [
+        { "id": "a", "text": "The wall ports on the fifth floor" },
+        { "id": "b", "text": "The IDF on the fifth floor" },
+        { "id": "c", "text": "The IDF on the fourth floor" },
+        { "id": "d", "text": "The MDF on the ground floor" },
+        { "id": "e", "text": "The Internet provider's network" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.1",
+        "title": "Structured Cabling System",
+        "quote": "",
+        "find": "Connects IDFs to a main distribution"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 6 Q41" }
+    },
+    {
+      "id": "n-u02-q057",
+      "stem": "A network administrator gets several requests about the wiring closet that holds an office's IDF. Which of the following requests should the administrator reject?",
+      "choices": [
+        { "id": "a", "text": "Locking the door during the workday" },
+        { "id": "b", "text": "Mounting a switch in the same rack as the IDF" },
+        { "id": "c", "text": "Storing printer paper on an empty shelf" },
+        { "id": "d", "text": "Ending a backbone cable beside the wall port runs" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.1",
+        "title": "Structured Cabling System",
+        "quote": "",
+        "find": "networking equipment (not general storage)"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 2.3 slide 7" }
+    },
+    {
+      "id": "n-u02-q058",
+      "stem": "A squirrel has chewed through one pair of wires in a Cat 6 run that is wired to T568B, and a tester finds no connection on pins 7 and 8. Which of the following pairs did the squirrel damage?",
+      "choices": [
+        { "id": "a", "text": "The blue pair" },
+        { "id": "b", "text": "The brown pair" },
+        { "id": "c", "text": "The green pair" },
+        { "id": "d", "text": "The orange pair" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.2",
+        "title": "T568A and T568B Termination Standards",
+        "quote": "",
+        "find": "Pin 7: white/brown"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q122" }
+    },
+    {
+      "id": "n-u02-q059",
+      "stem": "A label inside a wiring closet tells technicians the order of the colored wires for every jack in the building. Which of the following is MOST likely written on the label?",
+      "choices": [
+        { "id": "a", "text": "1000BASE-T" },
+        { "id": "b", "text": "T568B" },
+        { "id": "c", "text": "Cat 6A" },
+        { "id": "d", "text": "RJ45" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.2",
+        "title": "T568A and T568B Termination Standards",
+        "quote": "",
+        "find": "methods for terminating Ethernet cabling: T568A"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q125" }
+    },
+    {
+      "id": "n-u02-q060",
+      "stem": "A technician opens an old wall jack to see whether it was wired to T568A or T568B. Which of the following would show that it was wired to T568B?",
+      "choices": [
+        { "id": "a", "text": "Green wires on pins 3 and 6" },
+        { "id": "b", "text": "Orange wires on pins 3 and 6" },
+        { "id": "c", "text": "Blue wires on pins 4 and 5" },
+        { "id": "d", "text": "Brown wires on pins 7 and 8" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.2",
+        "title": "T568A and T568B Termination Standards",
+        "quote": "",
+        "find": "these pairs swap places"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q97" }
+    },
+    {
+      "id": "n-u02-q061",
+      "stem": "A trainee is putting a plug on a cable that must follow T568A, and the white/green, green, and white/orange wires are already lined up for pins 1, 2, and 3. Which of the following wires goes on pin 4?",
+      "choices": [
+        { "id": "a", "text": "The solid orange wire" },
+        { "id": "b", "text": "The white/blue wire" },
+        { "id": "c", "text": "The white/brown wire" },
+        { "id": "d", "text": "The solid blue wire" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.2",
+        "title": "T568A and T568B Termination Standards",
+        "quote": "",
+        "find": "Pin 4: blue"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q148" }
+    },
+    {
+      "id": "n-u02-q062",
+      "stem": "Every wall jack and patch panel in an office is wired to T568B, but the only patch cord on hand is wired to T568A at both ends. Which of the following will happen if a technician uses the cord?",
+      "choices": [
+        { "id": "a", "text": "The link will fail, because the cord will work like a crossover cable." },
+        { "id": "b", "text": "The link will work, but only its blue and brown pairs will be able to carry data." },
+        { "id": "c", "text": "The link will work, because the cord joins each pin to the same pin at its other end." },
+        { "id": "d", "text": "The link will fail, because the cord's colors differ from the jack's." }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.2",
+        "title": "T568A and T568B Termination Standards",
+        "quote": "",
+        "find": "the green pairs are wired to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q141" }
+    },
+    {
+      "id": "n-u02-q063",
+      "stem": "A wire map test shows that pins 1 and 2 at a wall jack reach pins 3 and 6 at the patch panel, so transmit and receive are transposed. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The cable run passes too close to power cables" },
+        { "id": "b", "text": "The pairs were untwisted too far at both ends" },
+        { "id": "c", "text": "The cable's insulation is damaged near the jack" },
+        { "id": "d", "text": "One end follows T568A, and the other follows T568B" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.2",
+        "title": "T568A and T568B Termination Standards",
+        "quote": "",
+        "find": "these pairs swap places, so orange"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 3610" }
+    },
+    {
+      "id": "n-u02-q064",
+      "stem": "A plug that should follow T568B was wired as shown. Which of the following wires are on the wrong pins?",
+      "exhibit": { "type": "text", "text": "PLUG AS WIRED\nPin 1: white/orange\nPin 2: orange\nPin 3: white/blue\nPin 4: blue\nPin 5: white/green\nPin 6: green\nPin 7: white/brown\nPin 8: brown" },
+      "choices": [
+        { "id": "a", "text": "White/orange" },
+        { "id": "b", "text": "White/blue" },
+        { "id": "c", "text": "Blue" },
+        { "id": "d", "text": "White/green" },
+        { "id": "e", "text": "Green" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.2",
+        "title": "T568A and T568B Termination Standards",
+        "quote": "",
+        "find": "Pin 3: white/green"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 5 Q61" }
+    },
+    {
+      "id": "n-u02-q065",
+      "stem": "An installer has pulled 48 copper runs into a wiring closet and needs a place to punch down their bare wires. Which of the following should the installer mount in the rack so that each run also gets its own RJ45 port?",
+      "choices": [
+        { "id": "a", "text": "A 48-port switch" },
+        { "id": "b", "text": "A punch down block" },
+        { "id": "c", "text": "A patch panel" },
+        { "id": "d", "text": "A media converter" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.3",
+        "title": "Patch Panels",
+        "quote": "",
+        "find": "RJ45 modular ports on the other"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q132" }
+    },
+    {
+      "id": "n-u02-q066",
+      "stem": "A PC is moving from room 2 to room 6, and the wall ports in both rooms already end at the same patch panel. Which of the following is the BEST way to give the PC the same switch port in its new room?",
+      "choices": [
+        { "id": "a", "text": "Pull a new cable from the wiring closet to room 6" },
+        { "id": "b", "text": "Punch the wires down again at the back of the panel" },
+        { "id": "c", "text": "Run a long patch cord from room 6 to the port in room 2" },
+        { "id": "d", "text": "Move a patch cord at the front of the panel" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.3",
+        "title": "Patch Panels",
+        "quote": "",
+        "find": "changing the patch cable connections"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q140" }
+    },
+    {
+      "id": "n-u02-q067",
+      "stem": "A new office's cable run passes a test from its wall port to the patch panel, but a PC plugged into the wall port gets no link light. Which of the following is MOST likely missing?",
+      "choices": [
+        { "id": "a", "text": "A patch cord between the panel and a switch" },
+        { "id": "b", "text": "A crossover patch cord between the PC and the wall port" },
+        { "id": "c", "text": "A backbone cable between the panel and the MDF" },
+        { "id": "d", "text": "A punch down block between the wall port and the panel" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.3",
+        "title": "Patch Panels",
+        "quote": "",
+        "find": "An RJ45 patch cord is used"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q113" }
+    },
+    {
+      "id": "n-u02-q068",
+      "stem": "A technician must run Cat 6 cable from a wiring closet to a new classroom and has found four possible paths. Which of the following paths is BEST?",
+      "choices": [
+        { "id": "a", "text": "A 20 m path that bends sharply around three door frames" },
+        { "id": "b", "text": "A 35 m path across the tops of the fluorescent lights" },
+        { "id": "c", "text": "A 50 m path through the empty space inside a wall" },
+        { "id": "d", "text": "A 65 m path in the same conduit as the power cables" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.4",
+        "title": "Structured Cable Installation",
+        "quote": "",
+        "find": "avoiding excessive bends and proximity"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q139" }
+    },
+    {
+      "id": "n-u02-q069",
+      "stem": "A patch panel must move to the next rack, but the runs behind it are too short to reach its new place. Which of the following should the installers have done when they pulled the cable?",
+      "choices": [
+        { "id": "a", "text": "Labeled each end of every run with its jack ID" },
+        { "id": "b", "text": "Pulled all of the runs through the wall in one bundle" },
+        { "id": "c", "text": "Left a service loop on each end of every run" },
+        { "id": "d", "text": "Used stranded cable instead of solid cable" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.4",
+        "title": "Structured Cable Installation",
+        "quote": "",
+        "find": "Leave enough slack at both ends"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q98" }
+    },
+    {
+      "id": "n-u02-q070",
+      "stem": "A technician has pulled a new Cat 6 run into a wiring closet and cut it to length. Which of the following tools should the technician use FIRST to connect the run to the back of a patch panel?",
+      "choices": [
+        { "id": "a", "text": "A cable crimper" },
+        { "id": "b", "text": "A punch down tool" },
+        { "id": "c", "text": "A wire map tester" },
+        { "id": "d", "text": "A cable stripper" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.4",
+        "title": "Structured Cable Installation",
+        "quote": "",
+        "find": "cable stripper tools that have replaceable"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q82" }
+    },
+    {
+      "id": "n-u02-q071",
+      "stem": "After taking the jacket off a cable, a technician sees fresh cuts in the insulation of three of the wires inside. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The stripping tool was sized for a thinner cable." },
+        { "id": "b", "text": "The wire pairs were untwisted too far." },
+        { "id": "c", "text": "The cable was pulled around a sharp corner." },
+        { "id": "d", "text": "The cable was cut to length with a rounded blade." }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.4",
+        "title": "Structured Cable Installation",
+        "quote": "",
+        "find": "Stripping tools should have the correct"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q144" }
+    },
+    {
+      "id": "n-u02-q072",
+      "stem": "A crew will add 24 permanent cable runs from a wiring closet to wall ports in the classrooms around it. Which of the following should the crew bring?",
+      "choices": [
+        { "id": "a", "text": "Labels with the jack IDs" },
+        { "id": "b", "text": "Cables with plugs already on both ends" },
+        { "id": "c", "text": "Solid cable on a bulk spool" },
+        { "id": "d", "text": "Flexible stranded cable" },
+        { "id": "e", "text": "Electrician's scissors (snips)" }
+      ],
+      "answer": ["a", "c", "e"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.4",
+        "title": "Structured Cable Installation",
+        "quote": "",
+        "find": "Installing structured cable from a bulk"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q180" }
+    },
+    {
+      "id": "n-u02-q073",
+      "stem": "A technician measures the stranded patch cords at both ends of four links, as shown. Which of the following links stays within the limits for each cord and for the two cords together?",
+      "exhibit": { "type": "text", "text": "PATCH CORDS\nLink   Desk   Rack\nA      1 m    8 m\nB      5 m    4 m\nC      6 m    1 m\nD      4 m    6 m" },
+      "choices": [
+        { "id": "a", "text": "Link A" },
+        { "id": "b", "text": "Link B" },
+        { "id": "c", "text": "Link C" },
+        { "id": "d", "text": "Link D" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.4",
+        "title": "Structured Cable Installation",
+        "quote": "",
+        "find": "patch cords can be up to"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Unit 2.0 Blooket (Harder) Q64" }
+    },
+    {
+      "id": "n-u02-q074",
+      "stem": "A work order for a new office tells a technician to bring a punch down tool. Which of the following jobs will the technician MOST likely do with it?",
+      "choices": [
+        { "id": "a", "text": "Push a cable's wires into a wall jack" },
+        { "id": "b", "text": "Put new plugs on the ends of patch cords" },
+        { "id": "c", "text": "Find one cable inside a large bundle" },
+        { "id": "d", "text": "Prove that a new cable run meets Cat 6A" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.5",
+        "title": "Termination Tools and Techniques",
+        "quote": "",
+        "find": "fixes conductors into an IDC"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q94" }
+    },
+    {
+      "id": "n-u02-q075",
+      "stem": "A technician punches down eight wires at a wall jack, and each one is seated firmly but still has a long piece sticking out of its terminal. Which of the following did the technician MOST likely do wrong?",
+      "choices": [
+        { "id": "a", "text": "Untwisted each wire pair too far back from its end" },
+        { "id": "b", "text": "Put the wires in T568A order instead of T568B order" },
+        { "id": "c", "text": "Turned the blade's cut side away from the loose ends" },
+        { "id": "d", "text": "Stripped too little of the outer jacket off the cable" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.5",
+        "title": "Termination Tools and Techniques",
+        "quote": "",
+        "find": "is oriented correctly to cut"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q143" }
+    },
+    {
+      "id": "n-u02-q076",
+      "stem": "A technician has untwisted the wire pairs at the end of a cable to connect them to a wall jack. Which of the following should the technician do NEXT?",
+      "choices": [
+        { "id": "a", "text": "Test the run with a wire map tester" },
+        { "id": "b", "text": "Press each wire down with the punch down tool" },
+        { "id": "c", "text": "Fix an RJ45 plug over the wires with a crimper" },
+        { "id": "d", "text": "Set each wire in its terminal in T568A or T568B order" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.5",
+        "title": "Termination Tools and Techniques",
+        "quote": "",
+        "find": "untwist the ends of the wire"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q174" }
+    },
+    {
+      "id": "n-u02-q077",
+      "stem": "The plastic clip at one end of a patch cord has snapped off, so the cord keeps slipping out of a PC. Which of the following should a technician do to repair the cord?",
+      "choices": [
+        { "id": "a", "text": "Punch its wires down into a new wall jack" },
+        { "id": "b", "text": "Reseat the cord firmly at both ends" },
+        { "id": "c", "text": "Swap the green and orange pairs at one end" },
+        { "id": "d", "text": "Crimp a new plug onto the damaged end" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.5",
+        "title": "Termination Tools and Techniques",
+        "quote": "",
+        "find": "created using a cable crimper"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q136" }
+    },
+    {
+      "id": "n-u02-q078",
+      "stem": "A technician replaces the cable beside a factory's motors with shielded cable but keeps the old plastic wall jacks, and the links still pick up noise. Which of the following BEST explains why?",
+      "choices": [
+        { "id": "a", "text": "The jacks are wired in T568A order" },
+        { "id": "b", "text": "The shield is left unconnected at the jacks" },
+        { "id": "c", "text": "The shield was exposed at the cable's ends" },
+        { "id": "d", "text": "The wires were seated with a punch down tool" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.3.5",
+        "title": "Termination Tools and Techniques",
+        "quote": "",
+        "find": "termination must be made to shielded"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q128" }
+    },
+    {
+      "id": "n-u02-q079",
+      "stem": "A law firm is linking two of its offices and wants the cable that is hardest for an outsider to tap for data. Which of the following should it choose?",
+      "choices": [
+        { "id": "a", "text": "Unshielded twisted pair cable" },
+        { "id": "b", "text": "Coaxial cable" },
+        { "id": "c", "text": "Shielded twisted pair cable" },
+        { "id": "d", "text": "Fiber optic cable" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.4.1",
+        "title": "Fiber Optic Cable Considerations",
+        "quote": "",
+        "find": "interference, cannot easily be"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Study Guide 2.0 Q16" }
+    },
+    {
+      "id": "n-u02-q080",
+      "stem": "A camera gets both data and power through its Cat 6 cable, and a manager wants to replace the cable with fiber. Which of the following should a technician tell the manager?",
+      "choices": [
+        { "id": "a", "text": "The camera will still get power, because fiber has higher bandwidth." },
+        { "id": "b", "text": "The camera will need a power cord, because fiber picks up more noise." },
+        { "id": "c", "text": "The camera will still get power, because fiber loses less of its signal." },
+        { "id": "d", "text": "The camera will need a power cord, because fiber carries only light." }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.4.1",
+        "title": "Fiber Optic Cable Considerations",
+        "quote": "",
+        "find": "signaling uses pulses of infrared light"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q152" }
+    },
+    {
+      "id": "n-u02-q081",
+      "stem": "Two spools of fiber are printed with their core and cladding sizes in microns: 9/125 on spool A and 50/125 on spool B. Which of the following correctly identifies the two spools?",
+      "choices": [
+        { "id": "a", "text": "Spool A is multimode, and spool B is single mode." },
+        { "id": "b", "text": "Spool A is single mode, and spool B is multimode." },
+        { "id": "c", "text": "Both spools are multimode." },
+        { "id": "d", "text": "Both spools are single mode." }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.4.2",
+        "title": "Single Mode Fiber and Multimode Fiber",
+        "quote": "",
+        "find": "small core (8 to 10 microns)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q167" }
+    },
+    {
+      "id": "n-u02-q082",
+      "stem": "A hospital plans to use single mode fiber for every new link, from 20 m runs between racks to a 6 km run to a clinic. Which of the following BEST describes this plan?",
+      "choices": [
+        { "id": "a", "text": "It will work, because single mode suits both short and long links." },
+        { "id": "b", "text": "It will work, but only with LED transceivers on the short links." },
+        { "id": "c", "text": "It will fail, because single mode is made for long links only." },
+        { "id": "d", "text": "It will fail, because single mode cannot reach as far as 6 km." }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.4.2",
+        "title": "Single Mode Fiber and Multimode Fiber",
+        "quote": "",
+        "find": "SMF is often used for"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q32" }
+    },
+    {
+      "id": "n-u02-q083",
+      "stem": "An old fiber link runs on LED transceivers, and the print on its cable includes 62.5/125. Which of the following grades of patch cord should a technician order for this link?",
+      "choices": [
+        { "id": "a", "text": "OM1" },
+        { "id": "b", "text": "OM2" },
+        { "id": "c", "text": "OM4" },
+        { "id": "d", "text": "OS1" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.4.2",
+        "title": "Single Mode Fiber and Multimode Fiber",
+        "quote": "",
+        "find": "cable is OM1, while early"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1034" }
+    },
+    {
+      "id": "n-u02-q084",
+      "stem": "A library gets two quotes for the same 80 m fiber link inside one building, one for multimode and one for single mode. Which of the following should the library expect?",
+      "choices": [
+        { "id": "a", "text": "The multimode quote is lower, because its core is smaller." },
+        { "id": "b", "text": "The multimode quote is lower, because its optics cost less." },
+        { "id": "c", "text": "The single mode quote is lower, because its optics cost less." },
+        { "id": "d", "text": "The two quotes are equal, because the length is the same." }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.4.2",
+        "title": "Single Mode Fiber and Multimode Fiber",
+        "quote": "",
+        "find": "MMF uses less expensive optics"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q46" }
+    },
+    {
+      "id": "n-u02-q085",
+      "stem": "A new single mode link will join two buildings that are 5 km apart. Based on the order shown, which of the following should the technician change?",
+      "exhibit": { "type": "text", "text": "Cable        OS2 5 km\nPanels       LC ports\nTransceivers LC 850 nm\nPatch cords  OS1 LC" },
+      "choices": [
+        { "id": "a", "text": "The OS2 cable" },
+        { "id": "b", "text": "The LC panels" },
+        { "id": "c", "text": "The 850 nm transceivers" },
+        { "id": "d", "text": "The OS1 patch cords" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.4.2",
+        "title": "Single Mode Fiber and Multimode Fiber",
+        "quote": "",
+        "find": "infrared (1,310 nm or 1,550 nm)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q168" }
+    },
+    {
+      "id": "n-u02-q086",
+      "stem": "A TV studio is moving a 200 m fiber link from LED transceivers to 850 nm laser transceivers so that it can run at 10 Gbps. Which of the following cables should the studio install?",
+      "choices": [
+        { "id": "a", "text": "OM2" },
+        { "id": "b", "text": "OM3" },
+        { "id": "c", "text": "OS1" },
+        { "id": "d", "text": "OS2" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.4.2",
+        "title": "Single Mode Fiber and Multimode Fiber",
+        "quote": "",
+        "find": "also referred to as laser optimized"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1035" }
+    },
+    {
+      "id": "n-u02-q087",
+      "stem": "A ski resort will bury single mode fiber between its two lodges and run more single mode fiber inside each lodge. Which of the following grades of fiber should it order?",
+      "choices": [
+        { "id": "a", "text": "OS2 for outdoors and OS1 for indoors" },
+        { "id": "b", "text": "OS1 for outdoors and OS2 for indoors" },
+        { "id": "c", "text": "OS1 for both outdoors and indoors" },
+        { "id": "d", "text": "OS2 for outdoors and OM4 for indoors" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.4.2",
+        "title": "Single Mode Fiber and Multimode Fiber",
+        "quote": "",
+        "find": "OS1 is designed for indoor use"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Unit 2.0 Blooket (Harder) Q85" }
+    },
+    {
+      "id": "n-u02-q088",
+      "stem": "A technician must unplug an old fiber patch cord that has ST connectors. Which of the following should the technician do to release each connector?",
+      "choices": [
+        { "id": "a", "text": "Push it in and twist it" },
+        { "id": "b", "text": "Pull it straight out" },
+        { "id": "c", "text": "Press its tab and pull it out" },
+        { "id": "d", "text": "Unscrew it with several turns" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["2.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.4.3",
+        "title": "Fiber Optic Connector Types",
+        "quote": "",
+        "find": "Straight Tip (ST) is an early"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q193" }
+    },
+    {
+      "id": "n-u02-q089",
+      "stem": "A technician replaces a fiber panel that has SC ports with a panel of the same size that has LC ports. Which of the following is the BEST reason for this change?",
+      "choices": [
+        { "id": "a", "text": "The connectors twist to lock in place." },
+        { "id": "b", "text": "Each connector can carry 12 strands." },
+        { "id": "c", "text": "More connectors fit across the front." },
+        { "id": "d", "text": "The links can use single mode fiber." }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["2.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.4.3",
+        "title": "Fiber Optic Connector Types",
+        "quote": "",
+        "find": "size allows for higher port density"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q120" }
+    },
+    {
+      "id": "n-u02-q090",
+      "stem": "A technician is packing one new cord for each of the four jobs shown. Which of the following jobs needs a fiber patch cord?",
+      "exhibit": { "type": "text", "text": "CORDS NEEDED\nJob 1: RJ45 to RJ45\nJob 2: BNC to F-type\nJob 3: SC to LC\nJob 4: RJ11 to RJ11" },
+      "choices": [
+        { "id": "a", "text": "Job 1" },
+        { "id": "b", "text": "Job 2" },
+        { "id": "c", "text": "Job 3" },
+        { "id": "d", "text": "Job 4" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["2.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.4.3",
+        "title": "Fiber Optic Connector Types",
+        "quote": "",
+        "find": "SC format connectors (left) and LC"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q175" }
+    },
+    {
+      "id": "n-u02-q091",
+      "stem": "The label on an old fiber panel says that its ports are SC, and a technician must buy new patch cords for it. Which of the following kinds of plugs should the cords have?",
+      "choices": [
+        { "id": "a", "text": "Small square plugs that have a tab to press" },
+        { "id": "b", "text": "Round plugs that push in and twist to lock" },
+        { "id": "c", "text": "Square plugs that push in and have no tab" },
+        { "id": "d", "text": "Compact plugs that each hold 12 or more strands" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["2.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.4.3",
+        "title": "Fiber Optic Connector Types",
+        "quote": "",
+        "find": "push/pull design, allowing for simple"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Domain 1.0 Blooket Q195" }
+    },
+    {
+      "id": "n-u02-q092",
+      "stem": "A technician has three fiber patch cords with orange, aqua, and yellow jackets and needs one for a single mode link. Going by the standard color code, which of the following will work?",
+      "choices": [
+        { "id": "a", "text": "The orange cord or the aqua cord" },
+        { "id": "b", "text": "Only the aqua cord" },
+        { "id": "c", "text": "The aqua cord or the yellow cord" },
+        { "id": "d", "text": "Only the yellow cord" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.4.4",
+        "title": "Fiber Optic Cable Installation",
+        "quote": "",
+        "find": "cable jackets and connectors use the"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Unit 2.0 Blooket (Harder) Q96" }
+    },
+    {
+      "id": "n-u02-q093",
+      "stem": "A technician is ordering single mode patch cords to link two Ethernet switches. Which of the following connector finishes should the cords have, and why?",
+      "choices": [
+        { "id": "a", "text": "APC, because Ethernet ports have angled faces" },
+        { "id": "b", "text": "APC, because it can be joined to any other finish" },
+        { "id": "c", "text": "UPC, because its face is cut at an angle" },
+        { "id": "d", "text": "UPC, because many Ethernet ports do not support APC" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["2.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.4.4",
+        "title": "Fiber Optic Cable Installation",
+        "quote": "",
+        "find": "switch ports designed for Ethernet"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q188" }
+    },
+    {
+      "id": "n-u02-q094",
+      "stem": "A new duplex fiber link stays down, and an optical power meter shows light arriving on the strand that is plugged into each switch's transmit (Tx) port. Which of the following should the technician do?",
+      "choices": [
+        { "id": "a", "text": "Swap the two strands at both ends" },
+        { "id": "b", "text": "Swap the two strands at one end" },
+        { "id": "c", "text": "Clean the connectors at both ends" },
+        { "id": "d", "text": "Replace the transceiver at one end" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.4.4",
+        "title": "Fiber Optic Cable Installation",
+        "quote": "",
+        "find": "must maintain the correct polarity, so"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q191" }
+    },
+    {
+      "id": "n-u02-q095",
+      "stem": "A school is replacing the copper runs in its walls with permanent fiber runs. Where in the wiring closet should the new runs end?",
+      "choices": [
+        { "id": "a", "text": "At a fiber distribution panel" },
+        { "id": "b", "text": "At a fiber media converter" },
+        { "id": "c", "text": "At the fiber ports of a switch" },
+        { "id": "d", "text": "At the punch down terminals of a patch panel" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.4.5",
+        "title": "Fiber Distribution Panels",
+        "quote": "",
+        "find": "to a fiber distribution panel at"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q159" }
+    },
+    {
+      "id": "n-u02-q096",
+      "stem": "An office's fiber runs end at wall ports and at a panel near the switch, and short patch cords make the last connection at each end. Which of the following BEST explains this design?",
+      "choices": [
+        { "id": "a", "text": "The patch cords make the light signal stronger." },
+        { "id": "b", "text": "The patch cords turn the light into electrical signals." },
+        { "id": "c", "text": "The patch cords take the wear of reconnecting devices." },
+        { "id": "d", "text": "The patch cords let one strand carry many channels." }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.4.5",
+        "title": "Fiber Distribution Panels",
+        "quote": "",
+        "find": "associated with continually reconnecting fiber optic"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q177" }
+    },
+    {
+      "id": "n-u02-q097",
+      "stem": "A new backbone cable has 24 fiber strands, but the panel has room for only one more connector the size of a duplex LC pair. Which of the following connectors should the cable end in?",
+      "choices": [
+        { "id": "a", "text": "SC" },
+        { "id": "b", "text": "MPO" },
+        { "id": "c", "text": "ST" },
+        { "id": "d", "text": "LC" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["2.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.4.6",
+        "title": "Multi-Fiber Push On Connectors",
+        "quote": "",
+        "find": "has the same footprint as a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q157" }
+    },
+    {
+      "id": "n-u02-q098",
+      "stem": "A contractor is planning a fiber backbone that will use MPO cables between two rows of racks. Which of the following should the contractor order?",
+      "choices": [
+        { "id": "a", "text": "A spool of cable and connectors to attach on site" },
+        { "id": "b", "text": "A spool of cable and a punch down tool" },
+        { "id": "c", "text": "Short patch cables to join end to end" },
+        { "id": "d", "text": "Ready-made cables in the lengths needed" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["2.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.4.6",
+        "title": "Multi-Fiber Push On Connectors",
+        "quote": "",
+        "find": "usually prefabricated and not typically field"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q198" }
+    },
+    {
+      "id": "n-u02-q099",
+      "stem": "A bank's head office and its datacenter are joined by two strands of fiber, and the bank now needs eight separate channels on that link with no new strands. Which of the following should the bank use?",
+      "choices": [
+        { "id": "a", "text": "Wavelength division multiplexing (WDM)" },
+        { "id": "b", "text": "A parallel fiber link with MPO connectors" },
+        { "id": "c", "text": "Link aggregation across eight switch ports" },
+        { "id": "d", "text": "OM4 fiber with laser transceivers" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["2.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.4.8",
+        "title": "Wavelength Division Multiplexing",
+        "quote": "",
+        "find": "one or two strands to provision"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q154" }
+    },
+    {
+      "id": "n-u02-q100",
+      "stem": "A city is choosing between coarse and dense wavelength division multiplexing (CWDM and DWDM) for a link that needs only four channels. Which of the following BEST explains why CWDM will cost less?",
+      "choices": [
+        { "id": "a", "text": "Its channels sit closer together, so it needs fewer lasers." },
+        { "id": "b", "text": "Its channels sit farther apart, so its lasers can be less precise." },
+        { "id": "c", "text": "It uses one wavelength for all channels, so it needs one laser." },
+        { "id": "d", "text": "It fits more channels on a strand, so each channel costs less." }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["2.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.4.8",
+        "title": "Wavelength Division Multiplexing",
+        "quote": "",
+        "find": "much less spacing between each channel"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q195" }
+    },
+    {
+      "id": "n-u02-q101",
+      "stem": "A clinic keeps its switches, routers, and servers side by side on four long tables, and a technician suggests moving them all into one rack. Which of the following is the BEST reason for the move?",
+      "choices": [
+        { "id": "a", "text": "The rack will hold them more securely in less space" },
+        { "id": "b", "text": "The rack will keep them running if the power fails" },
+        { "id": "c", "text": "The rack will filter the spikes out of their power" },
+        { "id": "d", "text": "The rack will cool them without using any fans" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.1",
+        "title": "Rack Systems",
+        "quote": "",
+        "find": "stored more securely and compactly than"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q220" }
+    },
+    {
+      "id": "n-u02-q102",
+      "stem": "A technician is measuring donated servers to see which ones can be screwed straight into a standard rack. Which of the following servers will fit?",
+      "choices": [
+        { "id": "a", "text": "A server that is 8 inches wide and 19 inches high" },
+        { "id": "b", "text": "A server that is 12 inches wide and 7 inches high" },
+        { "id": "c", "text": "A server that is 19 inches wide and 3.5 inches high" },
+        { "id": "d", "text": "A server that is 24 inches wide and 1.75 inches high" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.1",
+        "title": "Rack Systems",
+        "quote": "",
+        "find": "appliances and server hardware designed for"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q242" }
+    },
+    {
+      "id": "n-u02-q103",
+      "stem": "An Internet provider's modem is too small to be screwed into the rack that holds an office's switches. Which of the following should a technician use to keep the modem in the rack?",
+      "choices": [
+        { "id": "a", "text": "A blanking plate" },
+        { "id": "b", "text": "A rail kit" },
+        { "id": "c", "text": "A side panel" },
+        { "id": "d", "text": "A shelf" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.1",
+        "title": "Rack Systems",
+        "quote": "",
+        "find": "can be installed on shelves"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q243" }
+    },
+    {
+      "id": "n-u02-q104",
+      "stem": "A wall cabinet has 14 inches of open height for new equipment. Which of the following sets of devices would fill that space exactly?",
+      "choices": [
+        { "id": "a", "text": "Two 1U switches and one 4U server" },
+        { "id": "b", "text": "Two 1U switches and three 2U servers" },
+        { "id": "c", "text": "Four 1U switches and three 2U servers" },
+        { "id": "d", "text": "Two 1U switches and three 4U servers" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.1",
+        "title": "Rack Systems",
+        "quote": "",
+        "find": "Rack height is measured in"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q240" }
+    },
+    {
+      "id": "n-u02-q105",
+      "stem": "A switch must be mounted with its ports at the front of the rack, where the servers draw in cool air, but it is blowing hot air out past its ports. Which of the following should a technician do?",
+      "choices": [
+        { "id": "a", "text": "Set the switch to port-side intake" },
+        { "id": "b", "text": "Set the switch to port-side exhaust" },
+        { "id": "c", "text": "Move the switch onto a rack shelf" },
+        { "id": "d", "text": "Cover the empty slots near the switch" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.1",
+        "title": "Rack Systems",
+        "quote": "",
+        "find": "switch to be installed with ports"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q237" }
+    },
+    {
+      "id": "n-u02-q106",
+      "stem": "Three companies keep their servers in one shared server room, and each company wants only its own staff to be able to reach its equipment. Which of the following would BEST meet this need?",
+      "choices": [
+        { "id": "a", "text": "Racks with blanking plates and side panels" },
+        { "id": "b", "text": "A lock on the door of the server room" },
+        { "id": "c", "text": "A separate row of racks for each company" },
+        { "id": "d", "text": "Racks with lockable front and rear doors" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.1",
+        "title": "Rack Systems",
+        "quote": "",
+        "find": "prevent unauthorized access to the equipment"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q221" }
+    },
+    {
+      "id": "n-u02-q107",
+      "stem": "Which of the following is the height of the server in the rack diagram shown?",
+      "exhibit": { "type": "text", "text": "RACK 4\nU8     Patch panel\nU7     Switch\nU4-U6  Server\nU2-U3  UPS\nU1     Empty" },
+      "choices": [
+        { "id": "a", "text": "3 inches" },
+        { "id": "b", "text": "3.5 inches" },
+        { "id": "c", "text": "5.25 inches" },
+        { "id": "d", "text": "6 inches" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.1",
+        "title": "Rack Systems",
+        "quote": "",
+        "find": "Rack height is measured in"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 6 Q76" }
+    },
+    {
+      "id": "n-u02-q108",
+      "stem": "The plan for a new server room shows two rows of racks back to back and 1 foot (30 cm) apart, with blanking plates over the empty slots. Which of the following changes should a technician suggest?",
+      "choices": [
+        { "id": "a", "text": "Turn one row to face the same way as the other" },
+        { "id": "b", "text": "Take the blanking plates off the empty slots" },
+        { "id": "c", "text": "Bolt the two rows together so that they touch" },
+        { "id": "d", "text": "Leave about 3 feet (1 meter) between the rows" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.1",
+        "title": "Rack Systems",
+        "quote": "",
+        "find": "about 3 feet (1 meter) clearance"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Unit 2.0 Blooket (Harder) Q120" }
+    },
+    {
+      "id": "n-u02-q109",
+      "stem": "A switch is set to port-side exhaust, and a technician wants to measure the temperature of the hot air it blows out. Which of the following is the BEST place for the sensor?",
+      "choices": [
+        { "id": "a", "text": "On the side where the patch cords plug in" },
+        { "id": "b", "text": "On the side across from the patch cords" },
+        { "id": "c", "text": "On top of the switch's cover" },
+        { "id": "d", "text": "At the back of the rack, whichever way the switch faces" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.1",
+        "title": "Rack Systems",
+        "quote": "",
+        "find": "expelled on the same side as"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 2 Q177" }
+    },
+    {
+      "id": "n-u02-q110",
+      "stem": "The racks in a server room all face the same way, so the second row draws in the hot air that the first row blows out. Which of the following changes would BEST fix this?",
+      "choices": [
+        { "id": "a", "text": "Place the two rows back to back" },
+        { "id": "b", "text": "Narrow the aisle between the rows" },
+        { "id": "c", "text": "Uncover the empty slots in both rows" },
+        { "id": "d", "text": "Lower the humidity around both rows" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.1",
+        "title": "Rack Systems",
+        "quote": "",
+        "find": "Multiple rows should be placed"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q215" }
+    },
+    {
+      "id": "n-u02-q111",
+      "stem": "A technician mounts five servers in a half-empty rack and leaves the slots between them open instead of covering them. Which of the following is the MOST likely result?",
+      "choices": [
+        { "id": "a", "text": "Static charge that damages the servers" },
+        { "id": "b", "text": "Moisture that corrodes the servers" },
+        { "id": "c", "text": "Low voltage that restarts the servers" },
+        { "id": "d", "text": "Weak airflow that overheats the servers" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.1",
+        "title": "Rack Systems",
+        "quote": "",
+        "find": "unused rack slots to improve airflow"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q203" }
+    },
+    {
+      "id": "n-u02-q112",
+      "stem": "To save money, a school shuts off its HVAC system each summer in every room but the server room. Which of the following is the BEST reason to keep it running there?",
+      "choices": [
+        { "id": "a", "text": "To keep the heat and humidity at safe levels" },
+        { "id": "b", "text": "To filter spikes out of the servers' power" },
+        { "id": "c", "text": "To keep the servers on during a power failure" },
+        { "id": "d", "text": "To put out a fire without using any water" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.2",
+        "title": "Humidity and Temperature",
+        "quote": "",
+        "find": "An HVAC uses temperature sensors and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q247" }
+    },
+    {
+      "id": "n-u02-q113",
+      "stem": "A technician connects a monitoring system to the sensors built into a company's servers. Which of the following problems can these sensors report?",
+      "choices": [
+        { "id": "a", "text": "The floor under the racks is wet" },
+        { "id": "b", "text": "A fan is turning too slowly" },
+        { "id": "c", "text": "A processor is too hot" },
+        { "id": "d", "text": "The air in the room is too dry" },
+        { "id": "e", "text": "The rack's circuit is overloaded" },
+        { "id": "f", "text": "The case has been opened" }
+      ],
+      "answer": ["b", "c", "f"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.2",
+        "title": "Humidity and Temperature",
+        "quote": "",
+        "find": "report problems such as excessive temperatures"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q207" }
+    },
+    {
+      "id": "n-u02-q114",
+      "stem": "A shop moves a switch from its air-conditioned office to an attic for the summer, and the switch's fans work normally. Which of the following is MOST likely to happen?",
+      "choices": [
+        { "id": "a", "text": "It will stay cool, because its fans remove the heat" },
+        { "id": "b", "text": "It will overheat, because its fans can draw in only hot air" },
+        { "id": "c", "text": "It will short circuit, because heat makes water condense" },
+        { "id": "d", "text": "It will build up static, because its fans dry out the air" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.2",
+        "title": "Humidity and Temperature",
+        "quote": "",
+        "find": "difficult for device and rack cooling"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 2041" }
+    },
+    {
+      "id": "n-u02-q115",
+      "stem": "The air in a basement wiring closet has become very damp. Which of the following problems could this cause inside the equipment there?",
+      "choices": [
+        { "id": "a", "text": "Corroded metal parts" },
+        { "id": "b", "text": "A buildup of static charge" },
+        { "id": "c", "text": "Spikes in the voltage" },
+        { "id": "d", "text": "Short circuits" },
+        { "id": "e", "text": "Electromagnetic interference" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.2",
+        "title": "Humidity and Temperature",
+        "quote": "",
+        "find": "to corrosion and short circuit faults"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q212" }
+    },
+    {
+      "id": "n-u02-q116",
+      "stem": "Technicians keep getting small shocks from static when they touch the servers in a data center, and two memory modules have been damaged. Which of the following changes to the room would BEST help?",
+      "choices": [
+        { "id": "a", "text": "Raising its temperature" },
+        { "id": "b", "text": "Lowering its temperature" },
+        { "id": "c", "text": "Raising its humidity" },
+        { "id": "d", "text": "Lowering its humidity" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.2",
+        "title": "Humidity and Temperature",
+        "quote": "",
+        "find": "very low humidity increases risks of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 4706" }
+    },
+    {
+      "id": "n-u02-q117",
+      "stem": "A water pipe in the ceiling of a server room breaks, and water is spreading across the floor toward the racks. Which of the following should the staff do FIRST?",
+      "choices": [
+        { "id": "a", "text": "Move the servers onto battery power" },
+        { "id": "b", "text": "Shut off power to the equipment" },
+        { "id": "c", "text": "Copy the servers' data to another site" },
+        { "id": "d", "text": "Cover the racks with plastic sheets" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.2",
+        "title": "Humidity and Temperature",
+        "quote": "",
+        "find": "shut down immediately in the presence"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 4705" }
+    },
+    {
+      "id": "n-u02-q118",
+      "stem": "A server room has sensors for temperature, humidity, and water on the floor. Which of the following problems would MOST likely go unnoticed?",
+      "choices": [
+        { "id": "a", "text": "The air conditioner stops cooling the room." },
+        { "id": "b", "text": "The air in the room becomes much too dry." },
+        { "id": "c", "text": "A fire sprinkler pipe drips beside the racks." },
+        { "id": "d", "text": "The voltage to the racks dips again and again." }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.2",
+        "title": "Humidity and Temperature",
+        "quote": "",
+        "find": "Computer systems need stable power supply"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 2 Q141" }
+    },
+    {
+      "id": "n-u02-q119",
+      "stem": "Each time a repair shop's air compressor starts, the lights dim for an instant without going out, and a switch on the same circuit restarts. Which of the following is MOST likely making the switch restart?",
+      "choices": [
+        { "id": "a", "text": "A power failure" },
+        { "id": "b", "text": "A static discharge" },
+        { "id": "c", "text": "An under-voltage event" },
+        { "id": "d", "text": "A voltage spike" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["2.5.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.3",
+        "title": "Power Management",
+        "quote": "",
+        "find": "event is where the voltage"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q235" }
+    },
+    {
+      "id": "n-u02-q120",
+      "stem": "A rack on a 240 VAC circuit holds four servers rated at 600 watts each and two switches rated at 120 watts each. How many amps will the rack draw at its maximum load?",
+      "choices": [
+        { "id": "a", "text": "3 amps" },
+        { "id": "b", "text": "10 amps" },
+        { "id": "c", "text": "11 amps" },
+        { "id": "d", "text": "22 amps" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["2.5.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.3",
+        "title": "Power Management",
+        "quote": "",
+        "find": "add up the watts used by"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q206" }
+    },
+    {
+      "id": "n-u02-q121",
+      "stem": "An electrician offers to run a server rack on 240 VAC instead of the 120 VAC it uses now. Which of the following would the change do?",
+      "choices": [
+        { "id": "a", "text": "Halve the watts the servers use" },
+        { "id": "b", "text": "Double the watts the servers use" },
+        { "id": "c", "text": "Double the amps the rack draws" },
+        { "id": "d", "text": "Halve the amps the rack draws" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["2.5.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.3",
+        "title": "Power Management",
+        "quote": "",
+        "find": "the amperage would be double"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q211" }
+    },
+    {
+      "id": "n-u02-q122",
+      "stem": "A rack was plugged straight into its circuit until a technician added a power distribution unit (PDU) between them. Which of the following does the PDU do for the rack's equipment?",
+      "choices": [
+        { "id": "a", "text": "Runs it on batteries when the power fails" },
+        { "id": "b", "text": "Cleans the power signal that reaches it" },
+        { "id": "c", "text": "Sends it power over its Ethernet cables" },
+        { "id": "d", "text": "Cools it when its temperature gets high" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["2.5.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.3",
+        "title": "Power Management",
+        "quote": "",
+        "find": "A PDU has circuitry to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 2051" }
+    },
+    {
+      "id": "n-u02-q123",
+      "stem": "A server room already has battery backup, but the servers in one rack draw more than an ordinary power strip can handle. Which of the following should a technician mount in the rack to feed them?",
+      "choices": [
+        { "id": "a", "text": "An inverter" },
+        { "id": "b", "text": "A Power over Ethernet (PoE) switch" },
+        { "id": "c", "text": "An uninterruptible power supply (UPS)" },
+        { "id": "d", "text": "A power distribution unit (PDU)" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["2.5.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.3",
+        "title": "Power Management",
+        "quote": "",
+        "find": "that can take a higher load"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q204" }
+    },
+    {
+      "id": "n-u02-q124",
+      "stem": "A branch office with no technicians has a rack power distribution unit (PDU) that supports remote power monitoring. Which of the following can an administrator at the main office do through the PDU?",
+      "choices": [
+        { "id": "a", "text": "Turn a frozen switch off and back on" },
+        { "id": "b", "text": "Lower the humidity around the rack" },
+        { "id": "c", "text": "See how much load the rack is drawing" },
+        { "id": "d", "text": "Recharge the batteries in the rack's UPS" },
+        { "id": "e", "text": "Change the settings on a switch port" }
+      ],
+      "answer": ["a", "c"],
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["2.5.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.3",
+        "title": "Power Management",
+        "quote": "",
+        "find": "reporting load and status, switching power"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q236" }
+    },
+    {
+      "id": "n-u02-q125",
+      "stem": "During a power failure, a file server plugged into an uninterruptible power supply (UPS) stays on, but laptops running on their own batteries lose their connection to it. Which of the following did the company MOST likely forget to provide?",
+      "choices": [
+        { "id": "a", "text": "Backup power for the laptops" },
+        { "id": "b", "text": "Backup power for the network switch" },
+        { "id": "c", "text": "A 240 VAC circuit for the server" },
+        { "id": "d", "text": "A power distribution unit (PDU) for the server" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["2.5.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.3",
+        "title": "Power Management",
+        "quote": "",
+        "find": "power failures will cause equipment to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q91" }
+    },
+    {
+      "id": "n-u02-q126",
+      "stem": "When the power fails, the batteries in a UPS are fully charged, but the equipment plugged into it receives no AC voltage. Which of the following parts of the UPS has MOST likely failed?",
+      "choices": [
+        { "id": "a", "text": "The bank of batteries" },
+        { "id": "b", "text": "The charging circuit" },
+        { "id": "c", "text": "The inverter" },
+        { "id": "d", "text": "The temperature sensor" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["2.5.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.3",
+        "title": "Power Management",
+        "quote": "",
+        "find": "inverter to generate AC voltage from"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q205" }
+    },
+    {
+      "id": "n-u02-q127",
+      "stem": "The servers in a rack draw 29 amps at their maximum load, and a manager wants to put the rack on a 30 amp circuit. Which of the following is the BEST reason to choose a larger circuit?",
+      "choices": [
+        { "id": "a", "text": "To lower the watts that the servers use" },
+        { "id": "b", "text": "To leave room for more equipment" },
+        { "id": "c", "text": "To give the servers a higher voltage" },
+        { "id": "d", "text": "To let the rack run without a UPS" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["2.5.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.3",
+        "title": "Power Management",
+        "quote": "",
+        "find": "all the installed equipment (plus room"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 2.5 slide 15" }
+    },
+    {
+      "id": "n-u02-q128",
+      "stem": "A server room has no power equipment besides a power distribution unit (PDU) that feeds its racks. Which of the following will happen to the servers if the building loses power?",
+      "choices": [
+        { "id": "a", "text": "They will keep running, because the PDU has batteries." },
+        { "id": "b", "text": "They will keep running, because the PDU cleans the power." },
+        { "id": "c", "text": "They will shut off, because the PDU has no batteries." },
+        { "id": "d", "text": "They will shut off, because the PDU will be overloaded." }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["2.5.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.3",
+        "title": "Power Management",
+        "quote": "",
+        "find": "UPS comprises a bank of batteries"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Unit 2.0 Blooket (Harder) Q111" }
+    },
+    {
+      "id": "n-u02-q129",
+      "stem": "After an inspection, a school clears the stacks of cardboard boxes out of its server room. Which of the following does this take away from the fire triangle?",
+      "choices": [
+        { "id": "a", "text": "Electricity" },
+        { "id": "b", "text": "Fuel" },
+        { "id": "c", "text": "Heat" },
+        { "id": "d", "text": "Oxygen" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.4",
+        "title": "Fire Suppression",
+        "quote": "",
+        "find": "a fire requires heat, oxygen, and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q214" }
+    },
+    {
+      "id": "n-u02-q130",
+      "stem": "Under the NFPA system used in the United States, which of the following fires is a Class A extinguisher designed to put out?",
+      "choices": [
+        { "id": "a", "text": "Burning wooden pallets on a loading dock" },
+        { "id": "b", "text": "A burning server that is still running" },
+        { "id": "c", "text": "Burning gasoline beside a generator" },
+        { "id": "d", "text": "A burning cable that still carries power" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.4",
+        "title": "Fire Suppression",
+        "quote": "",
+        "find": "Class A fire extinguishers are designed"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q210" }
+    },
+    {
+      "id": "n-u02-q131",
+      "stem": "At a company in the United States, a power supply in a server rack catches fire, and no one can reach the breaker that shuts off its power. Which of the following should an employee use?",
+      "choices": [
+        { "id": "a", "text": "A Class A extinguisher" },
+        { "id": "b", "text": "A Class B extinguisher" },
+        { "id": "c", "text": "A Class C extinguisher" },
+        { "id": "d", "text": "A Class D extinguisher" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.4",
+        "title": "Fire Suppression",
+        "quote": "",
+        "find": "be used where the risk of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q232" }
+    },
+    {
+      "id": "n-u02-q132",
+      "stem": "A company sorts its fire safety measures under three headings: detection, evacuation, and suppression. Which of the following belong under suppression?",
+      "choices": [
+        { "id": "a", "text": "Smoke detectors" },
+        { "id": "b", "text": "Portable extinguishers" },
+        { "id": "c", "text": "Marked exits" },
+        { "id": "d", "text": "Manual alarms" },
+        { "id": "e", "text": "Clean agent gas" }
+      ],
+      "answer": ["b", "e"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.4",
+        "title": "Fire Suppression",
+        "quote": "",
+        "find": "Portable fire extinguishers come in several"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 4707" }
+    },
+    {
+      "id": "n-u02-q133",
+      "stem": "A server room is protected by wet-pipe sprinklers. Which of the following is a risk to the servers even if a fire never starts?",
+      "choices": [
+        { "id": "a", "text": "The pipes could fill after a false alarm" },
+        { "id": "b", "text": "The pipes could burst and soak the racks" },
+        { "id": "c", "text": "The pipes could leave residue on the racks" },
+        { "id": "d", "text": "The pipes could let gas into the room" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.4",
+        "title": "Fire Suppression",
+        "quote": "",
+        "find": "there is some risk of burst"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q208" }
+    },
+    {
+      "id": "n-u02-q134",
+      "stem": "A company plans the fire protection for four areas of its site. In which of the following areas does a dry-pipe sprinkler system make the MOST sense?",
+      "choices": [
+        { "id": "a", "text": "A server room where no water can be used" },
+        { "id": "b", "text": "A lab where an accidental spray would be costly" },
+        { "id": "c", "text": "An unheated warehouse with very cold winters" },
+        { "id": "d", "text": "A heated lobby with no network equipment" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.4",
+        "title": "Fire Suppression",
+        "quote": "",
+        "find": "used in areas where freezing is"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q234" }
+    },
+    {
+      "id": "n-u02-q135",
+      "stem": "Technicians work all day in a server room that has no fire protection. Which of the following would put out a fire there without harming the technicians or soaking the servers?",
+      "choices": [
+        { "id": "a", "text": "A smoke detection system" },
+        { "id": "b", "text": "A pre-action system" },
+        { "id": "c", "text": "A dry-pipe system" },
+        { "id": "d", "text": "A clean agent system" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.4",
+        "title": "Fire Suppression",
+        "quote": "",
+        "find": "these gases are considered nontoxic to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q217" }
+    },
+    {
+      "id": "n-u02-q136",
+      "stem": "A ladder knocks a sprinkler head off its pipe in a server room that has a pre-action system, and no alarm is going off. Which of the following will MOST likely happen?",
+      "choices": [
+        { "id": "a", "text": "No water will come out, because the pipes are empty." },
+        { "id": "b", "text": "No water will come out, because the system uses gas." },
+        { "id": "c", "text": "Water will spray out, because the pipes always hold water." },
+        { "id": "d", "text": "Water will spray out, because the room is above freezing." }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.4",
+        "title": "Fire Suppression",
+        "quote": "",
+        "find": "only fills with water when an"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Unit 2.0 Blooket (Harder) Q113" }
+    },
+    {
+      "id": "n-u02-q137",
+      "stem": "A company's old server room has a Halon fire suppression system, but the plans for its new server room call for a clean agent. Which of the following BEST explains the change?",
+      "choices": [
+        { "id": "a", "text": "Halon harms the ozone layer." },
+        { "id": "b", "text": "Halon can short out live equipment." },
+        { "id": "c", "text": "Halon leaves a residue on equipment." },
+        { "id": "d", "text": "Halon needs pipes full of water." }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.4",
+        "title": "Fire Suppression",
+        "quote": "",
+        "find": "banned in most countries as it"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Unit 2.0 Blooket Q110" }
+    },
+    {
+      "id": "n-u02-q138",
+      "stem": "A company is turning four storage rooms into offices, and each room has the fire suppression system shown. Which of the following rooms needs a different system before anyone works there?",
+      "exhibit": { "type": "text", "text": "FIRE SUPPRESSION\nRoom 1: Wet-pipe\nRoom 2: CO2 gas\nRoom 3: Clean agent gas\nRoom 4: Pre-action" },
+      "choices": [
+        { "id": "a", "text": "Room 1" },
+        { "id": "b", "text": "Room 2" },
+        { "id": "c", "text": "Room 3" },
+        { "id": "d", "text": "Room 4" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.5.4",
+        "title": "Fire Suppression",
+        "quote": "",
+        "find": "not safe for use in occupied"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Study Guide 2.0 Q70" }
+    },
+    {
+      "id": "n-u02-q139",
+      "stem": "A tester finds the attenuation of a cable run by comparing two measurements. Which of the following does it compare?",
+      "choices": [
+        { "id": "a", "text": "The signal's strength at each end of the run" },
+        { "id": "b", "text": "The signal's strength and the noise on the run" },
+        { "id": "c", "text": "The run's loss and the most loss it is allowed" },
+        { "id": "d", "text": "The run's rated bit rate and its throughput" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.1",
+        "title": "Specification and Limitations",
+        "quote": "",
+        "find": "signal strength at origin and signal"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q354" }
+    },
+    {
+      "id": "n-u02-q140",
+      "stem": "After a technician replaces a long copper run with a much shorter one, the signal arrives stronger. Which of the following changes in attenuation should a new test show?",
+      "choices": [
+        { "id": "a", "text": "From 18 dB to 8 dB" },
+        { "id": "b", "text": "From 8 dB to 18 dB" },
+        { "id": "c", "text": "From 18 ms to 8 ms" },
+        { "id": "d", "text": "From 8 ms to 18 ms" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.1",
+        "title": "Specification and Limitations",
+        "quote": "",
+        "find": "loss of signal strength, expressed in"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q316" }
+    },
+    {
+      "id": "n-u02-q141",
+      "stem": "A user says that a link is slow, and a test shows it carrying 90 Mbps. Which of the following must a technician know to decide whether the link has a problem?",
+      "choices": [
+        { "id": "a", "text": "What bit rate the link was installed to provide" },
+        { "id": "b", "text": "What wiring standard the link was installed with" },
+        { "id": "c", "text": "What throughput the link shows in a second test" },
+        { "id": "d", "text": "What signal to noise ratio (SNR) the link has" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.4", "5.4.c"],
+      "units": ["2.6.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.1",
+        "title": "Specification and Limitations",
+        "quote": "",
+        "find": "need to compare the expected performance"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q285" }
+    },
+    {
+      "id": "n-u02-q142",
+      "stem": "An office is offered two links: link A is rated at 1 Gbps with 40 ms of latency, and link B at 100 Mbps with 5 ms. Which of the following can link A do better than link B?",
+      "choices": [
+        { "id": "a", "text": "Deliver each packet sooner" },
+        { "id": "b", "text": "Hold its signal strength longer" },
+        { "id": "c", "text": "Move more data each second" },
+        { "id": "d", "text": "Keep out more outside noise" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.4", "5.4.c"],
+      "units": ["2.6.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.1",
+        "title": "Specification and Limitations",
+        "quote": "",
+        "find": "link is the amount of information"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q36" }
+    },
+    {
+      "id": "n-u02-q143",
+      "stem": "A library kiosk has lost its link, and a technician must check the cable in the wall, the network ports, and the patch cords. Which of the following is the BEST order for these checks?",
+      "choices": [
+        { "id": "a", "text": "Network ports, cable in the wall, patch cords" },
+        { "id": "b", "text": "Cable in the wall, patch cords, network ports" },
+        { "id": "c", "text": "Patch cords, network ports, cable in the wall" },
+        { "id": "d", "text": "Patch cords, cable in the wall, network ports" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.2",
+        "title": "Cable Issues",
+        "quote": "",
+        "find": "discount faulty patch cords and bad"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q317" }
+    },
+    {
+      "id": "n-u02-q144",
+      "stem": "Workers drill into an office wall, and the PC beside them loses its link at once. Which part of the PC's link did they MOST likely damage?",
+      "choices": [
+        { "id": "a", "text": "The cable from the PC to the wall jack" },
+        { "id": "b", "text": "The cable from the wall jack to the patch panel" },
+        { "id": "c", "text": "The cable from the patch panel to the switch" },
+        { "id": "d", "text": "The cable from the switch to the router" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.2",
+        "title": "Cable Issues",
+        "quote": "",
+        "find": "Structured cable between the wall port"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q339" }
+    },
+    {
+      "id": "n-u02-q145",
+      "stem": "An office has port security turned on at every switch port, and a technician needs to know whether a port with no link is bad. Which of the following is the MOST reliable way to find out?",
+      "choices": [
+        { "id": "a", "text": "Plug a loopback tool into the port" },
+        { "id": "b", "text": "Plug a different computer into the port" },
+        { "id": "c", "text": "Use a toner and probe on the port's cable" },
+        { "id": "d", "text": "Run a wire map test on the port's cable" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["2.6.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.2",
+        "title": "Cable Issues",
+        "quote": "",
+        "find": "test for a bad port"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q114" }
+    },
+    {
+      "id": "n-u02-q146",
+      "stem": "A front desk PC has no link, and a laptop that is known to work gets no link either when it is plugged into the same patch cord. Which of the following is the LEAST likely cause of the problem?",
+      "choices": [
+        { "id": "a", "text": "The patch cord at the desk" },
+        { "id": "b", "text": "The fixed cable in the wall" },
+        { "id": "c", "text": "The PC's network adapter" },
+        { "id": "d", "text": "The port on the switch" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["2.6.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.2",
+        "title": "Cable Issues",
+        "quote": "",
+        "find": "substitute known working hosts"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q359" }
+    },
+    {
+      "id": "n-u02-q147",
+      "stem": "A photo studio's switch and network adapters run at 1 Gbps, and its Cat 6 cables are all 25 to 35 meters long. Which of the following must the studio buy to get 10 Gbps links?",
+      "choices": [
+        { "id": "a", "text": "Only a 10 GbE switch" },
+        { "id": "b", "text": "A 10 GbE switch and 10 GbE adapters" },
+        { "id": "c", "text": "A 10 GbE switch and Cat 6A cables" },
+        { "id": "d", "text": "A 10 GbE switch, 10 GbE adapters, and Cat 6A cables" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.6.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.3",
+        "title": "Cable Category Issues",
+        "quote": "",
+        "find": "support 10 Gbps, but over a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q308" }
+    },
+    {
+      "id": "n-u02-q148",
+      "stem": "To move a school from 100 Mbps to 1 Gbps Ethernet, a contractor wants to replace all of its Cat 5e runs, which are 40 to 90 meters long. Which of the following is the BEST advice for the school?",
+      "choices": [
+        { "id": "a", "text": "Keep the Cat 5e, because it can carry 1 Gbps." },
+        { "id": "b", "text": "Install Cat 6, because Cat 5e stops at 100 Mbps." },
+        { "id": "c", "text": "Install Cat 6A, because 1 Gbps needs it past 55 meters." },
+        { "id": "d", "text": "Install fiber, because copper cannot carry 1 Gbps." }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.6.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.3",
+        "title": "Cable Category Issues",
+        "quote": "",
+        "find": "Cat 5e supports Gigabit Ethernet and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q24" }
+    },
+    {
+      "id": "n-u02-q149",
+      "stem": "A sports arena is raising the copper link to its replay server from 1 Gbps to 10 Gbps, and the run is 85 meters long. Which of the following is the lowest category that can carry the new link?",
+      "choices": [
+        { "id": "a", "text": "Cat 5e" },
+        { "id": "b", "text": "Cat 6" },
+        { "id": "c", "text": "Cat 6A" },
+        { "id": "d", "text": "Cat 7" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.6.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.3",
+        "title": "Cable Category Issues",
+        "quote": "",
+        "find": "can support 10 Gbps over 100"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 3619" }
+    },
+    {
+      "id": "n-u02-q150",
+      "stem": "A radio station needs copper cable for 10 Gbps runs of 90 meters, and it wants a category that is always shielded. Which of the following should it order?",
+      "choices": [
+        { "id": "a", "text": "Cat 6" },
+        { "id": "b", "text": "Cat 6A" },
+        { "id": "c", "text": "Cat 7" },
+        { "id": "d", "text": "Cat 8" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.6.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.3",
+        "title": "Cable Category Issues",
+        "quote": "",
+        "find": "Cat 7 cable is always of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 3617" }
+    },
+    {
+      "id": "n-u02-q151",
+      "stem": "After a lab gets 10 GbE switches and adapters, its links are slower than expected and log many checksum errors. If the print on the cables reads Cat 5e, which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "Their category is too low." },
+        { "id": "b", "text": "Their conductors are solid copper." },
+        { "id": "c", "text": "Both of their ends are wired to T568B." },
+        { "id": "d", "text": "Their jackets are rated for risers only." }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.3",
+        "title": "Cable Category Issues",
+        "quote": "",
+        "find": "Using an incorrect cable type might"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q107" }
+    },
+    {
+      "id": "n-u02-q152",
+      "stem": "A PC on an old wall jack links at 100 Mbps but never at 1 Gbps, although its network adapter and the switch port both support Gigabit Ethernet. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The cable run is 60 meters long." },
+        { "id": "b", "text": "The cable is rated only as Cat 5e." },
+        { "id": "c", "text": "The cable has no shield around its pairs." },
+        { "id": "d", "text": "The cable has only two of its pairs connected." }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.3",
+        "title": "Cable Category Issues",
+        "quote": "",
+        "find": "Gigabit Ethernet uses all four pairs"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q333" }
+    },
+    {
+      "id": "n-u02-q153",
+      "stem": "An office keeps its Cat 5e cable runs, all shorter than 60 meters, when it moves from Fast Ethernet to Gigabit Ethernet. Which of the following is now more likely to cause errors than it was before?",
+      "choices": [
+        { "id": "a", "text": "A cable run that is too long" },
+        { "id": "b", "text": "Collisions with the other PCs" },
+        { "id": "c", "text": "Crosstalk between the wire pairs" },
+        { "id": "d", "text": "A cable category that is too low" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.3",
+        "title": "Cable Category Issues",
+        "quote": "",
+        "find": "sensitive to crosstalk between the wire"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q278" }
+    },
+    {
+      "id": "n-u02-q154",
+      "stem": "A technician plans to pull out the Cat 5e cables that fill a building's conduits and pull in the same number of Cat 6A cables. Which of the following problems should the technician expect?",
+      "choices": [
+        { "id": "a", "text": "The new cables may be too thick to fit." },
+        { "id": "b", "text": "The new cables may be too slow for 10 Gbps." },
+        { "id": "c", "text": "The new cables may need connectors other than RJ45." },
+        { "id": "d", "text": "The new cables may lose signal sooner than the old ones." }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.3",
+        "title": "Cable Category Issues",
+        "quote": "",
+        "find": "bulkier than Cat 5e, and the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q288" }
+    },
+    {
+      "id": "n-u02-q155",
+      "stem": "A hotel is planning four sets of new twisted pair runs. Which of the following sets do TIA/EIA standards recommend Cat 6A for?",
+      "choices": [
+        { "id": "a", "text": "The runs to the office printers" },
+        { "id": "b", "text": "The runs to the wireless access points" },
+        { "id": "c", "text": "The runs to the front desk's PCs" },
+        { "id": "d", "text": "The runs to the lobby's telephones" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.3",
+        "title": "Cable Category Issues",
+        "quote": "",
+        "find": "connections to wireless access points"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q261" }
+    },
+    {
+      "id": "n-u02-q156",
+      "stem": "A city's contract allows only cable categories that TIA/EIA recognizes. Which of the following should a technician take off the order?",
+      "choices": [
+        { "id": "a", "text": "Cat 5e" },
+        { "id": "b", "text": "Cat 6A" },
+        { "id": "c", "text": "Cat 7" },
+        { "id": "d", "text": "Cat 8" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.3",
+        "title": "Cable Category Issues",
+        "quote": "",
+        "find": "Cat 7 is not recognized by"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q310" }
+    },
+    {
+      "id": "n-u02-q157",
+      "stem": "A manager wants Cat 8 for the 60-meter desk runs in a new office because it is the fastest category. Which of the following is the BEST reply?",
+      "choices": [
+        { "id": "a", "text": "Cat 8 is made for runs to wireless access points." },
+        { "id": "b", "text": "Cat 8 is made for runs between floors." },
+        { "id": "c", "text": "Cat 8 is a category that TIA/EIA does not recognize." },
+        { "id": "d", "text": "Cat 8 is made for short links between datacenter devices." }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.3",
+        "title": "Cable Category Issues",
+        "quote": "",
+        "find": "short patch cable runs that make"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q299" }
+    },
+    {
+      "id": "n-u02-q158",
+      "stem": "An office pays for new Cat 6A cable, but the installer ends the runs on the Cat 5e jacks and patch panels that were already there. Which of the following is true of the finished links?",
+      "choices": [
+        { "id": "a", "text": "They meet Cat 6A, because the cable sets the category." },
+        { "id": "b", "text": "They meet Cat 6A, because both kinds of jack are RJ45." },
+        { "id": "c", "text": "They fall short of Cat 6A, because every part must be rated for it." },
+        { "id": "d", "text": "They fall short of Cat 6A, because its cable needs GG45 jacks." }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.3",
+        "title": "Cable Category Issues",
+        "quote": "",
+        "find": "you must also install Cat 6A"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Unit 2.0 Blooket (Harder) Q145" }
+    },
+    {
+      "id": "n-u02-q159",
+      "stem": "A copper run that drops out several times a day is sealed above a finished ceiling, so no one can look it over. Which of the following tools would BEST help a technician find the cause?",
+      "choices": [
+        { "id": "a", "text": "A toner and probe" },
+        { "id": "b", "text": "A visual fault locator" },
+        { "id": "c", "text": "A loopback tool" },
+        { "id": "d", "text": "A cable tester" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.5", "5.5.b"],
+      "units": ["2.6.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.4",
+        "title": "Cable Testers",
+        "quote": "",
+        "find": "be used to diagnose intermittent connectivity"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q257" }
+    },
+    {
+      "id": "n-u02-q160",
+      "stem": "A hospital will pay its cabling contractor only after it gets proof that every finished run performs as Cat 6 should. Which of the following would BEST give the hospital this proof?",
+      "choices": [
+        { "id": "a", "text": "The category printed on each cable's jacket" },
+        { "id": "b", "text": "A certifier's report on each finished run" },
+        { "id": "c", "text": "A wire map test of each finished run" },
+        { "id": "d", "text": "A loopback test of each switch port" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.5", "5.5.b"],
+      "units": ["2.6.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.4",
+        "title": "Cable Testers",
+        "quote": "",
+        "find": "test and certify cable installations to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q351" }
+    },
+    {
+      "id": "n-u02-q161",
+      "stem": "A crew leader wants to wait and test a new office's cable runs after the walls are closed up and the PCs are set up. Which of the following BEST explains why this is a poor plan?",
+      "choices": [
+        { "id": "a", "text": "A tester cannot check a run that is behind a wall." },
+        { "id": "b", "text": "A run that fails will be harder to reach and fix." },
+        { "id": "c", "text": "A run must be tested before its jacks are attached." },
+        { "id": "d", "text": "A run loses its category rating once it is covered." }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.5", "5.5.b"],
+      "units": ["2.6.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.4",
+        "title": "Cable Testers",
+        "quote": "",
+        "find": "Identifying and correcting errors at this"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q284" }
+    },
+    {
+      "id": "n-u02-q162",
+      "stem": "A door kept closing on a patch cord until one of the wires inside it broke in two. Which of the following faults will a wire map test show?",
+      "choices": [
+        { "id": "a", "text": "A split pair" },
+        { "id": "b", "text": "An open" },
+        { "id": "c", "text": "A reversed pair" },
+        { "id": "d", "text": "A short" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.5",
+        "title": "Wire Map Testers and Tone Generators",
+        "quote": "",
+        "find": "conductor does not form a circuit"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q304" }
+    },
+    {
+      "id": "n-u02-q163",
+      "stem": "A wire map tester lights one LED for each wire, and on a new cable they all light, one at a time, but out of sequence. Which of the following would cause this result?",
+      "choices": [
+        { "id": "a", "text": "The pairs were untwisted too far at one end" },
+        { "id": "b", "text": "One wire does not reach its contact in the plug" },
+        { "id": "c", "text": "Some wires are seated in the wrong terminals" },
+        { "id": "d", "text": "Two wires touch where the insulation is worn" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.5",
+        "title": "Wire Map Testers and Tone Generators",
+        "quote": "",
+        "find": "wired into the terminals at one"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q297" }
+    },
+    {
+      "id": "n-u02-q164",
+      "stem": "A wire map tester gives the result shown for a newly made cable. Which of the following faults does the cable have?",
+      "exhibit": { "type": "text", "text": "WIRE MAP TEST\nBase     Remote\n 1  -----  2\n 2  -----  1\n 3  -----  3\n 4  -----  4\n 5  -----  5\n 6  -----  6\n 7  -----  7\n 8  -----  8" },
+      "choices": [
+        { "id": "a", "text": "A reversed pair" },
+        { "id": "b", "text": "A crossed pair" },
+        { "id": "c", "text": "An open" },
+        { "id": "d", "text": "A short" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.5",
+        "title": "Wire Map Testers and Tone Generators",
+        "quote": "",
+        "find": "conductors in a pair have been"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q277" }
+    },
+    {
+      "id": "n-u02-q165",
+      "stem": "A trainee wires the plugs at both ends of a cable in the order shown. Which of the following is true of the cable?",
+      "exhibit": { "type": "text", "text": "PIN  WIRE (BOTH ENDS)\n 1   white/orange\n 2   orange\n 3   white/green\n 4   green\n 5   white/blue\n 6   blue\n 7   white/brown\n 8   brown" },
+      "choices": [
+        { "id": "a", "text": "It has an open, because pin 4 should hold the blue wire." },
+        { "id": "b", "text": "It has a reversed pair, because two wires of one pair are swapped." },
+        { "id": "c", "text": "It has no fault, because both ends are wired the same way." },
+        { "id": "d", "text": "It has a split pair, because pins 3 and 6 hold wires from two pairs." }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.5",
+        "title": "Wire Map Testers and Tone Generators",
+        "quote": "",
+        "find": "wired to terminals belonging to a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q250" }
+    },
+    {
+      "id": "n-u02-q166",
+      "stem": "A wire map test shows a short in a cable right after a technician staples it along a baseboard. Which of the following MOST likely happened?",
+      "choices": [
+        { "id": "a", "text": "A staple connected two of the wires." },
+        { "id": "b", "text": "A staple cut through one of the wires." },
+        { "id": "c", "text": "Two of the wires traded places in a plug." },
+        { "id": "d", "text": "The staples moved the cable closer to a power line." }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.5",
+        "title": "Wire Map Testers and Tone Generators",
+        "quote": "",
+        "find": "Two conductors are joined at some"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 7 Q82" }
+    },
+    {
+      "id": "n-u02-q167",
+      "stem": "A cable run passes a wire map test, but after a technician replaces its cracked wall jack, the same test shows an open on one wire. Which of the following should the technician do FIRST?",
+      "choices": [
+        { "id": "a", "text": "Loosen the ties around the run" },
+        { "id": "b", "text": "Move the run away from power cables" },
+        { "id": "c", "text": "Pull a new cable to the wall jack" },
+        { "id": "d", "text": "Redo the connections at the new wall jack" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.5",
+        "title": "Wire Map Testers and Tone Generators",
+        "quote": "",
+        "find": "connector is not properly wired"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 5 Q35" }
+    },
+    {
+      "id": "n-u02-q168",
+      "stem": "A technician tests four unlabeled patch cords, and the table shows which pin each wire reaches at the far end. Which of the following cords is a crossover cable?",
+      "exhibit": { "type": "text", "text": "PIN AT THE FAR END\nNear pin  1 2 3 6\nCord A    1 2 3 6\nCord B    2 1 6 3\nCord C    3 6 1 2\nCord D    1 2 3 none" },
+      "choices": [
+        { "id": "a", "text": "Cord A" },
+        { "id": "b", "text": "Cord B" },
+        { "id": "c", "text": "Cord C" },
+        { "id": "d", "text": "Cord D" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.5",
+        "title": "Wire Map Testers and Tone Generators",
+        "quote": "",
+        "find": "pins 3 and 6 to pins"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Domain 5.0 Review slide 13" }
+    },
+    {
+      "id": "n-u02-q169",
+      "stem": "A technician finds that a homemade patch cord has a split pair. Which of the following will correct the fault?",
+      "choices": [
+        { "id": "a", "text": "New plugs on both ends, wired to T568B" },
+        { "id": "b", "text": "A new plug on one end, wired to T568B" },
+        { "id": "c", "text": "A longer distance from other cables" },
+        { "id": "d", "text": "A shorter cord, wired the same way" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.5",
+        "title": "Wire Map Testers and Tone Generators",
+        "quote": "",
+        "find": "both ends of a single wire"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 5 Q41" }
+    },
+    {
+      "id": "n-u02-q170",
+      "stem": "A technician plugs a wire map tester's base unit into the patch panel port for one cable run. Which of the following is the right place for the tester's remote unit?",
+      "choices": [
+        { "id": "a", "text": "In the switch port that the run uses" },
+        { "id": "b", "text": "In the next port on the patch panel" },
+        { "id": "c", "text": "In the PC that the run serves" },
+        { "id": "d", "text": "In the wall jack that the run feeds" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.5", "5.5.b"],
+      "units": ["2.6.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.5",
+        "title": "Wire Map Testers and Tone Generators",
+        "quote": "",
+        "find": "base unit is connected to one"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q329" }
+    },
+    {
+      "id": "n-u02-q171",
+      "stem": "A technician checks some homemade patch cords with a wire map tester. Which of the following problems can this tester find?",
+      "choices": [
+        { "id": "a", "text": "A wire that fails to reach its pin" },
+        { "id": "b", "text": "Noise from a nearby motor" },
+        { "id": "c", "text": "Two wires that touch each other" },
+        { "id": "d", "text": "A signal that weakens along the cord" },
+        { "id": "e", "text": "A wire on the wrong pin" }
+      ],
+      "answer": ["a", "c", "e"],
+      "objectives": ["5.5", "5.5.b"],
+      "units": ["2.6.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.5",
+        "title": "Wire Map Testers and Tone Generators",
+        "quote": "",
+        "find": "Wire map testers can identify the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q191" }
+    },
+    {
+      "id": "n-u02-q172",
+      "stem": "A wall jack in an old office has no label, and a technician must find out which of the 96 cables in the wiring closet leads to it. Which of the following tools should the technician use?",
+      "choices": [
+        { "id": "a", "text": "A cable certifier" },
+        { "id": "b", "text": "A toner and probe" },
+        { "id": "c", "text": "A punch down tool" },
+        { "id": "d", "text": "A loopback tool" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.5", "5.5.b"],
+      "units": ["2.6.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.5",
+        "title": "Wire Map Testers and Tone Generators",
+        "quote": "",
+        "find": "are used to trace a cable"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 4094" }
+    },
+    {
+      "id": "n-u02-q173",
+      "stem": "A new cabling company needs four tools for a two-week job. To save the MOST money, which of the following tools should it rent instead of buy?",
+      "choices": [
+        { "id": "a", "text": "A wire map tester" },
+        { "id": "b", "text": "A cable stripper" },
+        { "id": "c", "text": "A loopback tool" },
+        { "id": "d", "text": "A cable certifier" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.5", "5.5.b"],
+      "units": ["2.6.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.5",
+        "title": "Wire Map Testers and Tone Generators",
+        "quote": "",
+        "find": "Fully featured cable testers/certifiers are expensive"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 5 Q157" }
+    },
+    {
+      "id": "n-u02-q174",
+      "stem": "A contractor gives a company passing wire map results for 60 new cable runs. Which of the following should the company also ask for to rule out split pairs?",
+      "choices": [
+        { "id": "a", "text": "A second wire map test of each run" },
+        { "id": "b", "text": "A crosstalk test of each run" },
+        { "id": "c", "text": "A tone test of each run from end to end" },
+        { "id": "d", "text": "A loopback test of each switch port" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.5", "5.5.b"],
+      "units": ["2.6.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.5",
+        "title": "Wire Map Testers and Tone Generators",
+        "quote": "",
+        "find": "fault can only be detected by"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 5 Q164" }
+    },
+    {
+      "id": "n-u02-q175",
+      "stem": "A 130-meter copper run stays connected, but copying files over it takes far longer than over the short runs beside it. Which of the following BEST explains the slow copies?",
+      "choices": [
+        { "id": "a", "text": "Frames are damaged and must be sent again" },
+        { "id": "b", "text": "Frames are flooded out of every switch port" },
+        { "id": "c", "text": "Frames are held until the noise dies down" },
+        { "id": "d", "text": "Frames are split into pieces to fit the cable" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.6",
+        "title": "Attenuation and Interference Issues",
+        "quote": "",
+        "find": "with high error rates and retransmissions"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q264" }
+    },
+    {
+      "id": "n-u02-q176",
+      "stem": "A technician surveys the four copper runs shown. Which of the following runs is MOST likely to have errors caused by attenuation?",
+      "exhibit": { "type": "text", "text": "Cafe: 45 m, near a motor\nGym: 60 m, tight bundle\nLab: 140 m, by itself\nOffice: 85 m, bad plug" },
+      "choices": [
+        { "id": "a", "text": "The cafe run" },
+        { "id": "b", "text": "The gym run" },
+        { "id": "c", "text": "The lab run" },
+        { "id": "d", "text": "The office run" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.6",
+        "title": "Attenuation and Interference Issues",
+        "quote": "",
+        "find": "a cable link is too long"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q273" }
+    },
+    {
+      "id": "n-u02-q177",
+      "stem": "A tester shows that a signal is 10 dB weaker when it leaves a cable than when it entered. How much of the signal's strength is left?",
+      "choices": [
+        { "id": "a", "text": "Nine tenths" },
+        { "id": "b", "text": "One half" },
+        { "id": "c", "text": "One quarter" },
+        { "id": "d", "text": "One tenth" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.6",
+        "title": "Attenuation and Interference Issues",
+        "quote": "",
+        "find": "means 10 times the ratio"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q325" }
+    },
+    {
+      "id": "n-u02-q178",
+      "stem": "Cat 5e allows up to 24 dB of insertion loss at 100 MHz, and a certifier measures the four Cat 5e runs shown. Which of the following runs has the highest margin?",
+      "exhibit": { "type": "text", "text": "Insertion loss\nRun 1: 23 dB\nRun 2: 16 dB\nRun 3: 21 dB\nRun 4: 19 dB" },
+      "choices": [
+        { "id": "a", "text": "Run 1" },
+        { "id": "b", "text": "Run 2" },
+        { "id": "c", "text": "Run 3" },
+        { "id": "d", "text": "Run 4" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.6",
+        "title": "Attenuation and Interference Issues",
+        "quote": "",
+        "find": "the difference between the actual loss"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q323" }
+    },
+    {
+      "id": "n-u02-q179",
+      "stem": "A shop PC's network link works well all night, but it fills with errors whenever the power saws beside its cable are running. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "Attenuation along the cable" },
+        { "id": "b", "text": "Electromagnetic interference (EMI)" },
+        { "id": "c", "text": "Near end crosstalk (NEXT)" },
+        { "id": "d", "text": "Alien crosstalk from other cables" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.6",
+        "title": "Attenuation and Interference Issues",
+        "quote": "",
+        "find": "interference from sources such as electrical"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q294" }
+    },
+    {
+      "id": "n-u02-q180",
+      "stem": "After a technician punches down a wall jack again, the run's near end crosstalk (NEXT) reading goes from 31 dB to 42 dB. Which of the following does the change show?",
+      "choices": [
+        { "id": "a", "text": "The run has more attenuation than before" },
+        { "id": "b", "text": "The run has less attenuation than before" },
+        { "id": "c", "text": "The run has more crosstalk than before" },
+        { "id": "d", "text": "The run has less crosstalk than before" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.7",
+        "title": "Crosstalk Issues",
+        "quote": "",
+        "find": "higher values represent less noise"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q270" }
+    },
+    {
+      "id": "n-u02-q181",
+      "stem": "A certifier at a patch panel sends a test signal to a wall jack, and the run fails its near end crosstalk (NEXT) test. Which of the following should the technician inspect FIRST?",
+      "choices": [
+        { "id": "a", "text": "The wire pairs at the patch panel" },
+        { "id": "b", "text": "The wire pairs at the wall jack" },
+        { "id": "c", "text": "The other cables near the patch panel" },
+        { "id": "d", "text": "The other cables near the wall jack" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.7",
+        "title": "Crosstalk Issues",
+        "quote": "",
+        "find": "receive pairs at the transmitter end"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q300" }
+    },
+    {
+      "id": "n-u02-q182",
+      "stem": "Two cable runs deliver equally strong signals, but run B passes through a machine shop and picks up much more noise than run A. Which of the following is true of run B's signal to noise ratio (SNR) compared with run A's?",
+      "choices": [
+        { "id": "a", "text": "It is higher, so run B has fewer errors" },
+        { "id": "b", "text": "It is higher, so run B has more errors" },
+        { "id": "c", "text": "It is lower, so run B has fewer errors" },
+        { "id": "d", "text": "It is lower, so run B has more errors" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.7",
+        "title": "Crosstalk Issues",
+        "quote": "",
+        "find": "a result closer to zero means"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q274" }
+    },
+    {
+      "id": "n-u02-q183",
+      "stem": "An office's cabling has passed every test that 100 Mbps links need. Which of the following tests should a technician add before the office moves to Gigabit Ethernet?",
+      "choices": [
+        { "id": "a", "text": "A wire map test" },
+        { "id": "b", "text": "A power sum crosstalk test" },
+        { "id": "c", "text": "An insertion loss test" },
+        { "id": "d", "text": "A near end crosstalk (NEXT) test" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.7",
+        "title": "Crosstalk Issues",
+        "quote": "",
+        "find": "confirm that a cable is suitable"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q314" }
+    },
+    {
+      "id": "n-u02-q184",
+      "stem": "An installer tidies the cabling in a closet, and several runs that had tested clean now pick up alien crosstalk. Which of the following did the installer MOST likely do?",
+      "choices": [
+        { "id": "a", "text": "Laid the bundles over the fluorescent lights" },
+        { "id": "b", "text": "Swapped the patch cords for much longer ones" },
+        { "id": "c", "text": "Plugged some of the cables into the wrong ports" },
+        { "id": "d", "text": "Pulled the ties around the bundles too tight" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.7",
+        "title": "Crosstalk Issues",
+        "quote": "",
+        "find": "cinching a cable bundle with ties"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q281" }
+    },
+    {
+      "id": "n-u02-q185",
+      "stem": "A PC's wired link drops for a few seconds several times a day and then comes back by itself. Which of the following could cause this?",
+      "choices": [
+        { "id": "a", "text": "A cable that is cut all the way through" },
+        { "id": "b", "text": "Attenuation on the cable run" },
+        { "id": "c", "text": "A wall jack that was never wired" },
+        { "id": "d", "text": "A switch port that is shut down" },
+        { "id": "e", "text": "Noise from a nearby machine" }
+      ],
+      "answer": ["b", "e"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.7",
+        "title": "Crosstalk Issues",
+        "quote": "",
+        "find": "intermittent loss of connectivity is more"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q266" }
+    },
+    {
+      "id": "n-u02-q186",
+      "stem": "A new installer wires both ends of every run in the T568B order, but the runs keep failing for near end crosstalk (NEXT) at the wall jacks. Which of the following should the installer do differently?",
+      "choices": [
+        { "id": "a", "text": "Leave more slack behind each jack" },
+        { "id": "b", "text": "Turn the blade's cut side the other way" },
+        { "id": "c", "text": "Untwist less of each pair" },
+        { "id": "d", "text": "Use the T568A order instead of T568B" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.7",
+        "title": "Crosstalk Issues",
+        "quote": "",
+        "find": "usually caused by excessive untwisting of"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 5 Q59" }
+    },
+    {
+      "id": "n-u02-q187",
+      "stem": "A cable TV company is building a fiber link that must send as little light as possible back to the source. Which of the following connector finishes should the company use?",
+      "choices": [
+        { "id": "a", "text": "UPC at both ends" },
+        { "id": "b", "text": "APC at both ends" },
+        { "id": "c", "text": "APC at one end and UPC at the other" },
+        { "id": "d", "text": "Either UPC or APC, if both ends match" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["2.6.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.8",
+        "title": "Fiber Optic Cable Testing Tools",
+        "quote": "",
+        "find": "reflectance loss values improve"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q192" }
+    },
+    {
+      "id": "n-u02-q188",
+      "stem": "A technician replaces a damaged patch cord that has green connectors with a cord that has blue ones, and the link loses most of its signal. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The ports are UPC, and the new cord is APC." },
+        { "id": "b", "text": "The ports are APC, and the new cord is UPC." },
+        { "id": "c", "text": "The ports are SC, and the new cord is LC." },
+        { "id": "d", "text": "The ports are multimode, and the new cord is single mode." }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["2.6.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.8",
+        "title": "Fiber Optic Cable Testing Tools",
+        "quote": "",
+        "find": "Mating an APC connector to a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q164" }
+    },
+    {
+      "id": "n-u02-q189",
+      "stem": "Tests on a newly installed fiber link show a much weaker signal than planned. Which of the following are possible causes?",
+      "choices": [
+        { "id": "a", "text": "Dust on the tip of a connector" },
+        { "id": "b", "text": "Electric motors running beside the cable" },
+        { "id": "c", "text": "Two joined cables that are slightly out of line" },
+        { "id": "d", "text": "Strands that were damaged in shipping" },
+        { "id": "e", "text": "A UPC connector plugged into a UPC port" }
+      ],
+      "answer": ["a", "c", "d"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.8",
+        "title": "Fiber Optic Cable Testing Tools",
+        "quote": "",
+        "find": "fiber cables are not properly"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 3613" }
+    },
+    {
+      "id": "n-u02-q190",
+      "stem": "Two fiber runs have the same length and the same type of cable, but run A has six connectors and run B has two. Which of the following should a technician expect?",
+      "choices": [
+        { "id": "a", "text": "Run A loses more of its signal, because each connector adds loss." },
+        { "id": "b", "text": "Run B loses more of its signal, because its sections are longer." },
+        { "id": "c", "text": "Both runs lose the same amount, because their lengths are equal." },
+        { "id": "d", "text": "Neither run loses any signal, because light does not fade." }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.8",
+        "title": "Fiber Optic Cable Testing Tools",
+        "quote": "",
+        "find": "a degree of signal loss occurs"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q293" }
+    },
+    {
+      "id": "n-u02-q191",
+      "stem": "A new fiber link fails its test for optical return loss (ORL). Which of the following should a technician check FIRST?",
+      "choices": [
+        { "id": "a", "text": "The bends in the fiber" },
+        { "id": "b", "text": "The length of the fiber" },
+        { "id": "c", "text": "The copper cables beside the fiber" },
+        { "id": "d", "text": "The connectors on the fiber" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.8",
+        "title": "Fiber Optic Cable Testing Tools",
+        "quote": "",
+        "find": "reflected directly back down the cable"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q327" }
+    },
+    {
+      "id": "n-u02-q192",
+      "stem": "A technician puts a drop of fiber solvent on a lint-free cloth and wipes a dirty connector through the drop. Which of the following should the technician do NEXT?",
+      "choices": [
+        { "id": "a", "text": "Put a dust cap over the connector" },
+        { "id": "b", "text": "Wipe the connector on a dry part of the cloth" },
+        { "id": "c", "text": "Wipe the connector on a cloth soaked in solvent" },
+        { "id": "d", "text": "Plug the connector back into its port" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.8",
+        "title": "Fiber Optic Cable Testing Tools",
+        "quote": "",
+        "find": "the wet drop across a dry"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q315" }
+    },
+    {
+      "id": "n-u02-q193",
+      "stem": "A fiber run above a school's hallway ceiling is broken somewhere along its 150 m length. Which of the following tools should a technician use to find the spot?",
+      "choices": [
+        { "id": "a", "text": "An optical power meter" },
+        { "id": "b", "text": "A tone generator and probe" },
+        { "id": "c", "text": "A visual fault locator" },
+        { "id": "d", "text": "A wire map tester" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.5", "5.5.b"],
+      "units": ["2.6.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.8",
+        "title": "Fiber Optic Cable Testing Tools",
+        "quote": "",
+        "find": "the location of the break can"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q292" }
+    },
+    {
+      "id": "n-u02-q194",
+      "stem": "A fiber link is down, and light from a visual fault locator comes out at the far end with no glow anywhere along the cable. Which of the following should the technician check NEXT?",
+      "choices": [
+        { "id": "a", "text": "The cable behind the rack for a tight bend" },
+        { "id": "b", "text": "The cable above the ceiling for a break" },
+        { "id": "c", "text": "The splice in the middle of the cable" },
+        { "id": "d", "text": "The transceivers at the two ends" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.5", "5.5.b"],
+      "units": ["2.6.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.8",
+        "title": "Fiber Optic Cable Testing Tools",
+        "quote": "",
+        "find": "glows brightly at the point where"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q289" }
+    },
+    {
+      "id": "n-u02-q195",
+      "stem": "A PC keeps losing its link, so a technician looks over its patch cord before using any tools. Which of the following is MOST likely to explain the problem?",
+      "choices": [
+        { "id": "a", "text": "The cord is 4 meters long." },
+        { "id": "b", "text": "The cord's jacket is marked CM." },
+        { "id": "c", "text": "The cord is bent sharply under a desk leg." },
+        { "id": "d", "text": "The cord is a different color from the wall cable." }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.9",
+        "title": "Cable Troubleshooting Strategies",
+        "quote": "",
+        "find": "any visible damage such as cuts"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q309" }
+    },
+    {
+      "id": "n-u02-q196",
+      "stem": "A cash register's network link comes back each time a clerk presses on the cable's plug, and a technician sees no damage to the plug, the port, or the cable. Which of the following should the technician do FIRST?",
+      "choices": [
+        { "id": "a", "text": "Replace the register's network adapter" },
+        { "id": "b", "text": "Update the driver for the network adapter" },
+        { "id": "c", "text": "Run a new cable through the wall" },
+        { "id": "d", "text": "Reseat the cable at both ends" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "2.6.9",
+        "title": "Cable Troubleshooting Strategies",
+        "quote": "",
+        "find": "Unplug the cable from both ends"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 2.0 Q321" }
+    }
+  ]
+}

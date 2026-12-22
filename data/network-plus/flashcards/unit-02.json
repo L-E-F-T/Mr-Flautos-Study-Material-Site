@@ -1,0 +1,686 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-02", "title": "Unit 2.0 Supporting Cabling and Physical Installations", "reviewed": false },
+  "flashcards": [
+    {
+      "id": "n-u02-f001",
+      "term": "802.3 standards (Ethernet)",
+      "definition": "The IEEE specs for cabled LANs and WANs; each name follows xBASE-y: the speed, baseband signaling, and a code for the media type.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.2"],
+      "reference": { "source": "certmaster", "section": "2.1.2", "title": "Ethernet Standards" }
+    },
+    {
+      "id": "n-u02-f002",
+      "term": "10BASE-T",
+      "definition": "An early 802.3 standard: 10 Mbps over twisted pair copper, with every node cabled to a hub in one collision domain.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.2", "2.1.3"],
+      "reference": { "source": "certmaster", "section": "2.1.2", "title": "Ethernet Standards" }
+    },
+    {
+      "id": "n-u02-f003",
+      "term": "CSMA/CD (Carrier Sense Multiple Access with Collision Detection)",
+      "definition": "The Ethernet protocol for nodes that share a hub: send when the network is free, and if two send at once, each waits a random time, then resends.",
+      "objectives": ["2.2"],
+      "units": ["2.1.3"],
+      "reference": { "source": "certmaster", "section": "2.1.3", "title": "Media Access Control and Collision Domains" }
+    },
+    {
+      "id": "n-u02-f004",
+      "term": "100BASE-TX",
+      "definition": "The Fast Ethernet standard: 100 Mbps over twisted pair copper, Cat 5 or better, up to 100 meters.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.4"],
+      "reference": { "source": "certmaster", "section": "2.1.4", "title": "100BASE-TX Fast Ethernet Standards" }
+    },
+    {
+      "id": "n-u02-f005",
+      "term": "1000BASE-T",
+      "definition": "The Gigabit Ethernet standard for twisted pair copper: 1 Gbps on Cat 5e or better, up to 100 meters; it works with switches, not hubs.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.5", "2.2.3"],
+      "reference": { "source": "certmaster", "section": "2.1.5", "title": "Gigabit Ethernet Standards" }
+    },
+    {
+      "id": "n-u02-f006",
+      "term": "10GBASE-T",
+      "definition": "The 802.3 standard for 10 Gbps over twisted pair copper: up to 55 meters on Cat 6, or 100 meters on Cat 6A or Cat 7.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.5", "2.2.3"],
+      "reference": { "source": "certmaster", "section": "2.1.5", "title": "Gigabit Ethernet Standards" }
+    },
+    {
+      "id": "n-u02-f007",
+      "term": "40GBASE-T",
+      "definition": "The 802.3 standard for 40 Gbps over twisted pair copper: up to 30 meters on Cat 8.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.5", "2.2.3"],
+      "reference": { "source": "certmaster", "section": "2.1.5", "title": "Gigabit Ethernet Standards" }
+    },
+    {
+      "id": "n-u02-f008",
+      "term": "100BASE-FX",
+      "definition": "The 802.3 standard for 100 Mbps over multimode fiber with 1,300 nm light.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.6"],
+      "reference": { "source": "certmaster", "section": "2.1.6", "title": "Fiber Ethernet Standards" }
+    },
+    {
+      "id": "n-u02-f009",
+      "term": "100BASE-SX",
+      "definition": "The Ethernet standard for 100 Mbps over multimode fiber with short wavelength (850 nm) light.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.6"],
+      "reference": { "source": "certmaster", "section": "2.1.6", "title": "Fiber Ethernet Standards" }
+    },
+    {
+      "id": "n-u02-f010",
+      "term": "1000BASE-SX",
+      "definition": "The 802.3 standard for 1 Gbps over multimode fiber with short wavelength (850 nm) light, up to about 550 meters.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.6"],
+      "reference": { "source": "certmaster", "section": "2.1.6", "title": "Fiber Ethernet Standards" }
+    },
+    {
+      "id": "n-u02-f011",
+      "term": "1000BASE-LX",
+      "definition": "The 802.3 standard for 1 Gbps with long wavelength light, over either multimode or single-mode fiber.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.6"],
+      "reference": { "source": "certmaster", "section": "2.1.6", "title": "Fiber Ethernet Standards" }
+    },
+    {
+      "id": "n-u02-f012",
+      "term": "10GBASE-SR",
+      "definition": "The 802.3 standard for 10 Gbps over multimode fiber with short wavelength (850 nm) light.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.6"],
+      "reference": { "source": "certmaster", "section": "2.1.6", "title": "Fiber Ethernet Standards" }
+    },
+    {
+      "id": "n-u02-f013",
+      "term": "10GBASE-LR",
+      "definition": "The 802.3 standard for 10 Gbps over single-mode fiber with long wavelength (1,310 nm) light.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.1.6"],
+      "reference": { "source": "certmaster", "section": "2.1.6", "title": "Fiber Ethernet Standards" }
+    },
+    {
+      "id": "n-u02-f014",
+      "term": "Unshielded twisted pair (UTP)",
+      "definition": "The copper cable in most office networks, with no foil or braid around its wires to block interference.",
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.2.1", "2.2.2"],
+      "reference": { "source": "certmaster", "section": "2.2.1", "title": "Unshielded Twisted Pair Cable" }
+    },
+    {
+      "id": "n-u02-f015",
+      "term": "Crosstalk",
+      "definition": "Interference in one wire pair from another pair close by; its types are near end, far end, and alien (from another cable).",
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.2.1", "2.6.7"],
+      "reference": { "source": "certmaster", "section": "2.2.1", "title": "Unshielded Twisted Pair Cable" }
+    },
+    {
+      "id": "n-u02-f016",
+      "term": "Shielded twisted pair (STP)",
+      "definition": "Copper network cable with foil or braid around its wires to cut interference, for use near motors, generators, or fluorescent lights.",
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.2.2"],
+      "reference": { "source": "certmaster", "section": "2.2.2", "title": "Shielded and Screened Twisted Pair Cable" }
+    },
+    {
+      "id": "n-u02-f017",
+      "term": "Cat 5e (Category 5e)",
+      "definition": "The lowest twisted pair grade that carries 1 Gbps up to 100 meters.",
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.2.3", "2.6.3"],
+      "reference": { "source": "certmaster", "section": "2.2.3", "title": "Cat Cable Standards" }
+    },
+    {
+      "id": "n-u02-f018",
+      "term": "RJ11 (registered jack 11)",
+      "definition": "The twisted pair connector for telephones and analog modems; it is smaller than an RJ45 and goes on 2-pair cable.",
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["2.2.4"],
+      "reference": { "source": "certmaster", "section": "2.2.4", "title": "Twisted Pair Connector Types" }
+    },
+    {
+      "id": "n-u02-f019",
+      "term": "RJ45 (registered jack 45, also 8P8C)",
+      "definition": "The connector for Ethernet twisted pair cable, with all eight wires connected; it is larger than the RJ11 telephone connector.",
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["2.2.4"],
+      "reference": { "source": "certmaster", "section": "2.2.4", "title": "Twisted Pair Connector Types" }
+    },
+    {
+      "id": "n-u02-f020",
+      "term": "Plenum cable (plenum-rated, CMP)",
+      "definition": "Fire-retardant cable that gives off little smoke and puts itself out; required in building spaces that carry HVAC air.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.2.5"],
+      "reference": { "source": "certmaster", "section": "2.2.5", "title": "Plenum and Riser-Rated Cable" }
+    },
+    {
+      "id": "n-u02-f021",
+      "term": "Non-plenum cable (general-purpose, CMG or CM)",
+      "definition": "Cable with an ordinary PVC jacket; it is not allowed in building spaces that carry HVAC air.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.2.5"],
+      "reference": { "source": "certmaster", "section": "2.2.5", "title": "Plenum and Riser-Rated Cable" }
+    },
+    {
+      "id": "n-u02-f022",
+      "term": "DAC (direct attach copper) cable",
+      "definition": "A twinaxial cable with a transceiver module on each end that plugs into switch, router, or server ports, for short datacenter links.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.2.6"],
+      "reference": { "source": "certmaster", "section": "2.2.6", "title": "Coaxial and Twinaxial Cable and Connectors" }
+    },
+    {
+      "id": "n-u02-f023",
+      "term": "Twinaxial cable (twinax)",
+      "definition": "Copper cable like coax but with two inner conductors, used for 10 and 40 Gbps datacenter links of only a few meters.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.2.6"],
+      "reference": { "source": "certmaster", "section": "2.2.6", "title": "Coaxial and Twinaxial Cable and Connectors" }
+    },
+    {
+      "id": "n-u02-f024",
+      "term": "Coaxial cable (coax)",
+      "definition": "Cable with one copper core in plastic insulation, wrapped in a wire mesh that is the second conductor and blocks interference.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.2.6"],
+      "reference": { "source": "certmaster", "section": "2.2.6", "title": "Coaxial and Twinaxial Cable and Connectors" }
+    },
+    {
+      "id": "n-u02-f025",
+      "term": "F-type connector",
+      "definition": "The coax connector with a threaded metal shell that screws into place.",
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["2.2.6"],
+      "reference": { "source": "certmaster", "section": "2.2.6", "title": "Coaxial and Twinaxial Cable and Connectors" }
+    },
+    {
+      "id": "n-u02-f026",
+      "term": "BNC (Bayonet Neill-Concelman) connector",
+      "definition": "The coax connector that twists and locks into place instead of screwing on.",
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["2.2.6"],
+      "reference": { "source": "certmaster", "section": "2.2.6", "title": "Coaxial and Twinaxial Cable and Connectors" }
+    },
+    {
+      "id": "n-u02-f027",
+      "term": "RG6 (coaxial cable)",
+      "definition": "The coax type for cable TV and cable modems; it is thicker and less flexible than the type used for CCTV.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.2.6"],
+      "reference": { "source": "certmaster", "section": "2.2.6", "title": "Coaxial and Twinaxial Cable and Connectors" }
+    },
+    {
+      "id": "n-u02-f028",
+      "term": "RG59 (coaxial cable)",
+      "definition": "The thinner, more flexible coax type, used for audio/video and closed-circuit television (CCTV).",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.2.6"],
+      "reference": { "source": "certmaster", "section": "2.2.6", "title": "Coaxial and Twinaxial Cable and Connectors" }
+    },
+    {
+      "id": "n-u02-f029",
+      "term": "IDF (intermediate distribution frame)",
+      "definition": "The point, often in a wiring closet, where one floor's horizontal cabling ends; backbone cabling links it to the building's central point.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.3.1"],
+      "reference": { "source": "certmaster", "section": "2.3.1", "title": "Structured Cabling System" }
+    },
+    {
+      "id": "n-u02-f030",
+      "term": "MDF (main distribution frame)",
+      "definition": "The central point where the backbone cabling from every IDF comes together; a small site may connect its wall ports straight to it.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.3.1"],
+      "reference": { "source": "certmaster", "section": "2.3.1", "title": "Structured Cabling System" }
+    },
+    {
+      "id": "n-u02-f031",
+      "term": "T568A",
+      "definition": "The twisted pair wiring order with green on pins 1 and 2 and orange on pins 3 and 6; use one order at both ends of a cable.",
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.3.2"],
+      "reference": { "source": "certmaster", "section": "2.3.2", "title": "T568A and T568B Termination Standards" }
+    },
+    {
+      "id": "n-u02-f032",
+      "term": "T568B",
+      "definition": "The twisted pair wiring order with orange on pins 1 and 2 and green on pins 3 and 6; use one order at both ends of a cable.",
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.3.2"],
+      "reference": { "source": "certmaster", "section": "2.3.2", "title": "T568A and T568B Termination Standards" }
+    },
+    {
+      "id": "n-u02-f033",
+      "term": "Patch panel",
+      "definition": "Rack hardware with RJ45 ports in front and punch down (IDC) terminals for copper runs in back; to change a link, you just move a cord.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.3.3"],
+      "reference": { "source": "certmaster", "section": "2.3.3", "title": "Patch Panels" }
+    },
+    {
+      "id": "n-u02-f034",
+      "term": "Patch cord (patch cable)",
+      "definition": "A flexible cable with a plug on each end for short links, such as from a computer to a wall port; a copper one uses stranded wire.",
+      "objectives": ["5.2"],
+      "units": ["2.2.1", "2.3.4"],
+      "reference": { "source": "certmaster", "section": "2.2.1", "title": "Unshielded Twisted Pair Cable" }
+    },
+    {
+      "id": "n-u02-f035",
+      "term": "Punch down tool",
+      "definition": "The tool that pushes a permanent cable's wires into the terminals of a wall jack or patch panel and cuts off the extra wire.",
+      "objectives": ["5.5", "5.5.b"],
+      "units": ["2.3.5"],
+      "reference": { "source": "certmaster", "section": "2.3.5", "title": "Termination Tools and Techniques" }
+    },
+    {
+      "id": "n-u02-f036",
+      "term": "Cable crimper",
+      "definition": "The tool that attaches a plug, such as an RJ45, to the end of a cable to make a patch cord.",
+      "objectives": ["5.5", "5.5.b"],
+      "units": ["2.3.5"],
+      "reference": { "source": "certmaster", "section": "2.3.5", "title": "Termination Tools and Techniques" }
+    },
+    {
+      "id": "n-u02-f037",
+      "term": "Single-mode fiber (SMF)",
+      "definition": "Small-core fiber that uses a laser to carry data at high speeds over many kilometers.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.4.2"],
+      "reference": { "source": "certmaster", "section": "2.4.2", "title": "Single Mode Fiber and Multimode Fiber" }
+    },
+    {
+      "id": "n-u02-f038",
+      "term": "Multimode fiber (MMF)",
+      "definition": "Larger-core fiber with cheaper optics, used for shorter links, such as inside a LAN.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["2.4.2"],
+      "reference": { "source": "certmaster", "section": "2.4.2", "title": "Single Mode Fiber and Multimode Fiber" }
+    },
+    {
+      "id": "n-u02-f039",
+      "term": "SC (subscriber connector)",
+      "definition": "The boxy fiber connector with a simple push/pull design; it is larger than an LC, so fewer fit in the same space.",
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["2.4.3"],
+      "reference": { "source": "certmaster", "section": "2.4.3", "title": "Fiber Optic Connector Types" }
+    },
+    {
+      "id": "n-u02-f040",
+      "term": "LC (local connector, also Lucent connector)",
+      "definition": "The small fiber connector with a tabbed push/pull design; more of them fit in the same space than SC connectors.",
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["2.4.3"],
+      "reference": { "source": "certmaster", "section": "2.4.3", "title": "Fiber Optic Connector Types" }
+    },
+    {
+      "id": "n-u02-f041",
+      "term": "ST (straight tip) connector",
+      "definition": "An early fiber connector that pushes in and twists to lock; it was used mostly on multimode and is no longer common for Ethernet.",
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["2.4.3"],
+      "reference": { "source": "certmaster", "section": "2.4.3", "title": "Fiber Optic Connector Types" }
+    },
+    {
+      "id": "n-u02-f042",
+      "term": "APC (Angled Physical Contact)",
+      "definition": "The fiber connector finish with slanted faces and the least back reflection; its connector is always green, so it is not mixed with other finishes.",
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["2.4.4", "2.6.8"],
+      "reference": { "source": "certmaster", "section": "2.4.4", "title": "Fiber Optic Cable Installation" }
+    },
+    {
+      "id": "n-u02-f043",
+      "term": "Fiber distribution panel",
+      "definition": "Where permanent optical runs end near the switch; patch cords link it to switch ports, so the fixed runs are not worn by replugging.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.4.5"],
+      "reference": { "source": "certmaster", "section": "2.4.5", "title": "Fiber Distribution Panels" }
+    },
+    {
+      "id": "n-u02-f044",
+      "term": "MPO (multi-fiber push on) connector",
+      "definition": "The connector that ends many optical strands in one compact plug, for backbone cabling and parallel links.",
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["2.4.6"],
+      "reference": { "source": "certmaster", "section": "2.4.6", "title": "Multi-Fiber Push On Connectors" }
+    },
+    {
+      "id": "n-u02-f045",
+      "term": "BWDM (bidirectional wavelength division multiplexing, BiDi)",
+      "definition": "A way to use one fiber strand for both sending and receiving, each on its own channel of light.",
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["2.4.8"],
+      "reference": { "source": "certmaster", "section": "2.4.8", "title": "Wavelength Division Multiplexing" }
+    },
+    {
+      "id": "n-u02-f046",
+      "term": "CWDM (coarse wavelength division multiplexing)",
+      "definition": "A way to send a few widely spaced channels of light over one or two fiber strands; its lasers can be cheaper and less precise.",
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["2.4.8"],
+      "reference": { "source": "certmaster", "section": "2.4.8", "title": "Wavelength Division Multiplexing" }
+    },
+    {
+      "id": "n-u02-f047",
+      "term": "DWDM (dense wavelength division multiplexing)",
+      "definition": "A way to send many closely spaced channels of light over one or two fiber strands; it needs more precise and expensive lasers.",
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["2.4.8"],
+      "reference": { "source": "certmaster", "section": "2.4.8", "title": "Wavelength Division Multiplexing" }
+    },
+    {
+      "id": "n-u02-f048",
+      "term": "Rack size (rack units, U)",
+      "definition": "The height of an equipment cabinet and the gear in it, counted in steps of 1.75 inches; the standard width is 19 inches.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.5.1"],
+      "reference": { "source": "certmaster", "section": "2.5.1", "title": "Rack Systems" }
+    },
+    {
+      "id": "n-u02-f049",
+      "term": "Port-side exhaust",
+      "definition": "A switch airflow setting that blows hot air out next to the cable connections, for when those connections face the hot aisle.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.5.1"],
+      "reference": { "source": "certmaster", "section": "2.5.1", "title": "Rack Systems" }
+    },
+    {
+      "id": "n-u02-f050",
+      "term": "Port-side intake",
+      "definition": "A switch airflow setting that draws cool air in next to the cable connections, so they can face the front of the rack, the cold aisle.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.5.1"],
+      "reference": { "source": "certmaster", "section": "2.5.1", "title": "Rack Systems" }
+    },
+    {
+      "id": "n-u02-f051",
+      "term": "Lockable (rack and closet doors)",
+      "definition": "Able to be secured so that only authorized people can reach the equipment, as cabinets and wiring rooms should be.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["2.5.1", "2.3.1"],
+      "reference": { "source": "certmaster", "section": "2.5.1", "title": "Rack Systems" }
+    },
+    {
+      "id": "n-u02-f052",
+      "term": "Humidity",
+      "definition": "Water vapor in the air: too much risks condensation, corrosion, and short circuits, and too little lets static build up.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.2"],
+      "reference": { "source": "certmaster", "section": "2.5.2", "title": "Humidity and Temperature" }
+    },
+    {
+      "id": "n-u02-f053",
+      "term": "Temperature",
+      "definition": "How hot the air around equipment is; if it is too high, cooling systems struggle to get rid of heat, and components overheat and fail.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.2"],
+      "reference": { "source": "certmaster", "section": "2.5.2", "title": "Humidity and Temperature" }
+    },
+    {
+      "id": "n-u02-f054",
+      "term": "HVAC (heating, ventilation, and air conditioning)",
+      "definition": "The building systems that keep each area at the right temperature and humidity, using sensors that measure both.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.2"],
+      "reference": { "source": "certmaster", "section": "2.5.2", "title": "Humidity and Temperature" }
+    },
+    {
+      "id": "n-u02-f055",
+      "term": "UPS (uninterruptible power supply)",
+      "definition": "The battery unit that keeps equipment running for a time after the electricity fails.",
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["2.5.3"],
+      "reference": { "source": "certmaster", "section": "2.5.3", "title": "Power Management" }
+    },
+    {
+      "id": "n-u02-f056",
+      "term": "PDU (power distribution unit)",
+      "definition": "The device that feeds a circuit's electricity to rack equipment; many can report the load and switch sockets on and off remotely.",
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["2.5.3"],
+      "reference": { "source": "certmaster", "section": "2.5.3", "title": "Power Management" }
+    },
+    {
+      "id": "n-u02-f057",
+      "term": "Power load",
+      "definition": "The total watts that all the equipment on a circuit draws; divide it by the voltage to find the amps needed.",
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["2.5.3"],
+      "reference": { "source": "certmaster", "section": "2.5.3", "title": "Power Management" }
+    },
+    {
+      "id": "n-u02-f058",
+      "term": "Voltage",
+      "definition": "The electrical value of a circuit that you multiply by amps to get watts; a higher one needs fewer amps for the same load.",
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["2.5.3"],
+      "reference": { "source": "certmaster", "section": "2.5.3", "title": "Power Management" }
+    },
+    {
+      "id": "n-u02-f059",
+      "term": "Fire suppression",
+      "definition": "Putting out a blaze by taking away its heat, oxygen, or fuel, such as with an extinguisher, sprinklers, or a gas system.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.4"],
+      "reference": { "source": "certmaster", "section": "2.5.4", "title": "Fire Suppression" }
+    },
+    {
+      "id": "n-u02-f060",
+      "term": "Wet-pipe sprinkler system",
+      "definition": "The sprinkler type that always holds water at high pressure and sprays when heat sets it off, so it can burst or go off by accident.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.4"],
+      "reference": { "source": "certmaster", "section": "2.5.4", "title": "Fire Suppression" }
+    },
+    {
+      "id": "n-u02-f061",
+      "term": "Dry-pipe sprinkler system",
+      "definition": "The sprinkler type for areas where freezing is possible, because it holds no water until it is needed.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.4"],
+      "reference": { "source": "certmaster", "section": "2.5.4", "title": "Fire Suppression" }
+    },
+    {
+      "id": "n-u02-f062",
+      "term": "Pre-action sprinkler system",
+      "definition": "The sprinkler type that fills with water only after an alarm and sprays when the heat rises, which guards against accidental discharge.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.4"],
+      "reference": { "source": "certmaster", "section": "2.5.4", "title": "Fire Suppression" }
+    },
+    {
+      "id": "n-u02-f063",
+      "term": "Halon (gas-based system)",
+      "definition": "The older gas that puts out fires without harming electronics; clean agents took its place because it depletes the ozone layer.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.4"],
+      "reference": { "source": "certmaster", "section": "2.5.4", "title": "Fire Suppression" }
+    },
+    {
+      "id": "n-u02-f064",
+      "term": "Clean agent (gas-based system)",
+      "definition": "The gases that took Halon's place for putting out fires; they are nontoxic to people, use no water, and leave no residue.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["2.5.4"],
+      "reference": { "source": "certmaster", "section": "2.5.4", "title": "Fire Suppression" }
+    },
+    {
+      "id": "n-u02-f065",
+      "term": "Interference (noise)",
+      "definition": "Anything transmitted in or near the channel that is not the intended signal; it causes errors and forces data to be sent again.",
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.1", "2.6.6"],
+      "reference": { "source": "certmaster", "section": "2.6.1", "title": "Specification and Limitations" }
+    },
+    {
+      "id": "n-u02-f066",
+      "term": "Attenuation",
+      "definition": "The loss of signal strength along a cable, measured in decibels (dB); the longer the run, the more is lost.",
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.1", "2.1.2", "2.6.6"],
+      "reference": { "source": "certmaster", "section": "2.6.1", "title": "Specification and Limitations" }
+    },
+    {
+      "id": "n-u02-f067",
+      "term": "Throughput capacity (throughput)",
+      "definition": "The average data rate a link really achieves over time; distance and interference can pull it below the link's bandwidth.",
+      "objectives": ["5.4", "5.4.c"],
+      "units": ["2.6.1"],
+      "reference": { "source": "certmaster", "section": "2.6.1", "title": "Specification and Limitations" }
+    },
+    {
+      "id": "n-u02-f068",
+      "term": "Cat 6A (Category 6A)",
+      "definition": "The lowest twisted pair grade that carries 10 Gbps a full 100 meters.",
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.3", "2.2.3"],
+      "reference": { "source": "certmaster", "section": "2.6.3", "title": "Cable Category Issues" }
+    },
+    {
+      "id": "n-u02-f069",
+      "term": "Incorrect cable",
+      "definition": "Media that does not suit the link: single-mode fiber joined to multimode, a category (5 to 8) not made for the speed, or unshielded wire where shielded is needed.",
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.3", "2.6.8"],
+      "reference": { "source": "certmaster", "section": "2.6.3", "title": "Cable Category Issues" }
+    },
+    {
+      "id": "n-u02-f070",
+      "term": "Cat 6 (Category 6)",
+      "definition": "The twisted pair grade that carries 1 Gbps up to 100 meters but 10 Gbps only up to 55 meters.",
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.2.3", "2.6.3"],
+      "reference": { "source": "certmaster", "section": "2.2.3", "title": "Cat Cable Standards" }
+    },
+    {
+      "id": "n-u02-f071",
+      "term": "Cat 7 (Category 7)",
+      "definition": "The twisted pair grade that is always shielded, for 10 Gbps up to 100 meters; ISO defines it, but TIA/EIA does not.",
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.3", "2.2.3"],
+      "reference": { "source": "certmaster", "section": "2.6.3", "title": "Cable Category Issues" }
+    },
+    {
+      "id": "n-u02-f072",
+      "term": "Cat 8 (Category 8)",
+      "definition": "The twisted pair grade for 40 Gbps up to 30 meters, meant only for short patch cable runs between devices in a datacenter.",
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.2.3", "2.6.3"],
+      "reference": { "source": "certmaster", "section": "2.2.3", "title": "Cat Cable Standards" }
+    },
+    {
+      "id": "n-u02-f073",
+      "term": "Cable tester",
+      "definition": "The general tool for finding what is wrong with a copper run, such as miswired ends, crosstalk, attenuation, or noise; a certifier is one kind of it.",
+      "objectives": ["5.5", "5.5.b"],
+      "units": ["2.6.4", "2.6.5"],
+      "reference": { "source": "certmaster", "section": "2.6.4", "title": "Cable Testers" }
+    },
+    {
+      "id": "n-u02-f074",
+      "term": "Cable certifier",
+      "definition": "The tool that proves installed wiring meets a category, such as Cat 6A; it measures crosstalk, so it can also find a split pair.",
+      "objectives": ["5.5", "5.5.b"],
+      "units": ["2.6.4", "2.6.5"],
+      "reference": { "source": "certmaster", "section": "2.6.4", "title": "Cable Testers" }
+    },
+    {
+      "id": "n-u02-f075",
+      "term": "Improper termination",
+      "definition": "Any mistake in attaching a cable's wires at its ends, such as a reversed pair (its two wires swapped) or mismatched T568A and T568B ends.",
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.5"],
+      "reference": { "source": "certmaster", "section": "2.6.5", "title": "Wire Map Testers and Tone Generators" }
+    },
+    {
+      "id": "n-u02-f076",
+      "term": "TX/RX transposed (crossed pair)",
+      "definition": "Outgoing and incoming signals swapped by mistake, as when one pair's wires go to another pair's pins or two fiber strands trade places.",
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.5", "2.4.4"],
+      "reference": { "source": "certmaster", "section": "2.6.5", "title": "Wire Map Testers and Tone Generators" }
+    },
+    {
+      "id": "n-u02-f077",
+      "term": "Toner (tone generator and probe, also Fox and Hound)",
+      "definition": "The two-part tool that traces a cable: one part puts a signal on it, and the other finds that same cable in a bundle or duct.",
+      "objectives": ["5.5", "5.5.b"],
+      "units": ["2.6.5"],
+      "reference": { "source": "certmaster", "section": "2.6.5", "title": "Wire Map Testers and Tone Generators" }
+    },
+    {
+      "id": "n-u02-f078",
+      "term": "Open (wiring fault)",
+      "definition": "A wire that does not make a complete circuit, because the cable is damaged or a connector is badly wired.",
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.5"],
+      "reference": { "source": "certmaster", "section": "2.6.5", "title": "Wire Map Testers and Tone Generators" }
+    },
+    {
+      "id": "n-u02-f079",
+      "term": "Short (wiring fault)",
+      "definition": "Two wires joined at a point where they should not be, usually because of damaged insulation or a badly wired connector.",
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.5"],
+      "reference": { "source": "certmaster", "section": "2.6.5", "title": "Wire Map Testers and Tone Generators" }
+    },
+    {
+      "id": "n-u02-f080",
+      "term": "Split pair",
+      "definition": "One wire moved to another pair's pins at both ends, which raises crosstalk; only a tester that measures crosstalk can find it.",
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.5"],
+      "reference": { "source": "certmaster", "section": "2.6.5", "title": "Wire Map Testers and Tone Generators" }
+    },
+    {
+      "id": "n-u02-f081",
+      "term": "Crossover cable",
+      "definition": "A cable with its send and receive pairs swapped on purpose; it is not used to link a host to a switch.",
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.5"],
+      "reference": { "source": "certmaster", "section": "2.6.5", "title": "Wire Map Testers and Tone Generators" }
+    },
+    {
+      "id": "n-u02-f082",
+      "term": "Signal degradation",
+      "definition": "Loss of quality on a link from crosstalk, interference, or attenuation, which causes errors, retransmissions, and a slower link.",
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.6"],
+      "reference": { "source": "certmaster", "section": "2.6.6", "title": "Attenuation and Interference Issues" }
+    },
+    {
+      "id": "n-u02-f083",
+      "term": "EMI (electromagnetic interference)",
+      "definition": "Noise in copper cable from nearby sources such as motors, power cables, and fluorescent lights; at radio frequencies it is called RFI.",
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.6"],
+      "reference": { "source": "certmaster", "section": "2.6.6", "title": "Attenuation and Interference Issues" }
+    },
+    {
+      "id": "n-u02-f084",
+      "term": "Visual fault locator",
+      "definition": "The fiber tool that shines light down a cable so you can see it glow at a break, a tight bend, or a bad splice.",
+      "objectives": ["5.5", "5.5.b"],
+      "units": ["2.6.8"],
+      "reference": { "source": "certmaster", "section": "2.6.8", "title": "Fiber Optic Cable Testing Tools" }
+    },
+    {
+      "id": "n-u02-f085",
+      "term": "Dirty fiber connector (dirty optical cable)",
+      "definition": "Dust or grease on the end of a fiber cable that weakens or blocks the light; clean it with fiber solvent and a lint-free cloth.",
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["2.6.8"],
+      "reference": { "source": "certmaster", "section": "2.6.8", "title": "Fiber Optic Cable Testing Tools" }
+    }
+  ]
+}

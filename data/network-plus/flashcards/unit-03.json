@@ -7,7 +7,7 @@
       "term": "Switch",
       "definition": "Does a bridge's job for many more ports: each port is its own collision domain, and it sets up a point to point full-duplex link between any two nodes (microsegmentation).",
       "objectives": ["1.2", "1.2.a"],
-      "units": ["3.2.3", "1.2.4"],
+      "units": ["3.2.3", "1.2.4", "2.1.4"],
       "reference": { "source": "certmaster", "section": "3.2.3", "title": "Switches" }
     },
     {
@@ -15,7 +15,7 @@
       "term": "Hub",
       "definition": "A multiport repeater that works only at the Physical layer: every port receives what any other port sends, so all ports share one collision domain; it has no configuration options.",
       "objectives": ["1.2", "1.2.a"],
-      "units": ["3.2.1", "1.2.3"],
+      "units": ["3.2.1", "1.2.3", "2.1.3"],
       "reference": { "source": "certmaster", "section": "3.2.1", "title": "Hubs" }
     },
     {
@@ -31,7 +31,7 @@
       "term": "Collision domain",
       "definition": "A shared media area in which only one node can communicate at a time; all hub ports are in the same one, a bridge creates separate ones, and each switch port is its own.",
       "objectives": ["1.2", "1.2.a"],
-      "units": ["3.2.2", "3.2.1", "3.2.3"],
+      "units": ["3.2.2", "3.2.1", "3.2.3", "2.1.3"],
       "reference": { "source": "certmaster", "section": "3.2.2", "title": "Bridges" }
     },
     {
@@ -119,7 +119,7 @@
       "term": "Duplex (interface setting)",
       "definition": "The port setting for full or half operation (hub ports run half; a switch sets up full links), normally auto-negotiated; when it is set by hand, both ends must match.",
       "objectives": ["2.2", "2.2.b"],
-      "units": ["3.2.5", "3.2.1", "3.2.3"],
+      "units": ["3.2.5", "3.2.1", "3.2.3", "2.1.4"],
       "reference": { "source": "certmaster", "section": "3.2.5", "title": "Switch Interface Configuration" }
     },
     {
@@ -127,7 +127,7 @@
       "term": "Autonegotiation",
       "definition": "The default port setting that lets the two ends of a link work out speed and duplex between them; setting both ends to it generally fixes a mismatch caused by setting one end by hand.",
       "objectives": ["5.2", "5.2.b"],
-      "units": ["3.4.3", "3.2.5"],
+      "units": ["3.4.3", "3.2.5", "2.1.4"],
       "reference": { "source": "certmaster", "section": "3.4.3", "title": "Switch Show Commands" }
     },
     {
