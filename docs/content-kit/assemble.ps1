@@ -8,8 +8,9 @@
     powershell -ExecutionPolicy Bypass -File assemble.ps1 -Scratch "<scratchpad>" -Exam network-plus -Unit 6.0
     powershell -ExecutionPolicy Bypass -File assemble.ps1 -Scratch "<scratchpad>" -Exam security-plus -Unit 8.0 -PackNote "Needs revision: ..."
 
-  -Exam is required: a-plus-core-1 (data\a-plus-core-1, ids like c1-u02-q001), network-plus
-  (data\network-plus, ids like n-u06-q001), or security-plus (data\security-plus, ids like s-u08-q001).
+  -Exam is required: a-plus-core-1 (data\a-plus-core-1, ids like c1-u02-q001), a-plus-core-2
+  (data\a-plus-core-2, ids like c2-u11-q001), network-plus (data\network-plus, ids like n-u06-q001), or
+  security-plus (data\security-plus, ids like s-u08-q001).
   -Data and -Course override the folder and the id prefix.
   -CardsOnly builds only the flashcard pack (spec.json and the question drafts are not read), to check
   cards early. -NoSpread leaves every key where the draft put it.
@@ -72,7 +73,7 @@
 param(
   [Parameter(Mandatory = $true)][string]$Scratch,
   [Parameter(Mandatory = $true)][string]$Unit,
-  [ValidateSet('a-plus-core-1', 'network-plus', 'security-plus')][string]$Exam,
+  [ValidateSet('a-plus-core-1', 'a-plus-core-2', 'network-plus', 'security-plus')][string]$Exam,
   [string]$Data,
   [string]$Course,
   [string]$PackNote,
@@ -82,11 +83,11 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 # A forgotten -Exam stops here, instead of giving c1- ids or checking against the A+ outline.
-if (-not $Exam) { throw 'assemble.ps1 needs -Exam a-plus-core-1, -Exam network-plus, or -Exam security-plus.' }
+if (-not $Exam) { throw 'assemble.ps1 needs -Exam a-plus-core-1, -Exam a-plus-core-2, -Exam network-plus, or -Exam security-plus.' }
 if ($CardsOnly -and $CommandsOnly) { throw 'assemble.ps1 takes -CardsOnly or -CommandsOnly, not both.' }
-# Each exam's data folder and id prefix (docs/CONTENT-GUIDE.md: c1- A+ Core 1, n- Network+, s- Security+).
-$presets = @{ 'a-plus-core-1' = @{ Data = 'a-plus-core-1'; Course = 'c1' }; 'network-plus' = @{ Data = 'network-plus'; Course = 'n' }
-  'security-plus' = @{ Data = 'security-plus'; Course = 's' } }
+# Each exam's data folder and id prefix (docs/CONTENT-GUIDE.md: c1- A+ Core 1, c2- A+ Core 2, n- Network+, s- Security+).
+$presets = @{ 'a-plus-core-1' = @{ Data = 'a-plus-core-1'; Course = 'c1' }; 'a-plus-core-2' = @{ Data = 'a-plus-core-2'; Course = 'c2' }
+  'network-plus' = @{ Data = 'network-plus'; Course = 'n' }; 'security-plus' = @{ Data = 'security-plus'; Course = 's' } }
 if (-not $PSBoundParameters.ContainsKey('Data')) { $Data = Join-Path 'C:\CompTIA Website\data' $presets[$Exam].Data }
 if (-not $PSBoundParameters.ContainsKey('Course')) { $Course = $presets[$Exam].Course }
 $utf8 = New-Object System.Text.UTF8Encoding($false)

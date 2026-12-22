@@ -12,7 +12,7 @@
   -Ref <commit> reads the published packs at that commit for refHash (default data\<exam>).
 #>
 param(
-  [ValidateSet('a-plus-core-1', 'network-plus', 'security-plus')][string]$Exam,
+  [ValidateSet('a-plus-core-1', 'a-plus-core-2', 'network-plus', 'security-plus')][string]$Exam,
   [Parameter(Mandatory)][string]$Unit,
   [Parameter(Mandatory)][string]$Rows,
   [Parameter(Mandatory)][string]$Disp,

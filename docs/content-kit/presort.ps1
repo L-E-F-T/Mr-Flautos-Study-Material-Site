@@ -19,7 +19,7 @@ param(
   [string]$Ledger = ""
 )
 $ErrorActionPreference = "Stop"
-if (@("a-plus-core-1", "network-plus", "security-plus") -notcontains $Exam) { throw "-Exam must be a-plus-core-1, network-plus, or security-plus" }
+if (@("a-plus-core-1", "a-plus-core-2", "network-plus", "security-plus") -notcontains $Exam) { throw "-Exam must be a-plus-core-1, a-plus-core-2, network-plus, or security-plus" }
 $enc = New-Object Text.UTF8Encoding $false
 if (-not $Text) { $Text = Join-Path $Scratch "text" }
 if (-not $Out) { $Out = Join-Path $Scratch "presort-$Unit" }

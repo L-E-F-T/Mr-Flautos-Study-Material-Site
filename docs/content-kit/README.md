@@ -1,6 +1,6 @@
 # Content kit
 
-Tools for the content chats (one chat per unit, started with `docs/CONTENT-HANDOFF.md`, and the Command line pass, which writes the Command line tool's commands: "A Command line pass" below). The scripts read Mr. Flauto's sources and write only to the chat's scratchpad. They never write under `data/`: the chat copies finished packs in with the Write and Edit tools, then `check-copy.ps1` proves the copy is exact. Built and tested on A+ Core 1 Unit 3.0 (2026-11-10). Network+ (the `-Exam network-plus` presets and its practice exam book) added and tested on Mr. Flauto's files on 2026-11-14. Security+ (the `-Exam security-plus` presets, its Messer practice exams, and `assemble.ps1 -PackNote`) added and tested on his files on 2026-11-21. Security+'s `All.txt` (numbered, with the list of its items that repeat a unit file's) added and tested on his files on 2026-11-26. Content chats do not edit this folder: if a script fails, they stop and report it.
+Tools for the content chats (one chat per unit, started with `docs/CONTENT-HANDOFF.md`, and the Command line pass, which writes the Command line tool's commands: "A Command line pass" below). The scripts read Mr. Flauto's sources and write only to the chat's scratchpad. They never write under `data/`: the chat copies finished packs in with the Write and Edit tools, then `check-copy.ps1` proves the copy is exact. Built and tested on A+ Core 1 Unit 3.0 (2026-11-10). Network+ (the `-Exam network-plus` presets and its practice exam book) added and tested on Mr. Flauto's files on 2026-11-14. Security+ (the `-Exam security-plus` presets, its Messer practice exams, and `assemble.ps1 -PackNote`) added and tested on his files on 2026-11-21. Security+'s `All.txt` (numbered, with the list of its items that repeat a unit file's) added and tested on his files on 2026-11-26. A+ Core 2 (the `-Exam a-plus-core-2` presets and its Messer practice exams) added and tested on his files on 2026-12-22. Content chats do not edit this folder: if a script fails, they stop and report it.
 
 Run a script with:
 
@@ -8,7 +8,7 @@ Run a script with:
 powershell -NoProfile -ExecutionPolicy Bypass -File "C:\CompTIA Website\docs\content-kit\<script>.ps1" -Scratch "<scratchpad>" -Exam <exam> ...
 ```
 
-- **Every script needs `-Exam`**: `a-plus-core-1`, `network-plus`, or `security-plus`. It picks the exam's folders, its data folder, and its id prefix (`c1-`, `n-`, or `s-`). A script run without it stops at once. `-Data` and `-Course` (`assemble.ps1`) and the source-folder parameters (`extract-sources.ps1`) override the preset.
+- **Every script needs `-Exam`**: `a-plus-core-1`, `a-plus-core-2`, `network-plus`, or `security-plus`. It picks the exam's folders, its data folder, and its id prefix (`c1-`, `c2-`, `n-`, or `s-`). A script run without it stops at once. `-Data` and `-Course` (`assemble.ps1`) and the source-folder parameters (`extract-sources.ps1`) override the preset.
 - Through `-File`, a list argument arrives as one string: write `-Only q005,q019,f012` and the script splits it.
 - `-Unit` takes the unit number as `units.json` writes it for `assemble.ps1`, `strip-for-check.ps1`, and `check-copy.ps1` (`-Unit 2.0`), and a plain number for `extract-aids.ps1` (`-Unit 2`).
 - The PowerShell tool stops a command after 2 minutes unless the call sets a longer timeout. Give `extract-sources.ps1` a 10-minute timeout (600000 ms) or run it in the background. A timeout is not a script failure: run it again with the longer timeout.
@@ -17,7 +17,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "C:\CompTIA Website\docs\con
 
 | Step | File | What it does |
 |---|---|---|
-| 1 | `extract-sources.ps1` | Reading sections (every unit's, so you can tell which unit answers an item), CertMaster pools (numbered), the exam's keyed practice exam with and without keys and its index by objective (A+ Core 1 and Security+: Messer; Network+: the practice exam book), and the exam details, all as text. Once per chat, about 2 minutes. The 15 performance-based Messer items get no blind copy: they are not usable anyway. |
+| 1 | `extract-sources.ps1` | Reading sections (every unit's, so you can tell which unit answers an item), CertMaster pools (numbered), the exam's keyed practice exam with and without keys and its index by objective (A+ Core 1, A+ Core 2, and Security+: Messer; Network+: the practice exam book), and the exam details, all as text. Once per chat, about 2 minutes. The 15 performance-based Messer items get no blind copy: they are not usable anyway. |
 | 1 | `extract-aids.ps1 -Unit N` | Mr. Flauto's lesson decks, review decks, Blookets, and the unit study guide with its key, as text. Corroboration only. |
 | 3 | `brief-read.md` | Brief for the agents that map every source item: section, key from the reading, bullet, find phrase, fact, or why it is not usable here. |
 | 5 | `brief-weight.md` | Brief for the two ranking agents (exam evidence, course coverage) and the rules for turning their ranks into question counts. Exam evidence decides. |
@@ -37,7 +37,7 @@ Each brief has `<<...>>` blanks. The chat copies it to the scratchpad, fills the
   pool\<file>.txt                                       extract-sources.ps1
   pool\unplaced.txt, units.tsv, pool-q\<file>.txt       extract-sources.ps1 (from his workbook, since 2026-12-17)
   pool\All.txt, All-repeats.tsv                         extract-sources.ps1 (Security+)
-  messer\<label>.txt, messer-<exam>.tsv                 extract-sources.ps1 (A+ Core 1, Security+)
+  messer\<label>.txt, messer-<exam>.tsv                 extract-sources.ps1 (A+ Core 1, A+ Core 2, Security+)
   messer-q\<label>.txt                                  extract-sources.ps1 (no key, for blind checks)
   practice\1-Q33.txt, practice-<exam>.tsv               extract-sources.ps1 (Network+)
   practice-q\1-Q33.txt                                  extract-sources.ps1 (no key, for blind checks)
@@ -233,6 +233,37 @@ What the Messer parser handles in this book, so its index is whole:
 - After each exam's questions comes a list of short answers ("A14. A, E, and G"). It is skipped: only an answer block ends in an objective line.
 
 `extract-aids.ps1 -Exam security-plus` reads the decks in `Slides` named for the unit (`Sec+ 8.1 ...`, `Sec+ Unit 8.0 Review.pptx`), the Blookets in `Blookets` (any `.csv` at the top of `Activities` too, and none is there), and the unit's own study guide folder, `Study Guides\Sec+ Unit <N>.0 Review` (its PDFs as text, and every `.tex` in it copied as it is). On 2026-11-21 Unit 8.0 gave 12 files: the lesson decks for 8.1 to 8.4 and `Sec+ 8.1 Named Attacks Extra Depth.pptx`, `Sec+ Unit 8.0 Review.pptx`, `Sec+ 8.0 Review Blooket - Normal.csv` and `- Hard.csv`, the study guide and its KEY, and the guide's source, `unit8-review.tex` (122 `\CorrectChoice` marks: read the key there), with its `preamble.tex`. Unit 9.0 gave 1: `Sec+ 9.1 Network Security Baselines.pptx`. `Study Guides\1.0-2.0` is not read (its name has no `Sec+` prefix): open it by hand, as the handoff says.
+
+## A+ Core 2
+
+The sources play the same parts as A+ Core 1's. The CertMaster reading keys every answer and is the only thing a question cites. Questions are modeled on the CertMaster pool and on the Messer 220-1202 practice exams, as for A+ Core 1 (`"kind": "messer-variation"`, items named like "Messer B44"). Mr. Flauto's decks and Blookets corroborate and fill gaps; there are no study guides yet.
+
+```powershell
+...\extract-sources.ps1 -Scratch "<scratchpad>" -Exam a-plus-core-2
+...\extract-aids.ps1 -Scratch "<scratchpad>" -Exam a-plus-core-2 -Unit 11
+...\assemble.ps1 -Scratch "<scratchpad>" -Exam a-plus-core-2 -Unit 11.0
+...\strip-for-check.ps1 -Scratch "<scratchpad>" -Exam a-plus-core-2 -Unit 11.0
+...\check-copy.ps1 -Scratch "<scratchpad>" -Exam a-plus-core-2 -Unit 11.0
+```
+
+What `extract-sources.ps1 -Exam a-plus-core-2` found on 2026-12-22 (about 2 minutes):
+
+- **Reading:** 312 PDFs, each written to `text\` under its number: the 261 sections of `units.json` and the opening page of each of the 12 units and 39 lessons. `CompTIAA+\Book\bySubunit` holds both cores' printouts, and this run reads only the ones numbered 11.x to 22.x, so no Core 1 section can be cited, or named by `presort.ps1` as the OTHER UNIT that answers a row.
+- **Pools:** his workbook, `Core 2\Certmaster Questions\A+ Core 2 Practice Tests.xlsx` (Questions sheet only), 2,051 rows: 485 items under their old names, `11.0` to `22.0` (Unit 11.0: 40; Unit 14.0: 62), and 1,566 with no old name in `pool\unplaced.txt` ("XLS row N").
+- **Messer:** 270 items, A1 to C90. `messer\messer-220-1202.tsv` has 273 lines, one per objective tag, for 269 of them (A5, A72, B1, and C2 have two). The 15 performance-based items (A1 to A5, B1 to B5, C1 to C5) print no "The Answer:" line and get no blind copy, so `messer-q\` has 255. The run reports A3 as a missing label: it is one of the 15, and its answer page prints no objective.
+- **Exam details:** `examdetails.txt` is `pdftotext -layout` of `CompTIA A+ 220-1202 Exam Objectives.pdf`, CompTIA's own document: the objectives with their bullets, the domain weights (28, 28, 23, and 21 percent), and the exam details.
+
+What the Messer parser handles in this book, so its index is whole:
+
+- Four objective lines have no dash, "220-1202, Objective 3.3 Troubleshooting Mobile Device Security": those of A34, B80, and C28, and the second of A5's two.
+- B5's leaves out the word: "220-1202, 1.5 - Windows Command Line Tools".
+- B20's has Core 1's exam code, "220-1201, Objective 2.2 - Windows Security Settings", over a Core 2 topic. The index gives it 2.2.
+
+One it cannot settle: C9's line prints objective 3.4 over "Troubleshooting Mobile Devices", which is 3.2 in the 14 other items with that topic. The index keeps the printed 3.4.
+
+`extract-aids.ps1 -Exam a-plus-core-2` reads the decks in `Slides` named for the unit (`A+ 11.1 ...`, `A+ Unit 11.0 Review.pptx`), the Blookets in `Blookets`, and the unit's own study guide folder, `Study Guides\A+ Unit <N>.0 Review`, once there is one. On 2026-12-22 Unit 11.0 gave 6 files (3 lesson decks, the review deck, and 2 Blookets) and Unit 14.0 gave 8 (5 lesson decks, two of them for lesson 14.4, the review deck, and 2 Blookets).
+
+`presort.ps1`, `ledger.ps1`, and `counts.ps1` work for a unit with no pack too. `append.ps1` does not: a unit's first pack is built with `assemble.ps1`. With no pack in the exam, `presort.ps1` clears nothing and prints "NEAR none" under each row; the bullets and the reading passages are there as usual. `counts.ps1` checks Core 2's counts once `docs/PLAN.md` section 6 has an item that starts "A+ Core 2", as the other exams' items start with their names.
 
 ## Known quirks on this PC
 

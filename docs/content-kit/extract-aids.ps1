@@ -5,12 +5,13 @@
   weight (see docs/CONTENT-HANDOFF.md).
 
     powershell -ExecutionPolicy Bypass -File extract-aids.ps1 -Scratch "<scratchpad>" -Exam a-plus-core-1 -Unit 2
+    powershell -ExecutionPolicy Bypass -File extract-aids.ps1 -Scratch "<scratchpad>" -Exam a-plus-core-2 -Unit 11
     powershell -ExecutionPolicy Bypass -File extract-aids.ps1 -Scratch "<scratchpad>" -Exam network-plus -Unit 6
     powershell -ExecutionPolicy Bypass -File extract-aids.ps1 -Scratch "<scratchpad>" -Exam security-plus -Unit 8
 
   -Exam is required and picks the course folder and the file-name prefix: a-plus-core-1 (Core 1, "A+"),
-  network-plus (CompTIANet+, "Net+"), or security-plus (CompTIASec+, "Sec+"). -CourseDir and -Prefix
-  override them.
+  a-plus-core-2 (Core 2, "A+"), network-plus (CompTIANet+, "Net+"), or security-plus (CompTIASec+, "Sec+").
+  -CourseDir and -Prefix override them.
 
   It reads only the top level of Slides, Activites (his spelling) or Activities, Blookets or Blooket,
   and Study Guides, plus the one Study Guides folder named for the unit ("Net+ Unit 6.0 Review"), so it
@@ -30,14 +31,15 @@
 param(
   [Parameter(Mandatory = $true)][string]$Scratch,
   [Parameter(Mandatory = $true)][int]$Unit,
-  [ValidateSet('a-plus-core-1', 'network-plus', 'security-plus')][string]$Exam,
+  [ValidateSet('a-plus-core-1', 'a-plus-core-2', 'network-plus', 'security-plus')][string]$Exam,
   [string]$CourseDir,
   [string]$Prefix
 )
 $ErrorActionPreference = 'Stop'
-if (-not $Exam) { throw 'extract-aids.ps1 needs -Exam a-plus-core-1, -Exam network-plus, or -Exam security-plus.' }
+if (-not $Exam) { throw 'extract-aids.ps1 needs -Exam a-plus-core-1, -Exam a-plus-core-2, -Exam network-plus, or -Exam security-plus.' }
 $presets = @{
   'a-plus-core-1' = @{ CourseDir = 'CompTIAA+\Core 1'; Prefix = 'A+' }
+  'a-plus-core-2' = @{ CourseDir = 'CompTIAA+\Core 2'; Prefix = 'A+' }
   'network-plus'  = @{ CourseDir = 'CompTIANet+'; Prefix = 'Net+' }
   'security-plus' = @{ CourseDir = 'CompTIASec+'; Prefix = 'Sec+' }
 }

@@ -15,7 +15,7 @@
   4. With -Presort: rows, folded, cleared (by tier), and sent to writers, from each presort folder's tsv files.
 #>
 param(
-  [ValidateSet('a-plus-core-1', 'network-plus', 'security-plus')][string]$Exam,
+  [ValidateSet('a-plus-core-1', 'a-plus-core-2', 'network-plus', 'security-plus')][string]$Exam,
   [string]$Ref = "",
   [string]$Since = "",
   [string]$Disp = "",
@@ -23,7 +23,7 @@ param(
   [string]$Repo = "C:\CompTIA Website"
 )
 $ErrorActionPreference = "Stop"
-if (-not $Exam) { throw "-Exam is required: a-plus-core-1, network-plus, or security-plus" }
+if (-not $Exam) { throw "-Exam is required: a-plus-core-1, a-plus-core-2, network-plus, or security-plus" }
 $utf8 = New-Object System.Text.UTF8Encoding($false)
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
 function Read-At([string]$at, [string]$rel) {
@@ -54,7 +54,7 @@ foreach ($p in (@($qp.Keys) + @($fp.Keys) | Sort-Object -Unique)) {
 # ---- 2. docs/PLAN.md section 6 ----
 $plan = [IO.File]::ReadAllText("$Repo\docs\PLAN.md", $utf8)
 $s6 = [regex]::Match($plan, '(?ms)^## 6\..*?(?=^## 7\.|\z)').Value
-$name = @{ 'a-plus-core-1' = 'A\+ Core 1'; 'network-plus' = 'Network\+'; 'security-plus' = 'Security\+' }[$Exam]
+$name = @{ 'a-plus-core-1' = 'A\+ Core 1'; 'a-plus-core-2' = 'A\+ Core 2'; 'network-plus' = 'Network\+'; 'security-plus' = 'Security\+' }[$Exam]
 $items = @([regex]::Matches($s6, "(?m)^\d+\. .*$") | ForEach-Object { $_.Value } | Where-Object { $_ -match "^\d+\. (Done: )?$name" })
 $checked = 0; $mism = 0
 $total = 0; foreach ($v in $counts.Values) { $total += $v }

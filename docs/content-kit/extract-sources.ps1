@@ -4,17 +4,20 @@
   and writes only under -Scratch. Run it once at the start of a chat.
 
     powershell -ExecutionPolicy Bypass -File extract-sources.ps1 -Scratch "<scratchpad>" -Exam a-plus-core-1
+    powershell -ExecutionPolicy Bypass -File extract-sources.ps1 -Scratch "<scratchpad>" -Exam a-plus-core-2
     powershell -ExecutionPolicy Bypass -File extract-sources.ps1 -Scratch "<scratchpad>" -Exam network-plus
     powershell -ExecutionPolicy Bypass -File extract-sources.ps1 -Scratch "<scratchpad>" -Exam security-plus
 
-  -Exam is required and picks one exam's folders and books: a-plus-core-1, network-plus, or security-plus. To change
-  one setting, pass -CourseDir, -ModulesDir, -PoolDir, -MesserBook, -PracticeBook, -ExamCode, or
-  -ExamDetails ('' turns that source off). -ModulesDir, -PoolDir, the books, and -ExamDetails are
-  relative to -CourseDir; -PracticeBook is a file name or a wildcard pattern (the first match is read).
-  A+ Core 1's section PDFs moved from Core 1\Modules to CompTIAA+\Book\bySubunit in November 2026.
+  -Exam is required and picks one exam's folders and books: a-plus-core-1, a-plus-core-2, network-plus,
+  or security-plus. To change one setting, pass -CourseDir, -ModulesDir, -PoolDir, -MesserBook,
+  -PracticeBook, -ExamCode, or -ExamDetails ('' turns that source off). -ModulesDir, -PoolDir, the books,
+  and -ExamDetails are relative to -CourseDir; -PracticeBook is a file name or a wildcard pattern (the
+  first match is read).
+  A+ Core 1's section PDFs moved from Core 1\Modules to CompTIAA+\Book\bySubunit in November 2026. Core 2's
+  are in the same folder: a Core 2 run reads only its own, 11.x to 22.x. A Core 1 run still reads all of them.
 
   The reading is the source of truth: every item from every source is keyed from it. Questions are
-  modeled on the CertMaster pool and the exam's keyed practice exam (A+ Core 1 and Security+: Messer;
+  modeled on the CertMaster pool and the exam's keyed practice exam (A+ Core 1, A+ Core 2, and Security+: Messer;
   Network+: the N10-009 practice tests book, -PracticeBook), whose items also show what the exam asks. A book's key
   is checked against the reading like any other (docs/CONTENT-GUIDE.md, "Where questions come from").
 
@@ -53,12 +56,12 @@
                               command's output, whose columns may be out of order, so read that PDF
                               page; "all-that-apply"), and the start of the stem.
     examdetails.txt           The exam details PDF (domain weights, question types), if there is one.
-                              Security+: the SY0-701 Exam Objectives PDF, which prints the objectives,
-                              the domain weights, and the exam details.
+                              A+ Core 2 and Security+: CompTIA's Exam Objectives PDF, which prints the
+                              objectives, the domain weights, and the exam details.
 #>
 param(
   [Parameter(Mandatory = $true)][string]$Scratch,
-  [ValidateSet('a-plus-core-1', 'network-plus', 'security-plus')][string]$Exam,
+  [ValidateSet('a-plus-core-1', 'a-plus-core-2', 'network-plus', 'security-plus')][string]$Exam,
   [string]$CourseDir,
   [string]$ModulesDir,
   [string]$PoolDir,
@@ -68,15 +71,20 @@ param(
   [string]$ExamDetails
 )
 $ErrorActionPreference = 'Stop'
-if (-not $Exam) { throw 'extract-sources.ps1 needs -Exam a-plus-core-1, -Exam network-plus, or -Exam security-plus.' }
+if (-not $Exam) { throw 'extract-sources.ps1 needs -Exam a-plus-core-1, -Exam a-plus-core-2, -Exam network-plus, or -Exam security-plus.' }
 # Each exam's folders and books. CourseDir is under the OneDrive Documents folder; a parameter given on
 # the command line wins over its preset. The practice exam book is found by a pattern, so no author's
 # name is in this repository. NumberAll numbers the pool's All.txt too (Security+ only, on Mr. Flauto's
-# word of 2026-11-26); it has no parameter.
+# word of 2026-11-26). Sections limits the reading to the PDFs whose number matches it (A+ Core 2 only: its
+# folder is Core 1's too, whose sections it never cites). Neither has a parameter.
 $presets = @{
   'a-plus-core-1' = @{ CourseDir = 'CompTIAA+\Core 1'; ModulesDir = '..\Book\bySubunit'; PoolDir = 'Certmaster Questions'
     MesserBook = 'professor-messer-a-plus-220-1201-core-1-practice-exams-v112.pdf'; PracticeBook = ''
     ExamCode = '220-1201'; ExamDetails = 'A+Core1ExamDetails.pdf'; NumberAll = $false }
+  'a-plus-core-2' = @{ CourseDir = 'CompTIAA+\Core 2'; ModulesDir = '..\Book\bySubunit'; PoolDir = 'Certmaster Questions'
+    MesserBook = 'professor-messer-a-plus-220-1202-core-2-practice-exams-v111.pdf'; PracticeBook = ''
+    ExamCode = '220-1202'; ExamDetails = 'CompTIA A+ 220-1202 Exam Objectives.pdf'; NumberAll = $false
+    Sections = '^(1[1-9]|2[0-2])\.' }
   'network-plus' = @{ CourseDir = 'CompTIANet+'; ModulesDir = 'Book\bySubunit'; PoolDir = 'Certmaster Questions'
     MesserBook = ''; PracticeBook = 'CompTIA-Network-Practice-Tests*N10-009*.pdf'
     ExamCode = 'N10-009'; ExamDetails = 'Book\bySubunit\B.1.2 Exam Details for CompTIA Network+ N10-009.pdf'; NumberAll = $false }
@@ -100,6 +108,7 @@ $modules = Join-Path $CourseDir $ModulesDir
 $textDir = New-Dir (Join-Path $Scratch 'text')
 $index = foreach ($pdf in Get-ChildItem -LiteralPath $modules -Filter *.pdf -File) {
   $id = if ($pdf.BaseName -match '^(\d+(?:\.\d+)*)\s') { $matches[1] } else { $pdf.BaseName }
+  if ($Sections -and $id -notmatch $Sections) { continue }
   $raw = Join-Path $textDir "$id.raw.txt"
   & pdftotext -layout -enc UTF-8 $pdf.FullName $raw
   $t = [IO.File]::ReadAllText($raw, [Text.Encoding]::UTF8)
@@ -394,8 +403,11 @@ if ($book -and (Test-Path -LiteralPath $book)) {
   # Objective 1.4 - ...", "Section 3.2 videos - ...", "Objective 4.9- ...", and "Objective 1.2" with the
   # topic on the next line. It prints one objective line, C86's, under the old exam code ("SY0-601,
   # Objective 1.4 - Blockchain Technology"; its link is a 701 one), so SY0-601 counts there too.
-  $codeRx = if ($ExamCode -eq 'SY0-701') { 'SY0-[67]01' } else { [regex]::Escape($ExamCode) }
-  $objRx = '^' + $codeRx + ',?\s*-?\s*(?:Assorted topics in )?(?:Objective|Section) (\d\.\d+)(?: videos)?(?:\s*-\s*(.+))?$'
+  # 220-1202 leaves out the dash in four ("Objective 3.3 Troubleshooting ...": A34, B80, C28, and one of
+  # A5's two), leaves out the word in one ("220-1202, 1.5 - ...": B5), and prints one under Core 1's code
+  # ("220-1201, Objective 2.2 - Windows Security Settings": B20, a Core 2 topic). Its A3 has no such line.
+  $codeRx = if ($ExamCode -eq 'SY0-701') { 'SY0-[67]01' } elseif ($ExamCode -eq '220-1202') { '220-120[12]' } else { [regex]::Escape($ExamCode) }
+  $objRx = '^' + $codeRx + ',?\s*-?\s*(?:Assorted topics in )?(?:(?:Objective|Section) )?(\d\.\d+)(?: videos)?(?:(?:\s*-\s*|\s+)(.+))?$'
   # Option lines start with a checkbox glyph: "<glyph> A. text" becomes "A. text".
   function Clear-Line([string]$s) { ($s -replace "`f", '') -replace '^[^\w"(\[]+\s*([A-F])\.\s', '$1. ' }
   # The questions come first and the answers later, both under the same labels. Only an answer block

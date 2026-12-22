@@ -31,7 +31,7 @@
 param(
   [Parameter(Mandatory)][string]$Scratch,
   [Parameter(Mandatory)][string]$Unit,
-  [ValidateSet('a-plus-core-1', 'network-plus', 'security-plus')][string]$Exam,
+  [ValidateSet('a-plus-core-1', 'a-plus-core-2', 'network-plus', 'security-plus')][string]$Exam,
   [Parameter(Mandatory)][string]$Final,
   [string]$Out = "",
   [string]$Pool = "",
@@ -45,10 +45,10 @@ param(
   [switch]$Check
 )
 $ErrorActionPreference = "Stop"
-if (-not $Exam) { throw "-Exam is required: a-plus-core-1, network-plus, or security-plus" }
+if (-not $Exam) { throw "-Exam is required: a-plus-core-1, a-plus-core-2, network-plus, or security-plus" }
 if ($Apply -and $Ref) { throw "-Apply builds on data\ only, never on -Ref" }
 if ($Apply -and $Check) { throw "-Check builds nothing to apply: run it without -Apply" }
-$prefix = @{ 'a-plus-core-1' = 'c1'; 'network-plus' = 'n'; 'security-plus' = 's' }[$Exam]
+$prefix = @{ 'a-plus-core-1' = 'c1'; 'a-plus-core-2' = 'c2'; 'network-plus' = 'n'; 'security-plus' = 's' }[$Exam]
 $utf8 = New-Object System.Text.UTF8Encoding($false)
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
 $nn = '{0:D2}' -f [int]($Unit -replace '\.0$', '')
