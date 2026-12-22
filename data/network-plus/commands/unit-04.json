@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/command-pack.schema.json",
-  "pack": { "id": "unit-04", "title": "Unit 4.0 Configuring Network Addressing", "reviewed": false, "lastCommand": 9, "lastVersion": 10 },
+  "pack": { "id": "unit-04", "title": "Unit 4.0 Configuring Network Addressing", "reviewed": false, "lastCommand": 15, "lastVersion": 16 },
   "commands": [
     {
       "id": "n-u04-c001",
@@ -256,6 +256,145 @@
         "title": "ifconfig and ip",
         "quote": "",
         "find": "show the current address configuration"
+      }
+    },
+    {
+      "id": "n-u04-c010",
+      "typedFormOf": ["n-u04-q089"],
+      "system": "linux",
+      "task": "An electronic sign at an airport gets no flight times from a Linux server, which has only the current networking tools, not the older, deprecated ones. Which command will list the MAC addresses the server has learned lately for other devices, each with its IPv4 address?",
+      "accept": [
+        { "lines": ["ip neigh", "ip neigh show"] }
+      ],
+      "alsoWorks": ["ip -4 neigh", "ip -s neigh", "ip -br neigh", "ip -c neigh"],
+      "versions": [
+        {
+          "id": "n-u04-v011",
+          "outputs": [
+            { "text": "10.9.4.1 dev eth0 lladdr\n  3c:52:82:0f:b7:61\n  REACHABLE\n10.9.4.17 dev eth0 lladdr\n  b0:6e:bf:5a:21:c8\n  STALE\n10.9.4.23 dev eth0 lladdr\n  f4:39:09:d7:42:0e\n  STALE" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["4.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.4.3",
+        "title": "arp",
+        "quote": "",
+        "find": "entries in the local ARP cache"
+      }
+    },
+    {
+      "id": "n-u04-c011",
+      "typedFormOf": ["n-u04-q092"],
+      "system": "linux",
+      "task": "An administrator working from home finds that the eth1 interface on an aquarium's Linux server is flooding the network with broadcasts. Which command will turn off eth1 until someone can get there to fix it?",
+      "accept": [
+        { "lines": ["ip link set eth1 down"] }
+      ],
+      "alsoWorks": ["ifconfig eth1 down"],
+      "versions": [
+        {
+          "id": "n-u04-v012",
+          "outputs": [
+            { "text": "" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["4.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.4.2",
+        "title": "ifconfig and ip",
+        "quote": "",
+        "find": "enable or disable an interface"
+      }
+    },
+    {
+      "id": "n-u04-c012",
+      "typedFormOf": ["n-u04-q099"],
+      "system": "linux",
+      "task": "Before a concert, a sound engineer needs to know if eth1, the backup interface on a Linux server, is up or down. Which command will report this without printing any IPv4 addresses or traffic counts?",
+      "accept": [
+        { "lines": ["ip link show eth1"] },
+        { "lines": ["ip link", "ip link show"] }
+      ],
+      "alsoWorks": ["ip -br link", "ip -br link show eth1", "ip -o link show eth1", "ip -c link", "ip -d link show eth1"],
+      "versions": [
+        {
+          "id": "n-u04-v013",
+          "outputs": [
+            { "text": "3: eth1: <BROADCAST,\n  MULTICAST,UP,LOWER_UP>\n  mtu 1500 qdisc fq_codel\n  state UP mode DEFAULT\n  group default qlen 1000\n  link/ether\n    a0:36:9f:2b:74:e5\n    brd ff:ff:ff:ff:ff:ff" },
+            { "text": "1: lo: <LOOPBACK,UP,\n  LOWER_UP> mtu 65536\n  state UNKNOWN\n2: eth0: <BROADCAST,\n  MULTICAST,UP,LOWER_UP>\n  mtu 1500 state UP\n3: eth1: <BROADCAST,\n  MULTICAST,UP,LOWER_UP>\n  mtu 1500 state UP\n  link/ether\n    a0:36:9f:2b:74:e5\n    brd ff:ff:ff:ff:ff:ff" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["4.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.4.2",
+        "title": "ifconfig and ip",
+        "quote": "",
+        "find": "shows the status of interfaces"
+      }
+    },
+    {
+      "id": "n-u04-c013",
+      "typedFormOf": ["n-u04-q093"],
+      "system": "linux",
+      "task": "The live stream from a radio station's Linux server keeps skipping, and the server has only the current networking tools, not the older, deprecated ones. Which command will report both the state of the eth0 interface (up or down) and its counts of packets, errors, and dropped packets?",
+      "accept": [
+        { "lines": ["ip -s link show eth0"] },
+        { "lines": ["ip -s link", "ip -s link show"] }
+      ],
+      "alsoWorks": ["ip -s addr", "ip -s addr show eth0", "ip -s -s link show eth0", "ip -s -h link show eth0"],
+      "versions": [
+        {
+          "id": "n-u04-v014",
+          "outputs": [
+            { "text": "2: eth0: <BROADCAST,\n  MULTICAST,UP,LOWER_UP>\n  mtu 1500 state UP\n  link/ether\n    ac:1f:6b:83:0d:5a\n    brd ff:ff:ff:ff:ff:ff\n  RX: bytes  packets\n    errors  dropped\n    223740  3390  0  0\n  TX: bytes  packets\n    errors  dropped\n    9843120  6753  0  41" },
+            { "text": "1: lo: <LOOPBACK,UP,\n  LOWER_UP> mtu 65536\n2: eth0: <BROADCAST,\n  MULTICAST,UP,LOWER_UP>\n  mtu 1500 state UP\n  RX: bytes  packets\n    errors  dropped\n    223740  3390  0  0\n  TX: bytes  packets\n    errors  dropped\n    9843120  6753  0  41" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["4.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.4.2",
+        "title": "ifconfig and ip",
+        "quote": "",
+        "find": "reports interface statistics"
+      }
+    },
+    {
+      "id": "n-u04-c014",
+      "help": false,
+      "typedFormOf": ["n-u04-q034"],
+      "system": "windows",
+      "task": "A hotel's DHCP server will be offline all weekend, and the IT manager wants a Windows PC at the front desk to keep the IPv4 address it has now. Which one command will make every network adapter on the PC extend its DHCP lease right away?",
+      "accept": [
+        { "lines": ["ipconfig /renew"] }
+      ],
+      "versions": [
+        {
+          "id": "n-u04-v015",
+          "outputs": [
+            { "text": "Windows IP Configuration\n\nEthernet adapter LAN:\n  IPv4 Address:\n    172.22.9.87\n  Subnet Mask:\n    255.255.255.0\n  Default Gateway:\n    172.22.9.1" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["4.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.4.1",
+        "title": "ipconfig",
+        "quote": "",
+        "find": "forces a DHCP client to renew"
       }
     }
   ]

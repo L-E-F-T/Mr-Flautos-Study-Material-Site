@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schemas/command-pack.schema.json",
+  "pack": { "id": "unit-04-extra", "title": "Unit 4.0 Configuring Network Addressing", "set": "extra", "reviewed": false, "lastCommand": 15, "lastVersion": 16 },
+  "commands": [
+    {
+      "id": "n-u04-c015",
+      "help": false,
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q238" },
+      "system": "windows",
+      "task": "Before workers at a county fair pack away the Windows PC from the ticket booth, the PC must give its IPv4 address back to the DHCP server. Which one command will do this for all of the PC's network adapters?",
+      "accept": [
+        { "lines": ["ipconfig /release"] }
+      ],
+      "versions": [
+        {
+          "id": "n-u04-v016",
+          "outputs": [
+            { "text": "Windows IP Configuration\n\nEthernet adapter LAN:\n  Connection-specific\n    DNS Suffix:\n  Link-local IPv6\n    Address:\n      fe80::3a9:c46e:b1%7\n  Default Gateway:" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["4.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.4.1",
+        "title": "ipconfig",
+        "quote": "",
+        "find": "obtained from a DHCP server"
+      }
+    }
+  ]
+}
