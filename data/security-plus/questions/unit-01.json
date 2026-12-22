@@ -1,0 +1,1038 @@
+{
+  "$schema": "../../../schemas/question-pack.schema.json",
+  "pack": { "id": "unit-01", "title": "Unit 1.0 Summarize Fundamental Security Concepts", "reviewed": false, "notes": "Needs revision: written hands-off; Mr. Flauto has not checked it yet." },
+  "questions": [
+    {
+      "id": "s-u01-q001",
+      "stem": "A patient in the lobby of a physical therapy office read another patient's notes on a screen that faced the wrong way, but no notes were changed or deleted. Which of the following security properties was violated?",
+      "choices": [
+        { "id": "a", "text": "Availability" },
+        { "id": "b", "text": "Integrity" },
+        { "id": "c", "text": "Confidentiality" },
+        { "id": "d", "text": "Non-repudiation" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["1.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.1",
+        "title": "Information Security",
+        "quote": "",
+        "find": "information can only be read by"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 + 2.0 Q2" }
+    },
+    {
+      "id": "s-u01-q002",
+      "stem": "A soup company wants its recipe files to open whenever the kitchen needs them, to change only with approval, and to be read only by certain cooks. Which of the following security concepts covers all of these goals?",
+      "choices": [
+        { "id": "a", "text": "Non-repudiation" },
+        { "id": "b", "text": "CIA" },
+        { "id": "c", "text": "AAA" },
+        { "id": "d", "text": "Gap analysis" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["1.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.1",
+        "title": "Information Security",
+        "quote": "",
+        "find": "referred to as the CIA Triad"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q39" }
+    },
+    {
+      "id": "s-u01-q003",
+      "stem": "At a ski lodge, a clerk who is allowed to read the time sheets rounded the hours on one of them without approval, and no one outside the office ever saw it. Which of the following did the change affect?",
+      "choices": [
+        { "id": "a", "text": "Integrity" },
+        { "id": "b", "text": "Availability" },
+        { "id": "c", "text": "Authentication" },
+        { "id": "d", "text": "Confidentiality" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["1.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.1",
+        "title": "Information Security",
+        "quote": "",
+        "find": "stored and transferred as intended"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Study Guide 1.0-2.0 mix-up: integrity" }
+    },
+    {
+      "id": "s-u01-q004",
+      "stem": "At a botanical garden, only the staff may open the plant records. Which of the following events is a loss of availability?",
+      "choices": [
+        { "id": "a", "text": "A visitor at the lobby kiosk could not open the plant records" },
+        { "id": "b", "text": "An employee in the greenhouse could not open the plant records" },
+        { "id": "c", "text": "The home addresses of donors appeared on a public website" },
+        { "id": "d", "text": "The record of a rare plant was edited without any approval" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["1.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.1",
+        "title": "Information Security",
+        "quote": "",
+        "find": "readily accessible to those authorized to"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Study Guide 1.0-2.0 mix-up: availability" }
+    },
+    {
+      "id": "s-u01-q005",
+      "stem": "Attackers posted a coin shop's customer files on a public website and then flooded its order server with traffic until the staff could not reach it. If no files were altered, which of the following security properties did the attack break?",
+      "choices": [
+        { "id": "a", "text": "Integrity" },
+        { "id": "b", "text": "Confidentiality" },
+        { "id": "c", "text": "Non-repudiation" },
+        { "id": "d", "text": "Availability" },
+        { "id": "e", "text": "Accounting" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["1.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.1",
+        "title": "Information Security",
+        "quote": "",
+        "find": "Confidentiality means that information can only"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Questions 1.0-2.0: the CIA triad table" }
+    },
+    {
+      "id": "s-u01-q006",
+      "stem": "A flour mill and a pretzel maker each say that the other one canceled an order, but the message that canceled it can only have come from the mill. Which of the following security properties does the message have?",
+      "choices": [
+        { "id": "a", "text": "Authorization" },
+        { "id": "b", "text": "Integrity" },
+        { "id": "c", "text": "Confidentiality" },
+        { "id": "d", "text": "Non-repudiation" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["1.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.1",
+        "title": "Information Security",
+        "quote": "",
+        "find": "a person cannot deny doing something"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C66" }
+    },
+    {
+      "id": "s-u01-q007",
+      "stem": "An airport shuttle company plans to give its four dispatchers one shared login for approving fuel orders, a task that each of them is allowed to do. Which of the following would the company MOST likely lose?",
+      "choices": [
+        { "id": "a", "text": "Non-repudiation" },
+        { "id": "b", "text": "Integrity" },
+        { "id": "c", "text": "Authorization" },
+        { "id": "d", "text": "Availability" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["1.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.1",
+        "title": "Information Security",
+        "quote": "",
+        "find": "Non-repudiation means that a person cannot"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 + 2.0 Q3" }
+    },
+    {
+      "id": "s-u01-q008",
+      "stem": "A honey farm and a grocery chain sign a contract by email in a way that provides non-repudiation. Which of the following problems does this BEST protect the farm from?",
+      "choices": [
+        { "id": "a", "text": "A rival reads the prices before the deal is announced" },
+        { "id": "b", "text": "The farm cannot open the contract on the day it is needed" },
+        { "id": "c", "text": "The chain says later that it never agreed to the deal" },
+        { "id": "d", "text": "The only copy is lost when a laptop breaks" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["1.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.1",
+        "title": "Information Security",
+        "quote": "",
+        "find": "a person cannot deny doing something"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q33" }
+    },
+    {
+      "id": "s-u01-q009",
+      "stem": "A server at a mattress store chain checks each employee's password, looks up which programs the employee may run, and keeps a history of that use. Which of the following names this kind of server?",
+      "choices": [
+        { "id": "a", "text": "CIA" },
+        { "id": "b", "text": "ACL" },
+        { "id": "c", "text": "SOC" },
+        { "id": "d", "text": "AAA" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["1.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.4",
+        "title": "Access Control",
+        "quote": "",
+        "find": "servers and protocols that implement these"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q38" }
+    },
+    {
+      "id": "s-u01-q010",
+      "stem": "A volunteer signs in to a hiking club's file server without trouble but gets an \"Access denied\" message when trying to open the donations folder. Which of the following processes blocked the volunteer?",
+      "choices": [
+        { "id": "a", "text": "Accounting" },
+        { "id": "b", "text": "Authorization" },
+        { "id": "c", "text": "Identification" },
+        { "id": "d", "text": "Authentication" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["1.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.4",
+        "title": "Access Control",
+        "quote": "",
+        "find": "what rights subjects should have on"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 + 2.0 Q7" }
+    },
+    {
+      "id": "s-u01-q011",
+      "stem": "A worker's account at an eyeglass shop has rights to every customer record, but the computer opens none of them because the worker's fingerprint does not match the one on file. Which of the following processes did the worker fail?",
+      "choices": [
+        { "id": "a", "text": "Non-repudiation" },
+        { "id": "b", "text": "Authorization" },
+        { "id": "c", "text": "Authentication" },
+        { "id": "d", "text": "Accounting" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["1.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.4",
+        "title": "Access Control",
+        "quote": "",
+        "find": "is who or what it claims"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B14" }
+    },
+    {
+      "id": "s-u01-q012",
+      "stem": "A weather service authenticates its computer systems as well as its forecasters. Which of the following is an example of a system being authenticated?",
+      "choices": [
+        { "id": "a", "text": "A forecaster unlocks a laptop with a fingerprint" },
+        { "id": "b", "text": "A file server checks a list of rights to a folder" },
+        { "id": "c", "text": "A database server logs each report that it sends out" },
+        { "id": "d", "text": "A web server shows a browser its digital certificate" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["1.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.4",
+        "title": "Access Control",
+        "quote": "",
+        "find": "token such as a digital certificate"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q40" }
+    },
+    {
+      "id": "s-u01-q013",
+      "stem": "Each contractor signs in to a stage lighting company's design software with a separate username. Which of the following lets the company show, months later, how many hours each contractor used it?",
+      "choices": [
+        { "id": "a", "text": "Accounting" },
+        { "id": "b", "text": "Availability" },
+        { "id": "c", "text": "Authorization" },
+        { "id": "d", "text": "Authentication" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["1.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.4",
+        "title": "Access Control",
+        "quote": "",
+        "find": "authorized usage of a resource"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Review 1.0-6.0 slide 10" }
+    },
+    {
+      "id": "s-u01-q014",
+      "stem": "A podcast company's file server uses a discretionary authorization model. Which of the following decides which employees may open a new episode script?",
+      "choices": [
+        { "id": "a", "text": "Rules in the system that no user can change" },
+        { "id": "b", "text": "The job title of each employee" },
+        { "id": "c", "text": "The writer who owns it" },
+        { "id": "d", "text": "The time of day and the PC in use" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["1.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.4",
+        "title": "Access Control",
+        "quote": "",
+        "find": "the object owner can allocate rights"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 1.1.4 (discretionary model)" }
+    },
+    {
+      "id": "s-u01-q015",
+      "stem": "A clerk at a carpet store has signed in to the price database and now tries to change a price. Which of the following does the database do NEXT?",
+      "choices": [
+        { "id": "a", "text": "Compares the clerk's password with a stored hash" },
+        { "id": "b", "text": "Checks a permission list for the clerk's rights" },
+        { "id": "c", "text": "Records the price change in an activity log" },
+        { "id": "d", "text": "Creates a username that stands for the clerk" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["1.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.4",
+        "title": "Access Control",
+        "quote": "",
+        "find": "a permission list is checked to"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Sec+ 1.1 deck slide 25" }
+    },
+    {
+      "id": "s-u01-q016",
+      "stem": "A security manager at a hearing aid maker must meet a new privacy standard next year and wants to learn which of the standard's controls the company does not have yet. Which of the following should the manager perform FIRST?",
+      "choices": [
+        { "id": "a", "text": "Gap analysis" },
+        { "id": "b", "text": "Vulnerability scan" },
+        { "id": "c", "text": "Penetration test" },
+        { "id": "d", "text": "Business impact analysis" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.d"],
+      "units": ["1.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.3",
+        "title": "Gap Analysis",
+        "quote": "",
+        "find": "security systems deviate from those"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 + 2.0 Q5" }
+    },
+    {
+      "id": "s-u01-q017",
+      "stem": "The owner of a cable car line asks the IT staff for a gap analysis. Which of the following tasks is the owner asking them to do?",
+      "choices": [
+        { "id": "a", "text": "Rank the threats to the line by how likely each one is" },
+        { "id": "b", "text": "Set up the controls that a framework calls for" },
+        { "id": "c", "text": "Work out what an hour of downtime would cost the line" },
+        { "id": "d", "text": "Check the current controls against a framework's list" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.d"],
+      "units": ["1.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.3",
+        "title": "Gap Analysis",
+        "quote": "",
+        "find": "required or recommended by a framework"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 + 2.0 Q8" }
+    },
+    {
+      "id": "s-u01-q018",
+      "stem": "A guitar shop has put in every control that its security framework calls for. Which of the following would a gap analysis MOST likely still find?",
+      "choices": [
+        { "id": "a", "text": "Controls that are set up the wrong way" },
+        { "id": "b", "text": "Controls that cost more than they save" },
+        { "id": "c", "text": "Threats that the shop is likely to face" },
+        { "id": "d", "text": "Attackers who are already in its network" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.d"],
+      "units": ["1.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.3",
+        "title": "Gap Analysis",
+        "quote": "",
+        "find": "missing or poorly configured controls"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B36" }
+    },
+    {
+      "id": "s-u01-q019",
+      "stem": "The log shown covers a new employee's first day at a popcorn company. At which of the following times was the employee authenticated?",
+      "exhibit": { "type": "text", "text": "08:45 Account created\n09:10 Password entered\n09:11 File rights checked\n16:50 File use reported" },
+      "choices": [
+        { "id": "a", "text": "08:45" },
+        { "id": "b", "text": "09:10" },
+        { "id": "c", "text": "09:11" },
+        { "id": "d", "text": "16:50" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["1.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.4",
+        "title": "Access Control",
+        "quote": "",
+        "find": "entering the credential and comparing it"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Study Guide 1.0-2.0 mix-up: identification" }
+    },
+    {
+      "id": "s-u01-q020",
+      "stem": "At a drone maker, neither the engineer who made a design file nor any other user can change who may open it, because rules built into the system decide that. Which of the following access control models is in use?",
+      "choices": [
+        { "id": "a", "text": "Role-based" },
+        { "id": "b", "text": "Discretionary" },
+        { "id": "c", "text": "Attribute-based" },
+        { "id": "d", "text": "Mandatory" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["1.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.4",
+        "title": "Access Control",
+        "quote": "",
+        "find": "cannot be changed by any user"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 1.1.4 (mandatory model)" }
+    },
+    {
+      "id": "s-u01-q021",
+      "stem": "An administrator at a tea company sets up a server to do the accounting for the customer database. Which of the following will the server do?",
+      "choices": [
+        { "id": "a", "text": "Add up what the company pays each month to store the data" },
+        { "id": "b", "text": "Block every person who has no rights to use the data" },
+        { "id": "c", "text": "Warn the staff of attempts to use the data without rights" },
+        { "id": "d", "text": "Compare each password with the one stored for that user" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["1.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.4",
+        "title": "Access Control",
+        "quote": "",
+        "find": "unauthorized use is detected or attempted"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Study Guide 1.0-2.0 mix-up: accounting" }
+    },
+    {
+      "id": "s-u01-q022",
+      "stem": "An escape room company's security plan lists one control from each category. Which of the following is the technical control?",
+      "choices": [
+        { "id": "a", "text": "A yearly meeting to choose new security tools" },
+        { "id": "b", "text": "A worker who shreds old booking sheets each week" },
+        { "id": "c", "text": "Antivirus software on every front desk computer" },
+        { "id": "d", "text": "A steel door with a lock on the network closet" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.1", "1.1.a"],
+      "units": ["1.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.1",
+        "title": "Security Control Categories",
+        "quote": "",
+        "find": "firewalls, antivirus software, and OS access"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q11" }
+    },
+    {
+      "id": "s-u01-q023",
+      "stem": "A survey company has a written ban on USB drives, and an administrator now sets every PC to ignore any drive that an employee plugs in. Which category of security control is the PC setting?",
+      "choices": [
+        { "id": "a", "text": "Physical" },
+        { "id": "b", "text": "Technical" },
+        { "id": "c", "text": "Managerial" },
+        { "id": "d", "text": "Operational" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.1", "1.1.a"],
+      "units": ["1.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.1",
+        "title": "Security Control Categories",
+        "quote": "",
+        "find": "control is implemented as a system"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q26" }
+    },
+    {
+      "id": "s-u01-q024",
+      "stem": "Before a wedding hall changes where it sends a vendor's payment, a clerk calls the vendor at a phone number already on file to confirm the change. This call falls into which category of security control?",
+      "choices": [
+        { "id": "a", "text": "Technical" },
+        { "id": "b", "text": "Managerial" },
+        { "id": "c", "text": "Physical" },
+        { "id": "d", "text": "Operational" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.1", "1.1.a"],
+      "units": ["1.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.1",
+        "title": "Security Control Categories",
+        "quote": "",
+        "find": "control is implemented primarily by people"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q1" }
+    },
+    {
+      "id": "s-u01-q025",
+      "stem": "An auditor sorts a frozen food company's security measures by the way each one is carried out. Which of the following belongs with the operational controls?",
+      "choices": [
+        { "id": "a", "text": "A drill in which staff practice reporting attacks" },
+        { "id": "b", "text": "A script that copies the order files every night" },
+        { "id": "c", "text": "A fence that keeps visitors away from the generators" },
+        { "id": "d", "text": "A report that ranks the threats to the company" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.1", "1.1.a"],
+      "units": ["1.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.1",
+        "title": "Security Control Categories",
+        "quote": "",
+        "find": "training programs are operational controls"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Study Guide 1.0-2.0 mix-up: operational" }
+    },
+    {
+      "id": "s-u01-q026",
+      "stem": "Once a year, a dance company ranks the risks to its ticketing system and chooses which safeguards to add. Which category of security control BEST fits this yearly review?",
+      "choices": [
+        { "id": "a", "text": "Operational" },
+        { "id": "b", "text": "Physical" },
+        { "id": "c", "text": "Managerial" },
+        { "id": "d", "text": "Technical" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.1", "1.1.a"],
+      "units": ["1.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.1",
+        "title": "Security Control Categories",
+        "quote": "",
+        "find": "evaluation and selection of other security"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C75" }
+    },
+    {
+      "id": "s-u01-q027",
+      "stem": "A security analyst reviews a garden center's controls: a locked server cabinet, antivirus software, and a monthly security class for employees. Which of the following would add a control from the category that is still missing?",
+      "choices": [
+        { "id": "a", "text": "Bright lights over the parking lot" },
+        { "id": "b", "text": "A phishing drill for new employees" },
+        { "id": "c", "text": "A program that backs up the order files" },
+        { "id": "d", "text": "A risk assessment of the sales system" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.1", "1.1.a"],
+      "units": ["1.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.1",
+        "title": "Security Control Categories",
+        "quote": "",
+        "find": "Examples could include risk"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Questions 1.0-2.0: the control table, managerial row" }
+    },
+    {
+      "id": "s-u01-q028",
+      "stem": "Overnight, someone walked into the back office of a climbing gym and carried off two laptops, though both had strong passwords and antivirus software. The gym MOST likely lacked a control from which category?",
+      "choices": [
+        { "id": "a", "text": "Physical" },
+        { "id": "b", "text": "Managerial" },
+        { "id": "c", "text": "Technical" },
+        { "id": "d", "text": "Operational" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.1", "1.1.a"],
+      "units": ["1.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.1",
+        "title": "Security Control Categories",
+        "quote": "",
+        "find": "access to premises and hardware are"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 + 2.0 Q9" }
+    },
+    {
+      "id": "s-u01-q029",
+      "stem": "Cameras record everyone who comes to the doors of an art gallery. Which of the following gives this control's category and then its type?",
+      "choices": [
+        { "id": "a", "text": "Technical and corrective" },
+        { "id": "b", "text": "Technical and detective" },
+        { "id": "c", "text": "Physical and detective" },
+        { "id": "d", "text": "Physical and corrective" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.1", "1.1.a", "1.1.b"],
+      "units": ["1.2.1", "1.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.1",
+        "title": "Security Control Categories",
+        "quote": "",
+        "find": "such as security cameras, alarms, gateways"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Questions 1.0-2.0: the control table, camera row" }
+    },
+    {
+      "id": "s-u01-q030",
+      "stem": "An access control list on a funeral home's firewall lets only two computers reach the server that holds family records. Which of the following describe this control?",
+      "choices": [
+        { "id": "a", "text": "Detective" },
+        { "id": "b", "text": "Physical" },
+        { "id": "c", "text": "Technical" },
+        { "id": "d", "text": "Corrective" },
+        { "id": "e", "text": "Preventive" }
+      ],
+      "answer": ["c", "e"],
+      "objectives": ["1.1", "1.1.a", "1.1.b"],
+      "units": ["1.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.2",
+        "title": "Security Control Functional Types",
+        "quote": "",
+        "find": "objects are preventive-type technical controls"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Questions 1.0-2.0: the control table, firewall row" }
+    },
+    {
+      "id": "s-u01-q031",
+      "stem": "While setting up the network for a new train museum, a technician turns off every network jack that the staff will not use. Which type of control is this?",
+      "choices": [
+        { "id": "a", "text": "Directive" },
+        { "id": "b", "text": "Corrective" },
+        { "id": "c", "text": "Detective" },
+        { "id": "d", "text": "Preventive" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.2",
+        "title": "Security Control Functional Types",
+        "quote": "",
+        "find": "operates before an attack can take"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q23" }
+    },
+    {
+      "id": "s-u01-q032",
+      "stem": "A furniture rental company finishes all software updates on a new server before it opens the server to the internet. When patching is done at this point, which type of control is it?",
+      "choices": [
+        { "id": "a", "text": "Preventive" },
+        { "id": "b", "text": "Compensating" },
+        { "id": "c", "text": "Detective" },
+        { "id": "d", "text": "Corrective" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.2",
+        "title": "Security Control Functional Types",
+        "quote": "",
+        "find": "applied proactively to reduce vulnerabilities before"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Sec+ 1.2 deck slide 15" }
+    },
+    {
+      "id": "s-u01-q033",
+      "stem": "An intern at a map publisher damaged several map files that the intern had no reason to open. Which of the following would be the BEST preventive control against this?",
+      "choices": [
+        { "id": "a", "text": "A log of every map file that gets opened" },
+        { "id": "b", "text": "A notice about penalties for misusing map files" },
+        { "id": "c", "text": "A backup that replaces damaged map files" },
+        { "id": "d", "text": "A list of who may open each map file" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.2",
+        "title": "Security Control Functional Types",
+        "quote": "",
+        "find": "configured on firewalls and file system"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Questions 1.0-2.0: the control table, antivirus row" }
+    },
+    {
+      "id": "s-u01-q034",
+      "stem": "The cameras over the entrance to a boat storage yard are empty cases that record nothing, and the entrance has no gate. Which type of control are the empty cases?",
+      "choices": [
+        { "id": "a", "text": "Directive" },
+        { "id": "b", "text": "Deterrent" },
+        { "id": "c", "text": "Detective" },
+        { "id": "d", "text": "Preventive" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.2",
+        "title": "Security Control Functional Types",
+        "quote": "",
+        "find": "discourages an attacker from attempting an"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q24" }
+    },
+    {
+      "id": "s-u01-q035",
+      "stem": "An online chess club plans to add a message to its home page as a deterrent control. Which of the following messages should it add?",
+      "choices": [
+        { "id": "a", "text": "Passwords must have at least 14 characters" },
+        { "id": "b", "text": "This site was restored today after an attack" },
+        { "id": "c", "text": "Attacks on this site are reported to the police" },
+        { "id": "d", "text": "Your account was just used on a new device" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.2",
+        "title": "Security Control Functional Types",
+        "quote": "",
+        "find": "legal penalties against trespass or intrusion"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q8" }
+    },
+    {
+      "id": "s-u01-q036",
+      "stem": "Every user at a translation service clicks past a warning that misuse is a crime and then signs in as usual. Which type of control is the warning?",
+      "choices": [
+        { "id": "a", "text": "Deterrent" },
+        { "id": "b", "text": "Detective" },
+        { "id": "c", "text": "Compensating" },
+        { "id": "d", "text": "Preventive" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.2",
+        "title": "Security Control Functional Types",
+        "quote": "",
+        "find": "not physically or logically prevent access"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A24" }
+    },
+    {
+      "id": "s-u01-q037",
+      "stem": "A security analyst at a party supply store adds a network device that texts the IT team whenever traffic matches a known attack but blocks nothing. Which type of control has the analyst added?",
+      "choices": [
+        { "id": "a", "text": "Preventive" },
+        { "id": "b", "text": "Corrective" },
+        { "id": "c", "text": "Deterrent" },
+        { "id": "d", "text": "Detective" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.2",
+        "title": "Security Control Functional Types",
+        "quote": "",
+        "find": "control may not prevent or deter"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q14" }
+    },
+    {
+      "id": "s-u01-q038",
+      "stem": "A costume shop wants a detective control for its stockroom, where the staff must still come and go freely. Which of the following should it add?",
+      "choices": [
+        { "id": "a", "text": "A strong lock on the stockroom door" },
+        { "id": "b", "text": "A sensor that records each time the door opens" },
+        { "id": "c", "text": "A written rule about who may use the stockroom" },
+        { "id": "d", "text": "A sign on the door that warns of legal action" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.2",
+        "title": "Security Control Functional Types",
+        "quote": "",
+        "find": "it will identify and record an"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q19" }
+    },
+    {
+      "id": "s-u01-q039",
+      "stem": "A wind farm's server kept a log while it was under attack last night, and an administrator did not open the log until this morning. Which of the following types of control is the log?",
+      "choices": [
+        { "id": "a", "text": "Compensating" },
+        { "id": "b", "text": "Deterrent" },
+        { "id": "c", "text": "Detective" },
+        { "id": "d", "text": "Corrective" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.2",
+        "title": "Security Control Functional Types",
+        "quote": "",
+        "find": "detective control operates during an attack"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Study Guide 1.0-2.0 mix-up: detective" }
+    },
+    {
+      "id": "s-u01-q040",
+      "stem": "An attacker who damaged a tile store's price files has been locked out, and the store is now copying good versions back from a backup. In this case, the backup serves as which type of control?",
+      "choices": [
+        { "id": "a", "text": "Preventive" },
+        { "id": "b", "text": "Corrective" },
+        { "id": "c", "text": "Directive" },
+        { "id": "d", "text": "Deterrent" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.2",
+        "title": "Security Control Functional Types",
+        "quote": "",
+        "find": "a backup system that restores data"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 + 2.0 Q10" }
+    },
+    {
+      "id": "s-u01-q041",
+      "stem": "A program at an opera house records any change that an attacker makes to the home page, and it then puts the real page back. Which type of control is the program's second job, putting the page back?",
+      "choices": [
+        { "id": "a", "text": "Corrective" },
+        { "id": "b", "text": "Deterrent" },
+        { "id": "c", "text": "Detective" },
+        { "id": "d", "text": "Directive" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.2",
+        "title": "Security Control Functional Types",
+        "quote": "",
+        "find": "control is used after an attack"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q25" }
+    },
+    {
+      "id": "s-u01-q042",
+      "stem": "An attacker took over a designer's account at a greeting card company, and the IT staff took four steps that day. Which of the steps was the BEST example of a corrective control?",
+      "choices": [
+        { "id": "a", "text": "Adding a second sign-in step to all other accounts" },
+        { "id": "b", "text": "Posting a warning that attackers will go to court" },
+        { "id": "c", "text": "Shutting the account off until it was safe" },
+        { "id": "d", "text": "Recording the name of each file the account opened" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.2",
+        "title": "Security Control Functional Types",
+        "quote": "",
+        "find": "eliminates or reduces the impact of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q16" }
+    },
+    {
+      "id": "s-u01-q043",
+      "stem": "A security standard calls for antivirus software on every computer, but one old PC at a sign shop cannot run it, so the shop lets that PC open only approved programs. Which type of control has the shop used to meet the standard?",
+      "choices": [
+        { "id": "a", "text": "Directive" },
+        { "id": "b", "text": "Compensating" },
+        { "id": "c", "text": "Deterrent" },
+        { "id": "d", "text": "Corrective" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.2",
+        "title": "Security Control Functional Types",
+        "quote": "",
+        "find": "a substitute for a principal control"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q27" }
+    },
+    {
+      "id": "s-u01-q044",
+      "stem": "An ice cream company must keep using a freezer controller that its vendor no longer updates. Which of the following would BEST serve as a compensating control for the missing updates?",
+      "choices": [
+        { "id": "a", "text": "Run a monthly scan that lists the open flaws in it" },
+        { "id": "b", "text": "Buy insurance that pays for damage from an attack on it" },
+        { "id": "c", "text": "Have a manager sign a form that accepts the risk of using it" },
+        { "id": "d", "text": "Put it on a network segment that few computers can reach" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.2",
+        "title": "Security Control Functional Types",
+        "quote": "",
+        "find": "network segmentation so that only specific"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q7" }
+    },
+    {
+      "id": "s-u01-q045",
+      "stem": "A company asks an auditor to accept a compensating control. Which of the following must be true of that control?",
+      "choices": [
+        { "id": "a", "text": "It protects at least as well as the required control" },
+        { "id": "b", "text": "It uses the same technology as the required control" },
+        { "id": "c", "text": "It protects less but costs less than the required control" },
+        { "id": "d", "text": "It stays only until the required control is ready" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.2",
+        "title": "Security Control Functional Types",
+        "quote": "",
+        "find": "the same (or better) level of"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Sec+ 1.2 deck slide 29" }
+    },
+    {
+      "id": "s-u01-q046",
+      "stem": "Each clerk at a chain of car washes got rid of card receipts in a different way, so the owner wrote out the one set of steps that all clerks must follow. Which type of control did the owner create?",
+      "choices": [
+        { "id": "a", "text": "Detective" },
+        { "id": "b", "text": "Compensating" },
+        { "id": "c", "text": "Directive" },
+        { "id": "d", "text": "Corrective" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.2",
+        "title": "Security Control Functional Types",
+        "quote": "",
+        "find": "control enforces a rule of behavior"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 + 2.0 Q11" }
+    },
+    {
+      "id": "s-u01-q047",
+      "stem": "Truck drivers keep wandering from an auction house's loading dock into its storage rooms. Which of the following would handle this with a directive control?",
+      "choices": [
+        { "id": "a", "text": "A rule that says where visitors must wait" },
+        { "id": "b", "text": "A storage room door that opens only with a code" },
+        { "id": "c", "text": "A camera that records who enters the rooms" },
+        { "id": "d", "text": "A bright light over the storage room door" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.2",
+        "title": "Security Control Functional Types",
+        "quote": "",
+        "find": "a rule of behavior, such as"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q20" }
+    },
+    {
+      "id": "s-u01-q048",
+      "stem": "An auditor puts a nursing home's training on patient file rules in the operational category because people carry it out. Which type of control is the training?",
+      "choices": [
+        { "id": "a", "text": "Detective" },
+        { "id": "b", "text": "Directive" },
+        { "id": "c", "text": "Deterrent" },
+        { "id": "d", "text": "Compensating" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.2",
+        "title": "Security Control Functional Types",
+        "quote": "",
+        "find": "awareness programs can also be considered"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q15" }
+    },
+    {
+      "id": "s-u01-q049",
+      "stem": "A swim club pays for four upgrades, and each one keeps out someone or something that does not belong. Which of the following upgrades is a physical control?",
+      "choices": [
+        { "id": "a", "text": "A sign-in page that accepts only a fingerprint" },
+        { "id": "b", "text": "A parking gate that opens only with a staff card" },
+        { "id": "c", "text": "A class that teaches staff to question strangers" },
+        { "id": "d", "text": "A hardware firewall that blocks unknown traffic" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.1", "1.1.a"],
+      "units": ["1.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.1",
+        "title": "Security Control Categories",
+        "quote": "",
+        "find": "cameras, alarms, gateways, locks, lighting"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A3" }
+    }
+  ]
+}

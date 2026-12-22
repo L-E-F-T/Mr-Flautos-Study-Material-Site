@@ -1,0 +1,190 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-01", "title": "Unit 1.0 Summarize Fundamental Security Concepts", "reviewed": false, "notes": "Needs revision: written hands-off; Mr. Flauto has not checked it yet." },
+  "flashcards": [
+    {
+      "id": "s-u01-f001",
+      "term": "Security control",
+      "definition": "A procedure, activity, or tool designed to give a system or its data confidentiality, integrity, availability, and non-repudiation.",
+      "objectives": ["1.1"],
+      "units": ["1.2.1"],
+      "reference": { "source": "certmaster", "section": "1.2.1", "title": "Security Control Categories" }
+    },
+    {
+      "id": "s-u01-f002",
+      "term": "Technical controls",
+      "definition": "Security measures put in place as a system of hardware, software, or firmware, such as firewalls and antivirus software.",
+      "objectives": ["1.1", "1.1.a"],
+      "units": ["1.2.1"],
+      "reference": { "source": "certmaster", "section": "1.2.1", "title": "Security Control Categories" }
+    },
+    {
+      "id": "s-u01-f003",
+      "term": "Managerial controls",
+      "definition": "Security measures that give oversight of the information system, such as risk identification or a tool for evaluating and selecting other measures.",
+      "objectives": ["1.1", "1.1.a"],
+      "units": ["1.2.1"],
+      "reference": { "source": "certmaster", "section": "1.2.1", "title": "Security Control Categories" }
+    },
+    {
+      "id": "s-u01-f004",
+      "term": "Operational controls",
+      "definition": "Security measures carried out mainly by people rather than by hardware or software, such as training programs.",
+      "objectives": ["1.1", "1.1.a"],
+      "units": ["1.2.1"],
+      "reference": { "source": "certmaster", "section": "1.2.1", "title": "Security Control Categories" }
+    },
+    {
+      "id": "s-u01-f005",
+      "term": "Physical controls",
+      "definition": "Security measures such as locks, gateways, lighting, cameras, and alarms that deter and detect access to premises and hardware.",
+      "objectives": ["1.1", "1.1.a"],
+      "units": ["1.2.1"],
+      "reference": { "source": "certmaster", "section": "1.2.1", "title": "Security Control Categories" }
+    },
+    {
+      "id": "s-u01-f006",
+      "term": "Preventive controls",
+      "definition": "Security measures that act before an attack to eliminate or reduce the chance that it succeeds, such as ACLs on a firewall.",
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.2"],
+      "reference": { "source": "certmaster", "section": "1.2.2", "title": "Security Control Functional Types" }
+    },
+    {
+      "id": "s-u01-f007",
+      "term": "Deterrent controls",
+      "definition": "Security measures that may not block access but psychologically discourage an attacker from attempting an intrusion, such as signs warning of legal penalties.",
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.2"],
+      "reference": { "source": "certmaster", "section": "1.2.2", "title": "Security Control Functional Types" }
+    },
+    {
+      "id": "s-u01-f008",
+      "term": "Detective controls",
+      "definition": "Security measures that work during an attack to identify and record an attempted or successful intrusion, such as logs.",
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.2"],
+      "reference": { "source": "certmaster", "section": "1.2.2", "title": "Security Control Functional Types" }
+    },
+    {
+      "id": "s-u01-f009",
+      "term": "Corrective controls",
+      "definition": "Security measures used after an attack to eliminate or reduce its impact, such as a backup system that restores damaged data.",
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.2"],
+      "reference": { "source": "certmaster", "section": "1.2.2", "title": "Security Control Functional Types" }
+    },
+    {
+      "id": "s-u01-f010",
+      "term": "Directive controls",
+      "definition": "Security measures that enforce a rule of behavior, such as a policy, best practice standard, or standard operating procedure (SOP).",
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.2"],
+      "reference": { "source": "certmaster", "section": "1.2.2", "title": "Security Control Functional Types" }
+    },
+    {
+      "id": "s-u01-f011",
+      "term": "CIA triad (Confidentiality, Integrity, and Availability)",
+      "definition": "The three properties of secure information: only authorized people can read it, it is stored and transferred as intended, and they can readily access it.",
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["1.1.1"],
+      "reference": { "source": "certmaster", "section": "1.1.1", "title": "Information Security" }
+    },
+    {
+      "id": "s-u01-f012",
+      "term": "Confidentiality",
+      "definition": "The property that information can be read only by people who have been explicitly authorized to access it.",
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["1.1.1"],
+      "reference": { "source": "certmaster", "section": "1.1.1", "title": "Information Security" }
+    },
+    {
+      "id": "s-u01-f013",
+      "term": "Integrity",
+      "definition": "The property that data is stored and transferred as intended, and is changed only when explicitly authorized through proper channels.",
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["1.1.1"],
+      "reference": { "source": "certmaster", "section": "1.1.1", "title": "Information Security" }
+    },
+    {
+      "id": "s-u01-f014",
+      "term": "Availability",
+      "definition": "The property that information is readily accessible to those authorized to view or modify it.",
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["1.1.1"],
+      "reference": { "source": "certmaster", "section": "1.1.1", "title": "Information Security" }
+    },
+    {
+      "id": "s-u01-f015",
+      "term": "Non-repudiation",
+      "definition": "A property beyond the CIA triad: a person cannot deny doing something, such as creating, modifying, or sending a resource.",
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["1.1.1"],
+      "reference": { "source": "certmaster", "section": "1.1.1", "title": "Information Security" }
+    },
+    {
+      "id": "s-u01-f016",
+      "term": "AAA (Authentication, Authorization, and Accounting)",
+      "definition": "Servers and protocols that do three jobs: prove a subject is who or what it claims to be, determine and enforce its rights, and track its use of resources.",
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["1.1.4"],
+      "reference": { "source": "certmaster", "section": "1.1.4", "title": "Access Control" }
+    },
+    {
+      "id": "s-u01-f017",
+      "term": "Authentication",
+      "definition": "Proving that a subject, whether a person or a system, is who or what it claims to be when it attempts to access a resource.",
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["1.1.4"],
+      "reference": { "source": "certmaster", "section": "1.1.4", "title": "Access Control" }
+    },
+    {
+      "id": "s-u01-f018",
+      "term": "Authorization",
+      "definition": "Determining what rights a subject should have on each resource and enforcing them, so each action is allowed or denied.",
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["1.1.4"],
+      "reference": { "source": "certmaster", "section": "1.1.4", "title": "Access Control" }
+    },
+    {
+      "id": "s-u01-f019",
+      "term": "Accounting",
+      "definition": "Tracking a subject's authorized use of resources and rights, and alerting when unauthorized use is detected or attempted.",
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["1.1.4"],
+      "reference": { "source": "certmaster", "section": "1.1.4", "title": "Access Control" }
+    },
+    {
+      "id": "s-u01-f020",
+      "term": "Authenticating people",
+      "definition": "Proving that human users, not computers, are who they claim to be, for example with a password.",
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["1.1.4"],
+      "reference": { "source": "certmaster", "section": "1.1.4", "title": "Access Control" }
+    },
+    {
+      "id": "s-u01-f021",
+      "term": "Authenticating systems",
+      "definition": "Proving that computers, not human users, are what they claim to be, for example with a token such as a digital certificate.",
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["1.1.4"],
+      "reference": { "source": "certmaster", "section": "1.1.4", "title": "Access Control" }
+    },
+    {
+      "id": "s-u01-f022",
+      "term": "Authorization models",
+      "definition": "Ways to grant rights, such as discretionary (the object owner allocates them) or mandatory (system-enforced rules preset them and no user can change them).",
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["1.1.4"],
+      "reference": { "source": "certmaster", "section": "1.1.4", "title": "Access Control" }
+    },
+    {
+      "id": "s-u01-f023",
+      "term": "Gap analysis",
+      "definition": "A process that identifies how an organization's security systems deviate from those required or recommended by a framework.",
+      "objectives": ["1.2", "1.2.d"],
+      "units": ["1.1.3"],
+      "reference": { "source": "certmaster", "section": "1.1.3", "title": "Gap Analysis" }
+    }
+  ]
+}
