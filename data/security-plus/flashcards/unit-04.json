@@ -1,0 +1,310 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-04", "title": "Unit 4.0 Implement Identity and Access Management", "reviewed": false, "notes": "Needs revision: written hands-off; Mr. Flauto has not checked it yet." },
+  "flashcards": [
+    {
+      "id": "s-u04-f001",
+      "term": "Provisioning/de-provisioning user accounts",
+      "definition": "Setting up a worker's account by a standard procedure, then removing its access rights when the job or project ends.",
+      "objectives": ["4.6", "4.6.a"],
+      "units": ["4.2.5"],
+      "reference": { "source": "certmaster", "section": "4.2.5", "title": "User Account Provisioning" }
+    },
+    {
+      "id": "s-u04-f002",
+      "term": "Permission assignments and implications",
+      "definition": "Giving each account its rights, and the effects: too few mean support calls and less work done; too many raise the risk of a data breach.",
+      "objectives": ["4.6", "4.6.b"],
+      "units": ["4.2.4"],
+      "reference": { "source": "certmaster", "section": "4.2.4", "title": "Least Privilege Permission Assignments" }
+    },
+    {
+      "id": "s-u04-f003",
+      "term": "Identity proofing",
+      "definition": "Checking a new user's official documents and records to confirm who they are before giving them an account.",
+      "objectives": ["4.6", "4.6.c"],
+      "units": ["4.2.5"],
+      "reference": { "source": "certmaster", "section": "4.2.5", "title": "User Account Provisioning" }
+    },
+    {
+      "id": "s-u04-f004",
+      "term": "Federation",
+      "definition": "One organization trusts the accounts that another one manages, so people can sign in with a login they already have somewhere else.",
+      "objectives": ["4.6", "4.6.d"],
+      "units": ["4.3.5"],
+      "reference": { "source": "certmaster", "section": "4.3.5", "title": "Federation" }
+    },
+    {
+      "id": "s-u04-f005",
+      "term": "SSO (single sign-on)",
+      "definition": "Lets a user log in to one system and then use the others connected to it without entering credentials again.",
+      "objectives": ["4.6", "4.6.e"],
+      "units": ["4.3.3"],
+      "reference": { "source": "certmaster", "section": "4.3.3", "title": "Single Sign-on Authentication" }
+    },
+    {
+      "id": "s-u04-f006",
+      "term": "LDAP (Lightweight Directory Access Protocol)",
+      "definition": "The protocol behind most systems that store details about a network's users, computers, groups, and services.",
+      "objectives": ["4.6", "4.6.e"],
+      "units": ["4.3.2"],
+      "reference": { "source": "certmaster", "section": "4.3.2", "title": "Directory Services" }
+    },
+    {
+      "id": "s-u04-f007",
+      "term": "OAuth (Open Authorization)",
+      "definition": "The protocol that lets a user give an app or site access to part of their account at another site, without sharing the password.",
+      "objectives": ["4.6", "4.6.e"],
+      "units": ["4.3.7"],
+      "reference": { "source": "certmaster", "section": "4.3.7", "title": "Open Authorization" }
+    },
+    {
+      "id": "s-u04-f008",
+      "term": "SAML (Security Assertion Markup Language)",
+      "definition": "The protocol that passes signed XML statements about who a user is from the identity provider to the service the user wants to use.",
+      "objectives": ["4.6", "4.6.e"],
+      "units": ["4.3.6"],
+      "reference": { "source": "certmaster", "section": "4.3.6", "title": "Security Assertion Markup Language" }
+    },
+    {
+      "id": "s-u04-f009",
+      "term": "Interoperability (identity management)",
+      "definition": "The ability of systems from different makers to work together when users sign in, because they follow the same standard protocols.",
+      "objectives": ["4.6", "4.6.f"],
+      "units": ["4.3.5", "4.3.2"],
+      "reference": { "source": "certmaster", "section": "4.3.5", "title": "Federation" }
+    },
+    {
+      "id": "s-u04-f010",
+      "term": "Attestation (identity management)",
+      "definition": "How a security key or other sign-in device proves its brand and model to a site when it is registered, so the site can trust it.",
+      "objectives": ["4.6", "4.6.g"],
+      "units": ["4.1.8"],
+      "reference": { "source": "certmaster", "section": "4.1.8", "title": "Passwordless Authentication" }
+    },
+    {
+      "id": "s-u04-f011",
+      "term": "Mandatory access control (MAC)",
+      "definition": "The model that gives each file a label, such as Secret, and each user a clearance level, under set rules that no user can change.",
+      "objectives": ["4.6", "4.6.h"],
+      "units": ["4.2.1"],
+      "reference": { "source": "certmaster", "section": "4.2.1", "title": "Discretionary and Mandatory Access Control" }
+    },
+    {
+      "id": "s-u04-f012",
+      "term": "Discretionary access control (DAC)",
+      "definition": "The model in which the owner of each file decides who else may use it. It is the most flexible kind, but also the weakest.",
+      "objectives": ["4.6", "4.6.h"],
+      "units": ["4.2.1"],
+      "reference": { "source": "certmaster", "section": "4.2.1", "title": "Discretionary and Mandatory Access Control" }
+    },
+    {
+      "id": "s-u04-f013",
+      "term": "Role-based access control (RBAC)",
+      "definition": "The model that groups the rights each job needs into a set; users get them by being assigned to that set, not directly.",
+      "objectives": ["4.6", "4.6.h"],
+      "units": ["4.2.2"],
+      "reference": { "source": "certmaster", "section": "4.2.2", "title": "Role- and Attribute-Based Access Control" }
+    },
+    {
+      "id": "s-u04-f014",
+      "term": "Rule-based access control",
+      "definition": "Any model in which conditions enforced by the system, not a user's choice, decide who may use what.",
+      "objectives": ["4.6", "4.6.h"],
+      "units": ["4.2.3"],
+      "reference": { "source": "certmaster", "section": "4.2.3", "title": "Rule-Based Access Control" }
+    },
+    {
+      "id": "s-u04-f015",
+      "term": "Attribute-based access control (ABAC)",
+      "definition": "The most fine-grained model: it weighs many facts together, such as the user's group, the file, the device's OS, and the IP address.",
+      "objectives": ["4.6", "4.6.h"],
+      "units": ["4.2.2"],
+      "reference": { "source": "certmaster", "section": "4.2.2", "title": "Role- and Attribute-Based Access Control" }
+    },
+    {
+      "id": "s-u04-f016",
+      "term": "Time-of-day restrictions",
+      "definition": "A policy that sets the hours when an account may log in; it controls when, not from where or for how long.",
+      "objectives": ["4.6", "4.6.h"],
+      "units": ["4.2.7"],
+      "reference": { "source": "certmaster", "section": "4.2.7", "title": "Account Restrictions" }
+    },
+    {
+      "id": "s-u04-f017",
+      "term": "Multifactor authentication (MFA)",
+      "definition": "Signing in with two or more different kinds of proof; a PIN plus a date of birth does not count, since both come from memory.",
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.4"],
+      "reference": { "source": "certmaster", "section": "4.1.4", "title": "Multifactor Authentication" }
+    },
+    {
+      "id": "s-u04-f018",
+      "term": "Two-factor authentication (2FA)",
+      "definition": "Signing in with a pair of proofs of different kinds, no more and no less, such as a password plus a smart card.",
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.4"],
+      "reference": { "source": "certmaster", "section": "4.1.4", "title": "Multifactor Authentication" }
+    },
+    {
+      "id": "s-u04-f019",
+      "term": "Something you know",
+      "definition": "The authentication factor that is a secret kept in the user's memory, such as a password, a passphrase, or a PIN.",
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.1"],
+      "reference": { "source": "certmaster", "section": "4.1.1", "title": "Authentication Design" }
+    },
+    {
+      "id": "s-u04-f020",
+      "term": "Something you have",
+      "definition": "The authentication factor that is an item only the user carries, such as a key fob, a smart card, or a phone that makes sign-in codes.",
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.4"],
+      "reference": { "source": "certmaster", "section": "4.1.4", "title": "Multifactor Authentication" }
+    },
+    {
+      "id": "s-u04-f021",
+      "term": "Something you are",
+      "definition": "The authentication factor that comes from the user's own body or movements, such as a fingerprint, face scan, or way of walking.",
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.4"],
+      "reference": { "source": "certmaster", "section": "4.1.4", "title": "Multifactor Authentication" }
+    },
+    {
+      "id": "s-u04-f022",
+      "term": "Somewhere you are",
+      "definition": "The authentication factor that checks location, such as by IP address, so a correct login from an unexpected country can still be refused.",
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.4"],
+      "reference": { "source": "certmaster", "section": "4.1.4", "title": "Multifactor Authentication" }
+    },
+    {
+      "id": "s-u04-f023",
+      "term": "Biometrics",
+      "definition": "Scanning a fingerprint, face, or other body trait at sign-in and comparing the scan with a template made when the user enrolled.",
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.5"],
+      "reference": { "source": "certmaster", "section": "4.1.5", "title": "Biometric Authentication" }
+    },
+    {
+      "id": "s-u04-f024",
+      "term": "Hard authentication tokens",
+      "definition": "Sign-in codes or digital signatures made inside a secure chip on a device the user carries, such as a fob that shows a one-time code.",
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.6"],
+      "reference": { "source": "certmaster", "section": "4.1.6", "title": "Hard Authentication Tokens" }
+    },
+    {
+      "id": "s-u04-f025",
+      "term": "Smart card",
+      "definition": "A sign-in device that holds its owner's certificate and private key, unlocks with a PIN, and is put into or held near a reader.",
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.6"],
+      "reference": { "source": "certmaster", "section": "4.1.6", "title": "Hard Authentication Tokens" }
+    },
+    {
+      "id": "s-u04-f026",
+      "term": "Soft authentication tokens",
+      "definition": "One-time sign-in codes with no special device to carry: sent to the user by text or email, or made by an app on a phone.",
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.7"],
+      "reference": { "source": "certmaster", "section": "4.1.7", "title": "Soft Authentication Tokens" }
+    },
+    {
+      "id": "s-u04-f027",
+      "term": "Security keys",
+      "definition": "Portable sign-in devices with a USB or NFC connection that the user activates by pressing a button or scanning a fingerprint.",
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.6"],
+      "reference": { "source": "certmaster", "section": "4.1.6", "title": "Hard Authentication Tokens" }
+    },
+    {
+      "id": "s-u04-f028",
+      "term": "Password length",
+      "definition": "The account policy that sets the fewest characters a password may have, and sometimes the most, whatever kinds they are.",
+      "objectives": ["4.6", "4.6.j"],
+      "units": ["4.1.2"],
+      "reference": { "source": "certmaster", "section": "4.1.2", "title": "Password Concepts" }
+    },
+    {
+      "id": "s-u04-f029",
+      "term": "Password complexity",
+      "definition": "The account policy that makes a password mix uppercase and lowercase letters, numbers, and symbols, and leave out the username.",
+      "objectives": ["4.6", "4.6.j"],
+      "units": ["4.1.2"],
+      "reference": { "source": "certmaster", "section": "4.1.2", "title": "Password Concepts" }
+    },
+    {
+      "id": "s-u04-f030",
+      "term": "Password reuse",
+      "definition": "The account policy on going back to an old password: the system remembers a set number of earlier ones and refuses them.",
+      "objectives": ["4.6", "4.6.j"],
+      "units": ["4.1.2"],
+      "reference": { "source": "certmaster", "section": "4.1.2", "title": "Password Concepts" }
+    },
+    {
+      "id": "s-u04-f031",
+      "term": "Password expiration",
+      "definition": "An end date for a password: after it, the password no longer signs the user in at all, so the account is in effect disabled.",
+      "objectives": ["4.6", "4.6.j"],
+      "units": ["4.1.2"],
+      "reference": { "source": "certmaster", "section": "4.1.2", "title": "Password Concepts" }
+    },
+    {
+      "id": "s-u04-f032",
+      "term": "Password age",
+      "definition": "A limit on how old a password may get: after a set number of days, the user can still sign in but must pick a new one at once.",
+      "objectives": ["4.6", "4.6.j"],
+      "units": ["4.1.2"],
+      "reference": { "source": "certmaster", "section": "4.1.2", "title": "Password Concepts" }
+    },
+    {
+      "id": "s-u04-f033",
+      "term": "Password managers",
+      "definition": "Apps that create a random password for each of a user's sites and store them all behind one master password.",
+      "objectives": ["4.6", "4.6.j"],
+      "units": ["4.1.3"],
+      "reference": { "source": "certmaster", "section": "4.1.3", "title": "Password Managers" }
+    },
+    {
+      "id": "s-u04-f034",
+      "term": "Passwordless authentication",
+      "definition": "Signing in with a key pair: the user's device holds the private key, the site keeps only the public one, and no memorized secret is sent.",
+      "objectives": ["4.6", "4.6.j"],
+      "units": ["4.1.8"],
+      "reference": { "source": "certmaster", "section": "4.1.8", "title": "Passwordless Authentication" }
+    },
+    {
+      "id": "s-u04-f035",
+      "term": "Privileged access management tools",
+      "definition": "Controls that protect administrator accounts: they list each one, show how it is used, and guard the credentials that open it.",
+      "objectives": ["4.6", "4.6.k"],
+      "units": ["4.2.8"],
+      "reference": { "source": "certmaster", "section": "4.2.8", "title": "Privileged Access Management" }
+    },
+    {
+      "id": "s-u04-f036",
+      "term": "Just-in-time permissions",
+      "definition": "Administrator rights that are not given at login: the user must ask for them, and they are granted only for a limited period.",
+      "objectives": ["4.6", "4.6.k"],
+      "units": ["4.2.8"],
+      "reference": { "source": "certmaster", "section": "4.2.8", "title": "Privileged Access Management" }
+    },
+    {
+      "id": "s-u04-f037",
+      "term": "Password vaulting",
+      "definition": "A privileged account is kept in a repository; an administrator checks it out for a limited time and must log the reason.",
+      "objectives": ["4.6", "4.6.k"],
+      "units": ["4.2.8"],
+      "reference": { "source": "certmaster", "section": "4.2.8", "title": "Privileged Access Management" }
+    },
+    {
+      "id": "s-u04-f038",
+      "term": "Ephemeral credentials",
+      "definition": "An account that the system creates or turns on for one administrative task, then deletes or turns off as soon as the task is done.",
+      "objectives": ["4.6", "4.6.k"],
+      "units": ["4.2.8"],
+      "reference": { "source": "certmaster", "section": "4.2.8", "title": "Privileged Access Management" }
+    }
+  ]
+}

@@ -1,0 +1,1558 @@
+{
+  "$schema": "../../../schemas/question-pack.schema.json",
+  "pack": { "id": "unit-04", "title": "Unit 4.0 Implement Identity and Access Management", "reviewed": false, "notes": "Needs revision: written hands-off; Mr. Flauto has not checked it yet." },
+  "questions": [
+    {
+      "id": "s-u04-q001",
+      "stem": "A burn center now requires multifactor authentication for every app. Based on the sign-in steps shown, which of the following apps does NOT meet this rule?",
+      "exhibit": { "type": "text", "text": "Call log\n  1 Face scan\n  2 PIN\nCase files\n  1 Password\n  2 Key fob code\nDrug list\n  1 Passphrase\n  2 PIN\nSchedule\n  1 Smart card\n  2 Fingerprint" },
+      "choices": [
+        { "id": "a", "text": "Call log" },
+        { "id": "b", "text": "Case files" },
+        { "id": "c", "text": "Schedule" },
+        { "id": "d", "text": "Drug list" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.4",
+        "title": "Multifactor Authentication",
+        "quote": "",
+        "find": "but it is not multifactor"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A54" }
+    },
+    {
+      "id": "s-u04-q002",
+      "stem": "The control room at an oil refinery opens with a fingerprint scan. Which of the following should be added at the door to get two-factor authentication without giving the staff anything to carry?",
+      "choices": [
+        { "id": "a", "text": "A camera that scans faces" },
+        { "id": "b", "text": "A reader that accepts smart cards" },
+        { "id": "c", "text": "A keypad that accepts key fob codes" },
+        { "id": "d", "text": "A keypad that accepts each worker's PIN" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.4",
+        "title": "Multifactor Authentication",
+        "quote": "",
+        "find": "such as a password or PIN"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B24" }
+    },
+    {
+      "id": "s-u04-q003",
+      "stem": "A new analyst says that a code typed from a key fob is \"something you know,\" just like the password typed before it. Which of the following BEST explains why the code is \"something you have\" instead?",
+      "choices": [
+        { "id": "a", "text": "It is typed as a second step, after a password" },
+        { "id": "b", "text": "It can be read only from that one fob" },
+        { "id": "c", "text": "It is a number that the worker did not choose" },
+        { "id": "d", "text": "It comes from a fob that the company owns" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.4",
+        "title": "Multifactor Authentication",
+        "quote": "",
+        "find": "the account holder possesses something that"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B48" }
+    },
+    {
+      "id": "s-u04-q004",
+      "stem": "Workers at an organ donor registry sign in with only a password, and an auditor recommends adding an ownership factor. Which of the following would do that?",
+      "choices": [
+        { "id": "a", "text": "An app on each phone that fills in passwords" },
+        { "id": "b", "text": "An app on each phone that makes one-time codes" },
+        { "id": "c", "text": "A camera on each laptop that scans faces" },
+        { "id": "d", "text": "A check that each laptop is on the office Wi-Fi" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.4",
+        "title": "Multifactor Authentication",
+        "quote": "",
+        "find": "smartphone that can generate or receive"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q814" }
+    },
+    {
+      "id": "s-u04-q005",
+      "stem": "An operator signs in to a geothermal plant's control system with the steps shown. Which of the following steps uses the \"something you know\" factor?",
+      "exhibit": { "type": "text", "text": "1. Clicks a user name\n2. Types a passphrase\n3. Taps a smart card\n4. Scans a thumb" },
+      "choices": [
+        { "id": "a", "text": "Step 1" },
+        { "id": "b", "text": "Step 2" },
+        { "id": "c", "text": "Step 3" },
+        { "id": "d", "text": "Step 4" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.1",
+        "title": "Authentication Design",
+        "quote": "",
+        "find": "but the password must be known"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q813" }
+    },
+    {
+      "id": "s-u04-q006",
+      "stem": "Each tablet at a nuclear power plant learns how its user walks, and it locks itself when someone who walks differently takes it away. Which of the following authentication factors is this an example of?",
+      "choices": [
+        { "id": "a", "text": "Something you know" },
+        { "id": "b", "text": "Somewhere you are" },
+        { "id": "c", "text": "Something you are" },
+        { "id": "d", "text": "Something you have" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.4",
+        "title": "Multifactor Authentication",
+        "quote": "",
+        "find": "such as the way someone moves"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C10" }
+    },
+    {
+      "id": "s-u04-q007",
+      "stem": "An app accepts the right password from any PC, but only while that PC is plugged into one of four switch ports. Which of the following factors does the port check add?",
+      "choices": [
+        { "id": "a", "text": "Somewhere you are" },
+        { "id": "b", "text": "Something you have" },
+        { "id": "c", "text": "Something you know" },
+        { "id": "d", "text": "Something you are" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.4",
+        "title": "Multifactor Authentication",
+        "quote": "",
+        "find": "the physical port location"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q816" }
+    },
+    {
+      "id": "s-u04-q008",
+      "stem": "No one on a volunteer medical team can sign in to its patient records app from an earthquake zone overseas, day or night, yet the same passwords work once the team is home. Which of the following checks MOST likely refused the team?",
+      "choices": [
+        { "id": "a", "text": "A check of each account's allowed hours" },
+        { "id": "b", "text": "A check of each user's IP address" },
+        { "id": "c", "text": "A check of each password's age" },
+        { "id": "d", "text": "A check of each account's expiration date" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.4",
+        "title": "Multifactor Authentication",
+        "quote": "",
+        "find": "their IP address shows them to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q6" }
+    },
+    {
+      "id": "s-u04-q009",
+      "stem": "The passwords of a cancer research center's staff are for sale online, and all of them still work. Which of the following would keep a buyer in another country from using them?",
+      "choices": [
+        { "id": "a", "text": "Storing every password as a salted hash" },
+        { "id": "b", "text": "Asking for a key fob code after the password" },
+        { "id": "c", "text": "Raising the minimum length of new passwords" },
+        { "id": "d", "text": "Accepting sign-ins only from the internal network" },
+        { "id": "e", "text": "Ending each session after 15 idle minutes" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.4",
+        "title": "Multifactor Authentication",
+        "quote": "",
+        "find": "Other types of authentication factor"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q8" }
+    },
+    {
+      "id": "s-u04-q010",
+      "stem": "The sign-in page always refuses the TOTP codes from one worker's phone, although the authenticator app was set up correctly and coworkers' codes work. Which of the following should a technician check FIRST on the phone?",
+      "choices": [
+        { "id": "a", "text": "Its clock setting" },
+        { "id": "b", "text": "Its signal strength" },
+        { "id": "c", "text": "Its location service" },
+        { "id": "d", "text": "Its screen lock" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.6",
+        "title": "Hard Authentication Tokens",
+        "quote": "",
+        "find": "such as a timestamp (TOTP)"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 4.1.6 (time seed of a one-time code)" }
+    },
+    {
+      "id": "s-u04-q011",
+      "stem": "Some nurses at a kidney clinic will not enroll in its new fingerprint door system, because they worry that pictures of their fingers could be stolen from it. Which of the following is MOST likely true of the system?",
+      "choices": [
+        { "id": "a", "text": "It encrypts each picture before saving it" },
+        { "id": "b", "text": "It saves a digital certificate, not a picture" },
+        { "id": "c", "text": "It saves a mathematical template, not a picture" },
+        { "id": "d", "text": "It saves each picture without the nurse's name" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.5",
+        "title": "Biometric Authentication",
+        "quote": "",
+        "find": "The template is a mathematical representation"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 4.0 Q25" }
+    },
+    {
+      "id": "s-u04-q012",
+      "stem": "A security manager wants a sign-in method that workers cannot forget, lose, or lend to someone else. Which of the following problems should the manager plan for with this method?",
+      "choices": [
+        { "id": "a", "text": "Some workers may pick a secret that is easy to guess" },
+        { "id": "b", "text": "Some workers may have their codes intercepted" },
+        { "id": "c", "text": "Some workers may let their certificates expire" },
+        { "id": "d", "text": "Some workers may be unable to use a scanner" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.5",
+        "title": "Biometric Authentication",
+        "quote": "",
+        "find": "inaccessible to those with disabilities"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q810" }
+    },
+    {
+      "id": "s-u04-q013",
+      "stem": "The table shown gives the false acceptance rate (FAR) and false rejection rate (FRR) of four settings for a disease research lab's fingerprint reader. Which of the following settings is BEST if the scientists are willing to scan a finger twice?",
+      "exhibit": { "type": "text", "text": "Setting  FAR    FRR\n1        0.01%  6.0%\n2        0.30%  3.0%\n3        2.00%  0.4%\n4        4.00%  0.1%" },
+      "choices": [
+        { "id": "a", "text": "Setting 1" },
+        { "id": "b", "text": "Setting 2" },
+        { "id": "c", "text": "Setting 3" },
+        { "id": "d", "text": "Setting 4" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.5",
+        "title": "Biometric Authentication",
+        "quote": "",
+        "find": "but false acceptance can lead to"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 4.0 (Harder) Q16" }
+    },
+    {
+      "id": "s-u04-q014",
+      "stem": "At a beach lifeguard service, the second sign-in step must work over USB on the office PCs and over NFC on the tablets in the towers. Which of the following would meet both needs?",
+      "choices": [
+        { "id": "a", "text": "An authenticator app" },
+        { "id": "b", "text": "A one-time password fob" },
+        { "id": "c", "text": "A security key" },
+        { "id": "d", "text": "An emailed code" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.6",
+        "title": "Hard Authentication Tokens",
+        "quote": "",
+        "find": "such as USB or NFC"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q812" }
+    },
+    {
+      "id": "s-u04-q015",
+      "stem": "Operators at a hydroelectric dam type a password on PCs that are sealed in cabinets, with only a screen and a keyboard within reach. Which of the following could they use there as a second factor?",
+      "choices": [
+        { "id": "a", "text": "A PIN that staff memorize" },
+        { "id": "b", "text": "A fob that shows one-time codes" },
+        { "id": "c", "text": "A smart card that holds a certificate" },
+        { "id": "d", "text": "A security key that staff must touch" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.6",
+        "title": "Hard Authentication Tokens",
+        "quote": "",
+        "find": "does not need an interface to"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 4.0 Q34" }
+    },
+    {
+      "id": "s-u04-q016",
+      "stem": "An attacker has been reading the one-time codes that a fire department texts to its firefighters' smartphones. Which of the following is the BEST fix that needs no new devices?",
+      "choices": [
+        { "id": "a", "text": "Email the codes to the phones instead" },
+        { "id": "b", "text": "Give out key fobs that show the codes" },
+        { "id": "c", "text": "Have an app on each phone make the codes" },
+        { "id": "d", "text": "Text longer codes that are harder to guess" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.7",
+        "title": "Soft Authentication Tokens",
+        "quote": "",
+        "find": "less risk of interception than with"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 4.0 (Harder) Q26" }
+    },
+    {
+      "id": "s-u04-q017",
+      "stem": "Malware on several workers' phones copied one-time codes out of an authenticator app. Which of the following replacements would BEST keep malware away from the codes?",
+      "choices": [
+        { "id": "a", "text": "Authenticator apps on work PCs" },
+        { "id": "b", "text": "One-time codes sent by email" },
+        { "id": "c", "text": "One-time codes sent by text message" },
+        { "id": "d", "text": "Hard authentication tokens" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.6",
+        "title": "Hard Authentication Tokens",
+        "quote": "",
+        "find": "generated within a secure cryptoprocessor"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 4.0 (Harder) Q15" }
+    },
+    {
+      "id": "s-u04-q018",
+      "stem": "A visitor finds a worker's smart card in a company's parking garage and puts it into the card reader of a PC in an empty office. Which of the following is MOST likely to keep the visitor from signing in?",
+      "choices": [
+        { "id": "a", "text": "The card works only after the worker's PIN is typed" },
+        { "id": "b", "text": "The card holds a certificate with the worker's name" },
+        { "id": "c", "text": "The card signs each login with its own private key" },
+        { "id": "d", "text": "The card must be placed in a reader or held near one" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.6", "4.6.i"],
+      "units": ["4.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.6",
+        "title": "Hard Authentication Tokens",
+        "quote": "",
+        "find": "used to activate the card"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C17" }
+    },
+    {
+      "id": "s-u04-q019",
+      "stem": "A smoothie shop manager tries to set the new password shown, but the system refuses it. Which of the following settings is the reason?",
+      "exhibit": { "type": "text", "text": "SYSTEM RULES\n 10 characters or more\n 3 kinds of characters\n Last 4 not allowed\n Good for 60 days\n\nCURRENT PASSWORD\n Kiwi#Pie2026\nNEW PASSWORD\n Kiwi#Pie7" },
+      "choices": [
+        { "id": "a", "text": "Age" },
+        { "id": "b", "text": "Reuse" },
+        { "id": "c", "text": "Length" },
+        { "id": "d", "text": "Complexity" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.6", "4.6.j"],
+      "units": ["4.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.2",
+        "title": "Password Concepts",
+        "quote": "",
+        "find": "enforces a minimum length for passwords"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q830" }
+    },
+    {
+      "id": "s-u04-q020",
+      "stem": "A department store already requires passwords of at least 16 characters, but an audit still cracks 60 of them, each a phone number and a birthday typed as one long number. Which of the following settings should the store turn on to refuse passwords like these?",
+      "choices": [
+        { "id": "a", "text": "Complexity" },
+        { "id": "b", "text": "Minimum age" },
+        { "id": "c", "text": "Password history" },
+        { "id": "d", "text": "Minimum length" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.6", "4.6.j"],
+      "units": ["4.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.2",
+        "title": "Password Concepts",
+        "quote": "",
+        "find": "at least eight uppercase/lowercase alphanumeric"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B65" }
+    },
+    {
+      "id": "s-u04-q021",
+      "stem": "To test a new password policy, an administrator tries the same password on two brand-new accounts and gets the results shown. Which of the following caused the difference?",
+      "exhibit": { "type": "text", "text": "10:02\n User name: kiosk12\n Tried: kiosk12+Melon\n Result: Refused\n\n10:03\n User name: cook34\n Tried: kiosk12+Melon\n Result: Accepted" },
+      "choices": [
+        { "id": "a", "text": "An expiration rule" },
+        { "id": "b", "text": "A lockout rule" },
+        { "id": "c", "text": "A reuse rule" },
+        { "id": "d", "text": "A complexity rule" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.6", "4.6.j"],
+      "units": ["4.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.2",
+        "title": "Password Concepts",
+        "quote": "",
+        "find": "no use of a username"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q828" }
+    },
+    {
+      "id": "s-u04-q022",
+      "stem": "Fourteen months ago, the passwords of 300 pawn shop workers were posted online, and nobody noticed. Which of the following MOST likely explains why all of those passwords are useless today?",
+      "choices": [
+        { "id": "a", "text": "Password complexity" },
+        { "id": "b", "text": "Password age" },
+        { "id": "c", "text": "Password history" },
+        { "id": "d", "text": "Password length" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.6", "4.6.j"],
+      "units": ["4.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.2",
+        "title": "Password Concepts",
+        "quote": "",
+        "find": "select a new password after a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q833" }
+    },
+    {
+      "id": "s-u04-q023",
+      "stem": "A zip line guide's password is one day past its 60-day limit, and the schedule system still accepts it but demands a new one at once, while the payroll system refuses it. Which of the following does the payroll system use?",
+      "choices": [
+        { "id": "a", "text": "Password aging" },
+        { "id": "b", "text": "Password history" },
+        { "id": "c", "text": "Password expiration" },
+        { "id": "d", "text": "Minimum password age" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.6", "4.6.j"],
+      "units": ["4.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.2",
+        "title": "Password Concepts",
+        "quote": "",
+        "find": "sign in with the outdated password"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q827" }
+    },
+    {
+      "id": "s-u04-q024",
+      "stem": "After a loan company's password list was stolen, every worker had to choose a new password, yet a month later some of the stolen ones work again. Which of the following was MOST likely missing from the company's password policy?",
+      "choices": [
+        { "id": "a", "text": "A password history setting" },
+        { "id": "b", "text": "A password expiration date" },
+        { "id": "c", "text": "A minimum password length" },
+        { "id": "d", "text": "A password complexity rule" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.6", "4.6.j"],
+      "units": ["4.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.2",
+        "title": "Password Concepts",
+        "quote": "",
+        "find": "how many previous passwords are blocked"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q2" }
+    },
+    {
+      "id": "s-u04-q025",
+      "stem": "An employee still has last month's password, even after making the six changes shown. Which of the following would have refused every change after the first?",
+      "exhibit": { "type": "text", "text": "RULE\n Last 5 not allowed\n\nPASSWORD LOG: clerk7\n 08:01 Changed\n 08:02 Changed\n 08:02 Changed\n 08:03 Changed\n 08:04 Changed\n 08:05 Changed" },
+      "choices": [
+        { "id": "a", "text": "A maximum password age" },
+        { "id": "b", "text": "A longer password history" },
+        { "id": "c", "text": "A longer minimum length" },
+        { "id": "d", "text": "A minimum password age" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.6", "4.6.j"],
+      "units": ["4.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.2",
+        "title": "Password Concepts",
+        "quote": "",
+        "find": "prevents a user from quickly cycling"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 4.0 (Harder) Q33" }
+    },
+    {
+      "id": "s-u04-q026",
+      "stem": "The help desk at a donut shop chain resets passwords all day because workers forget their 12 random characters. Which of the following would BEST keep passwords strong but make them easier to remember?",
+      "choices": [
+        { "id": "a", "text": "Twelve digits picked by the worker" },
+        { "id": "b", "text": "A phrase made of five unrelated words" },
+        { "id": "c", "text": "Eight random letters, digits, and symbols" },
+        { "id": "d", "text": "A long word with symbols in place of some letters" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.6", "4.6.j"],
+      "units": ["4.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.1",
+        "title": "Authentication Design",
+        "quote": "",
+        "find": "a longer password composed of several"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 4.0 Q7" }
+    },
+    {
+      "id": "s-u04-q027",
+      "stem": "At home, many workers at a chain of gas stations use their company password for online stores too. Which of the following would BEST cut down on this?",
+      "choices": [
+        { "id": "a", "text": "Blocking shopping sites on the company's network" },
+        { "id": "b", "text": "Raising the password history setting from 5 to 24" },
+        { "id": "c", "text": "Training everyone on the company's password policy" },
+        { "id": "d", "text": "Requiring longer and more complex company passwords" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.6", "4.6.j"],
+      "units": ["4.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.2",
+        "title": "Password Concepts",
+        "quote": "",
+        "find": "only be policed by soft policies"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 4.1.2 (work password on other sites)" }
+    },
+    {
+      "id": "s-u04-q028",
+      "stem": "A company plans to give every worker a password manager. Which of the following audit findings would this help fix?",
+      "choices": [
+        { "id": "a", "text": "Workers who left can still sign in with a password" },
+        { "id": "b", "text": "The same password is used at many different sites" },
+        { "id": "c", "text": "One website stores its users' passwords in plaintext" },
+        { "id": "d", "text": "Workers' passwords open files that they do not need" },
+        { "id": "e", "text": "Many of the passwords are short and easy to guess" }
+      ],
+      "answer": ["b", "e"],
+      "objectives": ["4.6", "4.6.j"],
+      "units": ["4.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.3",
+        "title": "Password Managers",
+        "quote": "",
+        "find": "password manager generates a random password"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q829" }
+    },
+    {
+      "id": "s-u04-q029",
+      "stem": "A worker keeps the passwords for 60 websites in a password manager app. Which of the following should a security analyst check FIRST to protect all 60 accounts?",
+      "choices": [
+        { "id": "a", "text": "The strength of the password that opens the app" },
+        { "id": "b", "text": "The date when each website password last changed" },
+        { "id": "c", "text": "The number of devices that the app is installed on" },
+        { "id": "d", "text": "The number of websites that share one user name" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.6", "4.6.j"],
+      "units": ["4.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.3",
+        "title": "Password Managers",
+        "quote": "",
+        "find": "selection of a weak master password"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 4.0 Q22" }
+    },
+    {
+      "id": "s-u04-q030",
+      "stem": "A cabin rental company's booking site is going fully passwordless, and guests will sign in with a fingerprint on their phones. Which of the following should be the backup for a guest who loses a phone?",
+      "choices": [
+        { "id": "a", "text": "A passphrase that the guest made up earlier" },
+        { "id": "b", "text": "A security question that the guest set up earlier" },
+        { "id": "c", "text": "A password that the guest's browser saved earlier" },
+        { "id": "d", "text": "A security key that the guest registered earlier" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.6", "4.6.j"],
+      "units": ["4.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.8",
+        "title": "Passwordless Authentication",
+        "quote": "",
+        "find": "the whole authentication system no longer"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q826" }
+    },
+    {
+      "id": "s-u04-q031",
+      "stem": "An attacker copies the whole account database of an online music store whose customers use FIDO2 instead of passwords. Which of the following keeps the attacker out of the accounts?",
+      "choices": [
+        { "id": "a", "text": "Each private key in the copy is locked with a customer's PIN" },
+        { "id": "b", "text": "Each public key in the copy can only check signatures" },
+        { "id": "c", "text": "Each fingerprint template in the copy fits only one phone" },
+        { "id": "d", "text": "Each one-time code in the copy has already been used" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.6", "4.6.j"],
+      "units": ["4.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.8",
+        "title": "Passwordless Authentication",
+        "quote": "",
+        "find": "uses the public key to verify"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q9" }
+    },
+    {
+      "id": "s-u04-q032",
+      "stem": "A stock trading site will accept only three approved models of security key, and it must check the model when a customer registers one. Which of the following does the site need?",
+      "choices": [
+        { "id": "a", "text": "Federation" },
+        { "id": "b", "text": "Identity proofing" },
+        { "id": "c", "text": "Attestation" },
+        { "id": "d", "text": "Authorization" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.6", "4.6.g"],
+      "units": ["4.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.8",
+        "title": "Passwordless Authentication",
+        "quote": "",
+        "find": "is a known brand and model"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 4.1.8 (attestation at registration)" }
+    },
+    {
+      "id": "s-u04-q033",
+      "stem": "Two coworkers buy the same model of FIDO2 security key, and each registers one at the same website. Which of the following will MOST likely be the same for both?",
+      "choices": [
+        { "id": "a", "text": "The key used for attestation" },
+        { "id": "b", "text": "The private key for the website" },
+        { "id": "c", "text": "The public key for the website" },
+        { "id": "d", "text": "The signature sent at sign-in" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.6", "4.6.g"],
+      "units": ["4.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.1.8",
+        "title": "Passwordless Authentication",
+        "quote": "",
+        "find": "the attestation key is not unique"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 4.1.8 (attestation key is shared by a model)" }
+    },
+    {
+      "id": "s-u04-q034",
+      "stem": "A ship museum's server uses discretionary access control, and one of its files has the history shown. Which of the following will the server MOST likely stop?",
+      "exhibit": { "type": "text", "text": "File: sail-plans.pdf\nOwner: rsantos\n\n09:02 jpark, guide\n  open: refused\n09:05 rsantos, guide\n  gave jpark: open\n09:06 jpark, guide\n  open: allowed" },
+      "choices": [
+        { "id": "a", "text": "rsantos taking back the right given to jpark" },
+        { "id": "b", "text": "jpark giving a third guide the right to open it" },
+        { "id": "c", "text": "jpark opening the file again in the afternoon" },
+        { "id": "d", "text": "rsantos giving jpark the right to edit the file" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.6", "4.6.h"],
+      "units": ["4.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.1",
+        "title": "Discretionary and Mandatory Access Control",
+        "quote": "",
+        "find": "can modify its access control list"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A35" }
+    },
+    {
+      "id": "s-u04-q035",
+      "stem": "An administrator plans to use discretionary access control on a new file server. Which of the following needs would be the BEST reason to choose a different model?",
+      "choices": [
+        { "id": "a", "text": "Workers must be able to share files without an administrator" },
+        { "id": "b", "text": "Coworkers must be able to have different rights to one file" },
+        { "id": "c", "text": "Every file must have one person who is responsible for it" },
+        { "id": "d", "text": "One sharing policy must apply to every file that is saved" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.6", "4.6.h"],
+      "units": ["4.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.1",
+        "title": "Discretionary and Mandatory Access Control",
+        "quote": "",
+        "find": "the most difficult to enforce"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 4.0 (Harder) Q40" }
+    },
+    {
+      "id": "s-u04-q036",
+      "stem": "Four users each ask to read a file on a radar station's server, which uses mandatory access control. Based on the levels shown, which of the following requests will the server refuse?",
+      "exhibit": { "type": "text", "text": "Request 1\n User: Top Secret\n File: Confidential\nRequest 2\n User: Secret\n File: Secret\nRequest 3\n User: Confidential\n File: Secret\nRequest 4\n User: Secret\n File: Confidential" },
+      "choices": [
+        { "id": "a", "text": "Request 1" },
+        { "id": "b", "text": "Request 2" },
+        { "id": "c", "text": "Request 3" },
+        { "id": "d", "text": "Request 4" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.6", "4.6.h"],
+      "units": ["4.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.1",
+        "title": "Discretionary and Mandatory Access Control",
+        "quote": "",
+        "find": "permitted to read objects classified at"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 4.0 (Harder) Q41" }
+    },
+    {
+      "id": "s-u04-q037",
+      "stem": "After a server is switched to mandatory access control, the old files open as expected, but nobody can open a file added today. Which of the following does the new file MOST likely lack?",
+      "choices": [
+        { "id": "a", "text": "A label that shows its classification" },
+        { "id": "b", "text": "A role that holds rights to it" },
+        { "id": "c", "text": "An owner who can share it" },
+        { "id": "d", "text": "A set of hours when it can be opened" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.6", "4.6.h"],
+      "units": ["4.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.1",
+        "title": "Discretionary and Mandatory Access Control",
+        "quote": "",
+        "find": "object is given a classification label"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B82" }
+    },
+    {
+      "id": "s-u04-q038",
+      "stem": "A patrol boat's engine plan and four sailors have the levels and compartments shown. Under mandatory access control, which of the following users can read the plan?",
+      "exhibit": { "type": "text", "text": "Level / compartment\n\nEngine plan\n  Secret / Fuel\nakim\n  Top Secret / Radio\nkbell\n  Secret / Fuel\nmdiaz\n  Confidential / Fuel\nrcho\n  Top Secret / Fuel" },
+      "choices": [
+        { "id": "a", "text": "kbell only" },
+        { "id": "b", "text": "kbell and rcho" },
+        { "id": "c", "text": "akim, kbell, and rcho" },
+        { "id": "d", "text": "kbell, mdiaz, and rcho" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.6", "4.6.h"],
+      "units": ["4.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.1",
+        "title": "Discretionary and Mandatory Access Control",
+        "quote": "",
+        "find": "subjects with Secret and HR clearance"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q11" }
+    },
+    {
+      "id": "s-u04-q039",
+      "stem": "Each summer, a national park hires 90 people to sell tickets, clear trails, or lead tours, and everyone who does the same work needs the same access. Which of the following access control models would BEST let IT set up three sets of rights instead of 90?",
+      "choices": [
+        { "id": "a", "text": "Discretionary" },
+        { "id": "b", "text": "Attribute-based" },
+        { "id": "c", "text": "Role-based" },
+        { "id": "d", "text": "Mandatory" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.6", "4.6.h"],
+      "units": ["4.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.2",
+        "title": "Role- and Attribute-Based Access Control",
+        "quote": "",
+        "find": "tasks that an employee or service"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q12" }
+    },
+    {
+      "id": "s-u04-q040",
+      "stem": "One of the six drivers at a food pantry takes over as its bookkeeper on Monday. Under role-based access control, which of the following should an administrator change?",
+      "choices": [
+        { "id": "a", "text": "The role that the worker's account is assigned to" },
+        { "id": "b", "text": "The rights that come with the driver role" },
+        { "id": "c", "text": "The rights granted directly to the worker's account" },
+        { "id": "d", "text": "The access list of each file the bookkeeper uses" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.6", "4.6.h"],
+      "units": ["4.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.2",
+        "title": "Role- and Attribute-Based Access Control",
+        "quote": "",
+        "find": "being assigned to a role"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 4.0 (Harder) Q51" }
+    },
+    {
+      "id": "s-u04-q041",
+      "stem": "The accounts of a robotics league's 300 members need the same rights to six folders, and both the members and the rights change every few weeks. Which of the following would BEST keep these rights up to date and still show who did what?",
+      "choices": [
+        { "id": "a", "text": "Copy the rights of one member's account to each new account" },
+        { "id": "b", "text": "Add each member's account to the access list of every folder" },
+        { "id": "c", "text": "Give the rights to one account that all of the members share" },
+        { "id": "d", "text": "Give the rights to one security group that the members are in" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.6", "4.6.b"],
+      "units": ["4.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.2",
+        "title": "Role- and Attribute-Based Access Control",
+        "quote": "",
+        "find": "Rather than assigning rights directly"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q15" }
+    },
+    {
+      "id": "s-u04-q042",
+      "stem": "A technician at a cargo ship company adds user crew09 to the Engine group to stop the user from deleting files. Based on the list shown, which of the following can crew09 do in the folder now?",
+      "exhibit": { "type": "text", "text": "Folder: Repair logs\nDeck      Read\nEngine    Read, Write\nOffice    Read, Delete\nCaptains  Full control\n\nUser: crew09\nGroups: Office, Engine" },
+      "choices": [
+        { "id": "a", "text": "Read files only" },
+        { "id": "b", "text": "Read and write files only" },
+        { "id": "c", "text": "Read and delete files only" },
+        { "id": "d", "text": "Read, write, and delete files" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.6", "4.6.b"],
+      "units": ["4.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.2",
+        "title": "Role- and Attribute-Based Access Control",
+        "quote": "",
+        "find": "member of multiple groups"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 4.2.2 (rights from two groups)" }
+    },
+    {
+      "id": "s-u04-q043",
+      "stem": "An inspector can open a report on a Windows PC at the office, but not on a Linux PC there or on any PC at a hotel. Which of the following access control models is the office MOST likely using?",
+      "choices": [
+        { "id": "a", "text": "Role-based" },
+        { "id": "b", "text": "Mandatory" },
+        { "id": "c", "text": "Discretionary" },
+        { "id": "d", "text": "Attribute-based" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.6", "4.6.h"],
+      "units": ["4.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.2",
+        "title": "Role- and Attribute-Based Access Control",
+        "quote": "",
+        "find": "attributes could include information about the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q802" }
+    },
+    {
+      "id": "s-u04-q044",
+      "stem": "Staff at a charter school get their access through role-based access control. Which of the following new rules would need attribute-based access control instead?",
+      "choices": [
+        { "id": "a", "text": "Coaches may open health forms, but only for their own players and on an encrypted tablet" },
+        { "id": "b", "text": "Technicians may open the repair records of every tablet, but they may not open grades" },
+        { "id": "c", "text": "Substitute teachers may open lesson plans, but they may not open health forms" },
+        { "id": "d", "text": "Counselors may open the grades and health forms of all students, but only to read them" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.6", "4.6.h"],
+      "units": ["4.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.2",
+        "title": "Role- and Attribute-Based Access Control",
+        "quote": "",
+        "find": "access decisions based on a combination"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q801" }
+    },
+    {
+      "id": "s-u04-q045",
+      "stem": "The server at a state testing office will not open an exam file before its test date, no matter who asks: the director, a trainee, or the exam's own author. Which of the following BEST describes this type of access control?",
+      "choices": [
+        { "id": "a", "text": "Role-based" },
+        { "id": "b", "text": "Least privilege" },
+        { "id": "c", "text": "Discretionary" },
+        { "id": "d", "text": "Rule-based" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.6", "4.6.h"],
+      "units": ["4.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.3",
+        "title": "Rule-Based Access Control",
+        "quote": "",
+        "find": "rules rather than by system users"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 4.0 Q67" }
+    },
+    {
+      "id": "s-u04-q046",
+      "stem": "A thief hid in a restroom at an aquarium until everyone had gone home, then signed in to the gift shop's PC with a clerk's correct password. Which of the following would have stopped the sign-in?",
+      "choices": [
+        { "id": "a", "text": "A location-based policy" },
+        { "id": "b", "text": "An impossible travel policy" },
+        { "id": "c", "text": "A time-of-day restrictions policy" },
+        { "id": "d", "text": "A temporary permissions policy" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.6", "4.6.h"],
+      "units": ["4.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.7",
+        "title": "Account Restrictions",
+        "quote": "",
+        "find": "establishes authorized login hours for an"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q16" }
+    },
+    {
+      "id": "s-u04-q047",
+      "stem": "The help desk at an air base is told to fix a problem at once: the server refuses to show the fuel records to the base's commander. Which of the following should the help desk do FIRST?",
+      "choices": [
+        { "id": "a", "text": "Grant the commander read-only rights, and log each use" },
+        { "id": "b", "text": "Find out if the commander needs this access for work" },
+        { "id": "c", "text": "Grant the commander full rights, and end them in a week" },
+        { "id": "d", "text": "Find out whose rights could be copied to the commander" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.6", "4.6.h"],
+      "units": ["4.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.4",
+        "title": "Least Privilege Permission Assignments",
+        "quote": "",
+        "find": "minimum possible sufficient rights to complete"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q13" }
+    },
+    {
+      "id": "s-u04-q048",
+      "stem": "To save time, a manager at a demolition company asks IT to give a new hire every access right that a coworker has. Which of the following facts about the coworker makes this request the MOST risky?",
+      "choices": [
+        { "id": "a", "text": "The coworker has held four different jobs there" },
+        { "id": "b", "text": "The coworker failed the last two phishing tests" },
+        { "id": "c", "text": "The coworker shares a PC with the night shift" },
+        { "id": "d", "text": "The coworker often signs in from a home network" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.6", "4.6.b"],
+      "units": ["4.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.4",
+        "title": "Least Privilege Permission Assignments",
+        "quote": "",
+        "find": "acquires more and more rights"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 4.0 (Harder) Q54" }
+    },
+    {
+      "id": "s-u04-q049",
+      "stem": "Last week, IT cut back the rights of every account at a frozen vegetable company. Which of the following results would BEST show that the cuts went too far?",
+      "choices": [
+        { "id": "a", "text": "Clerks can no longer install programs on their PCs" },
+        { "id": "b", "text": "Orders take twice as long to fill as they used to" },
+        { "id": "c", "text": "An audit finds accounts that no one has used in months" },
+        { "id": "d", "text": "Malware spreads from one PC and locks four servers" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.6", "4.6.b"],
+      "units": ["4.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.4",
+        "title": "Least Privilege Permission Assignments",
+        "quote": "",
+        "find": "privileges that are too restrictive"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 4.0 (Harder) Q61" }
+    },
+    {
+      "id": "s-u04-q050",
+      "stem": "An auditor checks whether four accounts at a motorcycle factory follow least privilege. Based on the jobs and groups shown, which of the following accounts should the auditor report?",
+      "exhibit": { "type": "text", "text": "u11  Welder\n Staff, Weld\nu27  Painter\n Staff, Paint\nu35  Weld/paint chief\n Staff, Paint, Weld,\n Managers\nu48  Welder\n Staff, Weld, Paint" },
+      "choices": [
+        { "id": "a", "text": "u11" },
+        { "id": "b", "text": "u27" },
+        { "id": "c", "text": "u35" },
+        { "id": "d", "text": "u48" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.6", "4.6.b"],
+      "units": ["4.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.4",
+        "title": "Least Privilege Permission Assignments",
+        "quote": "",
+        "find": "review privileges, monitor group membership"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 4.2.4 (regular audits of rights)" }
+    },
+    {
+      "id": "s-u04-q051",
+      "stem": "The help desk at a remodeling company closed five tickets about contractors this week. Which of the following tickets were part of provisioning an account?",
+      "choices": [
+        { "id": "a", "text": "Took a painter's account out of a project's group" },
+        { "id": "b", "text": "Enrolled an electrician's fingerprint for signing in" },
+        { "id": "c", "text": "Looked for rights that a roofer had stopped using" },
+        { "id": "d", "text": "Set the rights of a plumber's account for a project" },
+        { "id": "e", "text": "Collected a welder's laptop when a project ended" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["4.6", "4.6.a"],
+      "units": ["4.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.5",
+        "title": "User Account Provisioning",
+        "quote": "",
+        "find": "with biometric or token-based authenticators"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q783" }
+    },
+    {
+      "id": "s-u04-q052",
+      "stem": "Months after a tunnel project ended, the help desk turned a former contractor's disabled account back on by mistake, and it still had full rights to the plans. Which of the following deprovisioning steps was MOST likely skipped?",
+      "choices": [
+        { "id": "a", "text": "Changing the password of the account" },
+        { "id": "b", "text": "Saving a copy of the account's email" },
+        { "id": "c", "text": "Taking the account out of its groups" },
+        { "id": "d", "text": "Collecting the contractor's devices" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.6", "4.6.a"],
+      "units": ["4.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.5",
+        "title": "User Account Provisioning",
+        "quote": "",
+        "find": "from any roles or security groups"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 4.0 (Harder) Q59" }
+    },
+    {
+      "id": "s-u04-q053",
+      "stem": "A cattle ranch's new office manager will work from home in another state and needs an account by next week. Which of the following should happen FIRST?",
+      "choices": [
+        { "id": "a", "text": "Create the account, but keep it disabled until the first day" },
+        { "id": "b", "text": "Match the manager's driver's license to the hiring papers" },
+        { "id": "c", "text": "Give the account only the rights that the job requires" },
+        { "id": "d", "text": "Ship the manager a laptop with the ranch's programs" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.6", "4.6.c"],
+      "units": ["4.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.5",
+        "title": "User Account Provisioning",
+        "quote": "",
+        "find": "by checking official documents"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 4.0 (Harder) Q58" }
+    },
+    {
+      "id": "s-u04-q054",
+      "stem": "A grain company finds out that one of its drivers was hired with a made-up name and life story. Which of the following should the company add to its identity proofing to catch this next time?",
+      "choices": [
+        { "id": "a", "text": "Check each new hire's past addresses in public records" },
+        { "id": "b", "text": "Save a scan of each new hire's face for signing in" },
+        { "id": "c", "text": "Confirm the past jobs that each new hire lists" },
+        { "id": "d", "text": "Print each new hire's photo on a smart card" },
+        { "id": "e", "text": "Have each new hire pass the security course" }
+      ],
+      "answer": ["a", "c"],
+      "objectives": ["4.6", "4.6.c"],
+      "units": ["4.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.5",
+        "title": "User Account Provisioning",
+        "quote": "",
+        "find": "addresses, education, or previous employment"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q784" }
+    },
+    {
+      "id": "s-u04-q055",
+      "stem": "A company buys a tool that keeps the passwords of its privileged accounts in a vault. Which of the following accounts should go into the vault FIRST?",
+      "choices": [
+        { "id": "a", "text": "The account that can change the firewall's rules" },
+        { "id": "b", "text": "The account that the president uses for email" },
+        { "id": "c", "text": "The account that can read the firewall's logs" },
+        { "id": "d", "text": "The account that a payroll clerk signs in with" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.6", "4.6.k"],
+      "units": ["4.2.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.8",
+        "title": "Privileged Access Management",
+        "quote": "",
+        "find": "can make significant configuration changes"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q836" }
+    },
+    {
+      "id": "s-u04-q056",
+      "stem": "Twelve administrators at a sugar mill must all use the main server's one built-in administrator account. Which of the following would BEST give an auditor a record of who used it, when, and why?",
+      "choices": [
+        { "id": "a", "text": "Ephemeral credentials" },
+        { "id": "b", "text": "Multifactor authentication" },
+        { "id": "c", "text": "Password vaulting" },
+        { "id": "d", "text": "Security groups" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.6", "4.6.k"],
+      "units": ["4.2.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.8",
+        "title": "Privileged Access Management",
+        "quote": "",
+        "find": "The administrator must log a"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 4.0 (Harder) Q62" }
+    },
+    {
+      "id": "s-u04-q057",
+      "stem": "An attacker tries an administrator's stolen password on a holiday, when no work is planned. If the account uses just-in-time permissions, which of the following is MOST likely to happen?",
+      "choices": [
+        { "id": "a", "text": "The attacker is asked for a second factor" },
+        { "id": "b", "text": "The attacker gets in with only standard rights" },
+        { "id": "c", "text": "The attacker is refused because of the date" },
+        { "id": "d", "text": "The attacker finds that the password has changed" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.6", "4.6.k"],
+      "units": ["4.2.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.8",
+        "title": "Privileged Access Management",
+        "quote": "",
+        "find": "elevated privileges are not assigned"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q834" }
+    },
+    {
+      "id": "s-u04-q058",
+      "stem": "The log shown follows an administrator's own account through a morning of server work. Which of the following does the log BEST show?",
+      "exhibit": { "type": "text", "text": "08:01 Signs in\n08:01 Rights: standard\n09:20 Requests admin\n09:22 Rights: admin\n09:52 Rights: standard\n11:40 Saves a report\n12:05 Signs out" },
+      "choices": [
+        { "id": "a", "text": "Just-in-time permissions" },
+        { "id": "b", "text": "Ephemeral credentials" },
+        { "id": "c", "text": "Role-based access control" },
+        { "id": "d", "text": "Password vaulting" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.6", "4.6.k"],
+      "units": ["4.2.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.8",
+        "title": "Privileged Access Management",
+        "quote": "",
+        "find": "only granted for a limited period"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 4.0 (Harder) Q45" }
+    },
+    {
+      "id": "s-u04-q059",
+      "stem": "Company policy says that no administrator account may stay on a server between repairs. Which of the following would BEST let an outside technician work as an administrator for a two-hour repair?",
+      "choices": [
+        { "id": "a", "text": "Password vaulting" },
+        { "id": "b", "text": "Time-of-day restrictions" },
+        { "id": "c", "text": "Ephemeral credentials" },
+        { "id": "d", "text": "Password expiration" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.6", "4.6.k"],
+      "units": ["4.2.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.2.8",
+        "title": "Privileged Access Management",
+        "quote": "",
+        "find": "then destroys or disables it"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 4.0 (Harder) Q63" }
+    },
+    {
+      "id": "s-u04-q060",
+      "stem": "An advertising agency's new door system must find a worker's department in the agency's central list of user accounts each time the worker taps a badge. Which of the following protocols is designed for this kind of search?",
+      "choices": [
+        { "id": "a", "text": "SNMP" },
+        { "id": "b", "text": "LDAP" },
+        { "id": "c", "text": "SAML" },
+        { "id": "d", "text": "OAuth" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.6", "4.6.e"],
+      "units": ["4.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.2",
+        "title": "Directory Services",
+        "quote": "",
+        "find": "most directory services are based on"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q18" }
+    },
+    {
+      "id": "s-u04-q061",
+      "stem": "During a security review, an auditor is allowed to read a company's directory service but none of its other systems. Which of the following questions can the auditor answer from it?",
+      "choices": [
+        { "id": "a", "text": "Which workers visit blocked websites?" },
+        { "id": "b", "text": "Which workers have outdated apps on their PCs?" },
+        { "id": "c", "text": "Which workers belong to an administrators group?" },
+        { "id": "d", "text": "Which workers keep private files in shared folders?" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.6", "4.6.e"],
+      "units": ["4.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.2",
+        "title": "Directory Services",
+        "quote": "",
+        "find": "users, computers, security groups/roles"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 4.0 (Harder) Q77" }
+    },
+    {
+      "id": "s-u04-q062",
+      "stem": "Before and after a change, an administrator at a radio company opens four systems in the order listed and notes which ones ask for credentials. Based on the results shown, which of the following did the company MOST likely add?",
+      "exhibit": { "type": "text", "text": "System    Before After\nPC        Asks   Asks\nPlaylists Asks   Opens\nAd orders Asks   Opens\nTime card Asks   Opens" },
+      "choices": [
+        { "id": "a", "text": "Single sign-on" },
+        { "id": "b", "text": "Password manager" },
+        { "id": "c", "text": "Multifactor authentication" },
+        { "id": "d", "text": "Passwordless authentication" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.6", "4.6.e"],
+      "units": ["4.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.3",
+        "title": "Single Sign-on Authentication",
+        "quote": "",
+        "find": "without having to enter credentials again"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C83" }
+    },
+    {
+      "id": "s-u04-q063",
+      "stem": "A lacrosse league and a uniform maker have federated their networks, and the maker has just fired a worker who used the league's order system. Which of the following can disable the account that the worker signs in with?",
+      "choices": [
+        { "id": "a", "text": "An administrator at the lacrosse league" },
+        { "id": "b", "text": "An administrator at either organization" },
+        { "id": "c", "text": "An administrator at the order system's vendor" },
+        { "id": "d", "text": "An administrator at the uniform maker" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.6", "4.6.d"],
+      "units": ["4.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.5",
+        "title": "Federation",
+        "quote": "",
+        "find": "created and managed by a different"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q19" }
+    },
+    {
+      "id": "s-u04-q064",
+      "stem": "Employees of thirty insurance agencies, who already have accounts at work, will use a new training website that is not allowed to create accounts or store passwords. Which of the following should the website's owner set up?",
+      "choices": [
+        { "id": "a", "text": "Federation" },
+        { "id": "b", "text": "Attestation" },
+        { "id": "c", "text": "User provisioning" },
+        { "id": "d", "text": "Identity proofing" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.6", "4.6.d"],
+      "units": ["4.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.5",
+        "title": "Federation",
+        "quote": "",
+        "find": "Federation means that the company trusts"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C47" }
+    },
+    {
+      "id": "s-u04-q065",
+      "stem": "An employee of a music company, who has not signed in anywhere yet today, opens a T-shirt maker's website that is federated with the music company. Which of the following will the website do FIRST?",
+      "choices": [
+        { "id": "a", "text": "Ask the employee for the music company password" },
+        { "id": "b", "text": "Give the employee a new account on the website" },
+        { "id": "c", "text": "Send the employee to the music company's login page" },
+        { "id": "d", "text": "Check the employee against its own user list" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.6", "4.6.d"],
+      "units": ["4.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.5",
+        "title": "Federation",
+        "quote": "",
+        "find": "redirects the principal to an identity"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 4.0 (Harder) Q70" }
+    },
+    {
+      "id": "s-u04-q066",
+      "stem": "When a clerk at a game store opens a publisher's order portal, the store's identity provider tells the portal only the clerk's user name. After the clerk is promoted, in which of the following places should the right to approve larger orders be added?",
+      "choices": [
+        { "id": "a", "text": "The store's user directory" },
+        { "id": "b", "text": "The clerk's web browser" },
+        { "id": "c", "text": "The store's identity provider" },
+        { "id": "d", "text": "The publisher's portal" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.6", "4.6.d"],
+      "units": ["4.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.5",
+        "title": "Federation",
+        "quote": "",
+        "find": "determine its permissions and other attributes"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 4.3.5 (service provider sets permissions)" }
+    },
+    {
+      "id": "s-u04-q067",
+      "stem": "While troubleshooting a cloud app's login page, a technician captures the message shown as it travels from a user's browser to the app. Which of the following standards is the app MOST likely using?",
+      "exhibit": { "type": "text", "text": "<Response>\n <Issuer>\n  login.example.com\n </Issuer>\n <Subject>\n  clerk27\n </Subject>\n <Status>OK</Status>\n</Response>" },
+      "choices": [
+        { "id": "a", "text": "LDAP" },
+        { "id": "b", "text": "RADIUS" },
+        { "id": "c", "text": "SAML" },
+        { "id": "d", "text": "OAuth" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.6", "4.6.e"],
+      "units": ["4.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.6",
+        "title": "Security Assertion Markup Language",
+        "quote": "",
+        "find": "written in eXtensible Markup Language"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q20" }
+    },
+    {
+      "id": "s-u04-q068",
+      "stem": "An attacker's own server sends SAML messages to a website, and each one says that the website's administrator has logged in. Which of the following will MOST likely make the website reject these messages?",
+      "choices": [
+        { "id": "a", "text": "They are not signed by an identity provider it trusts" },
+        { "id": "b", "text": "They do not include the administrator's password" },
+        { "id": "c", "text": "They did not come from the administrator's own PC" },
+        { "id": "d", "text": "They are written in XML instead of JSON" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.6", "4.6.e"],
+      "units": ["4.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.6",
+        "title": "Security Assertion Markup Language",
+        "quote": "",
+        "find": "use of a digital signature allows"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 4.0 (Harder) Q73" }
+    },
+    {
+      "id": "s-u04-q069",
+      "stem": "A tutoring company checks every login with Kerberos, which a new cloud app from another company does not support. Which of the following would BEST let employees open the app with the accounts they already have?",
+      "choices": [
+        { "id": "a", "text": "A VPN tunnel to the app's maker" },
+        { "id": "b", "text": "SAML claims sent to the app" },
+        { "id": "c", "text": "NTLM hashes sent to the app" },
+        { "id": "d", "text": "A password manager on each PC" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.6", "4.6.f"],
+      "units": ["4.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.6",
+        "title": "Security Assertion Markup Language",
+        "quote": "",
+        "find": "needs specific protocols and technologies"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q793" }
+    },
+    {
+      "id": "s-u04-q070",
+      "stem": "A company with systems from five makers turns down a login server that uses a method all its own and buys one that supports LDAP and SAML. Which of the following does this choice MOST improve?",
+      "choices": [
+        { "id": "a", "text": "Scalability" },
+        { "id": "b", "text": "Attestation" },
+        { "id": "c", "text": "Interoperability" },
+        { "id": "d", "text": "Least privilege" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.6", "4.6.f"],
+      "units": ["4.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.5",
+        "title": "Federation",
+        "quote": "",
+        "find": "to ensure interoperability between different platforms"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 4.0 (Harder) Q85" }
+    },
+    {
+      "id": "s-u04-q071",
+      "stem": "After a user installs a team calendar app, the user's email provider displays the screen shown. Which of the following protocols is MOST likely being used?",
+      "exhibit": { "type": "text", "text": "TEAM PLANNER\nasks to use your\nemail account to:\n\n* See your calendar\n* Add events to it\n\nIt will not see your\nmessages.\n\n [ Deny ]  [ Allow ]" },
+      "choices": [
+        { "id": "a", "text": "RADIUS" },
+        { "id": "b", "text": "OAuth" },
+        { "id": "c", "text": "IMAP" },
+        { "id": "d", "text": "LDAP" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.6", "4.6.e"],
+      "units": ["4.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.7",
+        "title": "Open Authorization",
+        "quote": "",
+        "find": "can grant an OAuth client authorization"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 4.0 (Harder) Q79" }
+    },
+    {
+      "id": "s-u04-q072",
+      "stem": "On their cloud storage company's page, users let a video editing app save clips to their cloud accounts. Which of the following would an attacker who breaks into the app's server MOST likely find there?",
+      "choices": [
+        { "id": "a", "text": "Access tokens that open part of each cloud account" },
+        { "id": "b", "text": "Passwords that open all of each cloud account" },
+        { "id": "c", "text": "Hashes made from each cloud account's password" },
+        { "id": "d", "text": "Private keys made for each cloud account" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.6", "4.6.e"],
+      "units": ["4.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.7",
+        "title": "Open Authorization",
+        "quote": "",
+        "find": "end up with an access token"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 4.0 (Harder) Q86" }
+    },
+    {
+      "id": "s-u04-q073",
+      "stem": "A budgeting app for phones must get each user's data through a cloud service's REST API, and the app must never handle the user's password. Which of the following standards BEST fits this design?",
+      "choices": [
+        { "id": "a", "text": "SOAP" },
+        { "id": "b", "text": "LDAP" },
+        { "id": "c", "text": "SAML" },
+        { "id": "d", "text": "OAuth" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.6", "4.6.e"],
+      "units": ["4.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.3.7",
+        "title": "Open Authorization",
+        "quote": "",
+        "find": "authorization for a RESTful API"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q22" }
+    }
+  ]
+}
