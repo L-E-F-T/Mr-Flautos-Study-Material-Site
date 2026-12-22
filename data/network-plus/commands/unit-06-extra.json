@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schemas/command-pack.schema.json",
+  "pack": { "id": "unit-06-extra", "title": "Unit 6.0 Implementing Network Services", "set": "extra", "reviewed": false, "lastCommand": 14, "lastVersion": 14 },
+  "commands": [
+    {
+      "id": "n-u06-c012",
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q431" },
+      "system": "linux",
+      "task": "A dental office's Linux server can no longer send X-ray images to vault.zinc.example, so a technician wants to look up that host's IPv4 address with the server's default resolver and see the whole DNS reply, with its answer section and query time. Which command should the technician run?",
+      "accept": [
+        { "lines": ["dig vault.zinc.example"] }
+      ],
+      "alsoWorks": ["dig vault.zinc.example A", "dig vault.zinc.example +all"],
+      "versions": [
+        {
+          "id": "n-u06-v012",
+          "outputs": [
+            { "text": "; <<>> DiG 9.16.1 <<>>\n  vault.zinc.example\n;; global options: +cmd\n;; Got answer:\n\n;; ANSWER SECTION:\nvault.zinc.example.  300\n  IN  A  203.0.113.140\n\n;; Query time: 31 msec\n;; SERVER: 10.62.0.5#53\n  (10.62.0.5)" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["6.6.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.6.4",
+        "title": "dig",
+        "quote": "",
+        "find": "A simple query uses the syntax"
+      }
+    },
+    {
+      "id": "n-u06-c013",
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q417" },
+      "system": "linux",
+      "task": "Email to gem.example keeps coming back undelivered, so a technician on a jewelry store's Linux server wants dig to ask the DNS server at 192.0.2.17 for that domain's mail exchange (MX) records only and to print its full default output. Which dig command should the technician run?",
+      "accept": [
+        { "lines": ["dig @192.0.2.17 gem.example MX"] }
+      ],
+      "versions": [
+        {
+          "id": "n-u06-v013",
+          "outputs": [
+            { "text": "; <<>> DiG 9.16.1 <<>>\n  @192.0.2.17\n  gem.example MX\n; (1 server found)\n;; global options: +cmd\n;; Got answer:\n;; ANSWER SECTION:\ngem.example.  300  IN  MX\n  10 mail.gem.example.\n;; Query time: 18 msec\n;; SERVER: 192.0.2.17#53\n  (192.0.2.17)" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["6.6.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.6.4",
+        "title": "dig",
+        "quote": "",
+        "find": "a domain or just specific ones"
+      }
+    },
+    {
+      "id": "n-u06-c014",
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q78" },
+      "system": "windows",
+      "task": "While testing a travel agency's booking app on a Windows PC, a technician wants netstat's default list of active connections, with nothing added, changed, or left out, printed again every 10 seconds until the technician stops it. Which netstat command should the technician run?",
+      "accept": [
+        { "lines": ["netstat 10"] }
+      ],
+      "versions": [
+        {
+          "id": "n-u06-v014",
+          "outputs": [
+            { "text": "Active Connections\nProto  Local Address\n  Foreign Address  State\nTCP    10.21.4.18:50466\n  book:https  ESTABLISHED\n\nActive Connections\nProto  Local Address\n  Foreign Address  State\nTCP    10.21.4.18:50466\n  book:https  ESTABLISHED" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["6.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.5",
+        "title": "netstat",
+        "quote": "",
+        "find": "where nn is the refresh"
+      }
+    }
+  ]
+}

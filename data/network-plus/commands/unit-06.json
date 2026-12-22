@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/command-pack.schema.json",
-  "pack": { "id": "unit-06", "title": "Unit 6.0 Implementing Network Services", "reviewed": false, "lastCommand": 9, "lastVersion": 9 },
+  "pack": { "id": "unit-06", "title": "Unit 6.0 Implementing Network Services", "reviewed": false, "lastCommand": 14, "lastVersion": 14 },
   "commands": [
     {
       "id": "n-u06-c001",
@@ -243,6 +243,60 @@
         "title": "dig",
         "quote": "",
         "find": "example directs the resolve request"
+      }
+    },
+    {
+      "id": "n-u06-c010",
+      "help": false,
+      "typedFormOf": ["n-u06-q167"],
+      "system": "windows",
+      "task": "After removing malware from a bakery's Windows PC, a technician wants to clear every name and IP address that the PC itself has saved from earlier DNS lookups. Which command should the technician run?",
+      "accept": [
+        { "lines": ["ipconfig /flushdns"] }
+      ],
+      "versions": [
+        {
+          "id": "n-u06-v010",
+          "outputs": [
+            { "text": "Windows IP Configuration\n\nSuccessfully flushed the\n  DNS Resolver Cache." }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["6.6.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.6.2",
+        "title": "Name Resolution Issues",
+        "quote": "",
+        "find": "to monitor and clear the"
+      }
+    },
+    {
+      "id": "n-u06-c011",
+      "help": false,
+      "typedFormOf": ["n-u06-q168"],
+      "system": "windows",
+      "task": "Some websites will not load on a Windows PC at a car dealership, so a technician wants to start the DNS query tool that comes with Windows and keep it open for several queries to the PC's default DNS server. Which command should the technician run?",
+      "accept": [
+        { "lines": ["nslookup"] }
+      ],
+      "versions": [
+        {
+          "id": "n-u06-v011",
+          "outputs": [
+            { "text": "Default Server:\n  dns1.autos.example\nAddress:  10.70.0.5\n\n>" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["6.6.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.6.3",
+        "title": "nslookup",
+        "quote": "",
+        "find": "is run without any arguments"
       }
     }
   ]
