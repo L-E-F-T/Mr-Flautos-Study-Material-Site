@@ -93,6 +93,19 @@ async function hasCommandLine(exam, preview) {
 }
 
 /**
+ * A locked card with "replaces" stands in for the published card it names: that card shows the
+ * locked definition and keeps its own id, term, tags, and reading, so no count changes and a saved
+ * deck stays right when the device opens or closes. The locked card is never listed itself, so one
+ * whose published card is gone shows nothing. The content check keeps the field out of public packs.
+ */
+function withStandIns(cards) {
+  const standsIn = (card) => card.replaces !== undefined && card._visibility !== 'public';
+  const definitions = new Map(cards.filter(standsIn).map((card) => [card.replaces, card.definition]));
+  return cards.filter((card) => !standsIn(card))
+    .map((card) => (definitions.has(card.id) ? { ...card, definition: definitions.get(card.id) } : card));
+}
+
+/**
  * Boot an exam page. `mode` is "flashcards", "practice", or "commands".
  * Resolves to a context object, or null after showing an error or sending the browser
  * to the home page.
@@ -200,7 +213,7 @@ export async function bootExamPage(mode) {
     const showDrafts = queryFlag('drafts');
     const keep = (item) => showDrafts || item.status !== 'draft';
 
-    const flashcards = itemsFromPacks(content.flashcardPacks, 'flashcards').filter(keep);
+    const flashcards = withStandIns(itemsFromPacks(content.flashcardPacks, 'flashcards').filter(keep));
     const questions = itemsFromPacks(content.questionPacks, 'questions').filter(keep);
 
     const objectiveRoots = objectiveTaxonomy(content.objectives);

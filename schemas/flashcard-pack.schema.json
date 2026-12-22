@@ -27,6 +27,7 @@
           "term": { "type": "string", "minLength": 1, "maxLength": 60, "description": "Something the exam names: a term, acronym, port, standard, connector, or component, never a bare measurement from the reading (see What makes a good flashcard in docs/CONTENT-GUIDE.md). Aim for 40 characters or fewer." },
           "definition": { "type": "string", "minLength": 1 },
           "aliases": { "type": "array", "items": { "type": "string" }, "description": "Other spellings that search should match." },
+          "replaces": { "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$", "description": "Locked packs only, never a published pack (docs/PLAN.md section 5, The class link): the id of the published card of the same exam that this card stands in for. On a device the class link has opened, that card shows this card's definition (250 characters at most) and keeps its own id, term, tags, and reference. This card is not listed itself. Only one locked card may name a card." },
           "objectives": { "type": "array", "items": { "type": "string", "pattern": "^\\d+\\.\\d+(\\.[a-z][a-z0-9]*)?$" } },
           "units": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^\\d+\\.\\d+(\\.\\d+)?$" } },
           "reference": {

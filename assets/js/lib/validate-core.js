@@ -17,6 +17,8 @@ import { bankEntries, bankPath, loadCommandBank, toolOf, unlistedSwitches, usedS
 import { UNLOCK_PATH, lockedFileProblems, lockedPath, unlockProblems } from './locked-format.js';
 
 export const MAX_QUOTE_WORDS = 40;
+// The longest locked definition that may stand in for a published card's, so the card keeps its size.
+const MAX_STAND_IN = 250;
 const EXAM_STATUSES = ['live', 'planned', 'hidden'];
 const ITEM_STATUSES = ['draft', 'published'];
 const ORIGIN_KINDS = ['original', 'certmaster-variation', 'messer-variation', 'practice-exam-variation', 'teacher', 'other'];
@@ -290,6 +292,8 @@ function validateExam(exam, content, { error, warn, commandPacks = [], commandsE
   const flashcards = itemsFromPacks(content.flashcardPacks, 'flashcards');
   const cardIds = new Set();
   const terms = new Map();
+  const publishedCards = new Set(flashcards.filter((card) => card._visibility === 'public' && card.status !== 'draft').map((card) => card.id));
+  const standIns = new Map(); // published card id → the locked card that stands in for it
   for (const pack of content.flashcardPacks) {
     if (!pack.data || !Array.isArray(pack.data.flashcards)) error(pack.path, 'Must contain a "flashcards" array.');
   }
@@ -304,10 +308,24 @@ function validateExam(exam, content, { error, warn, commandPacks = [], commandsE
     checkDashes(warn, where, 'definition', card.definition);
     checkTags(where, card);
     checkReference(where, card.reference, { required: false });
+    // "replaces": a locked card that stands in for a published one (withStandIns in lib/boot.js).
+    // The plain locked packs are checked as lab-only packs (tools/encrypt-exact.mjs).
+    if (card.replaces !== undefined) {
+      if (card._visibility === 'public') error(where, 'Has "replaces", which only a locked card may have. A published pack never uses it.');
+      else {
+        if (!publishedCards.has(card.replaces)) error(where, `replaces names ${JSON.stringify(card.replaces)}, which is not a published flashcard of this exam.`);
+        else if (standIns.has(card.replaces)) error(where, `${standIns.get(card.replaces)} already stands in for ${card.replaces}. Only one locked card may.`);
+        else standIns.set(card.replaces, card.id);
+        if (nonEmptyString(card.definition) && card.definition.length > MAX_STAND_IN) {
+          error(where, `definition is ${card.definition.length} characters. One that stands in for a published card has at most ${MAX_STAND_IN}.`);
+        }
+      }
+    }
     if (nonEmptyString(card.term)) {
       const key = card.term.trim().toLowerCase();
-      if (terms.has(key)) warn(where, `Same term as ${terms.get(key)}.`);
-      else terms.set(key, card.id);
+      // A stand-in may have the term of the card it names. Any other card's term is still a repeat.
+      if (!terms.has(key)) terms.set(key, card.id);
+      else if (!card.replaces || terms.get(key) !== card.replaces) warn(where, `Same term as ${terms.get(key)}.`);
     }
   }
 

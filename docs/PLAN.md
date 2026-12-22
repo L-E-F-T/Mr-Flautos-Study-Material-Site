@@ -134,6 +134,7 @@ Things to know:
 
 - One tap opens all four exams on that device for 30 days. Safari on an iPhone forgets it after 7. Tapping the link again opens it again.
 - Only an open device downloads the encrypted files (the largest, Network+, is 8 MB).
+- A locked flashcard can take the place of one of ours. It names our card (`"replaces": "n-u08-f001"`), and on an open device that card shows the locked definition. Its front, tags, and reading stay ours, so it changes no card count and no saved deck. The content check allows one locked card for each of ours, with a definition of at most 250 characters, and never `replaces` in a public pack.
 - There is no Unlock button. One line in `assets/js/lib/unlock.js` (`SHOW_CONTROL`) brings it back.
 - `locked/` at the end of the site's address shows that tab as a student without the link sees it. `locked/?off`, or closing the tab, ends it.
 - It needs https or localhost, so a lab server on plain http cannot open the packs.
