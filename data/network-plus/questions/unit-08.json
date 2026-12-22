@@ -4465,6 +4465,154 @@
         "find": "Contention is the ratio between demand"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q337" }
+    },
+    {
+      "id": "n-u08-q213",
+      "stem": "An administrator wants an alert when traffic on a 10 Gbps standby link reaches 500 Mbps, but the monitoring tool bases its alerts on utilization. Which of the following utilization values should the administrator enter?",
+      "choices": [
+        { "id": "a", "text": "5%" },
+        { "id": "b", "text": "20%" },
+        { "id": "c", "text": "50%" },
+        { "id": "d", "text": "95%" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["8.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.2.5",
+        "title": "Performance Monitoring",
+        "quote": "",
+        "find": "a percentage of the bandwidth"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 8.0 Harder Q82" }
+    },
+    {
+      "id": "n-u08-q214",
+      "stem": "While a new app was in development, its server forwarded every event to the company's syslog collector, including the verbose status messages written for testing. Now that the app is live, which of the following logging levels should be set on the server so that it forwards every event except those messages?",
+      "choices": [
+        { "id": "a", "text": "0" },
+        { "id": "b", "text": "1" },
+        { "id": "c", "text": "6" },
+        { "id": "d", "text": "7" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["8.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.4.3",
+        "title": "Event Prioritization and Alerting",
+        "quote": "",
+        "find": "determines the maximum level at which"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 8.0 Harder Q138" }
+    },
+    {
+      "id": "n-u08-q215",
+      "stem": "After a merger, a company's SIEM starts receiving logs from another vendor's firewalls, but it cannot tell which part of each entry is the source address and which is the action taken. Which of the following does the SIEM need in order to interpret these entries?",
+      "choices": [
+        { "id": "a", "text": "An SNMP community string for those firewalls" },
+        { "id": "b", "text": "A software connector for those firewalls" },
+        { "id": "c", "text": "A syslog collector for those firewalls" },
+        { "id": "d", "text": "A higher logging level on those firewalls" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["8.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.4.4",
+        "title": "Security Information and Event Management",
+        "quote": "",
+        "find": "SIEM software features connectors"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q253" }
+    },
+    {
+      "id": "n-u08-q216",
+      "stem": "A technician must put a TAP in each of four links so that a sniffer can monitor them, but has only one active TAP and three passive TAPs. In which of the following links should the technician install the active TAP?",
+      "choices": [
+        { "id": "a", "text": "The 100 Mbps copper link" },
+        { "id": "b", "text": "The 100 Mbps fiber link" },
+        { "id": "c", "text": "The 1 Gbps fiber link" },
+        { "id": "d", "text": "The 1 Gbps copper link" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.5", "5.5.b"],
+      "units": ["8.5.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.5.1",
+        "title": "Packet Capture",
+        "quote": "",
+        "find": "too complex for a passive tap"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q201" }
+    },
+    {
+      "id": "n-u08-q217",
+      "stem": "An aquarium's internet link shows a low average utilization this month, yet card payments in its gift shop time out for a few minutes several times a day. Which of the following should a technician check to learn whether the link is running out of bandwidth at those times?",
+      "choices": [
+        { "id": "a", "text": "The link's total traffic this month" },
+        { "id": "b", "text": "The link's traffic by protocol this month" },
+        { "id": "c", "text": "The link's peak utilization this month" },
+        { "id": "d", "text": "The link's average utilization this year" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["8.6.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.6.2",
+        "title": "Interface Statistics",
+        "quote": "",
+        "find": "peak utilization often spikes to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q362" }
+    },
+    {
+      "id": "n-u08-q218",
+      "stem": "A traffic report lists the data, in GB, that each server at an animation studio sent and received in one day. Based on the report shown, which of the following servers is the top listener?",
+      "exhibit": { "type": "text", "text": "Server   Sent  Received\nfiles1    380       290\nbackup1    15       420\nweb1      610        45\nmail1      30        55" },
+      "choices": [
+        { "id": "a", "text": "files1" },
+        { "id": "b", "text": "backup1" },
+        { "id": "c", "text": "web1" },
+        { "id": "d", "text": "mail1" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["8.6.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.6.4",
+        "title": "Traffic Testing Tools",
+        "quote": "",
+        "find": "interfaces receiving the most incoming traffic"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q325" }
+    },
+    {
+      "id": "n-u08-q219",
+      "stem": "After new fiber is run between two buildings at a theme park, a technician wants to confirm that a server in one building can send data to a server in the other at close to the link's rated speed. Which of the following should the technician use?",
+      "choices": [
+        { "id": "a", "text": "The iperf utility" },
+        { "id": "b", "text": "The ping utility" },
+        { "id": "c", "text": "A broadband speed checker" },
+        { "id": "d", "text": "A website performance checker" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.4", "5.4.c"],
+      "units": ["8.6.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.6.4",
+        "title": "Traffic Testing Tools",
+        "quote": "",
+        "find": "the tools measure the throughput achieved"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q360" }
     }
   ]
 }

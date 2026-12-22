@@ -1666,6 +1666,48 @@
         "find": "divided by the number of failures"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 4714" }
+    },
+    {
+      "id": "n-u07-q080",
+      "stem": "An esports league fears that a distributed denial of service (DDoS) attack will knock its tournament website offline, and the site runs on one web server. Which of the following would BEST lessen the effect of such an attack?",
+      "choices": [
+        { "id": "a", "text": "A warm site that holds a copy of the web server" },
+        { "id": "b", "text": "An active-passive cluster of two web servers" },
+        { "id": "c", "text": "A first hop redundancy protocol on two routers" },
+        { "id": "d", "text": "A load balancer in front of two web servers" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["7.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.4.5",
+        "title": "Load Balancers",
+        "quote": "",
+        "find": "provide mitigation against distributed denial"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 7.0 Harder Q176" }
+    },
+    {
+      "id": "n-u07-q081",
+      "stem": "A taxi company's records show that its only dispatch server has an MTBF of 8,000 hours and an MTTR of five hours, and its disaster recovery plan sets a two-hour RTO for the server. Which of the following conclusions do these figures BEST support?",
+      "choices": [
+        { "id": "a", "text": "The server will probably fail again within five hours" },
+        { "id": "b", "text": "The company will probably miss the RTO when the server fails" },
+        { "id": "c", "text": "The company will probably lose five hours of data in a failure" },
+        { "id": "d", "text": "The company will probably meet the RTO, since failures are rare" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.3", "3.3.a"],
+      "units": ["7.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "7.4.4",
+        "title": "Fault Tolerance and Redundancy",
+        "quote": "",
+        "find": "estimate whether a recovery time objective"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 7.0 Harder Q173" }
     }
   ]
 }
