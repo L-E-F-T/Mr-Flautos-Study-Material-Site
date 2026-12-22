@@ -1,0 +1,2915 @@
+{
+  "$schema": "../../../schemas/question-pack.schema.json",
+  "pack": { "id": "unit-01", "title": "Unit 1.0 Explaining Network Topologies", "reviewed": false },
+  "questions": [
+    {
+      "id": "n-u01-q001",
+      "stem": "A technician replaces a failing firewall appliance with a virtual appliance that does the same job. Which of the following BEST describes what the new firewall runs on?",
+      "choices": [
+        { "id": "a", "text": "The switch that the employees' PCs plug into" },
+        { "id": "b", "text": "Dedicated hardware with its own CPU and storage" },
+        { "id": "c", "text": "Each employee's PC, alongside other programs" },
+        { "id": "d", "text": "A hypervisor that can run several systems at once" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["1.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.1",
+        "title": "Networking Concepts",
+        "quote": "",
+        "find": "virtual machine running on a hypervisor"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q27" }
+    },
+    {
+      "id": "n-u01-q002",
+      "stem": "A tile company's wired network is secure, but its staff say that it is slow. Which of the following types of appliances could a technician add to improve the network's performance?",
+      "choices": [
+        { "id": "a", "text": "Firewall" },
+        { "id": "b", "text": "Load balancer" },
+        { "id": "c", "text": "Intrusion detection system (IDS)" },
+        { "id": "d", "text": "Proxy" },
+        { "id": "e", "text": "Wireless access point (AP)" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["1.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.1",
+        "title": "Networking Concepts",
+        "quote": "",
+        "find": "load balancers and proxies that improve"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 1.1 slide 10" }
+    },
+    {
+      "id": "n-u01-q003",
+      "stem": "An IT manager tells a new technician that the company's switches, routers, and cables exist to run its applications. Which of the following is an example of an application in this sense?",
+      "choices": [
+        { "id": "a", "text": "File sharing for the design team" },
+        { "id": "b", "text": "A firewall at the Internet connection" },
+        { "id": "c", "text": "Higher priority for voice calls" },
+        { "id": "d", "text": "A VPN for staff who work at home" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["1.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.1",
+        "title": "Networking Concepts",
+        "quote": "",
+        "find": "shared applications that allow the network"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Review 1.0 slide 5" }
+    },
+    {
+      "id": "n-u01-q004",
+      "stem": "A technician is writing a network inventory with one page for appliances and another page for functions. Which of the following belong on the functions page?",
+      "choices": [
+        { "id": "a", "text": "Intrusion detection system (IDS)" },
+        { "id": "b", "text": "Quality of service (QoS)" },
+        { "id": "c", "text": "Load balancer" },
+        { "id": "d", "text": "Virtual private network (VPN)" },
+        { "id": "e", "text": "Wireless access point (AP)" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["1.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.1",
+        "title": "Networking Concepts",
+        "quote": "",
+        "find": "security properties of a virtual private"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q19" }
+    },
+    {
+      "id": "n-u01-q005",
+      "stem": "Eight PCs at an animal shelter form a peer-to-peer network, and the manager wants to change who can open the files that the PCs share. Which of the following BEST describes where a technician must make this change?",
+      "choices": [
+        { "id": "a", "text": "On each of the PCs separately" },
+        { "id": "b", "text": "At the switch that links the PCs" },
+        { "id": "c", "text": "At one central server" },
+        { "id": "d", "text": "On the shelter's Internet router" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6"],
+      "units": ["1.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.1",
+        "title": "Networking Concepts",
+        "quote": "",
+        "find": "services and data are distributed"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q3" }
+    },
+    {
+      "id": "n-u01-q006",
+      "stem": "At an insurance company, the payroll server is also a client of a database server, and the IT team sets up and secures every service from one place. Which of the following BEST describes this network?",
+      "choices": [
+        { "id": "a", "text": "Client-server, because its services are centrally managed" },
+        { "id": "b", "text": "Peer-to-peer, because one host is both client and server" },
+        { "id": "c", "text": "Client-server, because no host plays both roles" },
+        { "id": "d", "text": "Peer-to-peer, because its services run on several hosts" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6"],
+      "units": ["1.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.1",
+        "title": "Networking Concepts",
+        "quote": "",
+        "find": "administered nature of the network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q37" }
+    },
+    {
+      "id": "n-u01-q007",
+      "stem": "A consultant's report describes four of a company's networks. Which of the following should the report call a local area network (LAN)?",
+      "choices": [
+        { "id": "a", "text": "One building's PCs and printers, joined by switches and cables" },
+        { "id": "b", "text": "Traveling sales staff, joined to the main office over the Internet" },
+        { "id": "c", "text": "Two warehouses in different cities, joined by a leased link" },
+        { "id": "d", "text": "A main office and its branches, joined by a service provider's links" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6"],
+      "units": ["1.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.2",
+        "title": "Network Types",
+        "quote": "",
+        "find": "is confined to a single geographical"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q36" }
+    },
+    {
+      "id": "n-u01-q008",
+      "stem": "A company is planning a wide area network (WAN) to join its main office to a branch in another country. Which of the following are MOST likely true of the link between the two sites?",
+      "choices": [
+        { "id": "a", "text": "The company leases it." },
+        { "id": "b", "text": "It uses short-range wireless technology." },
+        { "id": "c", "text": "A service provider manages it." },
+        { "id": "d", "text": "It puts both sites on one LAN." },
+        { "id": "e", "text": "It is part of the main office's structured cabling." }
+      ],
+      "answer": ["a", "c"],
+      "objectives": ["1.6"],
+      "units": ["1.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.2",
+        "title": "Network Types",
+        "quote": "",
+        "find": "WANs are likely to use leased"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q20" }
+    },
+    {
+      "id": "n-u01-q009",
+      "stem": "A technician replaces the single cable between two PCs with a switch that both PCs plug into, and the PCs can still send files to each other. Which of the following BEST describes the effect on the network's topology?",
+      "choices": [
+        { "id": "a", "text": "Both its physical and its logical topology changed." },
+        { "id": "b", "text": "Only its logical topology changed." },
+        { "id": "c", "text": "Neither its physical nor its logical topology changed." },
+        { "id": "d", "text": "Only its physical topology changed." }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6"],
+      "units": ["1.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.3",
+        "title": "Network Topology",
+        "quote": "",
+        "find": "the logical topology is the same"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q7" }
+    },
+    {
+      "id": "n-u01-q010",
+      "stem": "A technician is writing a report about a college's network. Which of the following statements describes the network's topology?",
+      "choices": [
+        { "id": "a", "text": "It has about 900 PCs and printers." },
+        { "id": "b", "text": "It covers an area about one mile wide." },
+        { "id": "c", "text": "Every building is linked to all the others." },
+        { "id": "d", "text": "The college owns and manages all of its cables." }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6"],
+      "units": ["1.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.3",
+        "title": "Network Topology",
+        "quote": "",
+        "find": "the topology describes the physical or"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 1.1 slide 34" }
+    },
+    {
+      "id": "n-u01-q011",
+      "stem": "A radio station is linking its studio to its transmitter site, and no other device may share the link's bandwidth. Which of the following topologies BEST meets this requirement?",
+      "choices": [
+        { "id": "a", "text": "Point to point" },
+        { "id": "b", "text": "Bus" },
+        { "id": "c", "text": "Ring" },
+        { "id": "d", "text": "Star" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6", "1.6.e"],
+      "units": ["1.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.3",
+        "title": "Network Topology",
+        "quote": "",
+        "find": "only two devices share the connection"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Domain 1.0 Review slide 62" }
+    },
+    {
+      "id": "n-u01-q012",
+      "stem": "The routers at two hospitals share a point to point link, even though their traffic crosses several devices that belong to a service provider. Which of the following BEST explains why the link is still point to point?",
+      "choices": [
+        { "id": "a", "text": "All of the traffic passes through one central device." },
+        { "id": "b", "text": "Each router can address only the other one." },
+        { "id": "c", "text": "The service provider manages every device on the path." },
+        { "id": "d", "text": "A single cable runs from one router to the other." }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6", "1.6.e"],
+      "units": ["1.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.3",
+        "title": "Network Topology",
+        "quote": "",
+        "find": "each can address only the other"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Review 1.0 slide 8" }
+    },
+    {
+      "id": "n-u01-q013",
+      "stem": "In an office wired as a star, the front desk PC sends a file to a PC in the stockroom. Which of the following BEST describes the path that the file takes?",
+      "choices": [
+        { "id": "a", "text": "Across a cable that joins only those two PCs" },
+        { "id": "b", "text": "Along one trunk cable that every node shares" },
+        { "id": "c", "text": "From neighbor to neighbor around a closed loop" },
+        { "id": "d", "text": "Through a central device that forwards it" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6", "1.6.c"],
+      "units": ["1.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.4",
+        "title": "Star Topology",
+        "quote": "",
+        "find": "The central node mediates communications between"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q25" }
+    },
+    {
+      "id": "n-u01-q014",
+      "stem": "A technician has run a cable from each of 20 desks back to one wiring closet, and the PCs at the desks must form a star. Which of the following should the technician install in the closet?",
+      "choices": [
+        { "id": "a", "text": "A media converter" },
+        { "id": "b", "text": "A switch" },
+        { "id": "c", "text": "A terminator" },
+        { "id": "d", "text": "A transceiver" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6", "1.6.c"],
+      "units": ["1.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.4",
+        "title": "Star Topology",
+        "quote": "",
+        "find": "appliance, such as a switch"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q24" }
+    },
+    {
+      "id": "n-u01-q015",
+      "stem": "All of a tax office's PCs plug into one switch, and a single PC loses its network connection while the rest keep working. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "A break in the cable between that PC and the switch" },
+        { "id": "b", "text": "A break in the cable of the PC at the next desk" },
+        { "id": "c", "text": "A power failure at the switch" },
+        { "id": "d", "text": "A missing terminator at one end of the trunk cable" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6", "1.6.c"],
+      "units": ["1.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.4",
+        "title": "Star Topology",
+        "quote": "",
+        "find": "Faults are automatically isolated to the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q2" }
+    },
+    {
+      "id": "n-u01-q016",
+      "stem": "A technician recommends rewiring a sign maker's old bus network as a star. Which of the following are good reasons for this change?",
+      "choices": [
+        { "id": "a", "text": "The network will be easier to reconfigure." },
+        { "id": "b", "text": "No single failure will be able to stop every machine." },
+        { "id": "c", "text": "A broken cable will cut off only one machine." },
+        { "id": "d", "text": "Traffic will take another route if a link fails." },
+        { "id": "e", "text": "Each machine will repeat signals for the next one." }
+      ],
+      "answer": ["a", "c"],
+      "objectives": ["1.6", "1.6.c"],
+      "units": ["1.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.4",
+        "title": "Star Topology",
+        "quote": "",
+        "find": "reconfigure and easy to troubleshoot"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q29" }
+    },
+    {
+      "id": "n-u01-q017",
+      "stem": "A technician is about to map the local networks in 50 different companies' offices. Which of the following physical layouts should the technician expect to find MOST often?",
+      "choices": [
+        { "id": "a", "text": "Every PC cabled to its two neighbors" },
+        { "id": "b", "text": "Every PC tapped into one trunk cable" },
+        { "id": "c", "text": "Every PC cabled to every other PC" },
+        { "id": "d", "text": "Every PC cabled to a central switch" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6", "1.6.c"],
+      "units": ["1.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.4",
+        "title": "Star Topology",
+        "quote": "",
+        "find": "most widely used physical topology"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q203" }
+    },
+    {
+      "id": "n-u01-q018",
+      "stem": "A network designer says that a star topology is easy to manage but has one main weakness. Which of the following BEST describes this weakness?",
+      "choices": [
+        { "id": "a", "text": "If the trunk cable breaks, every node loses its connection." },
+        { "id": "b", "text": "If one node fails, signals stop before the next node." },
+        { "id": "c", "text": "If the central device fails, every node loses its connection." },
+        { "id": "d", "text": "If a node is added, it needs a link to every other node." }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.c"],
+      "units": ["1.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.4",
+        "title": "Star Topology",
+        "quote": "",
+        "find": "is a single point of failure"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Review 1.0 slide 9" }
+    },
+    {
+      "id": "n-u01-q019",
+      "stem": "A company's five warehouses are linked in a full mesh, and a sixth warehouse is about to open. How many new links does the network need to remain a full mesh?",
+      "choices": [
+        { "id": "a", "text": "1" },
+        { "id": "b", "text": "5" },
+        { "id": "c", "text": "6" },
+        { "id": "d", "text": "15" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6", "1.6.a"],
+      "units": ["1.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.5",
+        "title": "Mesh Topology",
+        "quote": "",
+        "find": "link with every other device on"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q10" }
+    },
+    {
+      "id": "n-u01-q020",
+      "stem": "Four branch routers, named North, South, East, and West, are connected in a full mesh, and a storm cuts North's links to South and East. Which of the following BEST describes how traffic from North can reach South now?",
+      "choices": [
+        { "id": "a", "text": "It goes through the East router." },
+        { "id": "b", "text": "It goes through the West router." },
+        { "id": "c", "text": "It goes through a central switch." },
+        { "id": "d", "text": "It waits until a link is repaired." }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6", "1.6.a"],
+      "units": ["1.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.5",
+        "title": "Mesh Topology",
+        "quote": "",
+        "find": "because other routes, via intermediary devices"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q11" }
+    },
+    {
+      "id": "n-u01-q021",
+      "stem": "An engineer recommends a partial mesh for the WAN that joins a shipping company's 40 sites. Which of the following BEST describes this design?",
+      "choices": [
+        { "id": "a", "text": "Every site has one link, which runs to the head office." },
+        { "id": "b", "text": "Every site has a direct link to each of the other sites." },
+        { "id": "c", "text": "Each site links to two neighbors, so the links form a loop." },
+        { "id": "d", "text": "The main sites all link to one another, and the rest have fewer links." }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6", "1.6.a"],
+      "units": ["1.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.5",
+        "title": "Mesh Topology",
+        "quote": "",
+        "find": "only the most important devices interconnected"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q14" }
+    },
+    {
+      "id": "n-u01-q022",
+      "stem": "Which of the following networks is MOST likely to use a mesh topology?",
+      "choices": [
+        { "id": "a", "text": "A home network with one router at its center" },
+        { "id": "b", "text": "An old office network with one shared trunk cable" },
+        { "id": "c", "text": "A public network that spans many countries" },
+        { "id": "d", "text": "A small network of two PCs joined by one cable" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.a"],
+      "units": ["1.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.5",
+        "title": "Mesh Topology",
+        "quote": "",
+        "find": "mesh topology is commonly used in"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 4698" }
+    },
+    {
+      "id": "n-u01-q023",
+      "stem": "A city wants each of its seven fire stations to have a direct link to every other station. How many links does the city need in all?",
+      "choices": [
+        { "id": "a", "text": "6" },
+        { "id": "b", "text": "7" },
+        { "id": "c", "text": "21" },
+        { "id": "d", "text": "42" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.a"],
+      "units": ["1.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.5",
+        "title": "Mesh Topology",
+        "quote": "",
+        "find": "links required by a full mesh"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Domain 1.0 Blooket Q219" }
+    },
+    {
+      "id": "n-u01-q024",
+      "stem": "All of the PCs in a school's oldest lab are tapped into one trunk cable that has a terminator at each end. Which of the following is the MOST likely result if the trunk cable is cut near the middle?",
+      "choices": [
+        { "id": "a", "text": "Only the PCs next to the cut lose contact." },
+        { "id": "b", "text": "The PCs on each side can still reach one another." },
+        { "id": "c", "text": "The PCs use another route around the cut." },
+        { "id": "d", "text": "No PC can communicate with any other." }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6"],
+      "units": ["1.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.6",
+        "title": "Legacy Topologies",
+        "quote": "",
+        "find": "broken cable anywhere on the bus"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q12" }
+    },
+    {
+      "id": "n-u01-q025",
+      "stem": "The machines in an old bottling plant are connected in a ring topology. Which of the following does each machine do with a signal that arrives from its neighbor?",
+      "choices": [
+        { "id": "a", "text": "Absorbs it so that it cannot reflect" },
+        { "id": "b", "text": "Repeats it to the next machine in line" },
+        { "id": "c", "text": "Repeats it to every machine at once" },
+        { "id": "d", "text": "Sends it to a central device that forwards it" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6"],
+      "units": ["1.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.6",
+        "title": "Legacy Topologies",
+        "quote": "",
+        "find": "acting as a repeater to send"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q21" }
+    },
+    {
+      "id": "n-u01-q026",
+      "stem": "A museum's oldest wired LAN was built with a legacy topology, one that few new networks use. Which of the following topologies does this LAN MOST likely have?",
+      "choices": [
+        { "id": "a", "text": "Hub and spoke" },
+        { "id": "b", "text": "Partial mesh" },
+        { "id": "c", "text": "Ring" },
+        { "id": "d", "text": "Star" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6"],
+      "units": ["1.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.1.6",
+        "title": "Legacy Topologies",
+        "quote": "",
+        "find": "bus topology and the ring topology"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q200" }
+    },
+    {
+      "id": "n-u01-q027",
+      "stem": "A trainer is preparing a lesson on the seven-layer model that technicians use when they troubleshoot networks. Which of the following groups should the trainer credit with developing this model?",
+      "choices": [
+        { "id": "a", "text": "Institute of Electrical and Electronics Engineers (IEEE)" },
+        { "id": "b", "text": "Internet Engineering Task Force (IETF)" },
+        { "id": "c", "text": "Internet Assigned Numbers Authority (IANA)" },
+        { "id": "d", "text": "International Organization for Standardization (ISO)" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.1"],
+      "units": ["1.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.1",
+        "title": "Open Systems Interconnection Model",
+        "quote": "",
+        "find": "Organization for Standardization (ISO) developed the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q86" }
+    },
+    {
+      "id": "n-u01-q028",
+      "stem": "An instructor covers all of the OSI layers above the Transport layer in one class. Which of the following layers does the class cover?",
+      "choices": [
+        { "id": "a", "text": "Application" },
+        { "id": "b", "text": "Data Link" },
+        { "id": "c", "text": "Network" },
+        { "id": "d", "text": "Physical" },
+        { "id": "e", "text": "Presentation" },
+        { "id": "f", "text": "Session" }
+      ],
+      "answer": ["a", "e", "f"],
+      "objectives": ["1.1"],
+      "units": ["1.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.1",
+        "title": "Open Systems Interconnection Model",
+        "quote": "",
+        "find": "seven layers, from top to bottom"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q42" }
+    },
+    {
+      "id": "n-u01-q029",
+      "stem": "A technician tests a server's connection from the bottom of the OSI model up, and layers 1, 2, and 3 all pass. Which of the following layers should the technician test NEXT?",
+      "choices": [
+        { "id": "a", "text": "Data Link" },
+        { "id": "b", "text": "Network" },
+        { "id": "c", "text": "Transport" },
+        { "id": "d", "text": "Session" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.1"],
+      "units": ["1.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.1",
+        "title": "Open Systems Interconnection Model",
+        "quote": "",
+        "find": "Layer 4: Transport"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q71" }
+    },
+    {
+      "id": "n-u01-q030",
+      "stem": "A web server receives a browser's page request as a stream of bits. Which of the following headers does the server read and remove FIRST?",
+      "choices": [
+        { "id": "a", "text": "The HTTP header" },
+        { "id": "b", "text": "The TCP header" },
+        { "id": "c", "text": "The IP header" },
+        { "id": "d", "text": "The Ethernet header" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.1"],
+      "units": ["1.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.2",
+        "title": "Data Encapsulation and Decapsulation",
+        "quote": "",
+        "find": "decodes an Ethernet frame"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q58" }
+    },
+    {
+      "id": "n-u01-q031",
+      "stem": "As a PC sends a web request, its layers add headers and form a series of protocol data units (PDUs). Which of the following shows the PDUs in the order that they form?",
+      "choices": [
+        { "id": "a", "text": "Segment, packet, frame" },
+        { "id": "b", "text": "Frame, packet, segment" },
+        { "id": "c", "text": "Packet, segment, frame" },
+        { "id": "d", "text": "Segment, frame, packet" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.1"],
+      "units": ["1.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.2",
+        "title": "Data Encapsulation and Decapsulation",
+        "quote": "",
+        "find": "The IP packet is encapsulated in"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q54" }
+    },
+    {
+      "id": "n-u01-q032",
+      "stem": "As a PC sends a file, the data moves down the OSI layers and picks up headers along the way. Which of the following layers does NOT add a header to the data?",
+      "choices": [
+        { "id": "a", "text": "Physical" },
+        { "id": "b", "text": "Data Link" },
+        { "id": "c", "text": "Network" },
+        { "id": "d", "text": "Transport" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.1", "1.1.a"],
+      "units": ["1.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.2",
+        "title": "Data Encapsulation and Decapsulation",
+        "quote": "",
+        "find": "except the Physical layer"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Review 1.0 slide 13" }
+    },
+    {
+      "id": "n-u01-q033",
+      "stem": "Electrical noise from a new elevator motor distorts the signals on a network cable that runs beside it. Which of the following OSI layers does this problem affect directly?",
+      "choices": [
+        { "id": "a", "text": "Layer 1" },
+        { "id": "b", "text": "Layer 2" },
+        { "id": "c", "text": "Layer 3" },
+        { "id": "d", "text": "Layer 4" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.1", "1.1.a"],
+      "units": ["1.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.3",
+        "title": "Layer 1 - Physical",
+        "quote": "",
+        "find": "transmission and receipt of the signals"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q51" }
+    },
+    {
+      "id": "n-u01-q034",
+      "stem": "A technician's log lists four repairs made this week. Which of the following was a repair at the Physical layer of the OSI model?",
+      "choices": [
+        { "id": "a", "text": "Clearing a switch's list of hardware addresses" },
+        { "id": "b", "text": "Replacing a connector that had a bent pin" },
+        { "id": "c", "text": "Giving a router a path to a new network" },
+        { "id": "d", "text": "Correcting a web application's port number" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.1", "1.1.a"],
+      "units": ["1.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.3",
+        "title": "Layer 1 - Physical",
+        "quote": "",
+        "find": "functions of the pins in a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q125" }
+    },
+    {
+      "id": "n-u01-q035",
+      "stem": "A company replaces the copper cable between its two buildings with a microwave radio link. Which of the following does this change affect at the Physical layer of the OSI model?",
+      "choices": [
+        { "id": "a", "text": "How routers choose a path for each packet" },
+        { "id": "b", "text": "How port numbers identify applications" },
+        { "id": "c", "text": "How a switch looks up hardware addresses" },
+        { "id": "d", "text": "How signals represent the bits of data" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.1", "1.1.a"],
+      "units": ["1.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.3",
+        "title": "Layer 1 - Physical",
+        "quote": "",
+        "find": "electrical, light, or radio signals represent"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 4674" }
+    },
+    {
+      "id": "n-u01-q036",
+      "stem": "A cable run between two barns is longer than the cable type allows, so a technician installs a repeater partway along it. Which of the following BEST describes the repeater's job?",
+      "choices": [
+        { "id": "a", "text": "Amplifying the signal to extend its reach" },
+        { "id": "b", "text": "Converting the signal to another type of media" },
+        { "id": "c", "text": "Forwarding frames by their hardware addresses" },
+        { "id": "d", "text": "Forwarding packets toward another network" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.1", "1.1.a"],
+      "units": ["1.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.3",
+        "title": "Layer 1 - Physical",
+        "quote": "",
+        "find": "amplifies an electronic signal to extend"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q30" }
+    },
+    {
+      "id": "n-u01-q037",
+      "stem": "A technician plans to join a fiber cable to a copper port on a switch by using a repeater. Which of the following devices should the technician use instead?",
+      "choices": [
+        { "id": "a", "text": "A media converter" },
+        { "id": "b", "text": "A load balancer" },
+        { "id": "c", "text": "A hub" },
+        { "id": "d", "text": "A terminator" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["1.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.3",
+        "title": "Layer 1 - Physical",
+        "quote": "",
+        "find": "converts one media signaling type to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q49" }
+    },
+    {
+      "id": "n-u01-q038",
+      "stem": "Some of an office's PCs connect by copper cable and others by wireless, and all of them can reach one another by hardware address. Which of the following BEST describes these PCs?",
+      "choices": [
+        { "id": "a", "text": "They share one layer 1 segment." },
+        { "id": "b", "text": "They share one layer 2 segment." },
+        { "id": "c", "text": "They are in two separate layer 2 segments." },
+        { "id": "d", "text": "They are on two separate layer 3 networks." }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.4",
+        "title": "Layer 2 - Data Link",
+        "quote": "",
+        "find": "another using hardware addresses, regardless of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q82" }
+    },
+    {
+      "id": "n-u01-q039",
+      "stem": "A PC on an office LAN receives a frame. Which of the following can the PC learn from the control information that the Data Link layer added to the frame?",
+      "choices": [
+        { "id": "a", "text": "Which interface sent the frame" },
+        { "id": "b", "text": "Whether the data is for web or email software" },
+        { "id": "c", "text": "Which interface the frame is meant for" },
+        { "id": "d", "text": "Which logical network the sender is on" },
+        { "id": "e", "text": "Whether the frame arrived undamaged" }
+      ],
+      "answer": ["a", "c", "e"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.4",
+        "title": "Layer 2 - Data Link",
+        "quote": "",
+        "find": "include source and destination hardware addresses"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q49" }
+    },
+    {
+      "id": "n-u01-q040",
+      "stem": "A stream of bits reaches a PC's network adapter from the cable. Which of the following does the Data Link layer do with the bits?",
+      "choices": [
+        { "id": "a", "text": "Assigns them a port number" },
+        { "id": "b", "text": "Chooses a route for them between networks" },
+        { "id": "c", "text": "Converts them to another character set" },
+        { "id": "d", "text": "Groups them into frames" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.4",
+        "title": "Layer 2 - Data Link",
+        "quote": "",
+        "find": "organizes the stream of bits arriving"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q63" }
+    },
+    {
+      "id": "n-u01-q041",
+      "stem": "Each shelf in a company's network storeroom holds the devices of one OSI layer. Which of the following belong on the same shelf as the switches?",
+      "choices": [
+        { "id": "a", "text": "Bridges" },
+        { "id": "b", "text": "Media converters" },
+        { "id": "c", "text": "Network adapters" },
+        { "id": "d", "text": "Repeaters" },
+        { "id": "e", "text": "Routers" },
+        { "id": "f", "text": "Wireless access points" }
+      ],
+      "answer": ["a", "c", "f"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.4",
+        "title": "Layer 2 - Data Link",
+        "quote": "",
+        "find": "operate at the Data Link layer"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q50" }
+    },
+    {
+      "id": "n-u01-q042",
+      "stem": "A trainer says that a PC's network adapter works at both Layer 1 and Layer 2 of the OSI model. Which of the following BEST explains why?",
+      "choices": [
+        { "id": "a", "text": "It routes packets between networks, and it manages sessions." },
+        { "id": "b", "text": "It builds and reads frames, and it routes packets between networks." },
+        { "id": "c", "text": "It sends and receives signals, and it assigns port numbers." },
+        { "id": "d", "text": "It sends and receives signals, and it builds and reads frames." }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.1", "1.1.a", "1.1.b"],
+      "units": ["1.2.4", "1.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.4",
+        "title": "Layer 2 - Data Link",
+        "quote": "",
+        "find": "communicate over the network by assembling"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q27" }
+    },
+    {
+      "id": "n-u01-q043",
+      "stem": "A pottery studio's network is all wired, and the owner buys tablets that have wireless cards and no Ethernet ports. Which of the following devices should a technician add so that the tablets can reach the wired printer?",
+      "choices": [
+        { "id": "a", "text": "An access point" },
+        { "id": "b", "text": "A modem" },
+        { "id": "c", "text": "A repeater" },
+        { "id": "d", "text": "A second switch" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["1.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.4",
+        "title": "Layer 2 - Data Link",
+        "quote": "",
+        "find": "creates a bridge between wireless networks"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q157" }
+    },
+    {
+      "id": "n-u01-q044",
+      "stem": "A PC can open files on a server in its own segment, but it cannot reach any host on the far side of the router. Which of the following OSI layers is the MOST likely source of this problem?",
+      "choices": [
+        { "id": "a", "text": "Physical" },
+        { "id": "b", "text": "Data Link" },
+        { "id": "c", "text": "Network" },
+        { "id": "d", "text": "Session" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.1", "1.1.c"],
+      "units": ["1.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.5",
+        "title": "Layer 3 - Network",
+        "quote": "",
+        "find": "data around a network of networks"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 4688" }
+    },
+    {
+      "id": "n-u01-q045",
+      "stem": "Every PC in a company has both a hardware address and an IP address. Which of the following BEST explains why both are needed?",
+      "choices": [
+        { "id": "a", "text": "Hardware addresses identify applications, and IP addresses identify hosts." },
+        { "id": "b", "text": "Hardware addresses work within one segment, and IP addresses work between networks." },
+        { "id": "c", "text": "Routers read hardware addresses, and switches read IP addresses." },
+        { "id": "d", "text": "Hardware addresses are for sending data, and IP addresses are for receiving it." }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.1", "1.1.c"],
+      "units": ["1.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.5",
+        "title": "Layer 3 - Network",
+        "quote": "",
+        "find": "addresses within a single segment"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q73" }
+    },
+    {
+      "id": "n-u01-q046",
+      "stem": "A technician joins an office's two logical networks with a bridge, but hosts on one network still cannot reach hosts on the other. Which of the following BEST explains why?",
+      "choices": [
+        { "id": "a", "text": "A bridge works at layer 1, and this job needs a layer 2 device." },
+        { "id": "b", "text": "A bridge works at layer 2, and this job needs a layer 3 device." },
+        { "id": "c", "text": "A bridge works at layer 3, and this job needs a layer 4 device." },
+        { "id": "d", "text": "A bridge works at layer 4, and this job needs a layer 7 device." }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.1", "1.1.c"],
+      "units": ["1.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.5",
+        "title": "Layer 3 - Network",
+        "quote": "",
+        "find": "main appliance working at layer 3"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q23" }
+    },
+    {
+      "id": "n-u01-q047",
+      "stem": "A monitoring report counts the datagrams that a server sent at the Network layer. Which of the following is another name for these units of data?",
+      "choices": [
+        { "id": "a", "text": "Bits" },
+        { "id": "b", "text": "Frames" },
+        { "id": "c", "text": "Packets" },
+        { "id": "d", "text": "Segments" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.1", "1.1.c"],
+      "units": ["1.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.5",
+        "title": "Layer 3 - Network",
+        "quote": "",
+        "find": "Network layer as packets or datagrams"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q57" }
+    },
+    {
+      "id": "n-u01-q048",
+      "stem": "A basic firewall compares the IP addresses in each packet with a list of what to permit and what to block. Which of the following devices works at the same OSI layer as this firewall?",
+      "choices": [
+        { "id": "a", "text": "A media converter" },
+        { "id": "b", "text": "A switch" },
+        { "id": "c", "text": "A wireless access point" },
+        { "id": "d", "text": "A router" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.1", "1.1.c"],
+      "units": ["1.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.5",
+        "title": "Layer 3 - Network",
+        "quote": "",
+        "find": "main appliance working at layer 3"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Domain 1.0 Blooket Q16" }
+    },
+    {
+      "id": "n-u01-q049",
+      "stem": "A town hall wants its firewall to let the staff network reach a records server and to block the visitor network from it. Which of the following should a technician set up on the firewall?",
+      "choices": [
+        { "id": "a", "text": "Access control list (ACL)" },
+        { "id": "b", "text": "Load balancing" },
+        { "id": "c", "text": "Quality of service (QoS)" },
+        { "id": "d", "text": "Virtual private network (VPN)" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.3", "4.3.d"],
+      "units": ["1.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.5",
+        "title": "Layer 3 - Network",
+        "quote": "",
+        "find": "list of the addresses and types"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q48" }
+    },
+    {
+      "id": "n-u01-q050",
+      "stem": "A PC sends voice and file sharing traffic to one server, through a switch and a router. Which of the following reads the port numbers to sort the two kinds of traffic?",
+      "choices": [
+        { "id": "a", "text": "The router, as it forwards the packets" },
+        { "id": "b", "text": "The server, at its Network layer" },
+        { "id": "c", "text": "The server, at its Transport layer" },
+        { "id": "d", "text": "The switch, as it forwards the frames" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.1", "1.1.d"],
+      "units": ["1.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.6",
+        "title": "Layer 4 - Transport",
+        "quote": "",
+        "find": "identified by its port number"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q91" }
+    },
+    {
+      "id": "n-u01-q051",
+      "stem": "Some of a file's packets are lost on a busy link, but the whole file arrives because the lost packets are sent again. Which of the following OSI layers can provide this service?",
+      "choices": [
+        { "id": "a", "text": "Data Link" },
+        { "id": "b", "text": "Network" },
+        { "id": "c", "text": "Transport" },
+        { "id": "d", "text": "Presentation" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.1", "1.1.d"],
+      "units": ["1.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.6",
+        "title": "Layer 4 - Transport",
+        "quote": "",
+        "find": "lost or damaged packets are resent"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q79" }
+    },
+    {
+      "id": "n-u01-q052",
+      "stem": "An older manual says that a feature works at the \"host-to-host layer.\" Which of the following OSI layers does the manual mean?",
+      "choices": [
+        { "id": "a", "text": "Layer 3 (Network)" },
+        { "id": "b", "text": "Layer 4 (Transport)" },
+        { "id": "c", "text": "Layer 5 (Session)" },
+        { "id": "d", "text": "Layer 7 (Application)" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.1", "1.1.d"],
+      "units": ["1.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.6",
+        "title": "Layer 4 - Transport",
+        "quote": "",
+        "find": "also known as the end-to-end"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q55" }
+    },
+    {
+      "id": "n-u01-q053",
+      "stem": "A client opens a dialog with a server, exchanges several messages with it, and closes the dialog. Which of the following OSI layers manages these steps?",
+      "choices": [
+        { "id": "a", "text": "Transport" },
+        { "id": "b", "text": "Session" },
+        { "id": "c", "text": "Presentation" },
+        { "id": "d", "text": "Application" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.1", "1.1.e"],
+      "units": ["1.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.7",
+        "title": "Upper Layers",
+        "quote": "",
+        "find": "establishing a dialog, managing data transfer"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q43" }
+    },
+    {
+      "id": "n-u01-q054",
+      "stem": "A data file arrives complete and undamaged, but its letters appear as odd symbols because the sender used a different character set. Which of the following OSI layers should have converted the text?",
+      "choices": [
+        { "id": "a", "text": "Network" },
+        { "id": "b", "text": "Transport" },
+        { "id": "c", "text": "Presentation" },
+        { "id": "d", "text": "Application" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.1", "1.1.f"],
+      "units": ["1.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.7",
+        "title": "Upper Layers",
+        "quote": "",
+        "find": "Presentation layer is used for character"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q68" }
+    },
+    {
+      "id": "n-u01-q055",
+      "stem": "A technician's study chart pairs four OSI layers with jobs, but three of the jobs are beside the wrong layer. Which of the following pairs is correct?",
+      "choices": [
+        { "id": "a", "text": "Transport layer: converting character sets" },
+        { "id": "b", "text": "Session layer: assigning port numbers" },
+        { "id": "c", "text": "Presentation layer: compressing data" },
+        { "id": "d", "text": "Application layer: ending dialogs" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.1", "1.1.f"],
+      "units": ["1.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.7",
+        "title": "Upper Layers",
+        "quote": "",
+        "find": "supporting data compression and encryption"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q44" }
+    },
+    {
+      "id": "n-u01-q056",
+      "stem": "In the OSI model, data compression and encryption are often placed at the same layer. Which of the following jobs also belongs to that layer?",
+      "choices": [
+        { "id": "a", "text": "Tagging each segment with a port number" },
+        { "id": "b", "text": "Converting text from one character set to another" },
+        { "id": "c", "text": "Closing the dialog between two programs" },
+        { "id": "d", "text": "Forwarding packets from one network to another" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.1", "1.1.f"],
+      "units": ["1.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.7",
+        "title": "Upper Layers",
+        "quote": "",
+        "find": "Presentation layer is used for character"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q24" }
+    },
+    {
+      "id": "n-u01-q057",
+      "stem": "A developer is writing a weather program that gets its data from a server on the Internet. Which of the following does the Application layer of the OSI model give the program?",
+      "choices": [
+        { "id": "a", "text": "An address for the PC's network adapter" },
+        { "id": "b", "text": "A path through the routers" },
+        { "id": "c", "text": "A port number for its segments" },
+        { "id": "d", "text": "An interface for using the network" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.1", "1.1.g"],
+      "units": ["1.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.7",
+        "title": "Upper Layers",
+        "quote": "",
+        "find": "interface for software programs on network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q77" }
+    },
+    {
+      "id": "n-u01-q058",
+      "stem": "A technician is giving new employees examples of what happens at layer 7 of the OSI model. Which of the following are good examples?",
+      "choices": [
+        { "id": "a", "text": "Email" },
+        { "id": "b", "text": "Frame forwarding" },
+        { "id": "c", "text": "Packet routing" },
+        { "id": "d", "text": "Signal timing" },
+        { "id": "e", "text": "Web browsing" }
+      ],
+      "answer": ["a", "e"],
+      "objectives": ["1.1", "1.1.g"],
+      "units": ["1.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.2.7",
+        "title": "Upper Layers",
+        "quote": "",
+        "find": "just functional, including web browsing, email"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 92" }
+    },
+    {
+      "id": "n-u01-q059",
+      "stem": "A new flower shop needs wired connections for four PCs, Wi-Fi for two tablets, and a way for all six to share one Internet connection. Which of the following devices would BEST meet all of these needs on its own?",
+      "choices": [
+        { "id": "a", "text": "An Ethernet switch" },
+        { "id": "b", "text": "A SOHO router" },
+        { "id": "c", "text": "A cable modem" },
+        { "id": "d", "text": "A wireless access point" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["1.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.3.1",
+        "title": "SOHO Routers",
+        "quote": "",
+        "find": "rely on a single integrated appliance"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q154" }
+    },
+    {
+      "id": "n-u01-q060",
+      "stem": "A growing clinic is replacing its SOHO router with four separate appliances: a router, a switch, an access point, and a firewall. Which of the following jobs will the new router take over?",
+      "choices": [
+        { "id": "a", "text": "Passing traffic between the LAN and the WAN" },
+        { "id": "b", "text": "Bridging the tablets onto the wired network" },
+        { "id": "c", "text": "Linking the wired PCs to one another" },
+        { "id": "d", "text": "Filtering out unwanted traffic from the Internet" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["1.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.3.1",
+        "title": "SOHO Routers",
+        "quote": "",
+        "find": "to forward traffic between the LAN"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q152" }
+    },
+    {
+      "id": "n-u01-q061",
+      "stem": "A technician is troubleshooting a SOHO router one OSI layer at a time, starting with the Physical layer. Which of the following parts of the router belong to this layer?",
+      "choices": [
+        { "id": "a", "text": "The Ethernet switch" },
+        { "id": "b", "text": "The radio antennas" },
+        { "id": "c", "text": "The WAN port" },
+        { "id": "d", "text": "The firewall rules" },
+        { "id": "e", "text": "The RJ45 LAN ports" },
+        { "id": "f", "text": "The DHCP server" }
+      ],
+      "answer": ["b", "c", "e"],
+      "objectives": ["1.1", "1.1.a"],
+      "units": ["1.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.3.2",
+        "title": "Physical Layer Functions",
+        "quote": "",
+        "find": "provides the following physical interfaces"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q99" }
+    },
+    {
+      "id": "n-u01-q062",
+      "stem": "A technician finds a spare SOHO router whose WAN port is an RJ11 jack. Which of the following types of Internet service was this router built to use?",
+      "choices": [
+        { "id": "a", "text": "Cable" },
+        { "id": "b", "text": "DSL" },
+        { "id": "c", "text": "Fiber" },
+        { "id": "d", "text": "Satellite" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["1.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.3.2",
+        "title": "Physical Layer Functions",
+        "quote": "",
+        "find": "an RJ11 port to connect to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q129" }
+    },
+    {
+      "id": "n-u01-q063",
+      "stem": "A customer wants a SOHO router with a built-in modem, so that the cable company's coaxial cable can plug straight into it. Which of the following should the router's WAN port have?",
+      "choices": [
+        { "id": "a", "text": "An RJ45 connector" },
+        { "id": "b", "text": "A BNC connector" },
+        { "id": "c", "text": "An RJ11 connector" },
+        { "id": "d", "text": "An F-type connector" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["1.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.3.2",
+        "title": "Physical Layer Functions",
+        "quote": "",
+        "find": "connect to a cable service"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q202" }
+    },
+    {
+      "id": "n-u01-q064",
+      "stem": "A design studio is switching to a fiber-to-the-premises Internet service, and its SOHO router has four RJ45 LAN ports and an RJ11 WAN port. Which of the following should the studio do?",
+      "choices": [
+        { "id": "a", "text": "Replace the router with one that has an RJ45 WAN port" },
+        { "id": "b", "text": "Connect the new service to an RJ45 LAN port" },
+        { "id": "c", "text": "Connect the new service to the RJ11 WAN port" },
+        { "id": "d", "text": "Replace the router with one that has a coax WAN port" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["1.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.3.2",
+        "title": "Physical Layer Functions",
+        "quote": "",
+        "find": "WAN interface is another RJ45 port"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q124" }
+    },
+    {
+      "id": "n-u01-q065",
+      "stem": "Based on the entry shown from a SOHO router's list of connected devices, which of the following values identifies the laptop's network interface at the Data Link layer?",
+      "exhibit": { "type": "text", "text": "Name: SALES-LAPTOP\nIP: 192.168.35.118\nMAC: 7C-B2-7D-40-E5-19\nLease: 11:42:06" },
+      "choices": [
+        { "id": "a", "text": "SALES-LAPTOP" },
+        { "id": "b", "text": "192.168.35.118" },
+        { "id": "c", "text": "7C-B2-7D-40-E5-19" },
+        { "id": "d", "text": "11:42:06" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.3.3",
+        "title": "Data Link Layer Functions",
+        "quote": "",
+        "find": "host interface is identified by a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q59" }
+    },
+    {
+      "id": "n-u01-q066",
+      "stem": "A technician replaces the failed network interface card (NIC) in a front desk PC, then enters the same IP settings the PC had before. Which of the following BEST describes the PC's layer 2 and layer 3 addresses now?",
+      "choices": [
+        { "id": "a", "text": "Only the layer 2 address is new" },
+        { "id": "b", "text": "Only the layer 3 address is new" },
+        { "id": "c", "text": "Both addresses are new" },
+        { "id": "d", "text": "Both addresses are unchanged" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.3.3",
+        "title": "Data Link Layer Functions",
+        "quote": "",
+        "find": "each NIC port in the computers"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q147" }
+    },
+    {
+      "id": "n-u01-q067",
+      "stem": "The settings shown are from a PC in a home office whose only network device is a SOHO router. Which of the following has the address 192.168.45.1?",
+      "exhibit": { "type": "text", "text": "IPv4: 192.168.45.30\nMask: 255.255.255.0\nGateway: 192.168.45.1\nDNS: 192.168.45.1" },
+      "choices": [
+        { "id": "a", "text": "The ISP's DNS server" },
+        { "id": "b", "text": "The router's LAN interface" },
+        { "id": "c", "text": "The router's WAN interface" },
+        { "id": "d", "text": "The PC's own network adapter" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["1.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.3.4",
+        "title": "Network Layer Functions",
+        "quote": "",
+        "find": "serves as the default gateway"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q149" }
+    },
+    {
+      "id": "n-u01-q068",
+      "stem": "On a newly installed SOHO router, the WAN interface has the address 198.51.100.60, and a laptop that just joined the Wi-Fi has the address 192.168.25.12. Which of the following gave the laptop its address?",
+      "choices": [
+        { "id": "a", "text": "The ISP that supplied the WAN address" },
+        { "id": "b", "text": "The access point inside the router" },
+        { "id": "c", "text": "The DHCP server running on the router" },
+        { "id": "d", "text": "The maker of the laptop's Wi-Fi adapter" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["1.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.3.4",
+        "title": "Network Layer Functions",
+        "quote": "",
+        "find": "server to allocate a unique address"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q135" }
+    },
+    {
+      "id": "n-u01-q069",
+      "stem": "A hair salon's SOHO router has the LAN address 192.168.70.1 and the subnet mask 255.255.255.0. Which of the following addresses could the router's DHCP server give to a customer's phone?",
+      "choices": [
+        { "id": "a", "text": "192.168.70.1" },
+        { "id": "b", "text": "192.168.70.254" },
+        { "id": "c", "text": "192.168.70.255" },
+        { "id": "d", "text": "192.168.71.20" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["1.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.3.4",
+        "title": "Network Layer Functions",
+        "quote": "",
+        "find": "the same first three octets as"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q114" }
+    },
+    {
+      "id": "n-u01-q070",
+      "stem": "Every PC in a law office has a static address in the 192.168.60.0/24 range, and a technician changes the SOHO router's LAN address from 192.168.60.1 to 192.168.60.254. Which of the following settings must now change on every PC so that the PCs can still reach the Internet?",
+      "choices": [
+        { "id": "a", "text": "The IP address" },
+        { "id": "b", "text": "The subnet mask" },
+        { "id": "c", "text": "The default gateway" },
+        { "id": "d", "text": "The MAC address" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.3", "5.3.d"],
+      "units": ["1.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.3.4",
+        "title": "Network Layer Functions",
+        "quote": "",
+        "find": "usually matches the router's IP address"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q100" }
+    },
+    {
+      "id": "n-u01-q071",
+      "stem": "A security checklist tells a technician to filter traffic at the network perimeter of a small office. Which of the following interfaces on the office's SOHO router should the technician apply the filtering rules to?",
+      "choices": [
+        { "id": "a", "text": "The LAN interface" },
+        { "id": "b", "text": "The WLAN interface" },
+        { "id": "c", "text": "The WAN interface" },
+        { "id": "d", "text": "The management interface" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["1.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.3.5",
+        "title": "Transport and Application Layer and Security Functions",
+        "quote": "",
+        "find": "WAN interface is the network perimeter"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q158" }
+    },
+    {
+      "id": "n-u01-q072",
+      "stem": "Hosts on the Internet keep trying to open connections to the PCs behind a small office's SOHO router. Which of the following should a technician set up on the router to block these attempts?",
+      "choices": [
+        { "id": "a", "text": "Filtering rules on its firewall" },
+        { "id": "b", "text": "Encryption on its wireless network" },
+        { "id": "c", "text": "A strong passphrase on its admin account" },
+        { "id": "d", "text": "A DHCP server on its LAN interface" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["1.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.3.5",
+        "title": "Transport and Application Layer and Security Functions",
+        "quote": "",
+        "find": "SOHO router can apply filtering rules"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q133" }
+    },
+    {
+      "id": "n-u01-q073",
+      "stem": "A visitor's laptop can use a small office's network when it is plugged into a LAN port on the SOHO router, but it cannot join the router's Wi-Fi. Which of the following does the laptop MOST likely need in order to join?",
+      "choices": [
+        { "id": "a", "text": "An IP address from the router's DHCP server" },
+        { "id": "b", "text": "The passphrase for the router's admin account" },
+        { "id": "c", "text": "A MAC address for its wireless radio" },
+        { "id": "d", "text": "The key for the wireless network's encryption" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.3", "2.3.e"],
+      "units": ["1.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.3.5",
+        "title": "Transport and Application Layer and Security Functions",
+        "quote": "",
+        "find": "protected by an encryption system that"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q142" }
+    },
+    {
+      "id": "n-u01-q074",
+      "stem": "A customer who was given a coffee shop's Wi-Fi passphrase opened the SOHO router's settings page and turned off its DHCP server. Which of the following would BEST keep this from happening again?",
+      "choices": [
+        { "id": "a", "text": "A longer passphrase on the shop's wireless network" },
+        { "id": "b", "text": "A firewall rule that blocks SMB on the WAN interface" },
+        { "id": "c", "text": "A strong passphrase on the router's administrative account" },
+        { "id": "d", "text": "A static IP address on the router's LAN interface" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["1.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.3.5",
+        "title": "Transport and Application Layer and Security Functions",
+        "quote": "",
+        "find": "administrative account passphrase"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q97" }
+    },
+    {
+      "id": "n-u01-q075",
+      "stem": "A shop's Internet connection is down, and its technician has tested everything on the shop's side of the demarcation point (demarc) without finding a fault. Which of the following could still be causing the problem?",
+      "choices": [
+        { "id": "a", "text": "A fault in the router's WAN port" },
+        { "id": "b", "text": "A break in the local loop" },
+        { "id": "c", "text": "A bad patch cable to a PC" },
+        { "id": "d", "text": "A failed network adapter in a PC" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["1.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.3.6",
+        "title": "The Internet",
+        "quote": "",
+        "find": "telco's cabling enters the customer premises"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q102" }
+    },
+    {
+      "id": "n-u01-q076",
+      "stem": "A new technician asks why the MAC address on a network adapter's label is printed in hexadecimal instead of binary. Which of the following is the BEST answer?",
+      "choices": [
+        { "id": "a", "text": "Network adapters process their data in hexadecimal" },
+        { "id": "b", "text": "Binary cannot show the values that A through F stand for" },
+        { "id": "c", "text": "Hexadecimal digits have the same ten values as decimal digits" },
+        { "id": "d", "text": "Hexadecimal writes the same bytes in far fewer digits" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["1.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.3.7",
+        "title": "Binary and Hexadecimal",
+        "quote": "",
+        "find": "a convenient way of referring to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q107" }
+    },
+    {
+      "id": "n-u01-q077",
+      "stem": "A trainee writes down the steps of the troubleshooting methodology from memory, but some of the entries do not belong on the list. Which of the following entries are NOT steps of the methodology?",
+      "choices": [
+        { "id": "a", "text": "Identify the problem" },
+        { "id": "b", "text": "Identify the type of cable in use" },
+        { "id": "c", "text": "Test the theory to determine cause" },
+        { "id": "d", "text": "Test the speed of the connection" },
+        { "id": "e", "text": "Verify full system functionality" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["5.1"],
+      "units": ["1.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.1",
+        "title": "Network Troubleshooting Methodology",
+        "quote": "",
+        "find": "steps in the CompTIA Network+"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 5 Q18" }
+    },
+    {
+      "id": "n-u01-q078",
+      "stem": "As soon as a branch office reports an outage, a technician guesses that the DHCP server is the cause. Which step of the troubleshooting methodology should have come before this guess?",
+      "choices": [
+        { "id": "a", "text": "Identify the problem" },
+        { "id": "b", "text": "Test the theory to determine the cause" },
+        { "id": "c", "text": "Establish a plan of action" },
+        { "id": "d", "text": "Implement the solution" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.1", "5.1.a"],
+      "units": ["1.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.1",
+        "title": "Network Troubleshooting Methodology",
+        "quote": "",
+        "find": "Identify the problem"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q175" }
+    },
+    {
+      "id": "n-u01-q079",
+      "stem": "A supervisor is writing a checklist for each step of the troubleshooting methodology. Which of the following tasks belong on the checklist for identifying the problem?",
+      "choices": [
+        { "id": "a", "text": "Ask the user what happened" },
+        { "id": "b", "text": "Choose an OSI layer to test first" },
+        { "id": "c", "text": "Count the users who are affected" },
+        { "id": "d", "text": "Swap in a part known to work" },
+        { "id": "e", "text": "List the other systems a fix could affect" },
+        { "id": "f", "text": "Check whether anything changed recently" }
+      ],
+      "answer": ["a", "c", "f"],
+      "objectives": ["5.1", "5.1.a"],
+      "units": ["1.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.1",
+        "title": "Network Troubleshooting Methodology",
+        "quote": "",
+        "find": "Determine if anything has changed"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q207" }
+    },
+    {
+      "id": "n-u01-q080",
+      "stem": "A user says that an online form goes blank on its last page, so a technician opens the form on a spare PC and fills it in the same way. Which step of the troubleshooting methodology is this?",
+      "choices": [
+        { "id": "a", "text": "Identify the problem" },
+        { "id": "b", "text": "Test the theory to determine the cause" },
+        { "id": "c", "text": "Establish a plan of action" },
+        { "id": "d", "text": "Verify full system functionality" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.1", "5.1.a"],
+      "units": ["1.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.1",
+        "title": "Network Troubleshooting Methodology",
+        "quote": "",
+        "find": "Duplicate the problem, if possible"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q74" }
+    },
+    {
+      "id": "n-u01-q081",
+      "stem": "A technician has identified a problem and is ready to establish a theory of probable cause. Which of the following belong to this step?",
+      "choices": [
+        { "id": "a", "text": "Question users" },
+        { "id": "b", "text": "Question the obvious" },
+        { "id": "c", "text": "Determine if anything has changed" },
+        { "id": "d", "text": "Divide and conquer" },
+        { "id": "e", "text": "Top-to-bottom OSI model" },
+        { "id": "f", "text": "Identify potential effects" }
+      ],
+      "answer": ["b", "d", "e"],
+      "objectives": ["5.1", "5.1.b"],
+      "units": ["1.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.1",
+        "title": "Network Troubleshooting Methodology",
+        "quote": "",
+        "find": "Establish a theory of probable cause"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q215" }
+    },
+    {
+      "id": "n-u01-q082",
+      "stem": "A technician has finished identifying a problem and knows its symptoms, its scope, and what changed just before it began. Which of the following should the technician do NEXT?",
+      "choices": [
+        { "id": "a", "text": "Test a spare part in an affected PC" },
+        { "id": "b", "text": "Write a plan of action for the repair" },
+        { "id": "c", "text": "Get the users to agree that it is fixed" },
+        { "id": "d", "text": "Form a theory of the probable cause" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.1", "5.1.b"],
+      "units": ["1.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.1",
+        "title": "Network Troubleshooting Methodology",
+        "quote": "",
+        "find": "Establish a theory of probable cause"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 5 Q6" }
+    },
+    {
+      "id": "n-u01-q083",
+      "stem": "The notes shown are from one ticket but were saved out of order. If the technician followed the troubleshooting methodology, which of the following is the order in which the notes were written?",
+      "exhibit": { "type": "text", "text": "1. New cable: PC online\n2. User says PC offline\n3. Could be a bad cable" },
+      "choices": [
+        { "id": "a", "text": "2, 1, 3" },
+        { "id": "b", "text": "2, 3, 1" },
+        { "id": "c", "text": "3, 1, 2" },
+        { "id": "d", "text": "3, 2, 1" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.1", "5.1.b"],
+      "units": ["1.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.1",
+        "title": "Network Troubleshooting Methodology",
+        "quote": "",
+        "find": "Test the theory to determine cause"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 7 Q59" }
+    },
+    {
+      "id": "n-u01-q084",
+      "stem": "A trainee's study card lists the steps of the troubleshooting methodology as shown, with one step out of place. Which of the following changes would put the steps in the correct order?",
+      "exhibit": { "type": "text", "text": "1. Identify the problem\n2. Establish a theory\n3. Test the theory\n4. Implement the solution\n5. Verify functionality\n6. Establish a plan\n7. Document findings" },
+      "choices": [
+        { "id": "a", "text": "Move step 2 after step 3" },
+        { "id": "b", "text": "Move step 4 after step 5" },
+        { "id": "c", "text": "Move step 6 before step 4" },
+        { "id": "d", "text": "Move step 7 before step 5" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.1", "5.1.d"],
+      "units": ["1.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.1",
+        "title": "Network Troubleshooting Methodology",
+        "quote": "",
+        "find": "Establish a plan of action to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 3436" }
+    },
+    {
+      "id": "n-u01-q085",
+      "stem": "A technician has a finished, approved plan for fixing a school's slow mail server. Which of the following comes NEXT in the troubleshooting methodology?",
+      "choices": [
+        { "id": "a", "text": "Testing whether low memory is the cause" },
+        { "id": "b", "text": "Checking that the server works normally" },
+        { "id": "c", "text": "Listing what else the work could affect" },
+        { "id": "d", "text": "Adding more memory to the server" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.1", "5.1.e"],
+      "units": ["1.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.1",
+        "title": "Network Troubleshooting Methodology",
+        "quote": "",
+        "find": "Implement the solution or escalate"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q168" }
+    },
+    {
+      "id": "n-u01-q086",
+      "stem": "A technician proves the cause of a customer's outage, plans a fix, puts it in place, and then writes up the ticket and closes it. Which step of the troubleshooting methodology was skipped?",
+      "choices": [
+        { "id": "a", "text": "Test the theory to determine the cause" },
+        { "id": "b", "text": "Establish a plan of action" },
+        { "id": "c", "text": "Verify full system functionality" },
+        { "id": "d", "text": "Document findings, actions, and outcomes" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.1", "5.1.f"],
+      "units": ["1.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.1",
+        "title": "Network Troubleshooting Methodology",
+        "quote": "",
+        "find": "Verify full system functionality and implement"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 4733" }
+    },
+    {
+      "id": "n-u01-q087",
+      "stem": "A clinic's network is working again, all of its systems have been checked, and the front desk agrees that the problem is solved. Which of the following should a technician do to finish the troubleshooting process?",
+      "choices": [
+        { "id": "a", "text": "Weigh what the fix could do to other systems" },
+        { "id": "b", "text": "Refer the problem to a senior technician" },
+        { "id": "c", "text": "Write up what was found and how it was fixed" },
+        { "id": "d", "text": "Find out what changed before the problem began" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.1", "5.1.g"],
+      "units": ["1.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.1",
+        "title": "Network Troubleshooting Methodology",
+        "quote": "",
+        "find": "Document findings, actions, outcomes, and lessons"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q179" }
+    },
+    {
+      "id": "n-u01-q088",
+      "stem": "A new technician takes no notes while working on a ticket, because documenting is the last step of the troubleshooting methodology. Which of the following is the BEST advice for this technician?",
+      "choices": [
+        { "id": "a", "text": "Start taking notes when the theory is confirmed" },
+        { "id": "b", "text": "Start taking notes when the customer accepts the fix" },
+        { "id": "c", "text": "Start taking notes when the solution is in place" },
+        { "id": "d", "text": "Start taking notes when the problem is reported" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.1", "5.1.g"],
+      "units": ["1.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.1",
+        "title": "Network Troubleshooting Methodology",
+        "quote": "",
+        "find": "lessons learned throughout the process"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 5 Q15" }
+    },
+    {
+      "id": "n-u01-q089",
+      "stem": "Problem reports at a growing college arrive by phone, by email, and in the hallway, and no one can say which technician has which problem. Which of the following should the college use to manage its troubleshooting?",
+      "choices": [
+        { "id": "a", "text": "A ticket system" },
+        { "id": "b", "text": "A knowledge base" },
+        { "id": "c", "text": "A system inventory" },
+        { "id": "d", "text": "A change management plan" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.1"],
+      "units": ["1.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.2",
+        "title": "Identify the Problem",
+        "quote": "",
+        "find": "usually managed by a ticket system"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q189" }
+    },
+    {
+      "id": "n-u01-q090",
+      "stem": "Before working on a ticket, a help desk technician always finds out where the problem is and how many systems it affects. Which of the following are good reasons to do this?",
+      "choices": [
+        { "id": "a", "text": "It proves what caused the problem" },
+        { "id": "b", "text": "It shows how urgent the problem is" },
+        { "id": "c", "text": "It shows whether an earlier fix worked" },
+        { "id": "d", "text": "It narrows down the source of the problem" },
+        { "id": "e", "text": "It shows who must approve a fix" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["5.1", "5.1.a"],
+      "units": ["1.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.2",
+        "title": "Identify the Problem",
+        "quote": "",
+        "find": "the scope can help to identify"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q173" }
+    },
+    {
+      "id": "n-u01-q091",
+      "stem": "Each floor of an office has its own switch, and each switch has its own cable to one router. If every floor loses contact with the other floors and the Internet at the same moment, which of the following is the MOST likely source of the problem?",
+      "choices": [
+        { "id": "a", "text": "A failure of the router itself" },
+        { "id": "b", "text": "A failure of the first floor's switch" },
+        { "id": "c", "text": "A break in one floor's cable to the router" },
+        { "id": "d", "text": "A bad network adapter in one of the PCs" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.1", "5.1.a"],
+      "units": ["1.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.2",
+        "title": "Identify the Problem",
+        "quote": "",
+        "find": "establishing the scope can help to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q370" }
+    },
+    {
+      "id": "n-u01-q092",
+      "stem": "A ticket says only that a scanner is acting up again, and the user who sent it is away until Monday. Which of the following could a technician check now to learn more about the problem?",
+      "choices": [
+        { "id": "a", "text": "The price of a new scanner" },
+        { "id": "b", "text": "Notes from the scanner's last repair" },
+        { "id": "c", "text": "The terms of the scanner's warranty" },
+        { "id": "d", "text": "The company's change management plan" },
+        { "id": "e", "text": "The scanner maker's support site" }
+      ],
+      "answer": ["b", "e"],
+      "objectives": ["5.1", "5.1.a"],
+      "units": ["1.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.2",
+        "title": "Identify the Problem",
+        "quote": "",
+        "find": "consider what indirect sources of information"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q199" }
+    },
+    {
+      "id": "n-u01-q093",
+      "stem": "A technician picks up a new ticket that says two nurses cannot open patient charts. Which of the following should the technician do FIRST?",
+      "choices": [
+        { "id": "a", "text": "Refer the ticket to a senior technician" },
+        { "id": "b", "text": "Ask the nurses what they see when they try" },
+        { "id": "c", "text": "Install a spare switch on the nurses' floor" },
+        { "id": "d", "text": "Weigh a repair of the server against a new one" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.1", "5.1.a"],
+      "units": ["1.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.2",
+        "title": "Identify the Problem",
+        "quote": "",
+        "find": "contact users to establish more facts"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q192" }
+    },
+    {
+      "id": "n-u01-q094",
+      "stem": "A user says only that video calls keep breaking. Which of the following questions should a technician ask FIRST?",
+      "choices": [
+        { "id": "a", "text": "Are the calls made over Wi-Fi?" },
+        { "id": "b", "text": "Is the laptop's camera turned on?" },
+        { "id": "c", "text": "What version of the app is installed?" },
+        { "id": "d", "text": "What happens when you make a call?" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.1", "5.1.a"],
+      "units": ["1.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.2",
+        "title": "Identify the Problem",
+        "quote": "",
+        "find": "Open questions are good to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q174" }
+    },
+    {
+      "id": "n-u01-q095",
+      "stem": "A warehouse worker calls the help desk because a handheld scanner will not connect to the network. Which of the following should go on the new ticket FIRST?",
+      "choices": [
+        { "id": "a", "text": "The user's description of the problem" },
+        { "id": "b", "text": "The technician's theory of the cause" },
+        { "id": "c", "text": "The plan of action for the repair" },
+        { "id": "d", "text": "The results of testing the scanner" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.1", "5.1.a"],
+      "units": ["1.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.2",
+        "title": "Identify the Problem",
+        "quote": "",
+        "find": "becomes the basis for the ticket"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 6 Q38" }
+    },
+    {
+      "id": "n-u01-q096",
+      "stem": "A cashier reports that a tablet will not join the store's Wi-Fi. Which of the following questions should a technician ask to learn the scope of the problem?",
+      "choices": [
+        { "id": "a", "text": "What happens when you try to connect?" },
+        { "id": "b", "text": "Has this tablet ever connected before?" },
+        { "id": "c", "text": "Which settings have changed lately?" },
+        { "id": "d", "text": "Can the other tablets connect?" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.1", "5.1.a"],
+      "units": ["1.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.2",
+        "title": "Identify the Problem",
+        "quote": "",
+        "find": "Scope means the area or"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 5 Q4" }
+    },
+    {
+      "id": "n-u01-q097",
+      "stem": "A technician is fixing one user's slow PC when a new ticket reports that no one in the building can log in. Which of the following should the technician do?",
+      "choices": [
+        { "id": "a", "text": "Finish the slow PC, because its ticket came in first" },
+        { "id": "b", "text": "Turn to the login problem, because it affects more people" },
+        { "id": "c", "text": "Fix both at once, because they may have one cause" },
+        { "id": "d", "text": "Close the PC's ticket, because the PC still works" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.1", "5.1.a"],
+      "units": ["1.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.2",
+        "title": "Identify the Problem",
+        "quote": "",
+        "find": "problem that is small in scope"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 5 Q22" }
+    },
+    {
+      "id": "n-u01-q098",
+      "stem": "A bakery's switch keeps restarting, and a technician reads its system log to see which errors it has reported. Which step of the troubleshooting methodology is this?",
+      "choices": [
+        { "id": "a", "text": "Identify the problem" },
+        { "id": "b", "text": "Test the theory to determine the cause" },
+        { "id": "c", "text": "Verify full system functionality" },
+        { "id": "d", "text": "Document findings, actions, and outcomes" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.1", "5.1.a"],
+      "units": ["1.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.3",
+        "title": "Identify Problem Symptoms",
+        "quote": "",
+        "find": "Check system logs or diagnostic software"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 4734" }
+    },
+    {
+      "id": "n-u01-q099",
+      "stem": "A library's self-checkout station freezes a few times a day, and none of its users can say why. Which of the following would help a technician identify the symptoms?",
+      "choices": [
+        { "id": "a", "text": "Weigh a repair against a replacement" },
+        { "id": "b", "text": "Look the station over for anything unusual" },
+        { "id": "c", "text": "Reset the station to its baseline settings" },
+        { "id": "d", "text": "Read the station's system logs" },
+        { "id": "e", "text": "Try to make the problem happen again" },
+        { "id": "f", "text": "Ask the library to accept the fix" }
+      ],
+      "answer": ["b", "d", "e"],
+      "objectives": ["5.1", "5.1.a"],
+      "units": ["1.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.3",
+        "title": "Identify Problem Symptoms",
+        "quote": "",
+        "find": "To identify symptoms, complete the following"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q206" }
+    },
+    {
+      "id": "n-u01-q100",
+      "stem": "A technician has questioned a user, read the PC's logs, and asked about recent changes, but still cannot tell what is going wrong. Which of the following should the technician try NEXT?",
+      "choices": [
+        { "id": "a", "text": "Repeat the user's steps and watch the result" },
+        { "id": "b", "text": "Put the most likely fix in place and test it" },
+        { "id": "c", "text": "Ask the user to accept a workaround for now" },
+        { "id": "d", "text": "Plan a replacement for the PC" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.1", "5.1.a"],
+      "units": ["1.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.3",
+        "title": "Identify Problem Symptoms",
+        "quote": "",
+        "find": "Duplicate the problem on the user's"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 4732" }
+    },
+    {
+      "id": "n-u01-q101",
+      "stem": "A technician takes a ticket about a label printer that prints only blank labels. Which of the following are the main questions to ask when looking for the cause?",
+      "choices": [
+        { "id": "a", "text": "Has the printer ever worked correctly?" },
+        { "id": "b", "text": "Which fix would cost the least?" },
+        { "id": "c", "text": "What is different since it last worked?" },
+        { "id": "d", "text": "Which other printers could a fix affect?" },
+        { "id": "e", "text": "How can this be prevented next time?" }
+      ],
+      "answer": ["a", "c"],
+      "objectives": ["5.1", "5.1.a"],
+      "units": ["1.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.3",
+        "title": "Identify Problem Symptoms",
+        "quote": "",
+        "find": "two key questions to ask when"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q172" }
+    },
+    {
+      "id": "n-u01-q102",
+      "stem": "A shop's card reader worked until about 2:00 p.m. and has failed on every sale since then. Which of the following should a technician ask NEXT?",
+      "choices": [
+        { "id": "a", "text": "Did the reader ever work before 2:00 p.m.?" },
+        { "id": "b", "text": "Can the shop take cash until it is fixed?" },
+        { "id": "c", "text": "What happened in the shop around 2:00 p.m.?" },
+        { "id": "d", "text": "Who can agree that the reader is fixed?" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.1", "5.1.a"],
+      "units": ["1.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.3",
+        "title": "Identify Problem Symptoms",
+        "quote": "",
+        "find": "you must ask what happened at"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q196" }
+    },
+    {
+      "id": "n-u01-q103",
+      "stem": "A librarian's PC dropped off the network yesterday, and the system inventory shows no recent changes to it. Which of the following should a technician do NEXT?",
+      "choices": [
+        { "id": "a", "text": "Decide that no recent change was the cause" },
+        { "id": "b", "text": "Escalate the problem to a senior technician" },
+        { "id": "c", "text": "Plan what it would cost to replace the PC" },
+        { "id": "d", "text": "Look near the PC for an unrecorded change" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.1", "5.1.a"],
+      "units": ["1.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.3",
+        "title": "Identify Problem Symptoms",
+        "quote": "",
+        "find": "look for undocumented changes in"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q198" }
+    },
+    {
+      "id": "n-u01-q104",
+      "stem": "During a call about a forgotten voicemail PIN, a user adds that a laptop's battery has stopped charging. Which of the following should the technician ask the user to do?",
+      "choices": [
+        { "id": "a", "text": "Add the battery problem to the open ticket" },
+        { "id": "b", "text": "Submit a separate ticket for the battery" },
+        { "id": "c", "text": "Explain how the two problems are related" },
+        { "id": "d", "text": "Choose one of the two problems to report" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.1", "5.1.a"],
+      "units": ["1.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.3",
+        "title": "Identify Problem Symptoms",
+        "quote": "",
+        "find": "you should advise the user to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 3444" }
+    },
+    {
+      "id": "n-u01-q105",
+      "stem": "While identifying a problem on a PC, a technician finds a second problem that seems to be related to the first. Which of the following should the technician check?",
+      "choices": [
+        { "id": "a", "text": "Whether a warranty covers them both" },
+        { "id": "b", "text": "Whether fixing them both costs less than a new PC" },
+        { "id": "c", "text": "Whether an open ticket could explain them both" },
+        { "id": "d", "text": "Whether the user agrees that they are both fixed" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.1", "5.1.a"],
+      "units": ["1.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.3",
+        "title": "Identify Problem Symptoms",
+        "quote": "",
+        "find": "check for outstanding support or maintenance"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Domain 5.0 Review slide 5" }
+    },
+    {
+      "id": "n-u01-q106",
+      "stem": "A store's digital sign drops off the network overnight, and a technician decides to question the obvious before trying anything else. Which of the following should the technician check?",
+      "choices": [
+        { "id": "a", "text": "Whether the sign's firmware is out of date" },
+        { "id": "b", "text": "Whether the sign's warranty has expired" },
+        { "id": "c", "text": "Whether the sign's cable is plugged in" },
+        { "id": "d", "text": "Whether the sign's IP address is a duplicate" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.1", "5.1.b"],
+      "units": ["1.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.4",
+        "title": "Establish a Theory of Probable Cause",
+        "quote": "",
+        "find": "quickly identify obvious oversights, such as"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q203" }
+    },
+    {
+      "id": "n-u01-q107",
+      "stem": "A warehouse's network still drops out several times a day, even though a technician has ruled out all of the obvious causes. Which of the following approaches is BEST to try now?",
+      "choices": [
+        { "id": "a", "text": "Prove that each component works, one at a time" },
+        { "id": "b", "text": "Replace all of the components at the same time" },
+        { "id": "c", "text": "Go through the obvious causes one more time" },
+        { "id": "d", "text": "Plan a replacement for the oldest component" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.1", "5.1.b"],
+      "units": ["1.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.4",
+        "title": "Establish a Theory of Probable Cause",
+        "quote": "",
+        "find": "Methodically prove the functionality of each"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q181" }
+    },
+    {
+      "id": "n-u01-q108",
+      "stem": "A technician wants to work through a complicated fault in a logical order, ruling out one part of the network before moving on to the next. Which of the following is the BEST guide to use?",
+      "choices": [
+        { "id": "a", "text": "The baseline configuration" },
+        { "id": "b", "text": "The change management plan" },
+        { "id": "c", "text": "The OSI model" },
+        { "id": "d", "text": "The lessons learned process" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.1", "5.1.b"],
+      "units": ["1.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.4",
+        "title": "Establish a Theory of Probable Cause",
+        "quote": "",
+        "find": "using the OSI model as a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q182" }
+    },
+    {
+      "id": "n-u01-q109",
+      "stem": "A technician's notes about a kiosk that cannot load web pages are shown. Which of the following approaches is the technician using?",
+      "exhibit": { "type": "text", "text": "Kiosk 4: no web pages\n9:05 Cable: good\n9:15 Switch: good\n9:30 IP address: good\n9:45 TCP: testing now" },
+      "choices": [
+        { "id": "a", "text": "Top-to-bottom" },
+        { "id": "b", "text": "Bottom-to-top" },
+        { "id": "c", "text": "Divide and conquer" },
+        { "id": "d", "text": "Question the obvious" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.1", "5.1.b"],
+      "units": ["1.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.4",
+        "title": "Establish a Theory of Probable Cause",
+        "quote": "",
+        "find": "either the top or bottom and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q183" }
+    },
+    {
+      "id": "n-u01-q110",
+      "stem": "Working top-to-bottom through the OSI model, a technician has ruled out Layers 7 through 4 as the source of a PC's problem. Which of the following should the technician check NEXT?",
+      "choices": [
+        { "id": "a", "text": "The PC's web browser" },
+        { "id": "b", "text": "The PC's IP address" },
+        { "id": "c", "text": "The switch the PC uses" },
+        { "id": "d", "text": "The PC's network cable" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.1", "5.1.b"],
+      "units": ["1.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.4",
+        "title": "Establish a Theory of Probable Cause",
+        "quote": "",
+        "find": "only move up or down when"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q216" }
+    },
+    {
+      "id": "n-u01-q111",
+      "stem": "The symptoms of an outage point to a faulty router, and a technician decides to use the divide and conquer approach. At which layer of the OSI model should the technician start testing?",
+      "choices": [
+        { "id": "a", "text": "Layer 1" },
+        { "id": "b", "text": "Layer 3" },
+        { "id": "c", "text": "Layer 4" },
+        { "id": "d", "text": "Layer 7" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.1", "5.1.b"],
+      "units": ["1.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.4",
+        "title": "Establish a Theory of Probable Cause",
+        "quote": "",
+        "find": "you start with the layer most"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q177" }
+    },
+    {
+      "id": "n-u01-q112",
+      "stem": "Since a technician updated one user's PC and gave the office printer a new IP address, no one can print, but every PC can still reach the file server and the Internet. Which of the following theories should the technician test FIRST?",
+      "choices": [
+        { "id": "a", "text": "The other PCs need the same update too." },
+        { "id": "b", "text": "The PCs still use the printer's old address." },
+        { "id": "c", "text": "The update damaged that one user's PC." },
+        { "id": "d", "text": "The office switch has stopped working." }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.1", "5.1.b"],
+      "units": ["1.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.4",
+        "title": "Establish a Theory of Probable Cause",
+        "quote": "",
+        "find": "look for a recent change or"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 5 Q11" }
+    },
+    {
+      "id": "n-u01-q113",
+      "stem": "A PC cannot open the company's web portal, and a technician decides to work top-to-bottom through the OSI model. Which of the following lists the technician's checks in the right order?",
+      "choices": [
+        { "id": "a", "text": "Network cable, switch port, IP address, web browser" },
+        { "id": "b", "text": "IP address, switch port, network cable, web browser" },
+        { "id": "c", "text": "Web browser, IP address, switch port, network cable" },
+        { "id": "d", "text": "Web browser, switch port, IP address, network cable" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.1", "5.1.b"],
+      "units": ["1.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.4",
+        "title": "Establish a Theory of Probable Cause",
+        "quote": "",
+        "find": "by testing at each layer of"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 5 Q13" }
+    },
+    {
+      "id": "n-u01-q114",
+      "stem": "Using the divide and conquer approach, a technician starts with the switch that a PC plugs into and finds a problem there. Which of the following should the technician test NEXT?",
+      "choices": [
+        { "id": "a", "text": "The PC's IP address" },
+        { "id": "b", "text": "The office's router" },
+        { "id": "c", "text": "The PC's network cable" },
+        { "id": "d", "text": "The PC's web browser" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.1", "5.1.b"],
+      "units": ["1.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.4",
+        "title": "Establish a Theory of Probable Cause",
+        "quote": "",
+        "find": "you would first test layer 2"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Domain 5.0 Blooket Q20" }
+    },
+    {
+      "id": "n-u01-q115",
+      "stem": "A security camera's picture keeps cutting out, and a technician decides that its cable, its power supply, or its switch port could be to blame. Which of the following should the technician do NEXT?",
+      "choices": [
+        { "id": "a", "text": "Plan to replace all three parts together" },
+        { "id": "b", "text": "Get approval to replace the most likely part" },
+        { "id": "c", "text": "Check that the whole system works normally" },
+        { "id": "d", "text": "Test each of the three parts in turn" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.1", "5.1.c"],
+      "units": ["1.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.4",
+        "title": "Establish a Theory of Probable Cause",
+        "quote": "",
+        "find": "can test each possible cause until"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q176" }
+    },
+    {
+      "id": "n-u01-q116",
+      "stem": "A technician's theory is that a bad network cable is keeping a PC offline. Which of the following test results would confirm the theory?",
+      "choices": [
+        { "id": "a", "text": "The PC still cannot connect with a known good cable." },
+        { "id": "b", "text": "Another PC connects with the same cable." },
+        { "id": "c", "text": "The PC connects with a known good cable." },
+        { "id": "d", "text": "The PC connects with the same cable in another port." }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.1", "5.1.c"],
+      "units": ["1.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.4",
+        "title": "Establish a Theory of Probable Cause",
+        "quote": "",
+        "find": "cable with a known good one"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 4735" }
+    },
+    {
+      "id": "n-u01-q117",
+      "stem": "A technician thinks that a laptop's network adapter has failed and plugs in a known good one, only to see whether the laptop connects. Which of the following BEST describes what the technician is doing?",
+      "choices": [
+        { "id": "a", "text": "Implementing the solution" },
+        { "id": "b", "text": "Duplicating the problem" },
+        { "id": "c", "text": "Taking a preventive measure" },
+        { "id": "d", "text": "Testing the theory" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.1", "5.1.c"],
+      "units": ["1.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.4",
+        "title": "Establish a Theory of Probable Cause",
+        "quote": "",
+        "find": "replace the cable with a known"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 5 Q17" }
+    },
+    {
+      "id": "n-u01-q118",
+      "stem": "Two registers in a cafeteria restart each day at noon, just as the microwaves start up, and a technician begins to suspect the power circuit that they share. Which step of the troubleshooting methodology has the technician reached?",
+      "choices": [
+        { "id": "a", "text": "Identify the problem" },
+        { "id": "b", "text": "Establish a theory of probable cause" },
+        { "id": "c", "text": "Test the theory to determine the cause" },
+        { "id": "d", "text": "Establish a plan of action" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.1", "5.1.b"],
+      "units": ["1.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.5",
+        "title": "Test the Theory to Determine the Cause",
+        "quote": "",
+        "find": "an initial theory about the probable"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q211" }
+    },
+    {
+      "id": "n-u01-q119",
+      "stem": "A technician suspects that interference is slowing a coffee shop's Wi-Fi and measures the signals in the room to find out. Depending on the result, which of the following could the technician do NEXT?",
+      "choices": [
+        { "id": "a", "text": "Get the owner to agree that the Wi-Fi is fixed" },
+        { "id": "b", "text": "Work out the steps for fixing the problem" },
+        { "id": "c", "text": "Confirm that the whole network works again" },
+        { "id": "d", "text": "Come up with another theory of the cause" },
+        { "id": "e", "text": "Write up the lessons learned from the repair" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["5.1", "5.1.c"],
+      "units": ["1.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.5",
+        "title": "Test the Theory to Determine the Cause",
+        "quote": "",
+        "find": "start to determine the next steps"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q205" }
+    },
+    {
+      "id": "n-u01-q120",
+      "stem": "A technician was sure that a worn cable was cutting off a server, but a new cable made no difference. Which of the following are acceptable next steps?",
+      "choices": [
+        { "id": "a", "text": "Plan new cabling for the whole server room" },
+        { "id": "b", "text": "Record the new cable as the solution" },
+        { "id": "c", "text": "Form a different theory and test it" },
+        { "id": "d", "text": "Install a new server without more tests" },
+        { "id": "e", "text": "Escalate the problem to senior staff" }
+      ],
+      "answer": ["c", "e"],
+      "objectives": ["5.1", "5.1.c"],
+      "units": ["1.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.5",
+        "title": "Test the Theory to Determine the Cause",
+        "quote": "",
+        "find": "develop and test a new theory"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q194" }
+    },
+    {
+      "id": "n-u01-q121",
+      "stem": "A technician finds that a company's dropped calls come from its phone server, a system the technician has never been trained on. Which of the following should the technician do?",
+      "choices": [
+        { "id": "a", "text": "Escalate the problem, passing on the facts found" },
+        { "id": "b", "text": "Change the server's settings, noting each change" },
+        { "id": "c", "text": "Accept the problem, documenting it in the ticket" },
+        { "id": "d", "text": "Replace the server, testing the calls afterward" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.1", "5.1.c"],
+      "units": ["1.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.5",
+        "title": "Test the Theory to Determine the Cause",
+        "quote": "",
+        "find": "beyond your knowledge or ability to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q184" }
+    },
+    {
+      "id": "n-u01-q122",
+      "stem": "A customer on the phone shouts at a help desk technician and refuses to answer any questions. Which of the following is the technician's BEST response?",
+      "choices": [
+        { "id": "a", "text": "Close the ticket until the customer calms down" },
+        { "id": "b", "text": "Give the ticket the lowest priority" },
+        { "id": "c", "text": "Guess at the answers and start testing" },
+        { "id": "d", "text": "Refer the problem to a manager" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.1", "5.1.e"],
+      "units": ["1.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.5",
+        "title": "Test the Theory to Determine the Cause",
+        "quote": "",
+        "find": "becomes difficult or abusive or demands"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q214" }
+    },
+    {
+      "id": "n-u01-q123",
+      "stem": "A technician must escalate four open problems. Which of the following would be BEST to refer to the equipment's supplier?",
+      "choices": [
+        { "id": "a", "text": "A server that the company's own program keeps crashing" },
+        { "id": "b", "text": "A printer that stopped working while it was under warranty" },
+        { "id": "c", "text": "A router that the technician has no authorization to change" },
+        { "id": "d", "text": "A PC whose user is rude to every technician who tries to help" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.1", "5.1.e"],
+      "units": ["1.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.5",
+        "title": "Test the Theory to Determine the Cause",
+        "quote": "",
+        "find": "falls under a system warranty and"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Domain 5.0 Blooket Q15" }
+    },
+    {
+      "id": "n-u01-q124",
+      "stem": "A small museum's only switch keeps overheating because of a worn fan, a part that is cheap and in stock. Which of the following is the BEST solution to plan?",
+      "choices": [
+        { "id": "a", "text": "Replace the switch" },
+        { "id": "b", "text": "Repair the switch" },
+        { "id": "c", "text": "Accept the problem and document it" },
+        { "id": "d", "text": "Work around the problem with Wi-Fi" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.1", "5.1.d"],
+      "units": ["1.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.6",
+        "title": "Establish a Plan of Action",
+        "quote": "",
+        "find": "whether the cost of repair/time taken"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q209" }
+    },
+    {
+      "id": "n-u01-q125",
+      "stem": "A technician's plan of action for a slow file server lists the steps, the cost, and the time needed to move the server to a new switch. Which of the following should the technician add to the plan?",
+      "choices": [
+        { "id": "a", "text": "Which other systems the fix could affect" },
+        { "id": "b", "text": "Which user first reported the problem" },
+        { "id": "c", "text": "Which lessons the team has learned" },
+        { "id": "d", "text": "Which customer accepted the repair" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.1", "5.1.d"],
+      "units": ["1.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.6",
+        "title": "Establish a Plan of Action",
+        "quote": "",
+        "find": "potential effects on the rest of"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 5 Q24" }
+    },
+    {
+      "id": "n-u01-q126",
+      "stem": "Which of the following fixes could a technician MOST likely make directly, with no need for a change management plan?",
+      "choices": [
+        { "id": "a", "text": "Moving a department's PCs to a new network" },
+        { "id": "b", "text": "Replacing an office's router with a new model" },
+        { "id": "c", "text": "Adding a second Internet connection for backup" },
+        { "id": "d", "text": "Restarting a service that a user disabled" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.1", "5.1.e"],
+      "units": ["1.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.7",
+        "title": "Implement the Solution",
+        "quote": "",
+        "find": "able to implement the solution directly"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q212" }
+    },
+    {
+      "id": "n-u01-q127",
+      "stem": "An approved fix will take a courthouse's whole network down for an hour, and the network is busy with staff from 8:00 a.m. to 5:00 p.m. and with backups from midnight to 3:00 a.m. Which of the following is the BEST time to start the work?",
+      "choices": [
+        { "id": "a", "text": "12:30 p.m." },
+        { "id": "b", "text": "4:30 p.m." },
+        { "id": "c", "text": "7:00 p.m." },
+        { "id": "d", "text": "1:00 a.m." }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.1", "5.1.e"],
+      "units": ["1.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.7",
+        "title": "Implement the Solution",
+        "quote": "",
+        "find": "time to schedule the reconfiguration work"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q170" }
+    },
+    {
+      "id": "n-u01-q128",
+      "stem": "A technician is working on a tablet that has dropped off an office's Wi-Fi. Which of the following actions implements the solution?",
+      "choices": [
+        { "id": "a", "text": "Guessing that the tablet has an old Wi-Fi password" },
+        { "id": "b", "text": "Trying the tablet's password on a second tablet" },
+        { "id": "c", "text": "Entering the current password on the tablet" },
+        { "id": "d", "text": "Confirming that all of the tablet's apps work" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.1", "5.1.e"],
+      "units": ["1.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.7",
+        "title": "Implement the Solution",
+        "quote": "",
+        "find": "change a system as part of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q202" }
+    },
+    {
+      "id": "n-u01-q129",
+      "stem": "A technician must adjust several firewall settings to fix a reported problem. Which of the following are good practices for this job?",
+      "choices": [
+        { "id": "a", "text": "Make all of the changes and then test once" },
+        { "id": "b", "text": "Write down each change as it is made" },
+        { "id": "c", "text": "Back up the settings after the last change" },
+        { "id": "d", "text": "Leave changes in place even if they do not help" },
+        { "id": "e", "text": "Test the result after every change" }
+      ],
+      "answer": ["b", "e"],
+      "objectives": ["5.1", "5.1.e"],
+      "units": ["1.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.7",
+        "title": "Implement the Solution",
+        "quote": "",
+        "find": "test after each change"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q204" }
+    },
+    {
+      "id": "n-u01-q130",
+      "stem": "A technician has proved what is causing an outage and planned the fix, but is not authorized to change the core switch that the fix involves. Which of the following should the technician do NEXT?",
+      "choices": [
+        { "id": "a", "text": "Make the change after hours, when few users are online" },
+        { "id": "b", "text": "Escalate the problem to a senior administrator" },
+        { "id": "c", "text": "Form a new theory that points to another device" },
+        { "id": "d", "text": "Close the ticket with a note about the core switch" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.1", "5.1.e"],
+      "units": ["1.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.7",
+        "title": "Implement the Solution",
+        "quote": "",
+        "find": "need to escalate the problem to"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 1.4 slide 29" }
+    },
+    {
+      "id": "n-u01-q131",
+      "stem": "A technician made five changes to a slow router, one after another, and none of them helped. Which of the following should the technician have done when the first change failed?",
+      "choices": [
+        { "id": "a", "text": "Made the other four changes all at once" },
+        { "id": "b", "text": "Kept it and asked the customer to accept it" },
+        { "id": "c", "text": "Closed the ticket and started a new one" },
+        { "id": "d", "text": "Reversed it before making the next one" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.1", "5.1.e"],
+      "units": ["1.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.7",
+        "title": "Implement the Solution",
+        "quote": "",
+        "find": "reverse it and then try something"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Domain 5.0 Blooket Q32" }
+    },
+    {
+      "id": "n-u01-q132",
+      "stem": "After a technician installs a patch, a user's accounting program opens again. Which of the following should the technician check to finish verifying the solution?",
+      "choices": [
+        { "id": "a", "text": "Whether the program ever worked on this PC" },
+        { "id": "b", "text": "Whether a repair would have cost less" },
+        { "id": "c", "text": "Whether the PC's other programs still work" },
+        { "id": "d", "text": "Whether the patch needs a change management plan" }
+      ],
+      "answer": ["c"],
+      "objectives": ["5.1", "5.1.f"],
+      "units": ["1.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.8",
+        "title": "Verify the Solution",
+        "quote": "",
+        "find": "that the system as a whole"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q167" }
+    },
+    {
+      "id": "n-u01-q133",
+      "stem": "A technician has repaired a customer's VPN connection, tested it, and is sure that the problem is gone. Which of the following should the technician do before closing the incident?",
+      "choices": [
+        { "id": "a", "text": "Have the customer agree that it is fixed" },
+        { "id": "b", "text": "Have a manager approve the plan of action" },
+        { "id": "c", "text": "Have a senior technician repeat the repair" },
+        { "id": "d", "text": "Have the customer open a second ticket" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.1", "5.1.f"],
+      "units": ["1.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.8",
+        "title": "Verify the Solution",
+        "quote": "",
+        "find": "should get the customer's acceptance that"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q217" }
+    },
+    {
+      "id": "n-u01-q134",
+      "stem": "A restaurant's router went offline because staff unplugged it to use the outlet, and a technician has plugged it back in. Which of the following is a preventive measure?",
+      "choices": [
+        { "id": "a", "text": "Check that every device is back online" },
+        { "id": "b", "text": "Ask the staff to agree that the problem is fixed" },
+        { "id": "c", "text": "Record the router's outage in the ticket" },
+        { "id": "d", "text": "Put a warning label on the router's cord" }
+      ],
+      "answer": ["d"],
+      "objectives": ["5.1", "5.1.f"],
+      "units": ["1.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.8",
+        "title": "Verify the Solution",
+        "quote": "",
+        "find": "try to eliminate any factors that"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q185" }
+    },
+    {
+      "id": "n-u01-q135",
+      "stem": "A technician has just restored a gym's Wi-Fi and is completing the ticket. Which of the following should the ticket show?",
+      "choices": [
+        { "id": "a", "text": "What a newer access point would cost" },
+        { "id": "b", "text": "Who was responsible for the work" },
+        { "id": "c", "text": "Which other tickets were closed that day" },
+        { "id": "d", "text": "What was found to be wrong" },
+        { "id": "e", "text": "What was done to fix it" },
+        { "id": "f", "text": "When the gym was first wired" }
+      ],
+      "answer": ["b", "d", "e"],
+      "objectives": ["5.1", "5.1.g"],
+      "units": ["1.4.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.9",
+        "title": "Document Findings, Actions, and Outcomes",
+        "quote": "",
+        "find": "add a complete description of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q187" }
+    },
+    {
+      "id": "n-u01-q136",
+      "stem": "Each June, a school district's IT staff go over the year's support incidents in a lessons learned meeting. Which of the following is the meeting MOST likely to produce?",
+      "choices": [
+        { "id": "a", "text": "Customer acceptance of the year's fixes" },
+        { "id": "b", "text": "Improvements to the standard procedures" },
+        { "id": "c", "text": "A theory of what caused each incident" },
+        { "id": "d", "text": "Tickets for the problems users reported" }
+      ],
+      "answer": ["b"],
+      "objectives": ["5.1", "5.1.g"],
+      "units": ["1.4.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.9",
+        "title": "Document Findings, Actions, and Outcomes",
+        "quote": "",
+        "find": "adjust standard procedures, and guide investments"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 1.0 Q208" }
+    },
+    {
+      "id": "n-u01-q137",
+      "stem": "A technician faces a printer fault much like one that a co-worker fixed last year, but the old ticket says only \"Solved.\" Which step of the troubleshooting methodology did the co-worker do poorly?",
+      "choices": [
+        { "id": "a", "text": "Document findings, actions, and outcomes" },
+        { "id": "b", "text": "Establish a plan of action" },
+        { "id": "c", "text": "Identify the problem" },
+        { "id": "d", "text": "Verify full system functionality" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.1", "5.1.g"],
+      "units": ["1.4.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "1.4.9",
+        "title": "Document Findings, Actions, and Outcomes",
+        "quote": "",
+        "find": "very useful for future troubleshooting"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 5 Q25" }
+    }
+  ]
+}
