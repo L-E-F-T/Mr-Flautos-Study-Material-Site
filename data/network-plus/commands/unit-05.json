@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/command-pack.schema.json",
-  "pack": { "id": "unit-05", "title": "Unit 5.0 Configuring Routing and Advanced Switching", "reviewed": false, "lastCommand": 7, "lastVersion": 7 },
+  "pack": { "id": "unit-05", "title": "Unit 5.0 Configuring Routing and Advanced Switching", "reviewed": false, "lastCommand": 13, "lastVersion": 13 },
   "commands": [
     {
       "id": "n-u05-c001",
@@ -189,6 +189,60 @@
         "title": "Virtual LAN IDs and Membership",
         "quote": "",
         "find": "command reports the VLAN IDs configured"
+      }
+    },
+    {
+      "id": "n-u05-c008",
+      "typedFormOf": ["n-u05-q087"],
+      "system": "linux",
+      "task": "An upgrade removed the older, deprecated networking tools from a Linux file server and left only the current ones. Which command will list where the server sends traffic for every network it knows, along with its default gateway?",
+      "accept": [
+        { "lines": ["ip route show", "ip route"] }
+      ],
+      "alsoWorks": ["ip -4 route", "ip -c route", "ip route show table main", "ip route show table all"],
+      "versions": [
+        {
+          "id": "n-u05-v008",
+          "outputs": [
+            { "text": "default via 10.7.4.1\n  dev eth0 proto dhcp\n  src 10.7.4.6 metric 100\n10.7.4.0/24 dev eth0\n  proto kernel scope link\n  src 10.7.4.6 metric 100" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["5.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.7",
+        "title": "Routing Table Tools",
+        "quote": "",
+        "find": "You can use ip route"
+      }
+    },
+    {
+      "id": "n-u05-c009",
+      "typedFormOf": ["n-u05-q092"],
+      "system": "linux",
+      "task": "A support team asks a clinic for a traceroute to 10.35.6.8 that uses ICMP Echo Request probes, not the usual UDP ones. Which command should the clinic run on its Linux server?",
+      "accept": [
+        { "lines": ["traceroute -I 10.35.6.8"] }
+      ],
+      "alsoWorks": ["traceroute -n -I 10.35.6.8", "traceroute -M icmp 10.35.6.8"],
+      "versions": [
+        {
+          "id": "n-u05-v009",
+          "outputs": [
+            { "text": "traceroute to 10.35.6.8\n  (10.35.6.8), 30 hops\n  max, 60 byte packets\n 1  10.35.2.1 (10.35.2.1)\n    0.512 ms  0.478 ms\n    0.455 ms\n 2  10.35.0.2 (10.35.0.2)\n    2.316 ms  2.291 ms\n    2.287 ms\n 3  10.35.6.8 (10.35.6.8)\n    3.104 ms  3.052 ms\n    3.049 ms" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["5.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.8",
+        "title": "tracert and traceroute",
+        "quote": "",
+        "find": "Echo Request probes rather than UDP"
       }
     }
   ]

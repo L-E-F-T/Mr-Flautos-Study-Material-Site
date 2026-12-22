@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schemas/command-pack.schema.json",
+  "pack": { "id": "unit-05-extra", "title": "Unit 5.0 Configuring Routing and Advanced Switching", "set": "extra", "reviewed": false, "lastCommand": 13, "lastVersion": 13 },
+  "commands": [
+    {
+      "id": "n-u05-c010",
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q101" },
+      "system": "windows",
+      "task": "On a ship's Windows PC, tracert gives up on most hops before their replies can cross a slow satellite link. Which command traces the path to 192.0.2.150, allows up to 8000 milliseconds for each reply, and keeps tracert's other default settings?",
+      "accept": [
+        { "lines": ["tracert -w 8000 192.0.2.150"] }
+      ],
+      "versions": [
+        {
+          "id": "n-u05-v010",
+          "outputs": [
+            { "text": "Tracing route to\n  192.0.2.150 over a\n  maximum of 30 hops\n1   <1 ms   <1 ms   <1 ms\n   10.21.0.1\n2 4612 ms 4587 ms 4633 ms\n   198.51.100.41\n3 4655 ms 4640 ms 4618 ms\n   198.51.100.66\n4 4671 ms 4702 ms 4649 ms\n   192.0.2.150" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["5.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.8",
+        "title": "tracert and traceroute",
+        "quote": "",
+        "find": "to specify a timeout in ms"
+      }
+    },
+    {
+      "id": "n-u05-c011",
+      "help": false,
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q31" },
+      "system": "windows",
+      "task": "A theater's ticket site, tickets.example, has an IPv4 and an IPv6 address, and tracert on a Windows PC picks the IPv4 one. Which command makes tracert list the hops to the IPv6 address and keep its other default settings?",
+      "accept": [
+        { "lines": ["tracert -6 tickets.example"] }
+      ],
+      "versions": [
+        {
+          "id": "n-u05-v011",
+          "outputs": [
+            { "text": "Tracing route to\n  tickets.example\n  [2001:db8:30::10]\nover a maximum of\n  30 hops:\n1  <1 ms  <1 ms  <1 ms\n   2001:db8:24::1\n2   7 ms   6 ms   7 ms\n   2001:db8:5::2\n3  12 ms  11 ms  13 ms\n   2001:db8:30::10" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["5.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.8",
+        "title": "tracert and traceroute",
+        "quote": "",
+        "find": "can be forced to use IPv6"
+      }
+    },
+    {
+      "id": "n-u05-c012",
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q75" },
+      "system": "linux",
+      "task": "A weather station has just set up IPv6 on a Linux server and on its storage device, nas.example. Which command, traceroute with one switch added, lists each hop on the IPv6 path from the server to that device?",
+      "accept": [
+        { "lines": ["traceroute -6 nas.example"] }
+      ],
+      "versions": [
+        {
+          "id": "n-u05-v012",
+          "outputs": [
+            { "text": "traceroute to nas.example\n  (2001:db8::50), 30 hops\n  max, 80 byte packets\n 1  2001:db8:0:4::1\n    (2001:db8:0:4::1)\n    0.583 ms  0.547 ms\n    0.529 ms\n 2  2001:db8::50\n    (2001:db8::50)\n    0.941 ms  0.906 ms\n    0.897 ms" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["5.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.8",
+        "title": "tracert and traceroute",
+        "quote": "",
+        "find": "commands are used for IPv6 networks"
+      }
+    },
+    {
+      "id": "n-u05-c013",
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 4076" },
+      "system": "router",
+      "task": "A warehouse network, 10.144.0.0, went down in a power outage, and an administrator wants to know whether the main office's router has learned it again. Which command prints the router's entry for that one network without listing all the others?",
+      "accept": [
+        { "lines": ["show ip route 10.144.0.0"] }
+      ],
+      "alsoWorks": ["show ip route | include 10.144.0.0", "show route 10.144.0.0"],
+      "versions": [
+        {
+          "id": "n-u05-v013",
+          "outputs": [
+            { "text": "Routing entry for\n  10.144.0.0/16\nKnown via \"ospf 10\",\n  distance 110, metric 3,\n  type intra area\nLast update from\n  10.250.0.2 on\n  GigabitEthernet0/1,\n  00:07:15 ago" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.c"],
+      "units": ["5.7.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.7.1",
+        "title": "Routing Table Issues",
+        "quote": "",
+        "find": "When inspecting a routing table"
+      }
+    }
+  ]
+}
