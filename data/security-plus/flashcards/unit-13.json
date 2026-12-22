@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/flashcard-pack.schema.json",
-  "pack": { "id": "unit-13", "title": "Unit 13.0 Analyze Indicators of Malicious Activity", "reviewed": false, "notes": "Needs revision: written hands-off; Mr. Flauto has not checked it yet. WIP: written without class materials; needs a pass once they are made." },
+  "pack": { "id": "unit-13", "title": "Unit 13.0 Analyze Indicators of Malicious Activity", "reviewed": false, "notes": "Needs revision: written hands-off; Mr. Flauto has not checked it yet." },
   "flashcards": [
     {
       "id": "s-u13-f001",
@@ -149,7 +149,7 @@
     {
       "id": "s-u13-f019",
       "term": "Pass the ticket (PtT)",
-      "definition": "A credential replay attack on Kerberos rather than NTLM that forges Kerberos credentials, either the one that opens every resource in the domain or ones for single services.",
+      "definition": "A credential replay attack on Kerberos rather than NTLM that forges Kerberos credentials: a golden one opens every resource in the domain, and a silver one opens a single service.",
       "objectives": ["2.4", "2.4.c"],
       "units": ["13.2.8"],
       "reference": { "source": "certmaster", "section": "13.2.8", "title": "Credential Replay Attacks" }
@@ -157,7 +157,7 @@
     {
       "id": "s-u13-f020",
       "term": "Malicious code",
-      "definition": "Harmful software that compromised hosts run to launch network attacks, mainly exploit payloads, credential dumping, lateral movement, and persistence; endpoint protection catches it, or logs of its network, file system, and registry activity show it later.",
+      "definition": "Harmful software run by compromised hosts to launch network attacks, mainly through shellcode, credential dumping, lateral movement, and persistence. Endpoint protection catches it, or network, file system, and registry logs show it later.",
       "objectives": ["2.4", "2.4.c"],
       "units": ["13.2.10"],
       "reference": { "source": "certmaster", "section": "13.2.10", "title": "Malicious Code Indicators" }
@@ -173,7 +173,7 @@
     {
       "id": "s-u13-f022",
       "term": "Credential dumping",
-      "definition": "Malware stealing stored sign-in secrets by reading the file that holds them or sniffing them from memory.",
+      "definition": "Malware stealing stored sign-in secrets by reading the file that holds them (SAM on a Windows PC) or sniffing them from the memory of the lsass.exe process.",
       "objectives": ["2.4", "2.4.c"],
       "units": ["13.2.10"],
       "reference": { "source": "certmaster", "section": "13.2.10", "title": "Malicious Code Indicators" }
@@ -301,7 +301,7 @@
     {
       "id": "s-u13-f038",
       "term": "Collision attack",
-      "definition": "Using a weak hash function that gives two different plaintexts the same digest to forge a digital signature: the target signs a benign document, and the attacker moves that signature onto a malicious one.",
+      "definition": "Using a weak hash function that gives two different plaintexts the same hash value to forge a digital signature: the target signs a benign document, and the attacker moves that signature onto a malicious one.",
       "objectives": ["2.4", "2.4.e"],
       "units": ["13.2.9"],
       "reference": { "source": "certmaster", "section": "13.2.9", "title": "Cryptographic Attacks" }
