@@ -1,0 +1,1460 @@
+{
+  "$schema": "../../../schemas/question-pack.schema.json",
+  "pack": { "id": "unit-06", "title": "Unit 6.0 Secure Cloud Network Architecture", "reviewed": false, "notes": "Needs revision: written hands-off; Mr. Flauto has not checked it yet." },
+  "questions": [
+    {
+      "id": "s-u06-q001",
+      "stem": "For two weeks a year, a skating federation's scores page draws far more visitors than its own servers can handle, but its athletes' medical records must never leave those servers. Which of the following cloud deployment models BEST suits the federation?",
+      "choices": [
+        { "id": "a", "text": "Public cloud" },
+        { "id": "b", "text": "Private cloud" },
+        { "id": "c", "text": "Community cloud" },
+        { "id": "d", "text": "Hybrid cloud" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.1",
+        "title": "Cloud Deployment Models",
+        "quote": "",
+        "find": "private cloud infrastructure while using public"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q9" }
+    },
+    {
+      "id": "s-u06-q002",
+      "stem": "An attacker used a tour guide's stolen password to open the donor list in a sculpture park's hybrid cloud. Based on the details shown, which of the following let the attacker in?",
+      "exhibit": { "type": "text", "text": "Private part\n MFA: on\n Encryption: on\n List updated: 2 PM\nPublic part\n MFA: off\n Encryption: on\n List updated: 9 AM" },
+      "choices": [
+        { "id": "a", "text": "The two parts did not hold the same list" },
+        { "id": "b", "text": "The two parts did not enforce the same rules" },
+        { "id": "c", "text": "The public part did not encrypt the list" },
+        { "id": "d", "text": "The public part did not keep its customers apart" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.1",
+        "title": "Cloud Deployment Models",
+        "quote": "",
+        "find": "enforcing consistent security policies"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A40" }
+    },
+    {
+      "id": "s-u06-q003",
+      "stem": "A prosecutor's office can afford the higher price of a single-tenant cloud architecture. Which of the following is another drawback that it should plan for?",
+      "choices": [
+        { "id": "a", "text": "Its own staff must secure the infrastructure" },
+        { "id": "b", "text": "The provider will decide how the servers are set up" },
+        { "id": "c", "text": "Another customer's mistake could expose its files" },
+        { "id": "d", "text": "Security rules must be matched across two clouds" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.1",
+        "title": "Cloud Deployment Models",
+        "quote": "",
+        "find": "customer is responsible for managing and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q8" }
+    },
+    {
+      "id": "s-u06-q004",
+      "stem": "A manager fears that files could leak more easily from a multi-tenant cloud than from the company's own server. Which of the following BEST supports this fear?",
+      "choices": [
+        { "id": "a", "text": "Only software separates one customer's files from another's" },
+        { "id": "b", "text": "Files on shared servers cannot be encrypted by their owner" },
+        { "id": "c", "text": "Every customer can change the settings of the shared servers" },
+        { "id": "d", "text": "The provider decides who at the company may open the files" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.1",
+        "title": "Cloud Deployment Models",
+        "quote": "",
+        "find": "applications separated logically from other customers"
+      },
+      "origin": { "kind": "original", "basedOn": "original" }
+    },
+    {
+      "id": "s-u06-q005",
+      "stem": "A cloud provider is planning its first community cloud. Which of the following customers would be the BEST fit for it?",
+      "choices": [
+        { "id": "a", "text": "Four thousand families in one town who want free photo storage" },
+        { "id": "b", "text": "Fifty sports shops of one company, spread over twelve states" },
+        { "id": "c", "text": "Three teams at one game studio that each use a different provider" },
+        { "id": "d", "text": "Nine law firms that must all follow the same rules for case files" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.1",
+        "title": "Cloud Deployment Models",
+        "quote": "",
+        "find": "several organizations share the costs"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 6.0 (Harder) Q60" }
+    },
+    {
+      "id": "s-u06-q006",
+      "stem": "A year after a mini golf chain moved its booking program from its own servers to a public cloud, the program costs the chain more than before. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "The provider bills the chain for what other customers use" },
+        { "id": "b", "text": "The provider charges the chain for its servers up front" },
+        { "id": "c", "text": "No one has tuned the program to use cloud resources well" },
+        { "id": "d", "text": "The chain must still replace the disks that fail in the cloud" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["6.1.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.10",
+        "title": "Cloud Architecture Features",
+        "quote": "",
+        "find": "not optimized to run on cloud"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q409" }
+    },
+    {
+      "id": "s-u06-q007",
+      "stem": "A speedway's box office sells seats from the private part of its hybrid cloud, and its website sells them from the public part. Which of the following would BEST show a data consistency problem?",
+      "choices": [
+        { "id": "a", "text": "The box office requires MFA, but the website does not" },
+        { "id": "b", "text": "The box office and the website sell one seat to two fans" },
+        { "id": "c", "text": "The website loads more slowly than the box office's screen" },
+        { "id": "d", "text": "The website goes down while the box office keeps working" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.1",
+        "title": "Cloud Deployment Models",
+        "quote": "",
+        "find": "data consistency stemming from synchronization problems"
+      },
+      "origin": { "kind": "original", "basedOn": "original" }
+    },
+    {
+      "id": "s-u06-q008",
+      "stem": "The two volunteers who run a judo league want to start posting match results online tomorrow, but neither can write code or look after a server. Which of the following would BEST meet their need?",
+      "choices": [
+        { "id": "a", "text": "A private cloud" },
+        { "id": "b", "text": "Platform as a service (PaaS)" },
+        { "id": "c", "text": "Software as a service (SaaS)" },
+        { "id": "d", "text": "Infrastructure as a service (IaaS)" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.2",
+        "title": "Cloud Service Models",
+        "quote": "",
+        "find": "business accesses software hosted on a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q410" }
+    },
+    {
+      "id": "s-u06-q009",
+      "stem": "A coding club wrote an app for swapping textbooks, but its members now spend most of their time looking after its web server and database. Which of the following would BEST let them work only on the app?",
+      "choices": [
+        { "id": "a", "text": "Platform as a service (PaaS)" },
+        { "id": "b", "text": "Infrastructure as code (IaC)" },
+        { "id": "c", "text": "Software as a service (SaaS)" },
+        { "id": "d", "text": "Infrastructure as a service (IaaS)" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.2",
+        "title": "Cloud Service Models",
+        "quote": "",
+        "find": "solution would provide servers and storage"
+      },
+      "origin": { "kind": "original", "basedOn": "original" }
+    },
+    {
+      "id": "s-u06-q010",
+      "stem": "A state's education office wants no servers of its own, but its old test-scoring program fails each time its cloud provider updates the operating system. Which of the following should the office move the program to?",
+      "choices": [
+        { "id": "a", "text": "An on-premises server" },
+        { "id": "b", "text": "Software as a service (SaaS)" },
+        { "id": "c", "text": "Platform as a service (PaaS)" },
+        { "id": "d", "text": "Infrastructure as a service (IaaS)" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.3",
+        "title": "Responsibility Matrix",
+        "quote": "",
+        "find": "Protection of operating systems, when deployed"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 6.0 (Harder) Q61" }
+    },
+    {
+      "id": "s-u06-q011",
+      "stem": "A cloud provider's failure closed a rugby club's online shop for nine hours, and the club wants part of its monthly fee back. Which of the following documents shows whether the provider owes it money?",
+      "choices": [
+        { "id": "a", "text": "The responsibility matrix" },
+        { "id": "b", "text": "The service-level agreement" },
+        { "id": "c", "text": "The disaster recovery plan" },
+        { "id": "d", "text": "The non-disclosure agreement" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.2",
+        "title": "Cloud Service Models",
+        "quote": "",
+        "find": "along with penalties or remedies if"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q415" }
+    },
+    {
+      "id": "s-u06-q012",
+      "stem": "A city is choosing among four cloud providers to hold its birth and marriage records. Which of the following offers would BEST protect the city from vendor lock-in?",
+      "choices": [
+        { "id": "a", "text": "The city alone would hold the key to its encrypted records" },
+        { "id": "b", "text": "The provider would erase the records when the contract ends" },
+        { "id": "c", "text": "The provider would keep a copy of the records in two regions" },
+        { "id": "d", "text": "The city could export all of its records in a standard format" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.2",
+        "title": "Cloud Service Models",
+        "quote": "",
+        "find": "evaluate data portability, interoperability, and standardization"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 6.0 (Harder) Q63" }
+    },
+    {
+      "id": "s-u06-q013",
+      "stem": "The director of a kindergarten will not check how its cloud provider protects the children's health forms, because the contract promises strong security. Which of the following makes a check necessary anyway?",
+      "choices": [
+        { "id": "a", "text": "Privacy laws still apply to the kindergarten itself" },
+        { "id": "b", "text": "Privacy laws let a kindergarten use only a private cloud" },
+        { "id": "c", "text": "Privacy laws accept a contract only after an audit" },
+        { "id": "d", "text": "Privacy laws let a provider keep quiet about a leak" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.2",
+        "title": "Cloud Service Models",
+        "quote": "",
+        "find": "responsible for ensuring compliance with data"
+      },
+      "origin": { "kind": "original", "basedOn": "original" }
+    },
+    {
+      "id": "s-u06-q014",
+      "stem": "The organizers of a debate tournament run their mail at a cloud provider and now need a place for their sign-up page. Which of the following would give them a multi-cloud setup?",
+      "choices": [
+        { "id": "a", "text": "A second region at the same provider" },
+        { "id": "b", "text": "A private cloud on their own servers" },
+        { "id": "c", "text": "A SaaS product from the same provider" },
+        { "id": "d", "text": "A public cloud at another provider" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.1",
+        "title": "Cloud Deployment Models",
+        "quote": "",
+        "find": "organization uses services from multiple CSPs"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 6.0 (Harder) Q68" }
+    },
+    {
+      "id": "s-u06-q015",
+      "stem": "A police department could keep its case files in a public cloud or in a private one. Which of the following needs would the private cloud meet better?",
+      "choices": [
+        { "id": "a", "text": "The files must be encrypted while they are stored" },
+        { "id": "b", "text": "The department must control how the servers are secured" },
+        { "id": "c", "text": "Its officers must reach the files from any town" },
+        { "id": "d", "text": "The department must be able to add storage in minutes" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.1",
+        "title": "Cloud Deployment Models",
+        "quote": "",
+        "find": "exercise greater control over the privacy"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 6.0 (Harder) Q59" }
+    },
+    {
+      "id": "s-u06-q016",
+      "stem": "A new company that adds captions to sports videos has little money and no idea how much work each month will bring. Which of the following would let it grow at the LOWEST cost?",
+      "choices": [
+        { "id": "a", "text": "A public cloud" },
+        { "id": "b", "text": "A hosted private cloud" },
+        { "id": "c", "text": "Servers in its own office" },
+        { "id": "d", "text": "A community cloud" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.1",
+        "title": "Cloud Deployment Models",
+        "quote": "",
+        "find": "scalability and access to a broader"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q1" }
+    },
+    {
+      "id": "s-u06-q017",
+      "stem": "Attackers broke into a rented IaaS server through a flaw in its operating system, although a fix had been out for months. Whose job was it to install the fix, and why?",
+      "choices": [
+        { "id": "a", "text": "The provider's, because it owns the server hardware" },
+        { "id": "b", "text": "The provider's, because it chose the operating system" },
+        { "id": "c", "text": "The customer's, because it set up the operating system" },
+        { "id": "d", "text": "The customer's, because it guards the server hardware" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.3",
+        "title": "Responsibility Matrix",
+        "quote": "",
+        "find": "Protection of operating systems, when deployed"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q2" }
+    },
+    {
+      "id": "s-u06-q018",
+      "stem": "A school board is replacing its own mail server with a SaaS mail service. Which of the following tasks will its IT staff still have to do?",
+      "choices": [
+        { "id": "a", "text": "Installing security fixes for the mail service" },
+        { "id": "b", "text": "Checking the mail servers for break-ins" },
+        { "id": "c", "text": "Restarting the mail service after a crash" },
+        { "id": "d", "text": "Closing the mail accounts of people who leave" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.3",
+        "title": "Responsibility Matrix",
+        "quote": "",
+        "find": "User identity management"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q419" }
+    },
+    {
+      "id": "s-u06-q019",
+      "stem": "After a leak, a census bureau learned that its cloud provider had never encrypted the database and had expected the bureau to do it. Which of the following would BEST have shown this in advance?",
+      "choices": [
+        { "id": "a", "text": "A responsibility matrix" },
+        { "id": "b", "text": "A risk register" },
+        { "id": "c", "text": "An incident response plan" },
+        { "id": "d", "text": "A service-level agreement" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.3",
+        "title": "Responsibility Matrix",
+        "quote": "",
+        "find": "responsibility matrix sets out these duties"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A65" }
+    },
+    {
+      "id": "s-u06-q020",
+      "stem": "The table shows who secured each part of a company's app before and after it changed its cloud service. Which of the following changes did it make?",
+      "exhibit": { "type": "text", "text": "C=company P=provider\nPart      Before After\nData      C      C\nApp code  C      P\nOS        P      P\nBuilding  P      P" },
+      "choices": [
+        { "id": "a", "text": "From IaaS to PaaS" },
+        { "id": "b", "text": "From IaaS to SaaS" },
+        { "id": "c", "text": "From PaaS to SaaS" },
+        { "id": "d", "text": "From SaaS to PaaS" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.2",
+        "title": "Cloud Service Models",
+        "quote": "",
+        "find": "developed and tested in the cloud"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 6.0 (Harder) Q62" }
+    },
+    {
+      "id": "s-u06-q021",
+      "stem": "An IT manager compares servers in the company's own building with rented cloud servers. Which of the following statements about the company are correct?",
+      "choices": [
+        { "id": "a", "text": "It must guard the hardware only in its own building" },
+        { "id": "b", "text": "It must manage user accounts only in its own building" },
+        { "id": "c", "text": "It must replace failed disks in both places" },
+        { "id": "d", "text": "It must protect its encryption keys in both places" },
+        { "id": "e", "text": "It must secure its apps only in its own building" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.3",
+        "title": "Responsibility Matrix",
+        "quote": "",
+        "find": "Physical security: cloud customer for"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q3" }
+    },
+    {
+      "id": "s-u06-q022",
+      "stem": "An administrator ranks the three main cloud service models by how much security work each one leaves to the customer. Which of the following lists runs from MOST to LEAST?",
+      "choices": [
+        { "id": "a", "text": "SaaS, IaaS, PaaS" },
+        { "id": "b", "text": "SaaS, PaaS, IaaS" },
+        { "id": "c", "text": "IaaS, PaaS, SaaS" },
+        { "id": "d", "text": "PaaS, SaaS, IaaS" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.3",
+        "title": "Responsibility Matrix",
+        "quote": "",
+        "find": "the CSP performs the operating system"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 6.0 Q20" }
+    },
+    {
+      "id": "s-u06-q023",
+      "stem": "Last year, several things went wrong with the servers that a gymnastics association rents from a cloud provider. Which of the following should the provider have prevented?",
+      "choices": [
+        { "id": "a", "text": "A guessed password let a stranger sign in to the servers" },
+        { "id": "b", "text": "Another customer's server could read the association's files" },
+        { "id": "c", "text": "The location that the association chose broke a privacy law" },
+        { "id": "d", "text": "A flaw in the association's own app exposed its data" },
+        { "id": "e", "text": "A flood of traffic shut down the whole datacenter's network" }
+      ],
+      "answer": ["b", "e"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.3",
+        "title": "Responsibility Matrix",
+        "quote": "",
+        "find": "infrastructure resource isolation among tenants"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q10" }
+    },
+    {
+      "id": "s-u06-q024",
+      "stem": "A company has not yet chosen among SaaS, PaaS, and IaaS. Which of the following will be its own job, whichever one it picks?",
+      "choices": [
+        { "id": "a", "text": "Choosing when to update the operating system" },
+        { "id": "b", "text": "Sorting its data by how sensitive it is" },
+        { "id": "c", "text": "Testing the application's code for flaws" },
+        { "id": "d", "text": "Adding disks when its storage fills up" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.3",
+        "title": "Responsibility Matrix",
+        "quote": "",
+        "find": "Data classification and accountability: cloud customer"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 6.0 (Harder) Q64" }
+    },
+    {
+      "id": "s-u06-q025",
+      "stem": "A record label needs strict control over all of its song files, and it accepts that one failure could stop everyone's work. Which of the following would suit it BEST?",
+      "choices": [
+        { "id": "a", "text": "A peer-to-peer network" },
+        { "id": "b", "text": "A client-server network" },
+        { "id": "c", "text": "A content delivery network" },
+        { "id": "d", "text": "A distributed database" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.4",
+        "title": "Centralized and Decentralized Computing",
+        "quote": "",
+        "find": "include mainframe computers and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q427" }
+    },
+    {
+      "id": "s-u06-q026",
+      "stem": "A chain of thrift stores is moving its data from one server at headquarters to 40 smaller ones, one in each store. Which of the following will MOST likely become harder?",
+      "choices": [
+        { "id": "a", "text": "Keeping its stores open when a server fails" },
+        { "id": "b", "text": "Selling goods when the link to headquarters is down" },
+        { "id": "c", "text": "Showing each store its own records without delay" },
+        { "id": "d", "text": "Applying the same security rules to every record" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.4",
+        "title": "Centralized and Decentralized Computing",
+        "quote": "",
+        "find": "are more important than central control"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q428" }
+    },
+    {
+      "id": "s-u06-q027",
+      "stem": "An e-book store keeps live copies of its files in every availability zone of a cloud region. Which of the following would these copies protect the store from?",
+      "choices": [
+        { "id": "a", "text": "A worker who deletes a book by mistake" },
+        { "id": "b", "text": "An attacker who signs in and encrypts the files" },
+        { "id": "c", "text": "A fire that shuts down one of the datacenters" },
+        { "id": "d", "text": "A storm that shuts down the whole region" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.5",
+        "title": "Resilient Architecture Concepts",
+        "quote": "",
+        "find": "datacenter is destroyed or goes offline"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q413" }
+    },
+    {
+      "id": "s-u06-q028",
+      "stem": "Two apps on one server need different versions of the same library, so an update to either app breaks the other. Which of the following would BEST let both of them run there?",
+      "choices": [
+        { "id": "a", "text": "A VLAN for each app" },
+        { "id": "b", "text": "A container for each app" },
+        { "id": "c", "text": "An IP address for each app" },
+        { "id": "d", "text": "A processor for each app" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.6",
+        "title": "Application Virtualization and Container Virtualization",
+        "quote": "",
+        "find": "independent copy of its dependencies"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q430" }
+    },
+    {
+      "id": "s-u06-q029",
+      "stem": "One server can run 50 copies of an app in containers but only six in virtual machines. Which of the following BEST explains the difference?",
+      "choices": [
+        { "id": "a", "text": "The containers share one operating system" },
+        { "id": "b", "text": "The containers hold none of the app's libraries" },
+        { "id": "c", "text": "The containers run on the users' own PCs" },
+        { "id": "d", "text": "The containers stop while no one is using them" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.6",
+        "title": "Application Virtualization and Container Virtualization",
+        "quote": "",
+        "find": "server, host OS, and docker engine"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A89" }
+    },
+    {
+      "id": "s-u06-q030",
+      "stem": "A developer wants to test a mobile game in a virtual machine, but the laptop's own operating system must stay in control of the hardware. Which of the following should be installed on the laptop?",
+      "choices": [
+        { "id": "a", "text": "A real-time operating system" },
+        { "id": "b", "text": "A Type 1 hypervisor" },
+        { "id": "c", "text": "A Type 2 hypervisor" },
+        { "id": "d", "text": "A container platform" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.6",
+        "title": "Application Virtualization and Container Virtualization",
+        "quote": "",
+        "find": "run on top of a host"
+      },
+      "origin": { "kind": "original", "basedOn": "original" }
+    },
+    {
+      "id": "s-u06-q031",
+      "stem": "Every app that a company runs is in a container on the same server. Which of the following new apps would need a virtual machine instead?",
+      "choices": [
+        { "id": "a", "text": "One that needs twice as much memory as the rest" },
+        { "id": "b", "text": "One that must act the same on every test PC" },
+        { "id": "c", "text": "One that will move to a new server next month" },
+        { "id": "d", "text": "One that was written for another operating system" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.6",
+        "title": "Application Virtualization and Container Virtualization",
+        "quote": "",
+        "find": "divided into three guest OS"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q429" }
+    },
+    {
+      "id": "s-u06-q032",
+      "stem": "A postcard company pays the same amount for each of its four cloud systems, and it may move one of them to serverless computing. Which of the following should it move to save the MOST?",
+      "choices": [
+        { "id": "a", "text": "A website that visitors load all day and all night" },
+        { "id": "b", "text": "A photo tool that runs for a few seconds an hour" },
+        { "id": "c", "text": "A database that answers requests around the clock" },
+        { "id": "d", "text": "A backup tool that runs for eight hours a night" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.7",
+        "title": "Cloud Architecture",
+        "quote": "",
+        "find": "Billing is based on execution time"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q421" }
+    },
+    {
+      "id": "s-u06-q033",
+      "stem": "A soda maker has moved its contest app from rented virtual machines to serverless functions. Which of the following can its IT staff stop doing?",
+      "choices": [
+        { "id": "a", "text": "Updating the operating systems" },
+        { "id": "b", "text": "Replacing failed disks in the datacenter" },
+        { "id": "c", "text": "Fixing flaws in the app's own code" },
+        { "id": "d", "text": "Deciding who may see customer data" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.7",
+        "title": "Cloud Architecture",
+        "quote": "",
+        "find": "management effort for software and patches"
+      },
+      "origin": { "kind": "original", "basedOn": "original" }
+    },
+    {
+      "id": "s-u06-q034",
+      "stem": "Because a food delivery app is installed as one program, none of its developer teams can release a change until all of the others are ready. Which of the following designs would BEST remove this delay?",
+      "choices": [
+        { "id": "a", "text": "Virtual machines" },
+        { "id": "b", "text": "Edge computing" },
+        { "id": "c", "text": "Microservices" },
+        { "id": "d", "text": "Centralized computing" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.7",
+        "title": "Cloud Architecture",
+        "quote": "",
+        "find": "enable teams to work independently on"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q423" }
+    },
+    {
+      "id": "s-u06-q035",
+      "stem": "Twelve microservices make up a meal kit website. Which of the following checks is MOST likely to find the faults that are typical of this design?",
+      "choices": [
+        { "id": "a", "text": "A review of each service's code, line by line" },
+        { "id": "b", "text": "A test order sent through all of the services" },
+        { "id": "c", "text": "A flood of requests sent to the busiest service" },
+        { "id": "d", "text": "A scan of every server for missing patches" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.7",
+        "title": "Cloud Architecture",
+        "quote": "",
+        "find": "largely attributed to integration issues"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q422" }
+    },
+    {
+      "id": "s-u06-q036",
+      "stem": "Before each tournament, an esports league sets up 60 game servers by hand, and a few always end up with the wrong settings. Which of the following should the league use to make all of them alike every time?",
+      "choices": [
+        { "id": "a", "text": "Load balancing" },
+        { "id": "b", "text": "Change management" },
+        { "id": "c", "text": "Vulnerability scanning" },
+        { "id": "d", "text": "Infrastructure as code" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.8",
+        "title": "Cloud Automation Technologies",
+        "quote": "",
+        "find": "deployed and managed automatically and consistently"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q420" }
+    },
+    {
+      "id": "s-u06-q037",
+      "stem": "At noon, an administrator made a change in a network's infrastructure as code, and the network has been down ever since. Which of the following is the BEST way to fix this?",
+      "choices": [
+        { "id": "a", "text": "Running the definition files as they were that morning" },
+        { "id": "b", "text": "Running the current definition files one more time" },
+        { "id": "c", "text": "Undoing the change by hand on each device" },
+        { "id": "d", "text": "Resetting each device to its factory settings" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.8",
+        "title": "Cloud Automation Technologies",
+        "quote": "",
+        "find": "can be treated like any other"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 6.0 (Harder) Q132" }
+    },
+    {
+      "id": "s-u06-q038",
+      "stem": "A new worm is spreading, and a rule that drops its traffic must reach all 600 of a company's switches within five minutes. Which of the following would make this possible without anyone signing in to each switch?",
+      "choices": [
+        { "id": "a", "text": "Port security" },
+        { "id": "b", "text": "A jump server" },
+        { "id": "c", "text": "Software-defined networking (SDN)" },
+        { "id": "d", "text": "An intrusion prevention system (IPS)" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.9",
+        "title": "Software Defined Networking",
+        "quote": "",
+        "find": "administrators the job and complexity of"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 6.0 (Harder) Q141" }
+    },
+    {
+      "id": "s-u06-q039",
+      "stem": "Video calls must go ahead of file downloads on a software-defined network. Which of the following shows where this traffic is ranked and then where it is moved?",
+      "choices": [
+        { "id": "a", "text": "Control plane, then data plane" },
+        { "id": "b", "text": "Data plane, then control plane" },
+        { "id": "c", "text": "Management plane, then data plane" },
+        { "id": "d", "text": "Control plane, then management plane" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.9",
+        "title": "Software Defined Networking",
+        "quote": "",
+        "find": "then implemented on the data plane"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q48" }
+    },
+    {
+      "id": "s-u06-q040",
+      "stem": "Lunch orders overload the processors behind a burger chain's order page, which already runs on the largest virtual machine that its provider offers. Which of the following would give the page more power?",
+      "choices": [
+        { "id": "a", "text": "Scaling the page up" },
+        { "id": "b", "text": "Scaling the page out" },
+        { "id": "c", "text": "Moving the page to another zone" },
+        { "id": "d", "text": "Moving the page's files to hot storage" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["6.1.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.10",
+        "title": "Cloud Architecture Features",
+        "quote": "",
+        "find": "to work in parallel and increase"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 6.0 (Harder) Q137" }
+    },
+    {
+      "id": "s-u06-q041",
+      "stem": "Even at quiet hours, players in some countries wait too long for each move in an online card game that runs in one cloud region. Which of the following would improve the game's responsiveness the MOST?",
+      "choices": [
+        { "id": "a", "text": "Twice as many servers in that region" },
+        { "id": "b", "text": "Faster processors in all of its servers" },
+        { "id": "c", "text": "Half of its servers moved to a second, nearer region" },
+        { "id": "d", "text": "A copy of the game in every zone of the region" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["6.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.8",
+        "title": "Cloud Automation Technologies",
+        "quote": "",
+        "find": "the distance data needs to travel"
+      },
+      "origin": { "kind": "original", "basedOn": "original" }
+    },
+    {
+      "id": "s-u06-q042",
+      "stem": "A monorail company buys its cloud provider's backup and disaster recovery services. After a disaster, which of the following will the company still have to do by itself?",
+      "choices": [
+        { "id": "a", "text": "Find out that a datacenter has failed" },
+        { "id": "b", "text": "Start its systems in a second region" },
+        { "id": "c", "text": "Tell its riders what has happened" },
+        { "id": "d", "text": "Bring back files from the last backup" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["6.1.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.10",
+        "title": "Cloud Architecture Features",
+        "quote": "",
+        "find": "communicating with customers and other stakeholders"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 6.0 (Harder) Q144" }
+    },
+    {
+      "id": "s-u06-q043",
+      "stem": "A bagel maker has one shop with one small network. After which of the following changes would an SD-WAN help it the MOST?",
+      "choices": [
+        { "id": "a", "text": "Opening 80 more shops in eleven states" },
+        { "id": "b", "text": "Hiring 90 more bakers for the same shop" },
+        { "id": "c", "text": "Letting four office workers work from home" },
+        { "id": "d", "text": "Adding a second network for guests" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["6.1.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.11",
+        "title": "Cloud Security Considerations",
+        "quote": "",
+        "find": "branch offices, datacenters, and cloud infrastructure"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q510" }
+    },
+    {
+      "id": "s-u06-q044",
+      "stem": "Phone calls from a beach club break up each night, when backups use the same link. Which of the following would an SD-WAN look at to give the calls a better path?",
+      "choices": [
+        { "id": "a", "text": "The building that the traffic comes from" },
+        { "id": "b", "text": "The time when the traffic is sent" },
+        { "id": "c", "text": "The firewall that the traffic crosses" },
+        { "id": "d", "text": "The application that the traffic belongs to" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["6.1.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.11",
+        "title": "Cloud Security Considerations",
+        "quote": "",
+        "find": "route traffic based on the application"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C60" }
+    },
+    {
+      "id": "s-u06-q045",
+      "stem": "On a train, a writer for a guidebook company opens a website through the company's SASE service. In which of the following places is the request checked against the company's rules?",
+      "choices": [
+        { "id": "a", "text": "At the company's main office" },
+        { "id": "b", "text": "At a datacenter in the cloud" },
+        { "id": "c", "text": "On the writer's laptop" },
+        { "id": "d", "text": "On the train's Wi-Fi router" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["6.1.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.11",
+        "title": "Cloud Security Considerations",
+        "quote": "",
+        "find": "security services to provide secure access"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A71" }
+    },
+    {
+      "id": "s-u06-q046",
+      "stem": "A juice maker already has an SD-WAN and is thinking of moving to SASE. Which of the following would it gain?",
+      "choices": [
+        { "id": "a", "text": "Encrypted links between its offices" },
+        { "id": "b", "text": "Routes chosen for each application" },
+        { "id": "c", "text": "One place to manage network rules" },
+        { "id": "d", "text": "Intrusion prevention for all users" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["6.1.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.11",
+        "title": "Cloud Security Considerations",
+        "quote": "",
+        "find": "such as intrusion prevention, malware protection"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 6.0 (Harder) Q142" }
+    },
+    {
+      "id": "s-u06-q047",
+      "stem": "By mistake, a technician turns off the sign-in for one folder on an office file server and for another in cloud storage. Which of the following would an outsider still need for the office folder but NOT for the cloud folder?",
+      "choices": [
+        { "id": "a", "text": "An account on the office server" },
+        { "id": "b", "text": "A connection to the Internet" },
+        { "id": "c", "text": "The password of the folder's owner" },
+        { "id": "d", "text": "A way into the office network" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.1.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.11",
+        "title": "Cloud Security Considerations",
+        "quote": "",
+        "find": "which means that configuration mistakes can"
+      },
+      "origin": { "kind": "original", "basedOn": "original" }
+    },
+    {
+      "id": "s-u06-q048",
+      "stem": "A company's app runs on a platform as a service (PaaS), and a serious flaw has just been found in the platform's database software. Which of the following should the company do FIRST?",
+      "choices": [
+        { "id": "a", "text": "Find out when the provider will fix it" },
+        { "id": "b", "text": "Install the fix for the database software" },
+        { "id": "c", "text": "Check the app's own code for the same flaw" },
+        { "id": "d", "text": "Move the app to another provider's platform" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["6.1.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.11",
+        "title": "Cloud Security Considerations",
+        "quote": "",
+        "find": "how quickly the provider will respond"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 6.0 (Harder) Q139" }
+    },
+    {
+      "id": "s-u06-q049",
+      "stem": "A medical equipment maker is designing four new products. Which of the following needs an RTOS the MOST?",
+      "choices": [
+        { "id": "a", "text": "A server that backs up a million records every hour" },
+        { "id": "b", "text": "A tablet that opens test results faster than older ones" },
+        { "id": "c", "text": "A lobby screen that always shows the latest waiting time" },
+        { "id": "d", "text": "A pump that adjusts a drug as the patient's pulse changes" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.1",
+        "title": "Embedded Systems",
+        "quote": "",
+        "find": "automated drug delivery systems"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C20" }
+    },
+    {
+      "id": "s-u06-q050",
+      "stem": "An apprentice at a truck repair shop reads that a truck's engine controls use an RTOS. Which of the following is the RTOS?",
+      "choices": [
+        { "id": "a", "text": "The small computer inside the truck that runs the engine" },
+        { "id": "b", "text": "The chip that keeps the exact time while the truck is off" },
+        { "id": "c", "text": "The program that works out how much fuel the engine needs" },
+        { "id": "d", "text": "The system software that the engine's programs run on" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.1",
+        "title": "Embedded Systems",
+        "quote": "",
+        "find": "is a type of operating system"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q434" }
+    },
+    {
+      "id": "s-u06-q051",
+      "stem": "At a cherry farm, the computer in the fruit sorter and the office laptop each have a processor, memory, and an operating system. Which of the following BEST explains why only the sorter's computer is called an embedded system?",
+      "choices": [
+        { "id": "a", "text": "It has to react as soon as a cherry rolls past" },
+        { "id": "b", "text": "It is sealed in the sorter and cannot be replaced" },
+        { "id": "c", "text": "Its one job is to control the sorter's functions" },
+        { "id": "d", "text": "It is smaller and slower than the office laptop" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.1",
+        "title": "Embedded Systems",
+        "quote": "",
+        "find": "control their functions and operations"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q436" }
+    },
+    {
+      "id": "s-u06-q052",
+      "stem": "An engineering firm is planning industrial control systems for four customers. For which of the following would supervisory control and data acquisition (SCADA) fit better than a control server?",
+      "choices": [
+        { "id": "a", "text": "A candy factory that ships to 40 countries" },
+        { "id": "b", "text": "A car plant that runs 6,000 robots under one roof" },
+        { "id": "c", "text": "An irrigation company that runs pumps in nine counties" },
+        { "id": "d", "text": "A paper mill that runs 700 machines day and night" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.2",
+        "title": "Industrial Control Systems",
+        "quote": "",
+        "find": "the place of a control server"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 6.0 (Harder) Q208" }
+    },
+    {
+      "id": "s-u06-q053",
+      "stem": "A county's drawbridge still runs on an industrial control system (ICS) from the 1990s. Which of the following is this system MOST likely missing?",
+      "choices": [
+        { "id": "a", "text": "A way to stop the bridge in an emergency" },
+        { "id": "b", "text": "A check on who sends the bridge a command" },
+        { "id": "c", "text": "A screen that shows the bridge's position" },
+        { "id": "d", "text": "A record of when the bridge has opened" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.2",
+        "title": "Industrial Control Systems",
+        "quote": "",
+        "find": "was historically built without regard to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q432" }
+    },
+    {
+      "id": "s-u06-q054",
+      "stem": "A technician is counting the Internet of Things (IoT) devices on a goat farm. Which of the following counts as one?",
+      "choices": [
+        { "id": "a", "text": "A laptop that the farm uses to order feed online" },
+        { "id": "b", "text": "A scale that shows a goat's weight on its own screen" },
+        { "id": "c", "text": "A feeder that fills the trough on its own timer" },
+        { "id": "d", "text": "An ear tag that sends a goat's temperature to an app" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.3",
+        "title": "Internet of Things",
+        "quote": "",
+        "find": "objects embedded with sensors, software, and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q431" }
+    },
+    {
+      "id": "s-u06-q055",
+      "stem": "A sleep lab's patients wear smart wristbands that send readings over the lab's Wi-Fi. Which of the following plans for protecting the wristbands will MOST likely fail?",
+      "choices": [
+        { "id": "a", "text": "Keep them on a network of their own" },
+        { "id": "b", "text": "Change the password that each one came with" },
+        { "id": "c", "text": "Install the newest firmware on each one" },
+        { "id": "d", "text": "Run antivirus software on each of them" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.3",
+        "title": "Internet of Things",
+        "quote": "",
+        "find": "processing power and memory, making it"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 6.0 (Harder) Q210" }
+    },
+    {
+      "id": "s-u06-q056",
+      "stem": "A concrete company's smart rain gauge holds only rain data. Which of the following facts shows that an attack on it could still do the company real harm?",
+      "choices": [
+        { "id": "a", "text": "The gauge stands outdoors, where anyone can reach it" },
+        { "id": "b", "text": "The gauge shares a network with the office PCs" },
+        { "id": "c", "text": "The gauge sends its readings to a public website" },
+        { "id": "d", "text": "The gauge's maker no longer offers new firmware" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.3",
+        "title": "Internet of Things",
+        "quote": "",
+        "find": "used as a backdoor to access"
+      },
+      "origin": { "kind": "original", "basedOn": "original" }
+    },
+    {
+      "id": "s-u06-q057",
+      "stem": "Each morning, a smart sprinkler on a strawberry farm finds the soil dry and signals its valve to open, but the valve stays shut. Which of the following has MOST likely failed?",
+      "choices": [
+        { "id": "a", "text": "The actuator" },
+        { "id": "b", "text": "The cloud service" },
+        { "id": "c", "text": "The firmware" },
+        { "id": "d", "text": "The sensor" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["6.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.3",
+        "title": "Internet of Things",
+        "quote": "",
+        "find": "actuators can perform actions based on"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 6.0 (Harder) Q218" }
+    },
+    {
+      "id": "s-u06-q058",
+      "stem": "Each time an employee in a company's main office opens another app, both the employee and the PC are checked again. Which of the following is the company MOST likely using?",
+      "choices": [
+        { "id": "a", "text": "Single sign-on" },
+        { "id": "b", "text": "Network access control" },
+        { "id": "c", "text": "Defense in depth" },
+        { "id": "d", "text": "Zero trust" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.e"],
+      "units": ["6.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.5",
+        "title": "Zero Trust Security Concepts",
+        "quote": "",
+        "find": "devices to be authenticated and authorized"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q47" }
+    },
+    {
+      "id": "s-u06-q059",
+      "stem": "An auditor reviews the rules of a network that is supposed to follow zero trust. Which of the following rules breaks the model?",
+      "choices": [
+        { "id": "a", "text": "Workers at home may request the same apps as office staff" },
+        { "id": "b", "text": "A laptop is checked for each request, even on the same day" },
+        { "id": "c", "text": "Servers in one room send requests straight to one another" },
+        { "id": "d", "text": "A user who signed in can be cut off for odd behavior" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.e"],
+      "units": ["6.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.5",
+        "title": "Zero Trust Security Concepts",
+        "quote": "",
+        "find": "place in the network is not"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A64" }
+    },
+    {
+      "id": "s-u06-q060",
+      "stem": "A drugstore chain is changing how pharmacists open drug orders. Which of the following is the BEST example of adaptive identity?",
+      "choices": [
+        { "id": "a", "text": "Everyone types a code from a phone at each sign-in" },
+        { "id": "b", "text": "Everyone sees only the orders of the store they work in" },
+        { "id": "c", "text": "Anyone who works from a new place must sign in again" },
+        { "id": "d", "text": "Any tablet without the newest updates is turned away" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.e"],
+      "units": ["6.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.5",
+        "title": "Zero Trust Security Concepts",
+        "quote": "",
+        "find": "current context and the resources they"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q49" }
+    },
+    {
+      "id": "s-u06-q061",
+      "stem": "As part of its zero trust plan, a company adds threat scope reduction. Which of the following will this change the MOST?",
+      "choices": [
+        { "id": "a", "text": "How much a stolen account can open" },
+        { "id": "b", "text": "How often a worker must sign in" },
+        { "id": "c", "text": "How long each session stays open" },
+        { "id": "d", "text": "How many attackers try to get in" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.e"],
+      "units": ["6.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.5",
+        "title": "Zero Trust Security Concepts",
+        "quote": "",
+        "find": "limited to only those resources required"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q50" }
+    },
+    {
+      "id": "s-u06-q062",
+      "stem": "Policy-driven access control let a speech therapist open patient files on Monday but refuses the same request on Friday, from the same desk and the same laptop. Which of the following MOST likely happened in between?",
+      "choices": [
+        { "id": "a", "text": "The laptop fell behind on its updates" },
+        { "id": "b", "text": "The files were encrypted on the server" },
+        { "id": "c", "text": "The laptop was used by another therapist" },
+        { "id": "d", "text": "The files were opened by another therapist" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.e"],
+      "units": ["6.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.5",
+        "title": "Zero Trust Security Concepts",
+        "quote": "",
+        "find": "restrictions based on user identity, device"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q36" }
+    },
+    {
+      "id": "s-u06-q063",
+      "stem": "On a gravel company's zero trust network, a bulldozer driver's phone asks for the repair app. Which of the following does this request reach FIRST?",
+      "choices": [
+        { "id": "a", "text": "Policy administrator" },
+        { "id": "b", "text": "Policy enforcement point" },
+        { "id": "c", "text": "Policy engine" },
+        { "id": "d", "text": "Implicit trust zone" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.e"],
+      "units": ["6.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.5",
+        "title": "Zero Trust Security Concepts",
+        "quote": "",
+        "find": "only one trusted to communicate requests"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Review 1.0-6.0 slide 107" }
+    },
+    {
+      "id": "s-u06-q064",
+      "stem": "A company wants its zero trust design to use the latest news about attacks each time it approves or refuses a request. Which of the following should receive this news?",
+      "choices": [
+        { "id": "a", "text": "Policy administrator" },
+        { "id": "b", "text": "Policy enforcement point" },
+        { "id": "c", "text": "Policy engine" },
+        { "id": "d", "text": "Subject" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.e"],
+      "units": ["6.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.5",
+        "title": "Zero Trust Security Concepts",
+        "quote": "",
+        "find": "threat intelligence, behavioral analytics, and other"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C61" }
+    },
+    {
+      "id": "s-u06-q065",
+      "stem": "A zero trust network has just approved a welder's request to open a building plan. Which of the following happens NEXT?",
+      "choices": [
+        { "id": "a", "text": "The file server issues an access token" },
+        { "id": "b", "text": "The policy administrator issues an access token" },
+        { "id": "c", "text": "The welder's PC opens the plan on the file server" },
+        { "id": "d", "text": "The policy enforcement point asks for a new sign-in" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.e"],
+      "units": ["6.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.5",
+        "title": "Zero Trust Security Concepts",
+        "quote": "",
+        "find": "managing the process of issuing access"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 6.0 (Harder) Q205" }
+    },
+    {
+      "id": "s-u06-q066",
+      "stem": "Which of the following connections in a zero trust network is an implicit trust zone?",
+      "choices": [
+        { "id": "a", "text": "From a user's PC to the policy enforcement point" },
+        { "id": "b", "text": "From the policy enforcement point to an app server" },
+        { "id": "c", "text": "From the policy enforcement point to the policy administrator" },
+        { "id": "d", "text": "From the policy administrator to the policy engine" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.e"],
+      "units": ["6.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.5",
+        "title": "Zero Trust Security Concepts",
+        "quote": "",
+        "find": "data pathway established between the policy"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 6.0 (Harder) Q222" }
+    },
+    {
+      "id": "s-u06-q067",
+      "stem": "A trainee sorted four zero trust parts into the two lists shown. Which of the following is in the wrong list?",
+      "exhibit": { "type": "text", "text": "CONTROL PLANE\n- Policy engine\nDATA PLANE\n- System\n- Policy administrator\n- Policy enforcement\n  point" },
+      "choices": [
+        { "id": "a", "text": "Policy engine" },
+        { "id": "b", "text": "System" },
+        { "id": "c", "text": "Policy administrator" },
+        { "id": "d", "text": "Policy enforcement point" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.e"],
+      "units": ["6.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.5",
+        "title": "Zero Trust Security Concepts",
+        "quote": "",
+        "find": "policy administrator implements an interface for"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 6.0 (Harder) Q204" }
+    },
+    {
+      "id": "s-u06-q068",
+      "stem": "An insulation company has a strong firewall at its main office, but its apps now run in two clouds, and most staff open them from home. Which of the following is the BEST reason to add zero trust?",
+      "choices": [
+        { "id": "a", "text": "Much of the traffic no longer passes the firewall" },
+        { "id": "b", "text": "Apps in a cloud cannot be put behind a firewall" },
+        { "id": "c", "text": "The firewall gets more traffic than it can check" },
+        { "id": "d", "text": "The clouds replace the firewall's rules with theirs" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.e"],
+      "units": ["6.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.4",
+        "title": "Deperimeterization and Zero Trust",
+        "quote": "",
+        "find": "security models become less"
+      },
+      "origin": { "kind": "original", "basedOn": "original" }
+    },
+    {
+      "id": "s-u06-q069",
+      "stem": "A land surveyor opens a map app on a tablet over the company's Wi-Fi. In zero trust terms, which of the following is the system?",
+      "choices": [
+        { "id": "a", "text": "The surveyor" },
+        { "id": "b", "text": "The tablet" },
+        { "id": "c", "text": "The map app" },
+        { "id": "d", "text": "The Wi-Fi network" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.e"],
+      "units": ["6.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.2.5",
+        "title": "Zero Trust Security Concepts",
+        "quote": "",
+        "find": "system (such as a client host"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 6.0 (Harder) Q171" }
+    }
+  ]
+}
