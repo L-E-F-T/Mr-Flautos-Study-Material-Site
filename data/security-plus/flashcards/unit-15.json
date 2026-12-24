@@ -1,0 +1,550 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-15", "title": "Unit 15.0 Explain Risk Management Processes", "reviewed": false, "notes": "Needs revision: written hands-off; Mr. Flauto has not checked it yet." },
+  "flashcards": [
+    {
+      "id": "s-u15-f001",
+      "term": "Risk identification",
+      "definition": "The foundation of risk management: noticing what could go wrong, from malware to poor training, before any risk is rated.",
+      "objectives": ["5.2", "5.2.a"],
+      "units": ["15.1.1"],
+      "reference": { "source": "certmaster", "section": "15.1.1", "title": "Risk Identification and Assessment" }
+    },
+    {
+      "id": "s-u15-f002",
+      "term": "Risk assessment",
+      "definition": "The step after analysis: rating how likely and how severe each risk is, so that the worst ones are dealt with first.",
+      "objectives": ["5.2", "5.2.b"],
+      "units": ["15.1.1"],
+      "reference": { "source": "certmaster", "section": "15.1.1", "title": "Risk Identification and Assessment" }
+    },
+    {
+      "id": "s-u15-f003",
+      "term": "Ad hoc (risk assessment)",
+      "definition": "A risk assessment done only when it is needed, often because of an incident, news of a new attack, or a change to a system.",
+      "objectives": ["5.2", "5.2.b"],
+      "units": ["15.1.1"],
+      "reference": { "source": "certmaster", "section": "15.1.1", "title": "Risk Identification and Assessment" }
+    },
+    {
+      "id": "s-u15-f004",
+      "term": "Recurring (risk assessment)",
+      "definition": "A risk assessment done again and again on a schedule, such as every month, quarter, or year.",
+      "objectives": ["5.2", "5.2.b"],
+      "units": ["15.1.1"],
+      "reference": { "source": "certmaster", "section": "15.1.1", "title": "Risk Identification and Assessment" }
+    },
+    {
+      "id": "s-u15-f005",
+      "term": "One-time (risk assessment)",
+      "definition": "A full risk assessment done on a single occasion, often while a new system or process is being put in place.",
+      "objectives": ["5.2", "5.2.b"],
+      "units": ["15.1.1"],
+      "reference": { "source": "certmaster", "section": "15.1.1", "title": "Risk Identification and Assessment" }
+    },
+    {
+      "id": "s-u15-f006",
+      "term": "Continuous (risk assessment)",
+      "definition": "A risk assessment that never stops, supported by tools that give real-time data.",
+      "objectives": ["5.2", "5.2.b"],
+      "units": ["15.1.1"],
+      "reference": { "source": "certmaster", "section": "15.1.1", "title": "Risk Identification and Assessment" }
+    },
+    {
+      "id": "s-u15-f007",
+      "term": "Risk analysis",
+      "definition": "Studying the causes and consequences of a risk to understand its nature and size, in words or in money.",
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["15.1.1"],
+      "reference": { "source": "certmaster", "section": "15.1.1", "title": "Risk Identification and Assessment" }
+    },
+    {
+      "id": "s-u15-f008",
+      "term": "Qualitative risk analysis",
+      "definition": "Risk analysis in words, not numbers: quick and simple, but it depends on expert judgment, so bias can creep in.",
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["15.1.1"],
+      "reference": { "source": "certmaster", "section": "15.1.1", "title": "Risk Identification and Assessment" }
+    },
+    {
+      "id": "s-u15-f009",
+      "term": "Quantitative risk analysis",
+      "definition": "Risk analysis in real money figures: it helps justify what a control costs, but it takes a lot of time and past data.",
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["15.1.1"],
+      "reference": { "source": "certmaster", "section": "15.1.1", "title": "Risk Identification and Assessment" }
+    },
+    {
+      "id": "s-u15-f010",
+      "term": "Single loss expectancy (SLE)",
+      "definition": "The money one event would cost: the value of the asset times the exposure factor (the percentage of that value the event takes away).",
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["15.1.1"],
+      "reference": { "source": "certmaster", "section": "15.1.1", "title": "Risk Identification and Assessment" }
+    },
+    {
+      "id": "s-u15-f011",
+      "term": "Annualized loss expectancy (ALE)",
+      "definition": "The money a risk would cost over a full year: SLE times ARO.",
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["15.1.1"],
+      "reference": { "source": "certmaster", "section": "15.1.1", "title": "Risk Identification and Assessment" }
+    },
+    {
+      "id": "s-u15-f012",
+      "term": "Annualized rate of occurrence (ARO)",
+      "definition": "How many times a year an event is expected to happen: a count, not money, that is multiplied by SLE to get ALE.",
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["15.1.1"],
+      "reference": { "source": "certmaster", "section": "15.1.1", "title": "Risk Identification and Assessment" }
+    },
+    {
+      "id": "s-u15-f013",
+      "term": "Probability (risk analysis)",
+      "definition": "The chance that a risk event will happen, worked out with statistics and given as a number from 0 to 1 or a percentage.",
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["15.1.3"],
+      "reference": { "source": "certmaster", "section": "15.1.3", "title": "Risk Management Processes" }
+    },
+    {
+      "id": "s-u15-f014",
+      "term": "Likelihood (risk analysis)",
+      "definition": "The chance that a risk event will happen, rated by judgment as low, medium, or high, or on a scale from 1 to 5.",
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["15.1.3"],
+      "reference": { "source": "certmaster", "section": "15.1.3", "title": "Risk Management Processes" }
+    },
+    {
+      "id": "s-u15-f015",
+      "term": "Impact (risk analysis)",
+      "definition": "How severe a risk would be if it happened, judged by the asset's value or the cost of the disruption, not by how likely it is.",
+      "objectives": ["5.2", "5.2.c"],
+      "units": ["15.1.3"],
+      "reference": { "source": "certmaster", "section": "15.1.3", "title": "Risk Management Processes" }
+    },
+    {
+      "id": "s-u15-f016",
+      "term": "Risk register",
+      "definition": "The document that lists the risks an organization tracks: how severe each is, who is in charge of it, and the plans for dealing with it.",
+      "objectives": ["5.2", "5.2.d"],
+      "units": ["15.1.3"],
+      "reference": { "source": "certmaster", "section": "15.1.3", "title": "Risk Management Processes" }
+    },
+    {
+      "id": "s-u15-f017",
+      "term": "Key risk indicators (KRIs)",
+      "definition": "Metrics an organization watches for an early warning that a risk is growing, such as a steady rise in system downtime.",
+      "objectives": ["5.2", "5.2.d"],
+      "units": ["15.1.3"],
+      "reference": { "source": "certmaster", "section": "15.1.3", "title": "Risk Management Processes" }
+    },
+    {
+      "id": "s-u15-f018",
+      "term": "Risk owners",
+      "definition": "The people who each answer for one particular risk and see that it is dealt with.",
+      "objectives": ["5.2", "5.2.d"],
+      "units": ["15.1.3"],
+      "reference": { "source": "certmaster", "section": "15.1.3", "title": "Risk Management Processes" }
+    },
+    {
+      "id": "s-u15-f019",
+      "term": "Risk threshold",
+      "definition": "The line where a risk stops being acceptable; organizations often draw a different one for each type of risk.",
+      "objectives": ["5.2", "5.2.d"],
+      "units": ["15.1.3"],
+      "reference": { "source": "certmaster", "section": "15.1.3", "title": "Risk Management Processes" }
+    },
+    {
+      "id": "s-u15-f020",
+      "term": "Risk appetite",
+      "definition": "The overall level of risk an organization is willing to take; its tolerance is how far a risk may stray from that level.",
+      "objectives": ["5.2", "5.2.f"],
+      "units": ["15.1.3"],
+      "reference": { "source": "certmaster", "section": "15.1.3", "title": "Risk Management Processes" }
+    },
+    {
+      "id": "s-u15-f021",
+      "term": "Expansionary (risk appetite)",
+      "definition": "A risk appetite that takes on more risk to win high returns or fast growth, such as by entering new markets.",
+      "objectives": ["5.2", "5.2.f"],
+      "units": ["15.1.3"],
+      "reference": { "source": "certmaster", "section": "15.1.3", "title": "Risk Management Processes" }
+    },
+    {
+      "id": "s-u15-f022",
+      "term": "Conservative (risk appetite)",
+      "definition": "A cautious risk appetite that puts saving cash, keeping a good reputation, or obeying regulations ahead of fast growth.",
+      "objectives": ["5.2", "5.2.f"],
+      "units": ["15.1.3"],
+      "reference": { "source": "certmaster", "section": "15.1.3", "title": "Risk Management Processes" }
+    },
+    {
+      "id": "s-u15-f023",
+      "term": "Neutral (risk appetite)",
+      "definition": "A middle-ground risk appetite that takes on a risk when it fits the organization's goals and can be managed well.",
+      "objectives": ["5.2", "5.2.f"],
+      "units": ["15.1.3"],
+      "reference": { "source": "certmaster", "section": "15.1.3", "title": "Risk Management Processes" }
+    },
+    {
+      "id": "s-u15-f024",
+      "term": "Transfer (risk strategy)",
+      "definition": "Handling a risk by assigning it to a third party, such as an insurance company.",
+      "objectives": ["5.2", "5.2.g"],
+      "units": ["15.1.2"],
+      "reference": { "source": "certmaster", "section": "15.1.2", "title": "Risk Management Strategies" }
+    },
+    {
+      "id": "s-u15-f025",
+      "term": "Accept (risk strategy)",
+      "definition": "Handling a risk by adding no countermeasures, because the level of risk is too low to justify them.",
+      "objectives": ["5.2", "5.2.g"],
+      "units": ["15.1.2"],
+      "reference": { "source": "certmaster", "section": "15.1.2", "title": "Risk Management Strategies" }
+    },
+    {
+      "id": "s-u15-f026",
+      "term": "Exemption (risk acceptance)",
+      "definition": "Formal approval to leave a risk unfixed as a business decision, often because the fix would cost more than the harm; an exception, by contrast, is temporary.",
+      "objectives": ["5.2", "5.2.g"],
+      "units": ["15.1.2"],
+      "reference": { "source": "certmaster", "section": "15.1.2", "title": "Risk Management Strategies" }
+    },
+    {
+      "id": "s-u15-f027",
+      "term": "Exception (risk acceptance)",
+      "definition": "Temporary approval, reviewed on a schedule, to leave a risk in place because it cannot be fixed the usual way or in time.",
+      "objectives": ["5.2", "5.2.g"],
+      "units": ["15.1.2"],
+      "reference": { "source": "certmaster", "section": "15.1.2", "title": "Risk Management Strategies" }
+    },
+    {
+      "id": "s-u15-f028",
+      "term": "Avoid (risk strategy)",
+      "definition": "Handling a risk by stopping the activity that causes it, such as dropping a product with too many security flaws.",
+      "objectives": ["5.2", "5.2.g"],
+      "units": ["15.1.2"],
+      "reference": { "source": "certmaster", "section": "15.1.2", "title": "Risk Management Strategies" }
+    },
+    {
+      "id": "s-u15-f029",
+      "term": "Mitigate (risk strategy)",
+      "definition": "Handling a risk with controls that make it less likely to happen, less costly if it does, or both.",
+      "objectives": ["5.2", "5.2.g"],
+      "units": ["15.1.2"],
+      "reference": { "source": "certmaster", "section": "15.1.2", "title": "Risk Management Strategies" }
+    },
+    {
+      "id": "s-u15-f030",
+      "term": "Risk reporting",
+      "definition": "Telling the right people what risks an organization faces and how well those risks are being managed.",
+      "objectives": ["5.2", "5.2.h"],
+      "units": ["15.1.3"],
+      "reference": { "source": "certmaster", "section": "15.1.3", "title": "Risk Management Processes" }
+    },
+    {
+      "id": "s-u15-f031",
+      "term": "Business impact analysis (BIA)",
+      "definition": "Working out how a disruption, such as an accident or a disaster, would hurt operations, so recovery can be planned in advance.",
+      "objectives": ["5.2", "5.2.i"],
+      "units": ["15.1.4"],
+      "reference": { "source": "certmaster", "section": "15.1.4", "title": "Business Impact Analysis" }
+    },
+    {
+      "id": "s-u15-f032",
+      "term": "Recovery time objective (RTO)",
+      "definition": "The goal for getting a system running again after a disaster: how long it may stay offline, not how much data it may lose.",
+      "objectives": ["5.2", "5.2.i"],
+      "units": ["15.1.4"],
+      "reference": { "source": "certmaster", "section": "15.1.4", "title": "Business Impact Analysis" }
+    },
+    {
+      "id": "s-u15-f033",
+      "term": "Recovery point objective (RPO)",
+      "definition": "How much data a system can afford to lose, measured in time: how old the last good copy may be when disaster strikes.",
+      "objectives": ["5.2", "5.2.i"],
+      "units": ["15.1.4"],
+      "reference": { "source": "certmaster", "section": "15.1.4", "title": "Business Impact Analysis" }
+    },
+    {
+      "id": "s-u15-f034",
+      "term": "Mean time to repair (MTTR)",
+      "definition": "The average time it takes to fix a fault and get a system fully working again; a lower number means less downtime.",
+      "objectives": ["5.2", "5.2.i"],
+      "units": ["15.1.4"],
+      "reference": { "source": "certmaster", "section": "15.1.4", "title": "Business Impact Analysis" }
+    },
+    {
+      "id": "s-u15-f035",
+      "term": "Mean time between failures (MTBF)",
+      "definition": "The average time a system runs from one breakdown to the next; a higher number means the system is more reliable.",
+      "objectives": ["5.2", "5.2.i"],
+      "units": ["15.1.4"],
+      "reference": { "source": "certmaster", "section": "15.1.4", "title": "Business Impact Analysis" }
+    },
+    {
+      "id": "s-u15-f036",
+      "term": "Right-to-audit clause",
+      "definition": "A contract term that lets a customer inspect the vendor's practices, systems, and controls to confirm that it meets its obligations.",
+      "objectives": ["5.3", "5.3.a"],
+      "units": ["15.2.2"],
+      "reference": { "source": "certmaster", "section": "15.2.2", "title": "Vendor Assessment Methods" }
+    },
+    {
+      "id": "s-u15-f037",
+      "term": "Evidence of internal audits",
+      "definition": "Proof that a vendor regularly checks its own controls and processes and keeps improving them.",
+      "objectives": ["5.3", "5.3.a"],
+      "units": ["15.2.2"],
+      "reference": { "source": "certmaster", "section": "15.2.2", "title": "Vendor Assessment Methods" }
+    },
+    {
+      "id": "s-u15-f038",
+      "term": "Independent assessments",
+      "definition": "Checks of a vendor's abilities and security by outside experts, who bring an unbiased view and skills the customer may lack.",
+      "objectives": ["5.3", "5.3.a"],
+      "units": ["15.2.2"],
+      "reference": { "source": "certmaster", "section": "15.2.2", "title": "Vendor Assessment Methods" }
+    },
+    {
+      "id": "s-u15-f039",
+      "term": "Supply chain analysis",
+      "definition": "Checking the risks of every vendor that helps make or deliver a product, and how a security problem at one could reach the buyer.",
+      "objectives": ["5.3", "5.3.a"],
+      "units": ["15.2.2"],
+      "reference": { "source": "certmaster", "section": "15.2.2", "title": "Vendor Assessment Methods" }
+    },
+    {
+      "id": "s-u15-f040",
+      "term": "Due diligence",
+      "definition": "A thorough check of a vendor before choosing it: its finances, reputation, security, and past work, and whether its claims are true.",
+      "objectives": ["5.3", "5.3.b"],
+      "units": ["15.2.2"],
+      "reference": { "source": "certmaster", "section": "15.2.2", "title": "Vendor Assessment Methods" }
+    },
+    {
+      "id": "s-u15-f041",
+      "term": "Conflict of interest",
+      "definition": "A tie or duty that could keep someone from acting fairly, such as a commission on the products a vendor recommends.",
+      "objectives": ["5.3", "5.3.b"],
+      "units": ["15.2.1"],
+      "reference": { "source": "certmaster", "section": "15.2.1", "title": "Vendor Selection" }
+    },
+    {
+      "id": "s-u15-f042",
+      "term": "Service-level agreement (SLA)",
+      "definition": "The agreement that says how well a vendor must do its job, with measurable targets for performance and quality.",
+      "objectives": ["5.3", "5.3.c"],
+      "units": ["15.2.3"],
+      "reference": { "source": "certmaster", "section": "15.2.3", "title": "Legal Agreements" }
+    },
+    {
+      "id": "s-u15-f043",
+      "term": "Memorandum of agreement (MOA)",
+      "definition": "A formal, legally binding document on how two parties will cooperate: each side's specific terms, roles, resources, and duties.",
+      "objectives": ["5.3", "5.3.c"],
+      "units": ["15.2.3"],
+      "reference": { "source": "certmaster", "section": "15.2.3", "title": "Legal Agreements" }
+    },
+    {
+      "id": "s-u15-f044",
+      "term": "Memorandum of understanding (MOU)",
+      "definition": "A nonbinding statement of what two parties intend and the goals they share, a first step before a more formal agreement.",
+      "objectives": ["5.3", "5.3.c"],
+      "units": ["15.2.3"],
+      "reference": { "source": "certmaster", "section": "15.2.3", "title": "Legal Agreements" }
+    },
+    {
+      "id": "s-u15-f045",
+      "term": "Master service agreement (MSA)",
+      "definition": "The agreement that sets the overall terms of a vendor contract, such as one for cloud resources: scope, prices, and deliverables.",
+      "objectives": ["5.3", "5.3.c"],
+      "units": ["15.2.3"],
+      "reference": { "source": "certmaster", "section": "15.2.3", "title": "Legal Agreements" }
+    },
+    {
+      "id": "s-u15-f046",
+      "term": "Work order (WO)/statement of work (SOW)",
+      "definition": "The document that details one vendor project: the tasks, what must be delivered, the deadlines, and who is responsible.",
+      "objectives": ["5.3", "5.3.c"],
+      "units": ["15.2.3"],
+      "reference": { "source": "certmaster", "section": "15.2.3", "title": "Legal Agreements" }
+    },
+    {
+      "id": "s-u15-f047",
+      "term": "Non-disclosure agreement (NDA)",
+      "definition": "A binding agreement to keep sensitive information confidential when parties share it with each other.",
+      "objectives": ["5.3", "5.3.c"],
+      "units": ["15.2.3"],
+      "reference": { "source": "certmaster", "section": "15.2.3", "title": "Legal Agreements" }
+    },
+    {
+      "id": "s-u15-f048",
+      "term": "Business partners agreement (BPA)",
+      "definition": "The agreement for a long-term alliance between organizations: goals, money, how decisions are made, and how disputes are settled.",
+      "objectives": ["5.3", "5.3.c"],
+      "units": ["15.2.3"],
+      "reference": { "source": "certmaster", "section": "15.2.3", "title": "Legal Agreements" }
+    },
+    {
+      "id": "s-u15-f049",
+      "term": "Vendor monitoring",
+      "definition": "Ongoing checks on a vendor after it is chosen, to be sure it still meets security standards and the terms of its contract.",
+      "objectives": ["5.3", "5.3.d"],
+      "units": ["15.2.2"],
+      "reference": { "source": "certmaster", "section": "15.2.2", "title": "Vendor Assessment Methods" }
+    },
+    {
+      "id": "s-u15-f050",
+      "term": "Questionnaires (vendor assessment)",
+      "definition": "Forms that ask every vendor for the same details about its security, so that vendors can be compared fairly.",
+      "objectives": ["5.3", "5.3.e"],
+      "units": ["15.2.3"],
+      "reference": { "source": "certmaster", "section": "15.2.3", "title": "Legal Agreements" }
+    },
+    {
+      "id": "s-u15-f051",
+      "term": "Rules of engagement (RoE)",
+      "definition": "The limits a vendor must work within: what it may and may not do, what information it may see, and how it reports problems.",
+      "objectives": ["5.3", "5.3.f"],
+      "units": ["15.2.3"],
+      "reference": { "source": "certmaster", "section": "15.2.3", "title": "Legal Agreements" }
+    },
+    {
+      "id": "s-u15-f052",
+      "term": "Attestation (audits and assessments)",
+      "definition": "A formal statement from a trusted, independent party, such as an auditor, that an organization's controls work and meet a standard.",
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["15.3.1"],
+      "reference": { "source": "certmaster", "section": "15.3.1", "title": "Attestation and Assessments" }
+    },
+    {
+      "id": "s-u15-f053",
+      "term": "Compliance assessment (internal)",
+      "definition": "A check by an organization's staff that its everyday practices follow laws, standards, and its own policies.",
+      "objectives": ["5.5", "5.5.b"],
+      "units": ["15.3.1"],
+      "reference": { "source": "certmaster", "section": "15.3.1", "title": "Attestation and Assessments" }
+    },
+    {
+      "id": "s-u15-f054",
+      "term": "Audit committee",
+      "definition": "A group of board members, separate from management, that oversees financial reporting, internal controls, and outside reviews.",
+      "objectives": ["5.5", "5.5.b"],
+      "units": ["15.3.1"],
+      "reference": { "source": "certmaster", "section": "15.3.1", "title": "Attestation and Assessments" }
+    },
+    {
+      "id": "s-u15-f055",
+      "term": "Self-assessments",
+      "definition": "Checks in which people or a whole organization rate their own work against set criteria, to find strengths and weaknesses.",
+      "objectives": ["5.5", "5.5.b"],
+      "units": ["15.3.1"],
+      "reference": { "source": "certmaster", "section": "15.3.1", "title": "Attestation and Assessments" }
+    },
+    {
+      "id": "s-u15-f056",
+      "term": "Regulatory assessment (external)",
+      "definition": "A check by an outside authority that an organization meets the laws and standards it must follow, which the authority can enforce.",
+      "objectives": ["5.5", "5.5.c"],
+      "units": ["15.3.1"],
+      "reference": { "source": "certmaster", "section": "15.3.1", "title": "Attestation and Assessments" }
+    },
+    {
+      "id": "s-u15-f057",
+      "term": "Examinations (external)",
+      "definition": "The kind of external check that verifies accuracy, for example of financial statements or controls; a third-party audit and a broad assessment are other kinds.",
+      "objectives": ["5.5", "5.5.c"],
+      "units": ["15.3.1"],
+      "reference": { "source": "certmaster", "section": "15.3.1", "title": "Attestation and Assessments" }
+    },
+    {
+      "id": "s-u15-f058",
+      "term": "Assessment (external)",
+      "definition": "A broad look by outside consultants at how well an organization performs: its strengths, weaknesses, and ways to improve.",
+      "objectives": ["5.5", "5.5.c"],
+      "units": ["15.3.1"],
+      "reference": { "source": "certmaster", "section": "15.3.1", "title": "Attestation and Assessments" }
+    },
+    {
+      "id": "s-u15-f059",
+      "term": "Independent third-party audit",
+      "definition": "A review of an organization by an outside firm with no conflict of interest, so customers and investors can trust the results.",
+      "objectives": ["5.5", "5.5.c"],
+      "units": ["15.3.1"],
+      "reference": { "source": "certmaster", "section": "15.3.1", "title": "Attestation and Assessments" }
+    },
+    {
+      "id": "s-u15-f060",
+      "term": "Physical penetration testing",
+      "definition": "A penetration test of buildings and rooms: a tester tries to get past alarms and cameras into restricted areas.",
+      "objectives": ["5.5", "5.5.d"],
+      "units": ["15.3.3"],
+      "reference": { "source": "certmaster", "section": "15.3.3", "title": "Exercise Types" }
+    },
+    {
+      "id": "s-u15-f061",
+      "term": "Offensive penetration testing (red teaming)",
+      "definition": "A penetration test from the attacker's side: ethical testers copy real attack methods to find weaknesses criminals could use.",
+      "objectives": ["5.5", "5.5.d"],
+      "units": ["15.3.3"],
+      "reference": { "source": "certmaster", "section": "15.3.3", "title": "Exercise Types" }
+    },
+    {
+      "id": "s-u15-f062",
+      "term": "Defensive penetration testing (blue teaming)",
+      "definition": "A penetration test of the protecting side: how well an organization detects cyber threats and responds to them.",
+      "objectives": ["5.5", "5.5.d"],
+      "units": ["15.3.3"],
+      "reference": { "source": "certmaster", "section": "15.3.3", "title": "Exercise Types" }
+    },
+    {
+      "id": "s-u15-f063",
+      "term": "Integrated penetration testing",
+      "definition": "A penetration test that combines several kinds, such as offensive and defensive, for one full picture of security.",
+      "objectives": ["5.5", "5.5.d"],
+      "units": ["15.3.3"],
+      "reference": { "source": "certmaster", "section": "15.3.3", "title": "Exercise Types" }
+    },
+    {
+      "id": "s-u15-f064",
+      "term": "Known environment (penetration testing)",
+      "definition": "A penetration test in which the tester starts with detailed information, such as the network's design, settings, and users.",
+      "objectives": ["5.5", "5.5.d"],
+      "units": ["15.3.2"],
+      "reference": { "source": "certmaster", "section": "15.3.2", "title": "Penetration Testing" }
+    },
+    {
+      "id": "s-u15-f065",
+      "term": "Partially known environment (penetration testing)",
+      "definition": "A penetration test in which the tester starts with only some information, such as the technologies in use, and may look for more.",
+      "objectives": ["5.5", "5.5.d"],
+      "units": ["15.3.2"],
+      "reference": { "source": "certmaster", "section": "15.3.2", "title": "Penetration Testing" }
+    },
+    {
+      "id": "s-u15-f066",
+      "term": "Unknown environment (penetration testing)",
+      "definition": "A penetration test in which the tester starts with almost no information, like an outside attacker, and must do a lot of research.",
+      "objectives": ["5.5", "5.5.d"],
+      "units": ["15.3.2"],
+      "reference": { "source": "certmaster", "section": "15.3.2", "title": "Penetration Testing" }
+    },
+    {
+      "id": "s-u15-f067",
+      "term": "Passive reconnaissance",
+      "definition": "Learning about a target without touching its systems, from public sources or by watching traffic, so it is harder to detect.",
+      "objectives": ["5.5", "5.5.d"],
+      "units": ["15.3.2"],
+      "reference": { "source": "certmaster", "section": "15.3.2", "title": "Penetration Testing" }
+    },
+    {
+      "id": "s-u15-f068",
+      "term": "Active reconnaissance",
+      "definition": "Learning about a target by sending traffic straight to its systems, such as with a port scan, so it is easier to detect.",
+      "objectives": ["5.5", "5.5.d"],
+      "units": ["15.3.2"],
+      "reference": { "source": "certmaster", "section": "15.3.2", "title": "Penetration Testing" }
+    }
+  ]
+}
