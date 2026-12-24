@@ -1,0 +1,378 @@
+{
+  "$schema": "../../../schemas/command-pack.schema.json",
+  "pack": { "id": "unit-14", "title": "Unit 14.0 Supporting Windows", "reviewed": false, "lastCommand": 15, "lastVersion": 15 },
+  "commands": [
+    {
+      "id": "c2-u14-c001",
+      "typedFormOf": ["c2-u14-q001"],
+      "system": "windows",
+      "task": "The router at a used car lot has a settings page that opens in a web browser, but nobody there knows which address to type. Which command should a technician run on a Windows PC in the office to see the IP address of the router that the PC uses?",
+      "accept": [
+        { "lines": ["ipconfig"] },
+        { "lines": ["ipconfig /all"] }
+      ],
+      "alsoWorks": ["ipconfig | findstr /i gateway", "ipconfig /all | findstr /i gateway", "netstat -r", "netstat -rn"],
+      "versions": [
+        {
+          "id": "c2-u14-v001",
+          "outputs": [
+            { "text": "Ethernet adapter LAN:\n  IPv4 Address:\n    10.44.6.23\n  Subnet Mask:\n    255.255.255.0\n  Default Gateway:\n    10.44.6.1" },
+            { "text": "Ethernet adapter LAN:\n  Physical Address:\n    54-BF-64-2A-90-17\n  DHCP Enabled: Yes\n  IPv4 Address:\n    10.44.6.23(Preferred)\n  Subnet Mask:\n    255.255.255.0\n  Default Gateway:\n    10.44.6.1\n  DNS Servers:\n    10.44.6.5" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.1",
+        "title": "Troubleshoot IP Configuration",
+        "quote": "",
+        "find": "ipconfig displays the IP address"
+      }
+    },
+    {
+      "id": "c2-u14-c002",
+      "typedFormOf": ["c2-u14-q002"],
+      "system": "windows",
+      "task": "Starting next week, a school's Wi-Fi will let in only the devices whose MAC addresses are on a list. Which command should a technician run on a new Windows laptop to see the MAC address of its Wi-Fi adapter?",
+      "accept": [
+        { "lines": ["ipconfig /all"] }
+      ],
+      "alsoWorks": ["ipconfig /all | more", "netstat -r"],
+      "versions": [
+        {
+          "id": "c2-u14-v002",
+          "outputs": [
+            { "text": "Wireless LAN adapter\n  Wi-Fi:\n  Physical Address:\n    8C-04-BA-31-5E-70\n  DHCP Enabled: Yes\n  IPv4 Address:\n    10.26.3.58(Preferred)\n  Default Gateway:\n    10.26.3.1" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.1",
+        "title": "Troubleshoot IP Configuration",
+        "quote": "",
+        "find": "The /all switch displays detailed configuration"
+      }
+    },
+    {
+      "id": "c2-u14-c003",
+      "typedFormOf": ["c2-u14-q006"],
+      "system": "windows",
+      "task": "A bookstore's DHCP server was off this morning, so a Windows laptop connected by cable and Wi-Fi now has two addresses that start with 169.254. The server is back on, so which one command makes both adapters ask it for an address, without a restart?",
+      "accept": [
+        { "lines": ["ipconfig /renew"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u14-v003",
+          "outputs": [
+            { "text": "Ethernet adapter LAN:\n  IPv4 Address:\n    10.52.8.31\n  Default Gateway:\n    10.52.8.1\n\nWireless LAN adapter\n  Wi-Fi:\n  IPv4 Address:\n    10.52.8.64\n  Default Gateway:\n    10.52.8.1" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.1",
+        "title": "Troubleshoot IP Configuration",
+        "quote": "",
+        "find": "DHCP client to renew the lease"
+      }
+    },
+    {
+      "id": "c2-u14-c004",
+      "typedFormOf": ["c2-u14-q008"],
+      "system": "windows",
+      "task": "A tour company is testing a new website and changes its IP address in DNS several times a day. Which command, run on a Windows PC before each test, clears the addresses that the PC has saved for names, so that it asks for them again?",
+      "accept": [
+        { "lines": ["ipconfig /flushdns"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u14-v004",
+          "outputs": [
+            { "text": "Windows IP Configuration\n\nSuccessfully flushed the\n  DNS Resolver Cache." }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.1",
+        "title": "Troubleshoot IP Configuration",
+        "quote": "",
+        "find": "To clear the DNS resolver cache"
+      }
+    },
+    {
+      "id": "c2-u14-c005",
+      "typedFormOf": ["c2-u14-q009"],
+      "system": "windows",
+      "task": "A gym is making a list of its PCs, but the label has come off one Windows PC. Which command will show a technician what that PC is called on the network, and print nothing else?",
+      "accept": [
+        { "lines": ["hostname"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u14-v005",
+          "outputs": [
+            { "text": "GYM-DESK2" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.e"],
+      "units": ["14.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.1",
+        "title": "Troubleshoot IP Configuration",
+        "quote": "",
+        "find": "The hostname command returns the name"
+      }
+    },
+    {
+      "id": "c2-u14-c006",
+      "typedFormOf": ["c2-u14-q010"],
+      "system": "windows",
+      "task": "A town library's new door camera was just plugged in and given the IP address 10.20.5.14, and no program is set up for it yet. Which command, run on a Windows PC, sends the camera a few test packets and counts how many of them it answers?",
+      "accept": [
+        { "lines": ["ping 10.20.5.14"] }
+      ],
+      "alsoWorks": ["ping -n 5 10.20.5.14", "ping -n 3 10.20.5.14", "ping -a 10.20.5.14", "ping -w 1000 10.20.5.14", "ping -l 32 10.20.5.14"],
+      "versions": [
+        {
+          "id": "c2-u14-v006",
+          "outputs": [
+            { "text": "Pinging 10.20.5.14\n  with 32 bytes of data:\nReply from 10.20.5.14:\n  bytes=32 time=3ms\nReply from 10.20.5.14:\n  bytes=32 time=2ms\nReply from 10.20.5.14:\n  bytes=32 time=3ms\nReply from 10.20.5.14:\n  bytes=32 time=4ms\nSent = 4, Received = 4,\n  Lost = 0 (0% loss)" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.3",
+        "title": "Troubleshoot Local Network Connectivity",
+        "quote": "",
+        "find": "used to test whether a host"
+      }
+    },
+    {
+      "id": "c2-u14-c007",
+      "typedFormOf": ["c2-u14-q014"],
+      "system": "windows",
+      "task": "To find the spots where a warehouse's Wi-Fi cuts out, a technician will walk through every aisle with a Windows laptop. Which command sends test packets to the access point at 172.16.8.1 again and again, until the technician stops it?",
+      "accept": [
+        { "lines": ["ping -t 172.16.8.1"] }
+      ],
+      "alsoWorks": ["ping -t -w 1000 172.16.8.1", "ping -t -a 172.16.8.1", "ping -t -l 1400 172.16.8.1"],
+      "versions": [
+        {
+          "id": "c2-u14-v007",
+          "outputs": [
+            { "text": "Pinging 172.16.8.1\n  with 32 bytes of data:\nReply from 172.16.8.1:\n  bytes=32 time=4ms\nReply from 172.16.8.1:\n  bytes=32 time=6ms\nRequest timed out.\nRequest timed out.\nReply from 172.16.8.1:\n  bytes=32 time=9ms\nReply from 172.16.8.1:\n  bytes=32 time=5ms" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.3",
+        "title": "Troubleshoot Local Network Connectivity",
+        "quote": "",
+        "find": "with an unlimited number of packets"
+      }
+    },
+    {
+      "id": "c2-u14-c009",
+      "typedFormOf": ["c2-u14-q019"],
+      "system": "windows",
+      "task": "Games on play.arena.example freeze every few minutes at an esports club, and the internet provider wants to know which router loses packets. Which command, run on a Windows PC, shows how many of every 100 packets are lost at each router on the way?",
+      "accept": [
+        { "lines": ["pathping play.arena.example"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u14-v009",
+          "outputs": [
+            { "text": "Computing statistics for\n  75 seconds...\nHop RTT   Lost/Sent = Pct\n 1   1ms     0/ 100 =  0%\n  192.168.7.1\n 2  12ms     8/ 100 =  8%\n  198.51.100.9\n 3  15ms     9/ 100 =  9%\n  play.arena.example\n  [203.0.113.120]" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.5",
+        "title": "Troubleshoot Remote Network Connectivity",
+        "quote": "",
+        "find": "the pathping command performs a trace"
+      }
+    },
+    {
+      "id": "c2-u14-c010",
+      "typedFormOf": ["c2-u14-q020"],
+      "system": "windows",
+      "task": "On a clinic's Windows PC, the page with everyone's work hours opens by its IP address but not by its name, plan.clinic.example. Which command asks the DNS server that the PC uses which address it has for that name?",
+      "accept": [
+        { "lines": ["nslookup plan.clinic.example"] }
+      ],
+      "alsoWorks": ["nslookup -type=a plan.clinic.example"],
+      "versions": [
+        {
+          "id": "c2-u14-v010",
+          "outputs": [
+            { "text": "Server:\n  dns1.clinic.example\nAddress:  10.84.0.2\n\nName:\n  plan.clinic.example\nAddress:  10.84.0.37" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.6",
+        "title": "Troubleshoot Name Resolution",
+        "quote": "",
+        "find": "default DNS server is used if"
+      }
+    },
+    {
+      "id": "c2-u14-c011",
+      "typedFormOf": ["c2-u14-q022"],
+      "system": "windows",
+      "task": "A technician wants to know whether a hotel runs its own mail server or pays another company for email. Which command, run on a Windows PC, asks the DNS server that the PC uses which mail server it has for the domain lakehotel.example?",
+      "accept": [
+        { "lines": ["nslookup -type=mx lakehotel.example"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u14-v011",
+          "outputs": [
+            { "text": "Server:\n  dns1.lakehotel.example\nAddress:  10.61.0.2\n\nlakehotel.example\n  MX preference = 10,\n  mail exchanger =\n  mx1.newmail.example" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.6",
+        "title": "Troubleshoot Name Resolution",
+        "quote": "",
+        "find": "the following command queries"
+      }
+    },
+    {
+      "id": "c2-u14-c012",
+      "typedFormOf": ["c2-u14-q026"],
+      "system": "windows",
+      "task": "A Windows PC keeps sending data at night, when nobody is in the office. Which command, run at an administrative command prompt, shows netstat's usual list of connections with just one thing added to each, the name of the program that opened it?",
+      "accept": [
+        { "lines": ["netstat -b"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u14-v012",
+          "outputs": [
+            { "text": "Active Connections\n\nProto  Local Address\n  Foreign Address  State\nTCP    10.33.4.18:50211\n  203.0.113.77:https\n  ESTABLISHED\n [syncbox.exe]\nTCP    10.33.4.18:50236\n  198.51.100.60:https\n  ESTABLISHED\n [photobackup.exe]" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.7",
+        "title": "Troubleshoot Network Ports",
+        "quote": "",
+        "find": "shows the process that has opened"
+      }
+    },
+    {
+      "id": "c2-u14-c013",
+      "typedFormOf": ["c2-u14-q027"],
+      "system": "windows",
+      "task": "A firewall takes only IP addresses and port numbers in its rules, never names. Which command shows netstat's usual list of the connections that a Windows PC in the mail room has open now, with numbers in place of the names and nothing added?",
+      "accept": [
+        { "lines": ["netstat -n"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u14-v013",
+          "outputs": [
+            { "text": "Active Connections\n\nProto  Local Address\n  Foreign Address  State\nTCP    10.33.9.12:51877\n  198.51.100.25:993\n  ESTABLISHED\nTCP    10.33.9.12:51902\n  203.0.113.84:443\n  ESTABLISHED" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.7",
+        "title": "Troubleshoot Network Ports",
+        "quote": "",
+        "find": "ports and addresses in numerical format"
+      }
+    },
+    {
+      "id": "c2-u14-c014",
+      "typedFormOf": ["c2-u14-q125"],
+      "system": "windows",
+      "task": "The Windows PC that controls a ride at an amusement park must not be changed in any way until the park closes. Which command should a technician run this morning to find out whether Windows' own files are damaged, without repairing them?",
+      "accept": [
+        { "lines": ["sfc /verifyonly"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u14-v014",
+          "outputs": [
+            { "text": "Beginning system scan.\n  This process will take\n  some time.\n\nBeginning verification\n  phase of system scan.\nVerification 100%\n  complete.\n\nWindows Resource\n  Protection found\n  integrity violations." }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.f"],
+      "units": ["14.4.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.12",
+        "title": "Troubleshoot System Fault Issues",
+        "quote": "",
+        "find": "file system and sfc /verifyonly"
+      }
+    },
+    {
+      "id": "c2-u14-c015",
+      "typedFormOf": ["c2-u14-f007"],
+      "origin": { "kind": "teacher", "basedOn": "Blooket 14.0 Harder Q20" },
+      "system": "windows",
+      "task": "The Windows PC that holds an office's shared files must be restarted. Which command lists the PC's active connections, by computer name where one is known and with no added details, so that a technician can see who is still using it?",
+      "accept": [
+        { "lines": ["netstat"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u14-v015",
+          "outputs": [
+            { "text": "Active Connections\n\nProto  Local Address\n  Foreign Address  State\nTCP    10.33.2.5:445\n  DESK4:50633\n  ESTABLISHED\nTCP    10.33.2.5:445\n  FRONT-PC:51204\n  ESTABLISHED" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.7",
+        "title": "Troubleshoot Network Ports",
+        "quote": "",
+        "find": "When used without switches, netstat lists"
+      }
+    }
+  ]
+}

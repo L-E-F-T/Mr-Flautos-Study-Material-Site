@@ -1,0 +1,226 @@
+{
+  "$schema": "../../../schemas/command-bank.schema.json",
+  "bank": { "title": "A+ Core 2 command bank", "reviewed": false },
+  "entries": [
+    {
+      "system": "windows",
+      "command": "cd",
+      "does": "Changes the current directory",
+      "syntax": "cd <path>",
+      "section": "13.2.2",
+      "switches": [
+        { "switch": "..", "does": "Moves up to the parent directory" },
+        { "switch": "\\", "does": "Changes to the root directory" }
+      ]
+    },
+    {
+      "system": "windows",
+      "command": "dir",
+      "does": "Lists files and subdirectories",
+      "syntax": "dir <path>",
+      "section": "13.2.2",
+      "switches": [
+        { "switch": "/o:n", "does": "Sorts files by name" },
+        { "switch": "/o:s", "does": "Sorts files by size" },
+        { "switch": "/o:e", "does": "Sorts files by extension" },
+        { "switch": "/o:d", "does": "Sorts files by date" },
+        { "switch": "/t:c", "does": "Shows the date created" },
+        { "switch": "/t:a", "does": "Shows the date last accessed" },
+        { "switch": "/t:w", "does": "Shows the date last modified" },
+        { "switch": "/a:r", "does": "Shows files with the read-only attribute" },
+        { "switch": "/a:h", "does": "Shows files with the hidden attribute" },
+        { "switch": "/a:s", "does": "Shows files with the system attribute" },
+        { "switch": "/a:a", "does": "Shows files with the archive attribute" }
+      ]
+    },
+    {
+      "system": "windows",
+      "command": "md",
+      "does": "Creates a new directory",
+      "syntax": "md <directory>",
+      "section": "13.2.3",
+      "switches": []
+    },
+    {
+      "system": "windows",
+      "command": "rmdir",
+      "does": "Deletes an empty directory",
+      "syntax": "rmdir <directory>",
+      "section": "13.2.3",
+      "switches": [
+        { "switch": "/s", "does": "Removes its files and subdirectories too" },
+        { "switch": "/q", "does": "Turns off confirmation messages (quiet mode)" }
+      ]
+    },
+    {
+      "system": "windows",
+      "command": "chkdsk",
+      "does": "Checks a drive for errors",
+      "syntax": "chkdsk <drive>:",
+      "section": "13.2.5",
+      "switches": [
+        { "switch": "/f", "does": "Fixes file system errors" },
+        { "switch": "/r", "does": "Fixes errors and recovers bad sectors" }
+      ]
+    },
+    {
+      "system": "windows",
+      "command": "diskpart",
+      "does": "Manages disks and partitions",
+      "section": "13.2.5",
+      "switches": []
+    },
+    {
+      "system": "windows",
+      "command": "format",
+      "does": "Creates a new file system",
+      "syntax": "format <drive>:",
+      "section": "13.2.5",
+      "switches": [
+        { "switch": "/fs:ntfs", "does": "Sets the file system to NTFS" },
+        { "switch": "/fs:fat32", "does": "Sets the file system to FAT32" },
+        { "switch": "/fs:exfat", "does": "Sets the file system to exFAT" },
+        { "switch": "/q", "does": "Skips the scan for bad sectors" }
+      ]
+    },
+    {
+      "system": "windows",
+      "command": "winver",
+      "does": "Shows the Windows version",
+      "section": "13.2.6",
+      "switches": []
+    },
+    {
+      "system": "windows",
+      "command": "whoami",
+      "does": "Shows the current username and domain",
+      "section": "13.2.6",
+      "switches": [
+        { "switch": "/groups", "does": "Lists the user's security groups" },
+        { "switch": "/priv", "does": "Shows the user's privileges" }
+      ]
+    },
+    {
+      "system": "windows",
+      "command": "sfc",
+      "does": "Checks and repairs system files",
+      "section": "13.2.6",
+      "switches": [
+        { "switch": "/scannow", "does": "Scans now and repairs damaged files" },
+        { "switch": "/verifyonly", "does": "Scans system files without repairing them", "section": "14.4.12" }
+      ]
+    },
+    {
+      "system": "windows",
+      "command": "ipconfig",
+      "does": "Reports the IP configuration",
+      "section": "14.1.1",
+      "switches": [
+        { "switch": "/all", "does": "Shows complete configuration, including MAC address" },
+        { "switch": "/release", "does": "Releases the address from DHCP" },
+        { "switch": "/renew", "does": "Renews the DHCP lease" },
+        { "switch": "/displaydns", "does": "Displays the DNS resolver cache" },
+        { "switch": "/flushdns", "does": "Clears the DNS resolver cache" }
+      ]
+    },
+    {
+      "system": "windows",
+      "command": "hostname",
+      "does": "Shows the local computer's name",
+      "section": "14.1.1",
+      "switches": []
+    },
+    {
+      "system": "windows",
+      "command": "ping",
+      "does": "Tests basic connectivity to a host",
+      "syntax": "ping <IP or host name>",
+      "section": "14.1.3",
+      "switches": [
+        { "switch": "-t", "does": "Continues until interrupted with Ctrl+C" },
+        { "switch": "-4", "does": "Forces IPv4 for a host name" },
+        { "switch": "-6", "does": "Forces IPv6 for a host name" }
+      ]
+    },
+    {
+      "system": "windows",
+      "command": "pathping",
+      "does": "Pings each hop, showing packet loss",
+      "syntax": "pathping <IP or host>",
+      "section": "14.1.5",
+      "switches": []
+    },
+    {
+      "system": "windows",
+      "command": "nslookup",
+      "does": "Troubleshoots DNS name resolution",
+      "syntax": "nslookup <host> <DNS server>",
+      "section": "14.1.6",
+      "switches": [
+        { "switch": "-type=mx", "does": "Queries mail (MX) records" }
+      ]
+    },
+    {
+      "system": "windows",
+      "command": "netstat",
+      "does": "Checks the state of local ports",
+      "section": "14.1.7",
+      "switches": [
+        { "switch": "-a", "does": "Shows all connections and listening ports" },
+        { "switch": "-b", "does": "Shows the process name" },
+        { "switch": "-o", "does": "Shows the process ID (PID)" },
+        { "switch": "-n", "does": "Shows addresses and ports as numbers" },
+        { "switch": "-e", "does": "Reports Ethernet statistics" },
+        { "switch": "-s", "does": "Reports statistics for each protocol" }
+      ]
+    },
+    {
+      "system": "windows",
+      "command": "net user",
+      "does": "Manages user accounts",
+      "syntax": "net user <username>",
+      "section": "15.1.6",
+      "switches": [
+        { "switch": "/add", "does": "Adds a new user account" },
+        { "switch": "/fullname:", "does": "Sets the user's full name" },
+        { "switch": "/logonpasswordchg:yes", "does": "Forces password change at first login" },
+        { "switch": "/active:no", "does": "Disables the user account" }
+      ]
+    },
+    {
+      "system": "windows",
+      "command": "net use",
+      "does": "Maps shared folders to drive letters",
+      "syntax": "net use <drive>: \\\\<server>\\<share>",
+      "section": "15.3.3",
+      "switches": [
+        { "switch": "/persistent:yes", "does": "Keeps the mapping after a reboot" },
+        { "switch": "/delete", "does": "Removes the drive mapping" },
+        { "switch": "*", "does": "With /delete, removes all mapped drives" }
+      ]
+    },
+    {
+      "system": "windows",
+      "command": "gpupdate",
+      "does": "Applies new or changed policies immediately",
+      "section": "15.2.4",
+      "switches": [
+        { "switch": "/force", "does": "Reapplies all policies, new and old" },
+        { "switch": "/logoff", "does": "Signs out if policy requires it" },
+        { "switch": "/boot", "does": "Reboots if policy requires it" }
+      ]
+    },
+    {
+      "system": "windows",
+      "command": "gpresult",
+      "does": "Shows which policies apply (RSoP)",
+      "section": "15.2.4",
+      "switches": [
+        { "switch": "/s", "does": "Specifies a host (name or IP)" },
+        { "switch": "/u", "does": "Specifies a user account" },
+        { "switch": "/p", "does": "Specifies the account's password" },
+        { "switch": "/r", "does": "Shows computer and user policies" }
+      ]
+    }
+  ]
+}

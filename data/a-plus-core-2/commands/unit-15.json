@@ -1,0 +1,241 @@
+{
+  "$schema": "../../../schemas/command-pack.schema.json",
+  "pack": { "id": "unit-15", "title": "Unit 15.0 Securing Windows", "reviewed": false, "lastCommand": 9, "lastVersion": 9 },
+  "commands": [
+    {
+      "id": "c2-u15-c001",
+      "typedFormOf": ["c2-u15-q010"],
+      "system": "windows",
+      "task": "Nobody at a print shop knows whether mreyes, a local account on a Windows PC, is still turned on or when its password was last set. At an administrative command prompt, which command shows both facts and changes nothing?",
+      "accept": [
+        { "lines": ["net user mreyes"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u15-v001",
+          "outputs": [
+            { "text": "User name        mreyes\nFull Name\n  Marta Reyes\nAccount active   Yes\nAccount expires  Never\nPassword last set\n  11/16/2026 9:41:07 AM\nLocal Group Memberships\n  *Users\nThe command completed\n  successfully." }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.e"],
+      "units": ["15.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.6",
+        "title": "User and Group Accounts",
+        "quote": "",
+        "find": "properties of the dmartin account"
+      }
+    },
+    {
+      "id": "c2-u15-c002",
+      "typedFormOf": ["c2-u15-q011"],
+      "system": "windows",
+      "task": "A beach office's Windows PC has a local account, tkelly, for a lifeguard who works only in summer. At an administrative command prompt, which command turns the account off now but keeps it, with all its settings, for June?",
+      "accept": [
+        { "lines": ["net user tkelly /active:no"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u15-v002",
+          "outputs": [
+            { "text": "The command completed\n  successfully." }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.e"],
+      "units": ["15.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.6",
+        "title": "User and Group Accounts",
+        "quote": "",
+        "find": "Disable the dmartin account"
+      }
+    },
+    {
+      "id": "c2-u15-c003",
+      "typedFormOf": ["c2-u15-q052"],
+      "system": "windows",
+      "task": "At a call center, a new group policy installs a phone program while a PC starts up. Which command makes a Windows PC take only new and changed group policies right away, and restart by itself if one of them needs it?",
+      "accept": [
+        { "lines": ["gpupdate /boot"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u15-v003",
+          "outputs": [
+            { "text": "Updating policy...\n\nComputer Policy update\n  has completed\n  successfully.\nUser Policy update\n  has completed\n  successfully." }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.f"],
+      "units": ["15.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.4",
+        "title": "Group Policy and Login Scripts",
+        "quote": "",
+        "find": "if the policy setting requires it"
+      }
+    },
+    {
+      "id": "c2-u15-c004",
+      "typedFormOf": ["c2-u15-q055"],
+      "system": "windows",
+      "task": "A tax office's repair sheet says to apply every group policy on a Windows PC again, old and new alike, before calling the help desk. Which command does this right away, without restarting the PC or signing anyone out?",
+      "accept": [
+        { "lines": ["gpupdate /force"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u15-v004",
+          "outputs": [
+            { "text": "Updating policy...\n\nComputer Policy update\n  has completed\n  successfully.\nUser Policy update\n  has completed\n  successfully." }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.f"],
+      "units": ["15.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.4",
+        "title": "Group Policy and Login Scripts",
+        "quote": "",
+        "find": "Using the /force switch causes all"
+      }
+    },
+    {
+      "id": "c2-u15-c005",
+      "typedFormOf": ["c2-u15-f002"],
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A74" },
+      "system": "windows",
+      "task": "A city office's new group policy locks the screen of an idle PC. Which command gives this policy to a Windows PC right away, with no restart or sign-out, and does not apply the older, unchanged policies again?",
+      "accept": [
+        { "lines": ["gpupdate"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u15-v005",
+          "outputs": [
+            { "text": "Updating policy...\n\nComputer Policy update\n  has completed\n  successfully.\nUser Policy update\n  has completed\n  successfully." }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.f"],
+      "units": ["15.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.4",
+        "title": "Group Policy and Login Scripts",
+        "quote": "",
+        "find": "to apply a new or changed"
+      }
+    },
+    {
+      "id": "c2-u15-c006",
+      "typedFormOf": ["c2-u15-q054"],
+      "system": "windows",
+      "task": "A technician signed in to STUDIO3, a TV studio's PC, last week, but today the studio is on the air and nobody may go in. From a Windows PC in the office, which command shows the group policies that apply to STUDIO3?",
+      "accept": [
+        { "lines": ["gpresult /s STUDIO3 /r"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u15-v006",
+          "outputs": [
+            { "text": "RSOP data for TV\\ldiaz on\n  STUDIO3 : Logging Mode\n\nCOMPUTER SETTINGS\n  Applied Group Policy\n    Objects\n      Studio PCs\n      Never Sleep" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.f"],
+      "units": ["15.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.4",
+        "title": "Group Policy and Login Scripts",
+        "quote": "",
+        "find": "by name or IP address"
+      }
+    },
+    {
+      "id": "c2-u15-c007",
+      "typedFormOf": ["c2-u15-q056"],
+      "system": "windows",
+      "task": "Before a toy store's Windows PC moves to another department, a technician must write down the group policies it has now. At an administrative command prompt on that PC, which command lists the policies that apply to the PC and to the person signed in?",
+      "accept": [
+        { "lines": ["gpresult /r"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u15-v007",
+          "outputs": [
+            { "text": "COMPUTER SETTINGS\n  Applied Group Policy\n    Objects\n      Block USB Drives\n      Store PCs\n\nUSER SETTINGS\n  Applied Group Policy\n    Objects\n      Sales Floor" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.f"],
+      "units": ["15.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.4",
+        "title": "Group Policy and Login Scripts",
+        "quote": "",
+        "find": "display policies for the desktop"
+      }
+    },
+    {
+      "id": "c2-u15-c008",
+      "typedFormOf": ["c2-u15-q074"],
+      "system": "windows",
+      "task": "A newspaper's old file server will be turned off tonight, so a technician checks an editor's Windows PC. Which command lists every drive letter that leads to a shared folder, with the server the folder is on?",
+      "accept": [
+        { "lines": ["net use"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u15-v008",
+          "outputs": [
+            { "text": "New connections will be\n  remembered.\n\nStatus   Local\n  Remote\nOK       G:\n  \\\\PRESS1\\Graphics\nOK       S:\n  \\\\PRESS1\\Sports\nOK       W:\n  \\\\PRESS4\\Weather" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["15.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.3",
+        "title": "Network Browsing and Mapping Drives",
+        "quote": "",
+        "find": "net use command utilities"
+      }
+    },
+    {
+      "id": "c2-u15-c009",
+      "typedFormOf": ["c2-u15-q075", "c2-u15-q073"],
+      "system": "windows",
+      "task": "A borrowed Windows laptop at a volleyball tournament needs Rosters, a shared folder on the server HALL1, as drive R: until this evening. Which command sets up the drive if it does not have to come back after a restart?",
+      "accept": [
+        { "lines": ["net use R: \\\\HALL1\\Rosters"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u15-v009",
+          "outputs": [
+            { "text": "The command completed\n  successfully." }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["15.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.3",
+        "title": "Network Browsing and Mapping Drives",
+        "quote": "",
+        "find": "Maps the DATA folder on MYSERVER"
+      }
+    }
+  ]
+}

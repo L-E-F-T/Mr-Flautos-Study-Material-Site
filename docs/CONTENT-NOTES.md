@@ -1405,6 +1405,66 @@ Unit 16.0 keyed nothing to these (what they say about Windows itself was not loo
 - Cards that Unit 16.0 shares, each with its section and its 1.2 or 1.3 tag added: Image deployment, 32-bit application, and 64-bit application (Unit 12.0); Hardware compatibility, Vendor life cycle (1.2.f's "Product life cycle"), EOL, NTFS, APFS, ext4, and FAT32 (Unit 11.0); Group Policy Editor (Unit 13.0); RDP (Unit 14.0); and Domain and Workgroup (Unit 15.0). BitLocker (c2-u16-f029) also belongs to 2.2.h: Unit 19.0 adds its section.
 - 1.2 and 1.3 are finished with Unit 16.0. Ten published questions got one more tag with it, because they ask that line too: c2-u12-q093 (1.2.b), c2-u11-q097 (1.2.d), c2-u11-q110, c2-u11-q113, and c2-u12-q084 (1.2.e), c2-u11-q118 and c2-u12-q034 (1.2.f), c2-u11-q111 and c2-u11-q112 (1.3.f), and c2-u15-q021 (2.2.f).
 
+### Command line
+
+The Command line tool's commands for A+ Core 2 (objectives 1.5 and 1.9), which Mr. Flauto asked for on 2026-12-24. The list started from the published questions whose key is a command, a switch, or a ping, and then took the cards of the tools that no question types. The tool stays hidden on this exam (no `commandUnits`) until its switch, every pack is `"reviewed": false`, no command has a follow-up, and a version has its command's number.
+
+| Command | Lines, by answer group | Typed form of | Cites |
+|---|---|---|---|
+| c2-u13-c001 | `whoami /?` | c2-u13-q036 | 13.2.6 |
+| c2-u13-c002 | `dir E:\Minutes` or `dir E:\Minutes /t:w` | c2-u13-q037 | 13.2.2 |
+| c2-u13-c003 | `dir /o:s` or `dir /o:s /t:w` | c2-u13-q038 | 13.2.2 |
+| c2-u13-c004 | `dir /t:c` | c2-u13-q039 | 13.2.2 |
+| c2-u13-c005 | `cd C:\Radio\Ads` or `cd \Radio\Ads` or `cd Radio\Ads` | c2-u13-q041 | 13.2.2 |
+| c2-u13-c006 | `cd Posters` | c2-u13-q044 | 13.2.2 |
+| c2-u13-c007 | `cd \` | c2-u13-q045 | 13.2.2 |
+| c2-u13-c009 | `md D:\Tickets` | c2-u13-q049, c2-u13-q050, c2-u13-q052 | 13.2.3 |
+| c2-u13-c010 | `chkdsk F: /f` | c2-u13-q057 | 13.2.5 |
+| c2-u13-c011 | `chkdsk E: /r` | c2-u13-q055 | 13.2.5 |
+| c2-u13-c012 | `diskpart` | c2-u13-q059 | 13.2.5 |
+| c2-u13-c013 | `winver` | c2-u13-q061 | 13.2.6 |
+| c2-u13-c014 | `whoami` | c2-u13-q062 | 13.2.6 |
+| c2-u13-c015 | `whoami /groups` | c2-u13-q063 | 13.2.6 |
+| c2-u13-c016 | `sfc /scannow` | c2-u13-q066 | 13.2.6 |
+| c2-u13-c017 | `rmdir /s F:\TestRun` | c2-u13-q051 | 13.2.3 |
+| c2-u13-c018 | `format G: /fs:ntfs` | c2-u13-f013 | 13.2.5 |
+| c2-u13-c019 | `rmdir E:\Incoming` | c2-u13-f016 | 13.2.3 |
+| c2-u14-c001 | `ipconfig`; group 2: `ipconfig /all` | c2-u14-q001 | 14.1.1 |
+| c2-u14-c002 | `ipconfig /all` | c2-u14-q002 | 14.1.1 |
+| c2-u14-c003 | `ipconfig /renew` | c2-u14-q006 | 14.1.1 |
+| c2-u14-c004 | `ipconfig /flushdns` | c2-u14-q008 | 14.1.1 |
+| c2-u14-c005 | `hostname` | c2-u14-q009 | 14.1.1 |
+| c2-u14-c006 | `ping 10.20.5.14` | c2-u14-q010 | 14.1.3 |
+| c2-u14-c007 | `ping -t 172.16.8.1` | c2-u14-q014 | 14.1.3 |
+| c2-u14-c009 | `pathping play.arena.example` | c2-u14-q019 | 14.1.5 |
+| c2-u14-c010 | `nslookup plan.clinic.example` | c2-u14-q020 | 14.1.6 |
+| c2-u14-c011 | `nslookup -type=mx lakehotel.example` | c2-u14-q022 | 14.1.6 |
+| c2-u14-c012 | `netstat -b` | c2-u14-q026 | 14.1.7 |
+| c2-u14-c013 | `netstat -n` | c2-u14-q027 | 14.1.7 |
+| c2-u14-c014 | `sfc /verifyonly` | c2-u14-q125 | 14.4.12 |
+| c2-u14-c015 | `netstat` | c2-u14-f007 | 14.1.7 |
+| c2-u15-c001 | `net user mreyes` | c2-u15-q010 | 15.1.6 |
+| c2-u15-c002 | `net user tkelly /active:no` | c2-u15-q011 | 15.1.6 |
+| c2-u15-c003 | `gpupdate /boot` | c2-u15-q052 | 15.2.4 |
+| c2-u15-c004 | `gpupdate /force` | c2-u15-q055 | 15.2.4 |
+| c2-u15-c005 | `gpupdate` | c2-u15-f002 | 15.2.4 |
+| c2-u15-c006 | `gpresult /s STUDIO3 /r` | c2-u15-q054 | 15.2.4 |
+| c2-u15-c007 | `gpresult /r` | c2-u15-q056 | 15.2.4 |
+| c2-u15-c008 | `net use` | c2-u15-q074 | 15.3.3 |
+| c2-u15-c009 | `net use R: \\HALL1\Rosters` | c2-u15-q075, c2-u15-q073 | 15.3.3 |
+
+- **Done by the Command line pass, Windows part (the content chat of 2026-12-24): 41 commands**, 18 in Unit 13.0, 14 in Unit 14.0, and 9 in Unit 15.0 (the table above). 37 are the typed form of a question, so they have no source item of their own. Four are the typed form of a card, each modeled on a source item no question uses: c2-u13-c018 `format` (his Deck 13.2 slide 19), c2-u13-c019 `rmdir` (his Blooket 13.0 Harder Q50), c2-u14-c015 `netstat` (his Blooket 14.0 Harder Q20), and c2-u15-c005 `gpupdate` (Messer A74).
+  - **Held back for one more check:** `robocopy D:\Plays E:\Plays /e` (typed form of c2-u13-q047, 13.2.3) and `tracert tickets.museum.example` (c2-u14-q017, 14.1.5), with the help entries of both tools. The second output and style review put a small flag on each: the first keeps its question's long file names, and the output of the second shows only timeouts where the path ends. Their ids, c2-u13-c008 and c2-u14-c008, are retired.
+  - **Tasks narrowed from the section text.** The `dir` tasks say "the usual order" and "the usual details", because 13.2.2's other `/o:`, `/t:`, and `/a:` switches list files too; `/t:w` is stored beside the plain line, since the date of the last change is the one `dir` shows anyway. The three taught forms of a full path are all stored on c2-u13-c005, whose prompt is at `C:\>`. c2-u14-c003's laptop has two adapters, because 14.1.1 prints `/renew` with one adapter's name. c2-u14-c006 counts the replies, which `tracert` does not. The tasks of c2-u14-c012 and c013 name netstat, as their questions do, and ask for its usual list with one thing added or changed, because 14.1.7's switches combine; c015 asks for no added details. c2-u15-c009 says only that the drive does not have to come back after a restart, never that it must not (the known problem in 15.3.3).
+  - **The lines the blind checks typed** (a second line finder that read only the jobs, then two rounds of the blind command check): every taught line that does the job is accepted. Two taught forms are not, because a real PC refuses them: a path with forward slashes after `dir`, `md`, or `rd` (13.2.2), and `gpresult /s <host>` with no `/r` (15.2.4).
+  - **Free lines** (`alsoWorks`, 38 on 10 commands), each typed by a blind check and then run on this PC, in a folder of the chat's own or to 127.0.0.1: `dir` with `*`, `*.*`, `/a`, `/a-d`, and switches that change only the look of the list; `whoami /? | more`; a chain of `cd ..` in one line; `ipconfig` with `| findstr /i gateway` or `| more`; `netstat -r` and `-rn`, which show the gateway and the MAC addresses too; `ping` with `-n 3`, `-n 5`, `-a`, `-l 32`, or `-w 1000`; and `ping -t` with `-a`, `-l`, or `-w`. The one line that was not run is `nslookup -type=a <name>`, a form the Network+ pass ran here on 2026-11-20.
+  - **Real lines that still cost a try.** This PC may not run them, or they pass 36 characters, so none is stored. Likeliest first: `net use R: \\HALL1\Rosters /persistent:no`; `gpresult /v`, `/z`, `/h`, `/x`, and `/scope`; `chkdsk` with `/x`, `/scan`, `/spotfix`, `/offlinescanandfix`, or `/b`; `gpupdate` with `/target:` or `/wait:`; `ipconfig /renew *`; `whoami /upn`, `/fqdn`, and `/groups` with `/fo` or `/nh`; `netstat -f`, `-p tcp`, and `-b 5`; `pathping -4`; `nslookup -debug`; `format` with `/v:`, `/x`, `/a:`, or `/p:`; a drive letter with no backslash after it (`md D:Tickets`); and a right line with `| more` or `| findstr` where that is not stored.
+  - **Not typed, and why.** c2-u13-q046: the tool cannot hold a drive letter alone (`G:`). c2-u13-q053: `assign` is typed at diskpart's own prompt. c2-u13-q054 and c2-u11-q097 key a word, not a line. Questions that ask what a line did or prints: c2-u13-q040, q042, q043, q048, and q056, and c2-u15-q009, q071, and q072.
+  - **Taught lines that no question or card asks** (an extra set, only on his word): `cd ..`, `dir /a:h`, wildcards with `dir`, `chkdsk` with no switch, `copy`, `move`, `whoami /priv`, `help <command>`, `cls`, `shutdown`, `ipconfig /release` and `/displaydns`, `netstat -a`, `-o`, `-e`, and `-s`, `gpupdate /logoff`, `net view`, `net use` with `/delete`, `net user` with `/add`, `net localgroup`, and robocopy's other switches. `sfc /scanonce` and `/scanboot` stay out: they do not work on Windows 10 or 11 (a known problem in 13.2.6).
+  - **For Mr. Flauto to look at:** the outputs that nobody could run here: `format`, `diskpart`, both `chkdsk` lines, both `sfc` lines, `winver` (it opens a window, and the output is the window's text), `whoami /groups`, `ipconfig /renew` and `/flushdns`, `ping`, `pathping`, and `nslookup` to another host, `netstat` and `netstat -b`, `net user <name>`, `net use <drive> <share>`, and every `gpupdate` and `gpresult` line.
+  - **The content check** warns that the right choice of c2-u13-q052 (`md Photos`) and c2-u13-q055 (`chkdsk`) is not a stored line. Both are right as they are: one makes another folder, and the other asks only which tool.
+- **Help words** (`commands/bank.json`, by the same chat): 20 entries, 54 switches, and 11 syntax lines: every switch that 13.2, 14.1, and 15.1 to 15.3 teach for a tool a command types, asked or not. The words are this exam's own, from its own reading; where they match Network+'s, its reading says the same. A blind second switch list agreed but for `dir`'s `?` (a wildcard inside a file name, not a switch) and the two sfc switches above, all left out. `/?` is no switch: it opens the help itself. A key check and a style review (two rounds, fresh agents) changed the words of three: `netstat -a`, `net use *`, and `tracert`.
+
 ## Other exams
 
 - **Security+:** `Certmaster Questions\4.0.txt` holds 23 Security+ items. It is not a copy of the A+ Core 1 Unit 4.0 pool, as earlier notes said. There is also a combined pool file, `1.0 + 2.0.txt`, whose items are named "CertMaster 1.0 + 2.0 Qn" by the numbering rule.

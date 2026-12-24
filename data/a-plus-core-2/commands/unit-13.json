@@ -1,0 +1,481 @@
+{
+  "$schema": "../../../schemas/command-pack.schema.json",
+  "pack": { "id": "unit-13", "title": "Unit 13.0 Managing Windows", "reviewed": false, "lastCommand": 19, "lastVersion": 19 },
+  "commands": [
+    {
+      "id": "c2-u13-c001",
+      "typedFormOf": ["c2-u13-q036"],
+      "system": "windows",
+      "task": "An IT support desk is writing a one-page guide to whoami for new workers. Which command should a technician run on a Windows PC so that the tool itself prints all of its options and what each one does?",
+      "accept": [
+        { "lines": ["whoami /?"] }
+      ],
+      "alsoWorks": ["whoami /? | more"],
+      "versions": [
+        {
+          "id": "c2-u13-v001",
+          "outputs": [
+            { "text": "Parameter List:\n/UPN\n  Displays the user name\n  in User Principal Name\n  (UPN) format.\n/FQDN\n  Displays the user name\n  in Fully Qualified\n  Distinguished Name\n  (FQDN) format." }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.e"],
+      "units": ["13.2.6", "13.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.6",
+        "title": "System Management Commands",
+        "quote": "",
+        "find": "logged-in user. For a full list"
+      }
+    },
+    {
+      "id": "c2-u13-c002",
+      "typedFormOf": ["c2-u13-q037"],
+      "system": "windows",
+      "task": "A town clerk needs to see which council meetings have minutes in E:\\Minutes, a folder on a USB drive. With a Windows PC's prompt still on drive C:, which command shows what the folder holds, in the usual order and with the usual details?",
+      "accept": [
+        { "lines": ["dir E:\\Minutes", "dir E:\\Minutes /t:w"] }
+      ],
+      "alsoWorks": ["dir E:\\Minutes\\*.*", "dir E:\\Minutes\\*", "dir E:\\Minutes /a", "dir E:\\Minutes | more"],
+      "versions": [
+        {
+          "id": "c2-u13-v002",
+          "outputs": [
+            { "text": " Directory of E:\\Minutes\n\n11/05/2026  09:20 AM\n  31,806 Nov-03.docx\n11/12/2026  10:05 AM\n  28,455 Nov-10.docx\n11/19/2026  09:40 AM\n  35,119 Nov-17.docx\n3 File(s)\n  95,380 bytes" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["13.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.2",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "current directory or a specified path"
+      }
+    },
+    {
+      "id": "c2-u13-c003",
+      "typedFormOf": ["c2-u13-q038"],
+      "system": "windows",
+      "task": "A photo club can email only small pictures, and the prompt of its Windows laptop is already in the picture folder. Which command shows the folder's files from the smallest to the largest, with the usual details for each one?",
+      "accept": [
+        { "lines": ["dir /o:s", "dir /o:s /t:w"] }
+      ],
+      "alsoWorks": ["dir /o:s /a-d", "dir *.* /o:s", "dir * /o:s", "dir /o:s /a", "dir /o:gs", "dir /o:sn", "dir /o:s | more"],
+      "versions": [
+        {
+          "id": "c2-u13-v003",
+          "outputs": [
+            { "text": "11/14/2026  10:05 AM\n  84,310 parade.jpg\n11/21/2026  03:48 PM\n  212,574 bridge.jpg\n12/05/2026  02:27 PM\n  1,640,922 market.jpg\n11/14/2026  10:12 AM\n  4,305,118 sunset.jpg" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["13.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.2",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "Use /o:x to sort files"
+      }
+    },
+    {
+      "id": "c2-u13-c004",
+      "typedFormOf": ["c2-u13-q039"],
+      "system": "windows",
+      "task": "A student says that an essay was started weeks ago, not the night before it was due. On a school's Windows PC with its prompt in the student's folder, which command lists the files in the usual order, with the date each one was first made?",
+      "accept": [
+        { "lines": ["dir /t:c"] }
+      ],
+      "alsoWorks": ["dir /t:c /a-d", "dir *.* /t:c", "dir * /t:c", "dir /t:c /a", "dir /t:c | more", "dir /t:c /q", "dir /t:c /x", "dir /t:c /4", "dir /t:c /-c", "dir /t:c /l"],
+      "versions": [
+        {
+          "id": "c2-u13-v004",
+          "outputs": [
+            { "text": "10/27/2026  01:18 PM\n  18,304 chart.xlsx\n10/13/2026  10:05 AM\n  41,927 essay.docx\n10/13/2026  09:52 AM\n  22,610 notes.docx\n10/20/2026  10:31 AM\n  12,488 sources.docx" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["13.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.2",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "Use /t:x to specify the date"
+      }
+    },
+    {
+      "id": "c2-u13-c005",
+      "typedFormOf": ["c2-u13-q041"],
+      "system": "windows",
+      "task": "A radio station backs up its ads with a script that works only when it is started from inside the folder C:\\Radio\\Ads. At the C:\\> prompt of the station's Windows PC, which command goes into that folder, so that the script can be started next?",
+      "accept": [
+        { "lines": ["cd C:\\Radio\\Ads", "cd \\Radio\\Ads", "cd Radio\\Ads"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u13-v005",
+          "outputs": [
+            { "text": "" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["13.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.2",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "Enter the full path to switch"
+      }
+    },
+    {
+      "id": "c2-u13-c006",
+      "typedFormOf": ["c2-u13-q044"],
+      "system": "windows",
+      "task": "The prompt of a print shop's Windows PC is already many folders deep, and a technician does not want to type that long path again. Which command goes into Posters, a folder inside the current one?",
+      "accept": [
+        { "lines": ["cd Posters"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u13-v006",
+          "outputs": [
+            { "text": "" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["13.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.2",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "type: cd Documents"
+      }
+    },
+    {
+      "id": "c2-u13-c007",
+      "typedFormOf": ["c2-u13-q045"],
+      "system": "windows",
+      "task": "A technician has finished cleaning up a music teacher's USB drive on a Windows PC, and the prompt is now six folders deep on that drive. Which one command takes the prompt straight to the top of the drive, without going up one folder at a time?",
+      "accept": [
+        { "lines": ["cd \\"] }
+      ],
+      "alsoWorks": ["cd ..\\..\\..\\..\\..\\.."],
+      "versions": [
+        {
+          "id": "c2-u13-v007",
+          "outputs": [
+            { "text": "" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["13.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.2",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "To change to the root directory"
+      }
+    },
+    {
+      "id": "c2-u13-c009",
+      "typedFormOf": ["c2-u13-q049", "c2-u13-q050", "c2-u13-q052"],
+      "system": "windows",
+      "task": "Starting today, a bus company's clerk will save each day's ticket list in D:\\Tickets, but nobody has made that folder yet. With the prompt of the clerk's Windows PC on drive C:, which command will create it?",
+      "accept": [
+        { "lines": ["md D:\\Tickets"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u13-v009",
+          "outputs": [
+            { "text": "" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["13.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.3",
+        "title": "File Management Commands",
+        "quote": "",
+        "find": "To create a directory named Docs"
+      }
+    },
+    {
+      "id": "c2-u13-c010",
+      "typedFormOf": ["c2-u13-q057"],
+      "system": "windows",
+      "task": "An animal shelter's Windows PC lost power while it was saving files to its second drive, F:, which now has file system errors. Which command will repair the errors but skip the hours-long search for bad sectors?",
+      "accept": [
+        { "lines": ["chkdsk F: /f"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u13-v010",
+          "outputs": [
+            { "text": "The type of the file\n  system is NTFS.\nStage 1: Examining basic\n  file system structure\nStage 2: Examining file\n  name linkage\nStage 3: Examining\n  security descriptors\nWindows has made\n  corrections to the file\n  system." }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["13.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.5",
+        "title": "Disk Management Commands",
+        "quote": "",
+        "find": "attempts to fix file system errors"
+      }
+    },
+    {
+      "id": "c2-u13-c011",
+      "typedFormOf": ["c2-u13-q055"],
+      "system": "windows",
+      "task": "A dentist's Windows PC was dropped during a move, and its X-ray drive, E:, may now have damaged spots. Which command will repair the drive's file system, find its bad sectors, and save what can still be read from them?",
+      "accept": [
+        { "lines": ["chkdsk E: /r"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u13-v011",
+          "outputs": [
+            { "text": "Stage 4: Looking for bad\n  clusters in user file\n  data\nStage 5: Looking for bad,\n  free clusters\nWindows has made\n  corrections to the file\n  system.\n\n24 KB in bad sectors." }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["13.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.5",
+        "title": "Disk Management Commands",
+        "quote": "",
+        "find": "tries to recover bad sectors"
+      }
+    },
+    {
+      "id": "c2-u13-c012",
+      "typedFormOf": ["c2-u13-q059"],
+      "system": "windows",
+      "task": "A recording studio's music program looks for its songs on drive M:, but the volume that holds them has the letter R:. Which command, run on a Windows PC, starts a tool with a prompt of its own, where a technician can select a volume and give it a new letter?",
+      "accept": [
+        { "lines": ["diskpart"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u13-v012",
+          "outputs": [
+            { "text": "Microsoft DiskPart\n  version 10.0.26100.1150\n\nCopyright (C) Microsoft\n  Corporation.\nOn computer: STUDIO-PC2\n\nDISKPART>" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["13.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.5",
+        "title": "Disk Management Commands",
+        "quote": "",
+        "find": "The diskpart command serves as"
+      }
+    },
+    {
+      "id": "c2-u13-c013",
+      "typedFormOf": ["c2-u13-q061"],
+      "system": "windows",
+      "task": "A ski lodge's check-in program keeps closing, and the company that made it will help only after it hears which feature update and OS build the Windows PC runs. Which command should the worker at the desk run to see both?",
+      "accept": [
+        { "lines": ["winver"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u13-v013",
+          "outputs": [
+            { "text": "About Windows\n\nMicrosoft Windows\nVersion 25H2\n  (OS Build 26200.7462)" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.e"],
+      "units": ["13.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.6",
+        "title": "System Management Commands",
+        "quote": "",
+        "find": "The winver command provides Windows version"
+      }
+    },
+    {
+      "id": "c2-u13-c014",
+      "typedFormOf": ["c2-u13-q062"],
+      "system": "windows",
+      "task": "A nurse finds a Windows PC on a hospital ward with someone still signed in and only a command prompt on the screen. Which command will show the name of the signed-in account, with its domain, and nothing else?",
+      "accept": [
+        { "lines": ["whoami"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u13-v014",
+          "outputs": [
+            { "text": "hillhospital\\rcole" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.e"],
+      "units": ["13.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.6",
+        "title": "System Management Commands",
+        "quote": "",
+        "find": "The whoami command is a utility"
+      }
+    },
+    {
+      "id": "c2-u13-c015",
+      "typedFormOf": ["c2-u13-q063"],
+      "system": "windows",
+      "task": "A magazine worker moved from the reporters to the photo team, and a technician must check that the worker's account lost its old memberships. On the worker's Windows PC, which command lists everything the signed-in account is a member of, and nothing else?",
+      "accept": [
+        { "lines": ["whoami /groups"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u13-v015",
+          "outputs": [
+            { "text": "GROUP INFORMATION\n-----------------\n\nGroup Name\n  Type\nEveryone\n  Well-known group\nBUILTIN\\Users\n  Alias\nWEEKLY\\Photo\n  Group" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.e"],
+      "units": ["13.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.6",
+        "title": "System Management Commands",
+        "quote": "",
+        "find": "list security groups the user belongs"
+      }
+    },
+    {
+      "id": "c2-u13-c016",
+      "typedFormOf": ["c2-u13-q066"],
+      "system": "windows",
+      "task": "After a crash, Settings will not open on a swimming pool's Windows PC, though its drive passes every test. At an administrative prompt, which command will go through the protected Windows files right away and replace each damaged one with a good copy?",
+      "accept": [
+        { "lines": ["sfc /scannow"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u13-v016",
+          "outputs": [
+            { "text": "Beginning system scan.\n  This process will take\n  some time.\nBeginning verification\n  phase of system scan.\nVerification 100%\n  complete.\nWindows Resource\n  Protection found\n  corrupt files and\n  successfully repaired\n  them." }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.f"],
+      "units": ["13.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.6",
+        "title": "System Management Commands",
+        "quote": "",
+        "find": "Runs an immediate scan"
+      }
+    },
+    {
+      "id": "c2-u13-c017",
+      "typedFormOf": ["c2-u13-q051"],
+      "system": "windows",
+      "task": "A game studio's test program left thousands of files, many in folders of their own, in F:\\TestRun. Which command on a Windows PC will delete F:\\TestRun and everything in it, but only after Windows asks for a yes?",
+      "accept": [
+        { "lines": ["rmdir /s F:\\TestRun"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u13-v017",
+          "outputs": [
+            { "text": "F:\\TestRun, Are you sure\n  (Y/N)? y" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["13.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.3",
+        "title": "File Management Commands",
+        "quote": "",
+        "find": "use the /s switch to remove"
+      }
+    },
+    {
+      "id": "c2-u13-c018",
+      "typedFormOf": ["c2-u13-f013"],
+      "origin": { "kind": "teacher", "basedOn": "Deck 13.2 slide 19" },
+      "system": "windows",
+      "task": "A yearbook club's old USB drive, G:, uses FAT32, so it cannot hold a video file larger than 4 GB, and nothing on it is worth keeping. Which one command on a Windows PC will give the drive a new NTFS file system and search all of it for bad sectors?",
+      "accept": [
+        { "lines": ["format G: /fs:ntfs"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u13-v018",
+          "outputs": [
+            { "text": "The type of the file\n  system is FAT32.\nThe new file system is\n  NTFS.\nVerifying 28.9 GB\nCreating file system\n  structures.\nFormat complete.\n28.9 GB total disk space.\n28.8 GB are available." }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["13.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.5",
+        "title": "Disk Management Commands",
+        "quote": "",
+        "find": "/fs:SYS, where X is the drive"
+      }
+    },
+    {
+      "id": "c2-u13-c019",
+      "typedFormOf": ["c2-u13-f016"],
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Harder Q50" },
+      "system": "windows",
+      "task": "New orders at a farm co-op used to arrive in E:\\Incoming, and that folder should be empty by now. Which command on the co-op's Windows PC will delete the folder, but stop and leave everything in place if even one order is still in it?",
+      "accept": [
+        { "lines": ["rmdir E:\\Incoming"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u13-v019",
+          "outputs": [
+            { "text": "" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["13.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.3",
+        "title": "File Management Commands",
+        "quote": "",
+        "find": "To delete an empty directory"
+      }
+    }
+  ]
+}
