@@ -6,7 +6,7 @@ Live now: **A+ Core 1 (220-1201)**, **A+ Core 2 (220-1202)**, **Network+ (N10-00
 
 It works on phones and computers, in light or dark mode (the sun/moon button in the header).
 
-Content so far: all of A+ Core 1, Units 2.0 to 10.0 (679 questions, 429 flashcards); Unit 1.0 is not on the exam. Network+: all of it, Units 1.0 to 14.0 (2104 questions, 714 flashcards, and 58 Command line commands, 9 of them extra, with a command bank, 15 of them with help off). Security+: all of it, Units 1.0 to 16.0 (1170 questions, 767 flashcards), flagged for Mr. Flauto's revision. A+ Core 2: Units 11.0 to 13.0 (334 questions, 161 flashcards); its other units say "Coming soon".
+Content so far: all of A+ Core 1, Units 2.0 to 10.0 (679 questions, 429 flashcards); Unit 1.0 is not on the exam. Network+: all of it, Units 1.0 to 14.0 (2109 questions, 714 flashcards, and 58 Command line commands, 9 of them extra, with a command bank, 15 of them with help off). Security+: all of it, Units 1.0 to 16.0 (1170 questions, 767 flashcards), flagged for Mr. Flauto's revision. A+ Core 2: Units 11.0 to 13.0 (334 questions, 161 flashcards); its other units say "Coming soon".
 
 ## Test it on this computer
 

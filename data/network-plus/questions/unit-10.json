@@ -3487,6 +3487,48 @@
         "find": "connects from outside the firewall but"
       },
       "origin": { "kind": "teacher", "basedOn": "Blooket 10.0 Q157" }
+    },
+    {
+      "id": "n-u10-q166",
+      "stem": "At a TV station, a new sign-in server will check network administrators' passwords, but the TACACS+ server must still decide what each administrator may do and log their actions. Which of the following facts about TACACS+ makes this possible?",
+      "choices": [
+        { "id": "a", "text": "It handles authorization and accounting but has no part in authentication" },
+        { "id": "b", "text": "It handles authorization and accounting but sends authentication to RADIUS" },
+        { "id": "c", "text": "It handles authentication, authorization, and accounting on separate TCP ports" },
+        { "id": "d", "text": "It handles authentication, authorization, and accounting as separate functions" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["10.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.8",
+        "title": "Remote Authentication",
+        "quote": "",
+        "find": "accounting functions are discrete"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q38" }
+    },
+    {
+      "id": "n-u10-q167",
+      "stem": "An attacker's laptop sends frames with two VLAN tags, and the frames reach a server in another VLAN even though the laptop's switch port stays an access port. Which of the following would stop this attack?",
+      "choices": [
+        { "id": "a", "text": "Turning on DHCP snooping in the default VLAN" },
+        { "id": "b", "text": "Turning on dynamic ARP inspection in every user VLAN" },
+        { "id": "c", "text": "Keeping every user port out of the default VLAN" },
+        { "id": "d", "text": "Keeping every user port from becoming a trunk port" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.3"],
+      "units": ["10.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.4.6",
+        "title": "Port Guards",
+        "quote": "",
+        "find": "default VLAN uses a different ID"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 2 Q58" }
     }
   ]
 }

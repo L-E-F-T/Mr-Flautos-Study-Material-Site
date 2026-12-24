@@ -4613,6 +4613,49 @@
         "find": "the tools measure the throughput achieved"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q360" }
+    },
+    {
+      "id": "n-u08-q220",
+      "stem": "An auditor asks a ferry company whether its main router still has the approved settings, which were put in place two years ago. Which of the following would answer the auditor's question?",
+      "choices": [
+        { "id": "a", "text": "The availability monitor's log from the past two years" },
+        { "id": "b", "text": "The configuration monitor's log from the past two years" },
+        { "id": "c", "text": "A comparison of the router's CPU use and its performance baseline" },
+        { "id": "d", "text": "A comparison of the router's production configuration and last night's backup" },
+        { "id": "e", "text": "A comparison of the router's production and golden configurations" }
+      ],
+      "answer": ["b", "e"],
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["8.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.2.7",
+        "title": "Configuration Monitoring",
+        "quote": "",
+        "find": "A configuration monitor generates logs"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 2364" }
+    },
+    {
+      "id": "n-u08-q221",
+      "stem": "A technician scans a ballpark's network with nmap 10.30.0.0/23, and then repeats the scan with --top-ports 250 added. Which of the following BEST explains why the second scan sends fewer packets to each host that is up?",
+      "choices": [
+        { "id": "a", "text": "It scans the 250 most commonly used ports instead of 1,000" },
+        { "id": "b", "text": "It scans the 250 most commonly used ports instead of all 65,535" },
+        { "id": "c", "text": "It scans ports 1 to 250 instead of all 65,535" },
+        { "id": "d", "text": "It stops after 250 open ports instead of after 1,000" }
+      ],
+      "answer": ["a"],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["8.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.2.3",
+        "title": "Nmap Port Scanning",
+        "quote": "",
+        "find": "where n is the number of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q183" }
     }
   ]
 }

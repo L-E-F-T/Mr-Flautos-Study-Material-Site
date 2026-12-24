@@ -2640,6 +2640,27 @@
         "find": "transceivers for different types of fiber"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q84" }
+    },
+    {
+      "id": "n-u03-q126",
+      "stem": "A technician has just set the speed and duplex of 20 switch ports, and the switch will be unplugged and moved tonight. Which of the following should the technician do so the ports keep these settings with no more work after the move?",
+      "choices": [
+        { "id": "a", "text": "Save the startup configuration as the running configuration" },
+        { "id": "b", "text": "Save the running configuration as the startup configuration" },
+        { "id": "c", "text": "Save a copy of the running configuration on a file server" },
+        { "id": "d", "text": "Set the same speed and duplex on the attached devices" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.b"],
+      "units": ["3.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.5",
+        "title": "Switch Interface Configuration",
+        "quote": "",
+        "find": "To make changes persistent, run"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q220" }
     }
   ]
 }
