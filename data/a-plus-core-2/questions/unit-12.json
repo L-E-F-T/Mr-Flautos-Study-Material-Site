@@ -1,0 +1,2517 @@
+{
+  "$schema": "../../../schemas/question-pack.schema.json",
+  "pack": { "id": "unit-12", "title": "Unit 12.0 Configuring Windows", "reviewed": false },
+  "questions": [
+    {
+      "id": "c2-u12-q001",
+      "stem": "The parent who set up a family's PC leaves it signed in, and a child clicks around in User Accounts in Control Panel. Which of the following could the child have caused?",
+      "choices": [
+        { "id": "a", "text": "The clock shows the time in another country" },
+        { "id": "b", "text": "Windows no longer asks before system changes" },
+        { "id": "c", "text": "Every app is blocked from the account's contacts" },
+        { "id": "d", "text": "The child's account is now an administrator" },
+        { "id": "e", "text": "Windows search skips the Documents folder" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["1.6", "1.6.i"],
+      "units": ["12.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.4",
+        "title": "Accounts Settings",
+        "quote": "",
+        "find": "change the User Account Control (UAC)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 326" }
+    },
+    {
+      "id": "c2-u12-q002",
+      "stem": "Mia saves a photo in the Pictures folder on a gift shop's PC, but the photo is missing when Leo signs in with another account and opens Pictures. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "The photo's file extension is hidden from view" },
+        { "id": "b", "text": "The photo has not finished syncing to Leo's account" },
+        { "id": "c", "text": "Each account has personal folders of its own" },
+        { "id": "d", "text": "The PC's search index has not been rebuilt yet" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.y"],
+      "units": ["12.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.4",
+        "title": "Accounts Settings",
+        "quote": "",
+        "find": "profile contains default folders for personal"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 12.0 Q14" }
+    },
+    {
+      "id": "c2-u12-q003",
+      "stem": "A pharmacy has two new rules for its PCs: each PC must lock by itself, and staff must use a PIN instead of a password. Which of the following lets a technician set up both?",
+      "choices": [
+        { "id": "a", "text": "The lock screen in Personalization" },
+        { "id": "b", "text": "The sign-in options in Accounts" },
+        { "id": "c", "text": "The sleep settings in Power Options" },
+        { "id": "d", "text": "The User Account Control (UAC) level" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6", "1.6.y"],
+      "units": ["12.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.4",
+        "title": "Accounts Settings",
+        "quote": "",
+        "find": "fingerprint reader or PIN to access"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 12.0 Q10" }
+    },
+    {
+      "id": "c2-u12-q004",
+      "stem": "An insurance company manages its PCs through a central domain, but the domain has no control over a new laptop on the same network. Which of the following Accounts settings was MOST likely skipped when the laptop was set up?",
+      "choices": [
+        { "id": "a", "text": "Your info" },
+        { "id": "b", "text": "Email & accounts" },
+        { "id": "c", "text": "Family and other users" },
+        { "id": "d", "text": "Access work or school" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6", "1.6.y"],
+      "units": ["12.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.4",
+        "title": "Accounts Settings",
+        "quote": "",
+        "find": "to a centrally managed domain network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 393" }
+    },
+    {
+      "id": "c2-u12-q005",
+      "stem": "A photographer set up the studio's PC and now has an assistant, who must be able to sign in to it but must not change its system settings. Which of the following should the photographer do?",
+      "choices": [
+        { "id": "a", "text": "Add a standard user in Family and other users" },
+        { "id": "b", "text": "Add an administrator in Family and other users" },
+        { "id": "c", "text": "Add the assistant's address in Email & accounts" },
+        { "id": "d", "text": "Let the assistant use the photographer's own PIN" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6", "1.6.y"],
+      "units": ["12.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.4",
+        "title": "Accounts Settings",
+        "quote": "",
+        "find": "should be configured as standard users"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 321" }
+    },
+    {
+      "id": "c2-u12-q006",
+      "stem": "A user has a local account with the same name and password on two PCs, but a theme chosen on one PC never shows on the other. Which of the following would make the user's settings match on both PCs?",
+      "choices": [
+        { "id": "a", "text": "Making the account an administrator on both PCs" },
+        { "id": "b", "text": "Setting the same PIN for the account on both PCs" },
+        { "id": "c", "text": "Signing in to both PCs with one Microsoft account" },
+        { "id": "d", "text": "Adding the account to Family and other users on both PCs" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.y"],
+      "units": ["12.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.4",
+        "title": "Accounts Settings",
+        "quote": "",
+        "find": "syncs desktop settings and user profile"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Harder Q7" }
+    },
+    {
+      "id": "c2-u12-q007",
+      "stem": "An intern unpacks an office PC and signs in to it first, and then adds a second account for the receptionist who will use the PC. Which of the following BEST explains why only the intern can change its system settings?",
+      "choices": [
+        { "id": "a", "text": "The first account on a PC gets administrator privileges" },
+        { "id": "b", "text": "The first account on a PC holds every user's settings" },
+        { "id": "c", "text": "The second account on a PC is a guest account" },
+        { "id": "d", "text": "The second account on a PC gets no user profile" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6", "1.6.y"],
+      "units": ["12.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.4",
+        "title": "Accounts Settings",
+        "quote": "",
+        "find": "configured as the default administrator account"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Harder Q3" }
+    },
+    {
+      "id": "c2-u12-q008",
+      "stem": "A journalist wants Windows to stop collecting data about which apps get opened on a laptop. On which of the following Settings pages can this be turned off?",
+      "choices": [
+        { "id": "a", "text": "Apps" },
+        { "id": "b", "text": "Accounts" },
+        { "id": "c", "text": "Personalization" },
+        { "id": "d", "text": "Privacy" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6", "1.6.t"],
+      "units": ["12.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.6",
+        "title": "Privacy Settings",
+        "quote": "",
+        "find": "what usage data Windows is permitted"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 12.0 Q1" }
+    },
+    {
+      "id": "c2-u12-q009",
+      "stem": "A laptop's camera works in one meeting app, but a second meeting app reports that it cannot use the camera. Which of the following should a technician check FIRST?",
+      "choices": [
+        { "id": "a", "text": "The second app's camera access in Privacy" },
+        { "id": "b", "text": "The camera's driver in Device Manager" },
+        { "id": "c", "text": "The second app's rule in Windows Defender Firewall" },
+        { "id": "d", "text": "The user's account type in User Accounts" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6", "1.6.t"],
+      "units": ["12.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.6",
+        "title": "Privacy Settings",
+        "quote": "",
+        "find": "allow or deny access to devices"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 396" }
+    },
+    {
+      "id": "c2-u12-q010",
+      "stem": "A user cannot sign in to the company's domain from one PC, and a technician writes the notes shown. Which of the following should the technician do NEXT?",
+      "exhibit": { "type": "text", "text": "SIGN-IN NOTES\nSame user, other PC:\n  signs in fine\nThis PC, network: OK\nThis PC, time: 1:10\nMy watch, time: 1:55" },
+      "choices": [
+        { "id": "a", "text": "Reset the user's password" },
+        { "id": "b", "text": "Correct the PC's clock" },
+        { "id": "c", "text": "Replace the PC's network cable" },
+        { "id": "d", "text": "Make the user an administrator" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6", "1.6.p"],
+      "units": ["12.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.7",
+        "title": "Desktop Settings",
+        "quote": "",
+        "find": "important for processes such as authentication"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 376" }
+    },
+    {
+      "id": "c2-u12-q011",
+      "stem": "After a flight from Boston to Seattle, a laptop's clock is exactly three hours ahead, even right after it syncs to its time source. Which of the following Time and Language settings should the user change?",
+      "choices": [
+        { "id": "a", "text": "The region" },
+        { "id": "b", "text": "The time source" },
+        { "id": "c", "text": "The time zone" },
+        { "id": "d", "text": "The display language" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.p"],
+      "units": ["12.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.7",
+        "title": "Desktop Settings",
+        "quote": "",
+        "find": "correct date/time and time zone"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 377" }
+    },
+    {
+      "id": "c2-u12-q012",
+      "stem": "A Chicago office's new PC shows the right time, but it writes dates with the day first and shows prices in British pounds. Which of the following should a technician change in Time and Language to fix both problems?",
+      "choices": [
+        { "id": "a", "text": "The keyboard input method" },
+        { "id": "b", "text": "The time zone" },
+        { "id": "c", "text": "The time source" },
+        { "id": "d", "text": "The regional format" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6", "1.6.p"],
+      "units": ["12.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.7",
+        "title": "Desktop Settings",
+        "quote": "",
+        "find": "region options for appropriate spelling"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Harder Q13" }
+    },
+    {
+      "id": "c2-u12-q013",
+      "stem": "A hotel wants a new look for the PC at its front desk. Which of the following changes is NOT made in Personalization?",
+      "choices": [
+        { "id": "a", "text": "A different screen saver" },
+        { "id": "b", "text": "A different display language" },
+        { "id": "c", "text": "A different color scheme" },
+        { "id": "d", "text": "A different Start menu layout" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6", "1.6.r"],
+      "units": ["12.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.7",
+        "title": "Desktop Settings",
+        "quote": "",
+        "find": "Personalization and theme settings include the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 386" }
+    },
+    {
+      "id": "c2-u12-q014",
+      "stem": "A blind translator will use a Windows PC at a new job. Which of the following Ease of Access features would help the translator MOST?",
+      "choices": [
+        { "id": "a", "text": "Magnifier" },
+        { "id": "b", "text": "Color filters" },
+        { "id": "c", "text": "Closed captioning" },
+        { "id": "d", "text": "Narrator" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6", "1.6.o"],
+      "units": ["12.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.9",
+        "title": "Ease of Access Settings",
+        "quote": "",
+        "find": "Narrator tool can be used to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 12.0 Q6" }
+    },
+    {
+      "id": "c2-u12-q015",
+      "stem": "A technician is setting up PCs for five new employees. Which of their needs can the technician meet in Ease of Access?",
+      "choices": [
+        { "id": "a", "text": "Visual alerts for a user who is deaf" },
+        { "id": "b", "text": "Spanish menus for a user who reads little English" },
+        { "id": "c", "text": "High contrast for a user who has low vision" },
+        { "id": "d", "text": "Fingerprint sign-in for a user who cannot type" },
+        { "id": "e", "text": "Eye control for a user who cannot use a mouse" }
+      ],
+      "answer": ["a", "c", "e"],
+      "objectives": ["1.6", "1.6.o"],
+      "units": ["12.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.9",
+        "title": "Ease of Access Settings",
+        "quote": "",
+        "find": "There are three main settings groups"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 367" }
+    },
+    {
+      "id": "c2-u12-q016",
+      "stem": "Each folder that an intern opens in File Explorer gets a window of its own, and soon the desktop is full of windows. Which of the following should a technician open to make the folders share one window?",
+      "choices": [
+        { "id": "a", "text": "The General tab in File Explorer Options" },
+        { "id": "b", "text": "The View tab in File Explorer Options" },
+        { "id": "c", "text": "The theme settings in Personalization" },
+        { "id": "d", "text": "The display settings in System" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6", "1.6.m"],
+      "units": ["12.1.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.11",
+        "title": "File Explorer Options",
+        "quote": "",
+        "find": "General tab, you can set options"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 353" }
+    },
+    {
+      "id": "c2-u12-q017",
+      "stem": "A help desk's guide gives the steps shown, but users who follow them cannot find the settings they need. Which step has the mistake?",
+      "exhibit": { "type": "text", "text": "FILE DISPLAY GUIDE\n1. Open File Explorer\n   Options\n2. Open General tab\n3. Show hidden files\n4. Show extensions" },
+      "choices": [
+        { "id": "a", "text": "Step 1" },
+        { "id": "b", "text": "Step 2" },
+        { "id": "c", "text": "Step 3" },
+        { "id": "d", "text": "Step 4" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6", "1.6.m"],
+      "units": ["12.1.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.11",
+        "title": "File Explorer Options",
+        "quote": "",
+        "find": "On the View tab, among many"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 355" }
+    },
+    {
+      "id": "c2-u12-q018",
+      "stem": "A folder on a cook's PC shows two files that are both named Menu, but one is a spreadsheet and the other is a PDF. Which of the following changes in File Explorer Options would let the cook tell them apart by name?",
+      "choices": [
+        { "id": "a", "text": "Showing hidden files, folders, and drives" },
+        { "id": "b", "text": "Showing protected operating system files" },
+        { "id": "c", "text": "Showing extensions for known file types" },
+        { "id": "d", "text": "Showing recently used files in Quick access" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.m"],
+      "units": ["12.1.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.11",
+        "title": "File Explorer Options",
+        "quote": "",
+        "find": "Windows files are identified by a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 12.0 Q4" }
+    },
+    {
+      "id": "c2-u12-q019",
+      "stem": "The day after a technician sets a PC to show file extensions, the user renames several photos, and now they will not open. Which of the following did the user MOST likely do?",
+      "choices": [
+        { "id": "a", "text": "Put a period in the middle of each name" },
+        { "id": "b", "text": "Typed over the letters after the last period" },
+        { "id": "c", "text": "Made each name longer than four letters" },
+        { "id": "d", "text": "Marked each photo as a hidden file" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6", "1.6.m"],
+      "units": ["12.1.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.11",
+        "title": "File Explorer Options",
+        "quote": "",
+        "find": "Overtyping the file extension"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 351" }
+    },
+    {
+      "id": "c2-u12-q020",
+      "stem": "A backup program copies 40 files from a folder, but File Explorer shows only 37 files there. Which of the following BEST explains the difference?",
+      "choices": [
+        { "id": "a", "text": "Three of the files have no program to open them" },
+        { "id": "b", "text": "Three of the files have their extensions hidden" },
+        { "id": "c", "text": "Three of the files are missing from the index" },
+        { "id": "d", "text": "Three of the files are marked as hidden" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6", "1.6.m"],
+      "units": ["12.1.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.11",
+        "title": "File Explorer Options",
+        "quote": "",
+        "find": "marked as hidden are not shown"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 350" }
+    },
+    {
+      "id": "c2-u12-q021",
+      "stem": "Everyone on a swim team uses one account on the team's PC, so the coach marks a folder of medical forms as Hidden to keep it private. Which of the following BEST explains why the forms are still at risk?",
+      "choices": [
+        { "id": "a", "text": "Anyone can set File Explorer to show hidden folders" },
+        { "id": "b", "text": "Hidden folders still show in File Explorer by default" },
+        { "id": "c", "text": "File Explorer can hide single files but not folders" },
+        { "id": "d", "text": "Hidden folders come back into view after a restart" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6", "1.6.m"],
+      "units": ["12.1.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.11",
+        "title": "File Explorer Options",
+        "quote": "",
+        "find": "can be revealed by setting the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 347" }
+    },
+    {
+      "id": "c2-u12-q022",
+      "stem": "A technician has set File Explorer to show hidden files but still cannot see pagefile.sys, a file that Windows itself keeps on the C: drive. Which of the following should the technician do NEXT?",
+      "choices": [
+        { "id": "a", "text": "Clear the option to hide extensions for known file types" },
+        { "id": "b", "text": "Rebuild the index of the drive that holds the file" },
+        { "id": "c", "text": "Clear the option to hide protected operating system files" },
+        { "id": "d", "text": "Switch the account to an administrator in User Accounts" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.m"],
+      "units": ["12.1.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.11",
+        "title": "File Explorer Options",
+        "quote": "",
+        "find": "files marked with the System attribute"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 352" }
+    },
+    {
+      "id": "c2-u12-q023",
+      "stem": "File Explorer on a user's PC hides the extensions of known file types and shows a downloaded file as Budget.xlsx, but opening the file starts an unknown program. Which of the following is MOST likely the file's full name?",
+      "choices": [
+        { "id": "a", "text": "Budget.exe" },
+        { "id": "b", "text": "Budget.xlsx.exe" },
+        { "id": "c", "text": "Budget.exe.xlsx" },
+        { "id": "d", "text": "Budget.xlsx" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6", "1.6.m"],
+      "units": ["12.1.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.11",
+        "title": "File Explorer Options",
+        "quote": "",
+        "find": "extension following the final period in"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A71" }
+    },
+    {
+      "id": "c2-u12-q024",
+      "stem": "After a technician's visit, a user sees an AppData folder beside Documents and Pictures for the first time. Which of the following Control Panel applets can put that folder out of sight again?",
+      "choices": [
+        { "id": "a", "text": "Programs and Features" },
+        { "id": "b", "text": "Indexing Options" },
+        { "id": "c", "text": "File Explorer Options" },
+        { "id": "d", "text": "Administrative Tools" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.m"],
+      "units": ["12.1.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.11",
+        "title": "File Explorer Options",
+        "quote": "",
+        "find": "governs how Explorer shows folders and"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B48" }
+    },
+    {
+      "id": "c2-u12-q025",
+      "stem": "An architect's searches of C:\\Users are quick, but searches of D:\\Drawings are slow. Based on the settings shown, which of the following should a technician do?",
+      "exhibit": { "type": "text", "text": "INDEXING OPTIONS\nIndex these locations:\n  Start Menu\n  C:\\Users" },
+      "choices": [
+        { "id": "a", "text": "Rebuild the index for the locations on the list" },
+        { "id": "b", "text": "Show the hidden files that are in D:\\Drawings" },
+        { "id": "c", "text": "Move the index itself to the D: drive" },
+        { "id": "d", "text": "Add D:\\Drawings to the locations on the list" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6", "1.6.k"],
+      "units": ["12.1.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.12",
+        "title": "Indexing Options",
+        "quote": "",
+        "find": "This allows you to define indexed"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 336" }
+    },
+    {
+      "id": "c2-u12-q026",
+      "stem": "Since a crash last week, Windows search has missed files that a user can plainly see in Documents, which is an indexed location. Which of the following is MOST likely to fix the searches?",
+      "choices": [
+        { "id": "a", "text": "Rebuild the index in Indexing Options" },
+        { "id": "b", "text": "Move the files to a folder that is indexed" },
+        { "id": "c", "text": "Show file extensions in File Explorer Options" },
+        { "id": "d", "text": "Make the user an administrator in User Accounts" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6", "1.6.k"],
+      "units": ["12.1.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.1.12",
+        "title": "Indexing Options",
+        "quote": "",
+        "find": "corrupted index is a common cause"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 337" }
+    },
+    {
+      "id": "c2-u12-q027",
+      "stem": "With Remote Desktop, a technician can reach every PC in a hotel but one, which was never set to accept such sessions. On that PC, which of the following Control Panel applets leads to the setting that must be changed?",
+      "choices": [
+        { "id": "a", "text": "User Accounts" },
+        { "id": "b", "text": "Programs and Features" },
+        { "id": "c", "text": "Network and Sharing Center" },
+        { "id": "d", "text": "System" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6", "1.6.e"],
+      "units": ["12.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.1",
+        "title": "System Settings",
+        "quote": "",
+        "find": "managed via a System Applet in"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B79" }
+    },
+    {
+      "id": "c2-u12-q028",
+      "stem": "While checking how much RAM a laptop has, a technician opens the About section of the System page in the Settings app. Which of the following jobs can also be started from a link there?",
+      "choices": [
+        { "id": "a", "text": "Pausing updates for a week" },
+        { "id": "b", "text": "Encrypting the whole drive" },
+        { "id": "c", "text": "Choosing the default browser" },
+        { "id": "d", "text": "Blocking an app from the camera" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6", "1.6.u"],
+      "units": ["12.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.1",
+        "title": "System Settings",
+        "quote": "",
+        "find": "BitLocker disk encryption product"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 312" }
+    },
+    {
+      "id": "c2-u12-q029",
+      "stem": "An old file server is now an artist's desktop PC, and the drawing program that the artist is using slows down whenever a backup runs. Which of the following changes in the performance options would help MOST?",
+      "choices": [
+        { "id": "a", "text": "Favoring background processes" },
+        { "id": "b", "text": "Choosing the best appearance" },
+        { "id": "c", "text": "Favoring foreground processes" },
+        { "id": "d", "text": "Turning off virtual memory" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.u"],
+      "units": ["12.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.1",
+        "title": "System Settings",
+        "quote": "",
+        "find": "optimized for foreground processes"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 315" }
+    },
+    {
+      "id": "c2-u12-q030",
+      "stem": "Each of four users asks a technician for one change in the Settings app. Which of these users needs a change on the System page?",
+      "choices": [
+        { "id": "a", "text": "The one who wants to sign in with a PIN" },
+        { "id": "b", "text": "The one who wants an app's pop-up messages to stop" },
+        { "id": "c", "text": "The one who wants a new picture on the desktop" },
+        { "id": "d", "text": "The one who wants photos to open in another app" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6", "1.6.u"],
+      "units": ["12.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.1",
+        "title": "System Settings",
+        "quote": "",
+        "find": "remote desktop, notifications, and clipboard"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Review 12.0 slide 32" }
+    },
+    {
+      "id": "c2-u12-q031",
+      "stem": "An office's antivirus software is up to date and its firewall is on, yet an attacker gets in through a known flaw in the code of Windows itself. Which of the following was MOST likely skipped?",
+      "choices": [
+        { "id": "a", "text": "Installing a security patch" },
+        { "id": "b", "text": "Encrypting the PCs' drives" },
+        { "id": "c", "text": "Updating the printers' drivers" },
+        { "id": "d", "text": "Activating Windows on the PCs" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6", "1.6.q"],
+      "units": ["12.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.2",
+        "title": "Update and Security Settings",
+        "quote": "",
+        "find": "critical updates and security patches"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 12.0 Q16" }
+    },
+    {
+      "id": "c2-u12-q032",
+      "stem": "A shop owner is tired of updates that restart a PC and asks a technician to stop them for good on the Update and Security page. Which of the following can the technician do there?",
+      "choices": [
+        { "id": "a", "text": "Switch updates off with no end date" },
+        { "id": "b", "text": "Refuse security patches and keep the rest" },
+        { "id": "c", "text": "Limit updates to one day a year" },
+        { "id": "d", "text": "Pause updates for a limited time" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6", "1.6.q"],
+      "units": ["12.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.2",
+        "title": "Update and Security Settings",
+        "quote": "",
+        "find": "can only be paused temporarily"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 382" }
+    },
+    {
+      "id": "c2-u12-q033",
+      "stem": "Windows Update says that a PC is up to date, but the page also lists a new scanner driver as an optional update. Which of the following will happen to this driver?",
+      "choices": [
+        { "id": "a", "text": "It will be installed at the next restart" },
+        { "id": "b", "text": "It will be installed if a user selects it" },
+        { "id": "c", "text": "It will be installed with the next patch" },
+        { "id": "d", "text": "It will be installed after seven days" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6", "1.6.q"],
+      "units": ["12.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.2",
+        "title": "Update and Security Settings",
+        "quote": "",
+        "find": "choose which optional updates to apply"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 379" }
+    },
+    {
+      "id": "c2-u12-q034",
+      "stem": "A company installs security patches the day they come out, but it holds back each feature update until the staff have had training. Which of the following BEST explains why feature updates are treated differently?",
+      "choices": [
+        { "id": "a", "text": "They change some of the tools in Windows" },
+        { "id": "b", "text": "They fix flaws in the code of Windows" },
+        { "id": "c", "text": "They erase the files that staff have saved" },
+        { "id": "d", "text": "They ask each user for a new product key" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6", "1.6.q"],
+      "units": ["12.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.2",
+        "title": "Update and Security Settings",
+        "quote": "",
+        "find": "introduces changes to OS features"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 381" }
+    },
+    {
+      "id": "c2-u12-q035",
+      "stem": "A trainee writes the plan shown for an update that will not install on one PC. Which of its steps comes too early to work?",
+      "exhibit": { "type": "text", "text": "FAILED UPDATE PLAN\n1 Search Knowledge\n  Base for the code\n2 Open Event Viewer\n3 Note the error code\n4 Apply the fix" },
+      "choices": [
+        { "id": "a", "text": "Opening Event Viewer" },
+        { "id": "b", "text": "Noting the error code" },
+        { "id": "c", "text": "Applying the fix" },
+        { "id": "d", "text": "Searching the Knowledge Base" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6", "1.6.q"],
+      "units": ["12.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.2",
+        "title": "Update and Security Settings",
+        "quote": "",
+        "find": "error code that you can look"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 385" }
+    },
+    {
+      "id": "c2-u12-q036",
+      "stem": "Windows set up an office's new scanners as soon as they were plugged in, but it never detects one old scanner. Which of the following Control Panel applets should a technician use to add the old scanner by hand?",
+      "choices": [
+        { "id": "a", "text": "Devices and Printers" },
+        { "id": "b", "text": "Programs and Features" },
+        { "id": "c", "text": "Power Options" },
+        { "id": "d", "text": "Network and Sharing Center" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6", "1.6.b"],
+      "units": ["12.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.4",
+        "title": "Device Settings",
+        "quote": "",
+        "find": "provides an interface for adding devices"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Q39" }
+    },
+    {
+      "id": "c2-u12-q037",
+      "stem": "A technician cannot find one of a PC's devices on the Devices page of the Settings app but does find it in Device Manager. Which of the following is the device MOST likely to be?",
+      "choices": [
+        { "id": "a", "text": "An internal graphics card" },
+        { "id": "b", "text": "A Bluetooth keyboard" },
+        { "id": "c", "text": "A USB document scanner" },
+        { "id": "d", "text": "A wireless printer" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6", "1.6.j"],
+      "units": ["12.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.4",
+        "title": "Device Settings",
+        "quote": "",
+        "find": "interface for managing both system"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 329" }
+    },
+    {
+      "id": "c2-u12-q038",
+      "stem": "The maker of a fingerprint reader warns that version 3 of its driver can lock users out of their laptops. Where should a technician look to see which version a laptop is using?",
+      "choices": [
+        { "id": "a", "text": "In Event Viewer" },
+        { "id": "b", "text": "On the Accounts page" },
+        { "id": "c", "text": "On the Devices page" },
+        { "id": "d", "text": "In Device Manager" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6", "1.6.j"],
+      "units": ["12.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.4",
+        "title": "Device Settings",
+        "quote": "",
+        "find": "details, driver settings, and events"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 12.0 Q29" }
+    },
+    {
+      "id": "c2-u12-q039",
+      "stem": "A user opens the Devices page of the Settings app to send a laptop's sound to a monitor with built-in speakers, but the page has no option for this. Which page should the user open instead?",
+      "choices": [
+        { "id": "a", "text": "Gaming" },
+        { "id": "b", "text": "System" },
+        { "id": "c", "text": "Network and Internet" },
+        { "id": "d", "text": "Time and Language" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6", "1.6.u"],
+      "units": ["12.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.4",
+        "title": "Device Settings",
+        "quote": "",
+        "find": "options for configuring Display and Sound"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 400" }
+    },
+    {
+      "id": "c2-u12-q040",
+      "stem": "A new Bluetooth mouse is charged and switched on, and Bluetooth is on in the user's laptop, but the pointer does not follow the mouse. Which of the following does the user still need to do?",
+      "choices": [
+        { "id": "a", "text": "Connect the mouse on the Network and Internet page" },
+        { "id": "b", "text": "Allow the mouse on the Privacy page" },
+        { "id": "c", "text": "Add the mouse on the Devices page" },
+        { "id": "d", "text": "Turn on the mouse on the Ease of Access page" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.v"],
+      "units": ["12.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.4",
+        "title": "Device Settings",
+        "quote": "",
+        "find": "adding and managing other peripherals attached"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 408" }
+    },
+    {
+      "id": "c2-u12-q041",
+      "stem": "On a video call, a user hears everyone in a new headset, but Windows still picks up the user's voice with the laptop's own microphone. Which of the following should the user change in the Sound applet?",
+      "choices": [
+        { "id": "a", "text": "The input level" },
+        { "id": "b", "text": "The output level" },
+        { "id": "c", "text": "The input device" },
+        { "id": "d", "text": "The output device" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.h"],
+      "units": ["12.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.5",
+        "title": "Display and Sound Settings",
+        "quote": "",
+        "find": "to choose input (microphone) and output"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 319" }
+    },
+    {
+      "id": "c2-u12-q042",
+      "stem": "A laptop that sat unplugged all weekend has the same charge on Monday as on Friday, and the report that was open comes back just as the user left it. Which of the following did the laptop MOST likely do over the weekend?",
+      "choices": [
+        { "id": "a", "text": "Shut down" },
+        { "id": "b", "text": "Sleep" },
+        { "id": "c", "text": "Turn off only its screen" },
+        { "id": "d", "text": "Hibernate" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6", "1.6.n"],
+      "units": ["12.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.6",
+        "title": "Power Options",
+        "quote": "",
+        "find": "open but unsaved file data"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 358" }
+    },
+    {
+      "id": "c2-u12-q043",
+      "stem": "A PC that plays music in a gym goes dark ten minutes after anyone last touches it, but the music keeps playing. Which of the following should a technician change so that the song list stays in view?",
+      "choices": [
+        { "id": "a", "text": "The timer for turning off the screen" },
+        { "id": "b", "text": "The timer for putting the PC to sleep" },
+        { "id": "c", "text": "The timer for stopping the hard drive" },
+        { "id": "d", "text": "The action for pressing the power button" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6", "1.6.n"],
+      "units": ["12.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.6",
+        "title": "Power Options",
+        "quote": "",
+        "find": "timers for turning off the screen"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 311" }
+    },
+    {
+      "id": "c2-u12-q044",
+      "stem": "Based on the settings shown, which of the following will close the programs that are open on the laptop?",
+      "exhibit": { "type": "text", "text": "POWER OPTIONS\nClosing the lid:\n  Sleep\nPower button:\n  Shut down\nTurn off screen:\n  After 5 minutes" },
+      "choices": [
+        { "id": "a", "text": "Closing the lid" },
+        { "id": "b", "text": "Pressing the power button" },
+        { "id": "c", "text": "Leaving the laptop idle for ten minutes" },
+        { "id": "d", "text": "Unplugging the laptop from the wall outlet" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6", "1.6.n"],
+      "units": ["12.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.6",
+        "title": "Power Options",
+        "quote": "",
+        "find": "closing the lid of a laptop"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 12.0 Q5" }
+    },
+    {
+      "id": "c2-u12-q045",
+      "stem": "A laptop's battery drains much faster since its owner switched to a different power plan. Which of the following could the new plan have changed?",
+      "choices": [
+        { "id": "a", "text": "How bright the screen is" },
+        { "id": "b", "text": "Which apps open at startup" },
+        { "id": "c", "text": "When the laptop goes to sleep" },
+        { "id": "d", "text": "How fast the processor may run" },
+        { "id": "e", "text": "How often Windows checks for updates" }
+      ],
+      "answer": ["a", "c", "d"],
+      "objectives": ["1.6", "1.6.n"],
+      "units": ["12.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.6",
+        "title": "Power Options",
+        "quote": "",
+        "find": "including CPU states, search and indexing"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 364" }
+    },
+    {
+      "id": "c2-u12-q046",
+      "stem": "A library must shut down its PCs every night, and the staff complain about the long wait each morning before the PCs are ready to use. Which of the following would BEST shorten the wait?",
+      "choices": [
+        { "id": "a", "text": "Turning on game mode" },
+        { "id": "b", "text": "Setting a shorter sleep timer" },
+        { "id": "c", "text": "Favoring foreground processes" },
+        { "id": "d", "text": "Turning on Fast Startup" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6", "1.6.n"],
+      "units": ["12.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.6",
+        "title": "Power Options",
+        "quote": "",
+        "find": "make the computer ready for input"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 363" }
+    },
+    {
+      "id": "c2-u12-q047",
+      "stem": "To free space on a laptop's small drive, a technician turns off hibernation, which deletes the hibernation file. Which of the following will stop working as a result?",
+      "choices": [
+        { "id": "a", "text": "Sleep" },
+        { "id": "b", "text": "Power plans" },
+        { "id": "c", "text": "Fast Startup" },
+        { "id": "d", "text": "USB selective suspend" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.n"],
+      "units": ["12.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.6",
+        "title": "Power Options",
+        "quote": "",
+        "find": "This uses the hibernation"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 356" }
+    },
+    {
+      "id": "c2-u12-q048",
+      "stem": "A card reader that is plugged in to a laptop loses power whenever nobody uses it for a few minutes, although the laptop stays awake. Which of the following settings is MOST likely to blame?",
+      "choices": [
+        { "id": "a", "text": "The sleep timer is set too short" },
+        { "id": "b", "text": "USB selective suspend is turned on" },
+        { "id": "c", "text": "Fast Startup is turned off" },
+        { "id": "d", "text": "The lid is set to hibernate the laptop" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6", "1.6.n"],
+      "units": ["12.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.6",
+        "title": "Power Options",
+        "quote": "",
+        "find": "(USB) selective suspend to turn off"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 365" }
+    },
+    {
+      "id": "c2-u12-q049",
+      "stem": "A laptop with no battery runs from a wall outlet, and its user puts it in standby with an unsaved report open. What will MOST likely happen to the report if someone pulls the plug?",
+      "choices": [
+        { "id": "a", "text": "It will be safe, because standby wrote it to the disk" },
+        { "id": "b", "text": "It will be safe, because standby needs no power" },
+        { "id": "c", "text": "It will be lost, because standby left it only in memory" },
+        { "id": "d", "text": "It will be lost, because standby closed it without asking" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.n"],
+      "units": ["12.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.6",
+        "title": "Power Options",
+        "quote": "",
+        "find": "but maintains power to the memory"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Harder Q44" }
+    },
+    {
+      "id": "c2-u12-q050",
+      "stem": "A photographer leaves a laptop in standby on battery power over a long weekend. Which of the following will Windows do before the battery runs down?",
+      "choices": [
+        { "id": "a", "text": "Keep the memory powered until the battery is empty" },
+        { "id": "b", "text": "Turn on the screen, and warn the photographer" },
+        { "id": "c", "text": "Close every open program, and shut down the laptop" },
+        { "id": "d", "text": "Save the memory to the disk, and turn off the laptop" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6", "1.6.n"],
+      "units": ["12.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.6",
+        "title": "Power Options",
+        "quote": "",
+        "find": "standby to hibernate before the battery"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Review 12.0 slide 34" }
+    },
+    {
+      "id": "c2-u12-q051",
+      "stem": "A food truck's laptop prints each online order as it comes in, but the orders stop printing whenever the cook folds the laptop shut to save space. Which of the following should a technician change in Power Options?",
+      "choices": [
+        { "id": "a", "text": "How soon an idle laptop sleeps" },
+        { "id": "b", "text": "What closing the lid does" },
+        { "id": "c", "text": "What pressing the power button does" },
+        { "id": "d", "text": "How bright the screen is on battery power" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6", "1.6.n"],
+      "units": ["12.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.6",
+        "title": "Power Options",
+        "quote": "",
+        "find": "closing the lid of a laptop"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A86" }
+    },
+    {
+      "id": "c2-u12-q052",
+      "stem": "Before changing a setting in a PC's UEFI setup program, a technician turns off Fast Startup in Power Options. Which of the following BEST explains why?",
+      "choices": [
+        { "id": "a", "text": "A full start gives more time to press the setup key" },
+        { "id": "b", "text": "Fast Startup would undo the change to the setting" },
+        { "id": "c", "text": "The setup program opens only when no power plan is in use" },
+        { "id": "d", "text": "The hibernation file takes up space that the setup program needs" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6", "1.6.n"],
+      "units": ["12.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.6",
+        "title": "Power Options",
+        "quote": "",
+        "find": "to instantly restore the previous system"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B53" }
+    },
+    {
+      "id": "c2-u12-q053",
+      "stem": "A technician must add Hyper-V, which runs virtual machines, to a laptop with Windows 11 Pro and starts to search the web for its setup program. Why is this search unnecessary?",
+      "choices": [
+        { "id": "a", "text": "Hyper-V is a part of Windows that can be turned on" },
+        { "id": "b", "text": "Hyper-V is an app that comes from the Microsoft Store" },
+        { "id": "c", "text": "Hyper-V is a driver that Windows Update installs" },
+        { "id": "d", "text": "Hyper-V is a web application that opens in a browser" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6", "1.6.c"],
+      "units": ["12.2.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.8",
+        "title": "Apps, Programs, and Features",
+        "quote": "",
+        "find": "Windows Features are components of the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 302" }
+    },
+    {
+      "id": "c2-u12-q054",
+      "stem": "A user with a standard account adds a notes app from the Microsoft Store but is stopped when running the setup program for a design application. Which of the following BEST explains the difference?",
+      "choices": [
+        { "id": "a", "text": "The design application runs in a sandbox that blocks users" },
+        { "id": "b", "text": "The design application needs administrator privileges to install" },
+        { "id": "c", "text": "The design application belongs to another Microsoft account" },
+        { "id": "d", "text": "The design application must be turned on as a Windows feature" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6", "1.6.s"],
+      "units": ["12.2.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.8",
+        "title": "Apps, Programs, and Features",
+        "quote": "",
+        "find": "administrator privileges to install"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 12.0 Q39" }
+    },
+    {
+      "id": "c2-u12-q055",
+      "stem": "An office suite was set up on a PC without its drawing app, which the user now needs. Which of the following should a technician do to add this one app and leave the rest of the suite alone?",
+      "choices": [
+        { "id": "a", "text": "Modify the suite in Programs and Features" },
+        { "id": "b", "text": "Turn on the app as a Windows feature" },
+        { "id": "c", "text": "Copy the app's folder from another PC" },
+        { "id": "d", "text": "Make the suite the default for drawings" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6", "1.6.c"],
+      "units": ["12.2.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.9",
+        "title": "Apps Settings",
+        "quote": "",
+        "find": "install and modify desktop applications"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 12.0 Q27" }
+    },
+    {
+      "id": "c2-u12-q056",
+      "stem": "A company bans an old file sharing component of Windows, yet a scan still finds it installed on a PC after a trainee blocks it in the firewall. Which of the following should the trainee have done instead?",
+      "choices": [
+        { "id": "a", "text": "Stopped it in the Services console" },
+        { "id": "b", "text": "Disabled it in Device Manager" },
+        { "id": "c", "text": "Restricted it in Internet Options" },
+        { "id": "d", "text": "Turned it off in Programs and Features" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6", "1.6.c"],
+      "units": ["12.2.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.9",
+        "title": "Apps Settings",
+        "quote": "",
+        "find": "modify desktop applications and Windows Features"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C7" }
+    },
+    {
+      "id": "c2-u12-q057",
+      "stem": "A technician opens Control Panel to add a second email profile for a user, but no Mail applet is there. Which of the following is MOST likely missing from the PC?",
+      "choices": [
+        { "id": "a", "text": "An Internet connection" },
+        { "id": "b", "text": "A second user account" },
+        { "id": "c", "text": "The Outlook desktop program" },
+        { "id": "d", "text": "The latest feature update" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.g"],
+      "units": ["12.2.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.9",
+        "title": "Apps Settings",
+        "quote": "",
+        "find": "is added if the Microsoft Outlook"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 324" }
+    },
+    {
+      "id": "c2-u12-q058",
+      "stem": "A company's license for a photo editor has ended, so a technician deletes its desktop shortcut and stops it from opening at startup. Which of the following must the technician still do to meet the license terms?",
+      "choices": [
+        { "id": "a", "text": "Nothing, because the app can no longer open" },
+        { "id": "b", "text": "Make another app the default editor" },
+        { "id": "c", "text": "Uninstall the app on the Apps page" },
+        { "id": "d", "text": "Restart the PC to clear the app from it" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.s"],
+      "units": ["12.2.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.9",
+        "title": "Apps Settings",
+        "quote": "",
+        "find": "used to view and remove installed"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 12.0 Q28" }
+    },
+    {
+      "id": "c2-u12-q059",
+      "stem": "A user needs a drawing app for work, but every PDF file opens in it, and the user wants a PDF reader to open instead. Which of the following should a technician do?",
+      "choices": [
+        { "id": "a", "text": "Uninstall the drawing app from the PC" },
+        { "id": "b", "text": "Turn off startup for the drawing app" },
+        { "id": "c", "text": "Change the PDF files to another file type" },
+        { "id": "d", "text": "Change the default app for PDF files" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6", "1.6.s"],
+      "units": ["12.2.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.9",
+        "title": "Apps Settings",
+        "quote": "",
+        "find": "app should act as the default"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 12.0 Q23" }
+    },
+    {
+      "id": "c2-u12-q060",
+      "stem": "A PC takes minutes to settle down after each sign-in, because six apps that the user needs only now and then open by themselves. Which of the following would BEST fix this?",
+      "choices": [
+        { "id": "a", "text": "Uninstalling the six apps on the Apps page" },
+        { "id": "b", "text": "Turning on Fast Startup in Power Options" },
+        { "id": "c", "text": "Turning off startup for the six apps on the Apps page" },
+        { "id": "d", "text": "Blocking the six apps in Windows Defender Firewall" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.s"],
+      "units": ["12.2.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.9",
+        "title": "Apps Settings",
+        "quote": "",
+        "find": "manage which apps run at startup"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Harder Q53" }
+    },
+    {
+      "id": "c2-u12-q061",
+      "stem": "A student is playing a 3-D racing game while a long video export runs in the background, and then turns on game mode. Which of the following is the MOST likely effect of this change?",
+      "choices": [
+        { "id": "a", "text": "The game will run at a lower frame rate" },
+        { "id": "b", "text": "The export will get most of the PC's resources" },
+        { "id": "c", "text": "The game will pause until the export ends" },
+        { "id": "d", "text": "The export will take longer to finish" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6", "1.6.x"],
+      "units": ["12.2.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.9",
+        "title": "Apps Settings",
+        "quote": "",
+        "find": "dedicates resources to supporting the 3-D"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 414" }
+    },
+    {
+      "id": "c2-u12-q062",
+      "stem": "On a PC that cannot open any website, a technician opens Network and Sharing Center in Control Panel. Which of the following does this applet show?",
+      "choices": [
+        { "id": "a", "text": "Whether the PC is connected to a network" },
+        { "id": "b", "text": "Which programs the firewall is blocking" },
+        { "id": "c", "text": "Which driver the network adapter is using" },
+        { "id": "d", "text": "Which risky web content is allowed to run" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6", "1.6.d"],
+      "units": ["12.2.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.10",
+        "title": "Network Settings",
+        "quote": "",
+        "find": "Control Panel applet that shows status"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Q57" }
+    },
+    {
+      "id": "c2-u12-q063",
+      "stem": "A new inventory program runs on a warehouse PC, but no other PC on the network can connect to it, even though they can all open the PC's shared folders. Which of the following is MOST likely the reason?",
+      "choices": [
+        { "id": "a", "text": "The program needs Remote Desktop to be turned on" },
+        { "id": "b", "text": "Windows Defender Firewall is blocking the program" },
+        { "id": "c", "text": "The PC's network adapter has no IP address" },
+        { "id": "d", "text": "Internet Options is limiting active content" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6", "1.6.f"],
+      "units": ["12.2.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.10",
+        "title": "Network Settings",
+        "quote": "",
+        "find": "determines which processes, protocols, and hosts"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 316" }
+    },
+    {
+      "id": "c2-u12-q064",
+      "stem": "A user turns on Windows Defender Firewall and thinks that it will stop every kind of attack on the PC. Which of the following would it miss?",
+      "choices": [
+        { "id": "a", "text": "A virus on a flash drive that the user plugs in" },
+        { "id": "b", "text": "A stranger's laptop that tries to open a connection" },
+        { "id": "c", "text": "An outside computer that uses a blocked protocol" },
+        { "id": "d", "text": "A PC on the same Wi-Fi that sends unwanted data" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6", "1.6.f"],
+      "units": ["12.2.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.10",
+        "title": "Network Settings",
+        "quote": "",
+        "find": "with the local computer over the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 317" }
+    },
+    {
+      "id": "c2-u12-q065",
+      "stem": "The network team assigns a new IP address to one PC's wired adapter. Where in Windows should a technician enter it?",
+      "choices": [
+        { "id": "a", "text": "In the adapter's properties in Network and Internet" },
+        { "id": "b", "text": "In the adapter's driver settings in Device Manager" },
+        { "id": "c", "text": "In the list of allowed programs in Windows Defender Firewall" },
+        { "id": "d", "text": "In the list of trusted sites in Internet Options" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6", "1.6.w"],
+      "units": ["12.2.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.10",
+        "title": "Network Settings",
+        "quote": "",
+        "find": "IP address properties of each adapter"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 12.0 Q30" }
+    },
+    {
+      "id": "c2-u12-q066",
+      "stem": "A trainee has to stop a service that runs in the background but finds only basic options in the Settings app and most of Control Panel. Which of the following should the trainee open in Control Panel?",
+      "choices": [
+        { "id": "a", "text": "Programs and Features" },
+        { "id": "b", "text": "Device Manager" },
+        { "id": "c", "text": "Administrative Tools" },
+        { "id": "d", "text": "Power Options" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.l"],
+      "units": ["12.2.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.11",
+        "title": "Administrative Tools",
+        "quote": "",
+        "find": "links to a folder of shortcuts"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 342" }
+    },
+    {
+      "id": "c2-u12-q067",
+      "stem": "A payroll program closes by itself about once a day, and the user never has time to read the error message. Which of the following should a technician check to learn what went wrong?",
+      "choices": [
+        { "id": "a", "text": "The tasks in Task Scheduler" },
+        { "id": "b", "text": "The application log in Event Viewer" },
+        { "id": "c", "text": "The load figures in Performance Monitor" },
+        { "id": "d", "text": "The list in Programs and Features" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6", "1.6.l"],
+      "units": ["12.2.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.11",
+        "title": "Administrative Tools",
+        "quote": "",
+        "find": "Review system, security, and application logs"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 12.0 Q19" }
+    },
+    {
+      "id": "c2-u12-q068",
+      "stem": "A PC slows down at some point each night, when nobody is there to see it. Which of the following should a technician use to keep a record of the processor's load until morning?",
+      "choices": [
+        { "id": "a", "text": "Event Viewer" },
+        { "id": "b", "text": "Registry Editor" },
+        { "id": "c", "text": "Disk Cleanup" },
+        { "id": "d", "text": "Performance Monitor" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6", "1.6.l"],
+      "units": ["12.2.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.2.11",
+        "title": "Administrative Tools",
+        "quote": "",
+        "find": "View and log"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 340" }
+    },
+    {
+      "id": "c2-u12-q069",
+      "stem": "A new photo editing application runs very slowly on a user's older PC, although the PC's other programs run as well as ever. Which of the following should a technician check FIRST?",
+      "choices": [
+        { "id": "a", "text": "The application's license terms" },
+        { "id": "b", "text": "The application's install folder" },
+        { "id": "c", "text": "The application's system requirements" },
+        { "id": "d", "text": "The application's digital signature" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.1",
+        "title": "System Requirements for Applications",
+        "quote": "",
+        "find": "refers to the PC specification required"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 659" }
+    },
+    {
+      "id": "c2-u12-q070",
+      "stem": "A user's PC has a six-core 64-bit CPU, 16 GB of RAM, 250 GB of free storage, and integrated graphics. Which of the following must be upgraded for the PC to meet the application's system requirements shown?",
+      "exhibit": { "type": "text", "text": "SYSTEM REQUIREMENTS\nCPU: 64-bit, 4 cores\nRAM: 32 GB\nStorage: 90 GB free\nGraphics: integrated" },
+      "choices": [
+        { "id": "a", "text": "CPU" },
+        { "id": "b", "text": "Graphics" },
+        { "id": "c", "text": "Storage" },
+        { "id": "d", "text": "RAM" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.1",
+        "title": "System Requirements for Applications",
+        "quote": "",
+        "find": "may also be a specific RAM"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 12.0 Q32" }
+    },
+    {
+      "id": "c2-u12-q071",
+      "stem": "An office plans to buy an application that needs hardware-assisted virtualization, and a technician must find out which of its PCs can run it. Which of the following should the technician look up for each PC?",
+      "choices": [
+        { "id": "a", "text": "The model of its CPU" },
+        { "id": "b", "text": "The amount of its RAM" },
+        { "id": "c", "text": "The version of its TPM" },
+        { "id": "d", "text": "The speed of its network adapter" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.1",
+        "title": "System Requirements for Applications",
+        "quote": "",
+        "find": "also require a particular CPU feature"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 675" }
+    },
+    {
+      "id": "c2-u12-q072",
+      "stem": "A PC has exactly the RAM that a mapping application requires, and the application runs well until the user also opens a browser and a spreadsheet. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "The RAM requirement counts every program that is open" },
+        { "id": "b", "text": "The RAM requirement is for free space on the drive" },
+        { "id": "c", "text": "The RAM requirement is for video RAM, a separate memory" },
+        { "id": "d", "text": "The RAM requirement assumes that nothing else is open" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.1",
+        "title": "System Requirements for Applications",
+        "quote": "",
+        "find": "This will generally assume that no"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 672" }
+    },
+    {
+      "id": "c2-u12-q073",
+      "stem": "A technician installs an application that requires 60 GB of storage on a PC with 65 GB free, and two weeks later the PC's drive is full. Which of the following did the technician MOST likely fail to plan for?",
+      "choices": [
+        { "id": "a", "text": "The files that the application would create" },
+        { "id": "b", "text": "The program files that setup would install" },
+        { "id": "c", "text": "The RAM that other open programs would need" },
+        { "id": "d", "text": "The video RAM that the application would need" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.1",
+        "title": "System Requirements for Applications",
+        "quote": "",
+        "find": "provision space for additional file creation"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 680" }
+    },
+    {
+      "id": "c2-u12-q074",
+      "stem": "A museum's budget covers a dedicated graphics card in only one of its four new PCs. Which of the following PCs should get it?",
+      "choices": [
+        { "id": "a", "text": "The one that prints visitors' tickets" },
+        { "id": "b", "text": "The one that shows a slide show of photos" },
+        { "id": "c", "text": "The one that runs a 3-D flying game" },
+        { "id": "d", "text": "The one that opens the museum's web page" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.1",
+        "title": "System Requirements for Applications",
+        "quote": "",
+        "find": "is likely to require a dedicated"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 667" }
+    },
+    {
+      "id": "c2-u12-q075",
+      "stem": "A technician doubles the RAM in a PC that has a dedicated graphics card, but a 3-D design application still warns of too little video RAM (VRAM). Why did the added RAM make no difference?",
+      "choices": [
+        { "id": "a", "text": "The VRAM is part of the CPU, which is still the same" },
+        { "id": "b", "text": "The VRAM is space that the graphics card uses on the drive" },
+        { "id": "c", "text": "The VRAM is set only when the application is installed" },
+        { "id": "d", "text": "The VRAM is on the graphics card, apart from system RAM" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.1",
+        "title": "System Requirements for Applications",
+        "quote": "",
+        "find": "separate from the general system RAM"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 12.0 Q37" }
+    },
+    {
+      "id": "c2-u12-q076",
+      "stem": "A clinic's new records application requires an external hardware token at every sign-in. Which of the following could the clinic give its staff to meet this requirement?",
+      "choices": [
+        { "id": "a", "text": "Keyboards that scan each user's fingerprint" },
+        { "id": "b", "text": "Smart cards that identify each user" },
+        { "id": "c", "text": "Paper cards that show each user's PIN" },
+        { "id": "d", "text": "USB devices that store each user's sign-in data" },
+        { "id": "e", "text": "USB drives that store the application's setup file" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.1",
+        "title": "System Requirements for Applications",
+        "quote": "",
+        "find": "hardware token is a smart card"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 676" }
+    },
+    {
+      "id": "c2-u12-q077",
+      "stem": "A payroll application's requirements call for a smart card for every user, and an office manager asks what the cards are for. Which of the following is the BEST answer?",
+      "choices": [
+        { "id": "a", "text": "They are all that a user needs to sign in" },
+        { "id": "b", "text": "They make signing in safer than a password alone" },
+        { "id": "c", "text": "They prove who published the application" },
+        { "id": "d", "text": "They limit how many PCs can run the application" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.1",
+        "title": "System Requirements for Applications",
+        "quote": "",
+        "find": "using a more secure authentication"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 678" }
+    },
+    {
+      "id": "c2-u12-q078",
+      "stem": "An employee loses the hardware token used to sign in to a company's banking application. Which of the following would MOST likely keep a person who finds it from signing in?",
+      "choices": [
+        { "id": "a", "text": "The license assigned to the employee" },
+        { "id": "b", "text": "The cryptographic data stored on the token" },
+        { "id": "c", "text": "The digital signature on the installer" },
+        { "id": "d", "text": "The PIN that must be supplied with the token" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.1",
+        "title": "System Requirements for Applications",
+        "quote": "",
+        "find": "supply a password, PIN, or fingerprint"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 679" }
+    },
+    {
+      "id": "c2-u12-q079",
+      "stem": "An application that needs hardware-assisted virtualization runs on two PCs of the same model, but on a third PC of that model it reports that the feature is missing. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The third PC has too little RAM for the feature" },
+        { "id": "b", "text": "The feature is disabled in the third PC's system setup" },
+        { "id": "c", "text": "The third PC has no dedicated graphics card" },
+        { "id": "d", "text": "The application was made for another operating system" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.1",
+        "title": "System Requirements for Applications",
+        "quote": "",
+        "find": "check the system setup program to"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Harder Q75" }
+    },
+    {
+      "id": "c2-u12-q080",
+      "stem": "A bus company's PCs have 32-bit CPUs and run 32-bit Windows, and the next version of its scheduling application will come only as 64-bit software. Which of the following must change before the PCs can run that version?",
+      "choices": [
+        { "id": "a", "text": "Only the CPUs" },
+        { "id": "b", "text": "Only Windows" },
+        { "id": "c", "text": "Both the CPUs and Windows" },
+        { "id": "d", "text": "Neither the CPUs nor Windows" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.2",
+        "title": "OS Requirements for Applications",
+        "quote": "",
+        "find": "the OS must also both be"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 12.0 Q38" }
+    },
+    {
+      "id": "c2-u12-q081",
+      "stem": "A vendor offers its scanning tool in a 32-bit version and a 64-bit version. Which of them should a technician install on a PC that has a 64-bit CPU and a 32-bit edition of Windows?",
+      "choices": [
+        { "id": "a", "text": "The 32-bit version, because Windows is 32-bit" },
+        { "id": "b", "text": "The 64-bit version, because the CPU is 64-bit" },
+        { "id": "c", "text": "Either version, because WOW64 can run both" },
+        { "id": "d", "text": "Neither version, because the CPU and Windows differ" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.2",
+        "title": "OS Requirements for Applications",
+        "quote": "",
+        "find": "can be installed under either a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 666" }
+    },
+    {
+      "id": "c2-u12-q082",
+      "stem": "A library's new PCs run 64-bit Windows, but its catalog application comes only in a 32-bit version. What will MOST likely happen when a technician tries to install and use the application on a new PC?",
+      "choices": [
+        { "id": "a", "text": "It will be turned into a 64-bit application" },
+        { "id": "b", "text": "It will run in an environment called WOW64" },
+        { "id": "c", "text": "It will be refused, because Windows is 64-bit" },
+        { "id": "d", "text": "It will open only for users who are administrators" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.2",
+        "title": "OS Requirements for Applications",
+        "quote": "",
+        "find": "Windows, they run within a special"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 12.0 Q33" }
+    },
+    {
+      "id": "c2-u12-q083",
+      "stem": "An office's PCs all run 64-bit Windows, but some have the 32-bit version of an application and others have the 64-bit version. Which of the following would MOST likely show a technician which version is on a PC?",
+      "choices": [
+        { "id": "a", "text": "The type of setup file that it came in" },
+        { "id": "b", "text": "The folder that it was installed in" },
+        { "id": "c", "text": "The publisher that signed it" },
+        { "id": "d", "text": "The users who can open it" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.2",
+        "title": "OS Requirements for Applications",
+        "quote": "",
+        "find": "installed to the Program Files (x86)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 664" }
+    },
+    {
+      "id": "c2-u12-q084",
+      "stem": "An office upgrades its PCs to a new version of Windows, and its ten-year-old invoice program then warns that it is not supported on them. Which of the following is MOST likely to fix this?",
+      "choices": [
+        { "id": "a", "text": "Installing more RAM in each PC" },
+        { "id": "b", "text": "Installing the old version of the program again" },
+        { "id": "c", "text": "Installing the program with an administrator account" },
+        { "id": "d", "text": "Installing a newer version of the program" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.2",
+        "title": "OS Requirements for Applications",
+        "quote": "",
+        "find": "need to be upgraded to version"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 12.3 slide 10" }
+    },
+    {
+      "id": "c2-u12-q085",
+      "stem": "A bowling league's old score program runs badly on a new version of Windows, and its maker has gone out of business. Where should a technician look for settings that may help the program run?",
+      "choices": [
+        { "id": "a", "text": "On the General tab of File Explorer Options" },
+        { "id": "b", "text": "On the Compatibility tab of its .exe file's Properties" },
+        { "id": "c", "text": "On the Security tab of Internet Options" },
+        { "id": "d", "text": "On the startup list of the Apps page" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.2",
+        "title": "OS Requirements for Applications",
+        "quote": "",
+        "find": "Then select the Compatibility tab"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Review 12.0 slide 64" }
+    },
+    {
+      "id": "c2-u12-q086",
+      "stem": "A folder holds one scanner program's setup files for several operating systems, and a technician wants to keep only the ones for Windows. Which of the following files should the technician delete?",
+      "choices": [
+        { "id": "a", "text": "scanner.dmg" },
+        { "id": "b", "text": "scanner.exe" },
+        { "id": "c", "text": "scanner.pkg" },
+        { "id": "d", "text": "scanner.msi" },
+        { "id": "e", "text": "scanner.rpm" }
+      ],
+      "answer": ["a", "c", "e"],
+      "objectives": ["1.10", "1.10.b"],
+      "units": ["12.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.3",
+        "title": "Distribution Methods",
+        "quote": "",
+        "find": "these use either .EXE or .MSI"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 661" }
+    },
+    {
+      "id": "c2-u12-q087",
+      "stem": "A user downloads an installer from a file-sharing site and says that it must be safe because a well-known vendor made it. Which of the following is the BEST reason to check the file anyway?",
+      "choices": [
+        { "id": "a", "text": "The vendor may have released a newer version" },
+        { "id": "b", "text": "Someone may have changed this copy of the file" },
+        { "id": "c", "text": "The license may allow only one installation" },
+        { "id": "d", "text": "The file may be too large for the PC's drive" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.10", "1.10.b"],
+      "units": ["12.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.3",
+        "title": "Distribution Methods",
+        "quote": "",
+        "find": "verify the authenticity and integrity of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 12.0 Q35" }
+    },
+    {
+      "id": "c2-u12-q088",
+      "stem": "A technician confirms that a downloaded installer really comes from its publisher and has not been altered. Which of the following should the technician do NEXT, before running the installer?",
+      "choices": [
+        { "id": "a", "text": "Give it a digital signature" },
+        { "id": "b", "text": "Mount it as a drive" },
+        { "id": "c", "text": "Scan it for malware" },
+        { "id": "d", "text": "Move it to Program Files" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.10", "1.10.b"],
+      "units": ["12.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.3",
+        "title": "Distribution Methods",
+        "quote": "",
+        "find": "and to scan it for malware"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 687" }
+    },
+    {
+      "id": "c2-u12-q089",
+      "stem": "A vendor gives customers its database application as a mountable ISO file rather than a single .EXE or .MSI setup file. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "The application runs without being installed" },
+        { "id": "b", "text": "The application runs on any operating system" },
+        { "id": "c", "text": "The application can be used by only one person" },
+        { "id": "d", "text": "The application has many parts and large files" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.10", "1.10.b"],
+      "units": ["12.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.3",
+        "title": "Distribution Methods",
+        "quote": "",
+        "find": "many separate components and large file"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 685" }
+    },
+    {
+      "id": "c2-u12-q090",
+      "stem": "A technician has downloaded an ISO file, which holds everything on an application's installation disc, to a Windows PC. Which of the following should the technician do to open the setup file inside it?",
+      "choices": [
+        { "id": "a", "text": "Right-click the ISO file, and select Mount" },
+        { "id": "b", "text": "Right-click the ISO file, and select Properties" },
+        { "id": "c", "text": "Copy the ISO file to the Program Files folder" },
+        { "id": "d", "text": "Change the ISO file's extension to .EXE" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.10", "1.10.b"],
+      "units": ["12.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.3",
+        "title": "Distribution Methods",
+        "quote": "",
+        "find": "an ISO file and select"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 683" }
+    },
+    {
+      "id": "c2-u12-q091",
+      "stem": "A forest ranger's PC has no network or Internet connection, and it needs one new mapping application. Which of the following is the BEST way to deliver the application?",
+      "choices": [
+        { "id": "a", "text": "An ISO file in a shared network folder" },
+        { "id": "b", "text": "A download from the vendor's website" },
+        { "id": "c", "text": "A USB thumb drive with the setup file" },
+        { "id": "d", "text": "A system image pushed from a server" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.10", "1.10.b"],
+      "units": ["12.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.3",
+        "title": "Distribution Methods",
+        "quote": "",
+        "find": "distributed on physical media, such as"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Review 12.0 slide 65" }
+    },
+    {
+      "id": "c2-u12-q092",
+      "stem": "A technician downloads a Linux package, makes a hash of it, and compares the values shown. Which of the following should the technician do NEXT?",
+      "exhibit": { "type": "text", "text": "HASH CHECK\nMaintainer's value:\n  8f3a 6c02 e91b 44d7\nMy package's value:\n  c41d 07be 5a92 f0e6" },
+      "choices": [
+        { "id": "a", "text": "Install the package, because both values are the same length" },
+        { "id": "b", "text": "Compile the package, because it is for another distribution" },
+        { "id": "c", "text": "Sign the package, because its maintainer did not" },
+        { "id": "d", "text": "Discard the package, because it differs from the original" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.10", "1.10.b"],
+      "units": ["12.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.3",
+        "title": "Distribution Methods",
+        "quote": "",
+        "find": "compare it to the value published"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Harder Q90" }
+    },
+    {
+      "id": "c2-u12-q093",
+      "stem": "A call center must set up 90 new PCs with the same copy of Windows, the same settings, and the same nine applications. Which of the following would put all of this on each PC as one unit?",
+      "choices": [
+        { "id": "a", "text": "Deploying a system image over the network" },
+        { "id": "b", "text": "Installing from a Group Policy Object (GPO)" },
+        { "id": "c", "text": "Mounting an ISO file of a setup disc" },
+        { "id": "d", "text": "Signing in to an app store" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.10", "1.10.b"],
+      "units": ["12.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.3",
+        "title": "Distribution Methods",
+        "quote": "",
+        "find": "deploys as an entire installation unit"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Harder Q92" }
+    },
+    {
+      "id": "c2-u12-q094",
+      "stem": "A hospital turns down a vendor's paid support plan for a new patient check-in application. Which of the following will the hospital's own IT staff MOST likely have to do?",
+      "choices": [
+        { "id": "a", "text": "Publish the application's system requirements" },
+        { "id": "b", "text": "Sign the application's installer as its publisher" },
+        { "id": "c", "text": "Help users who have trouble with the application" },
+        { "id": "d", "text": "Set how many devices the application's license covers" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.10", "1.10.c"],
+      "units": ["12.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.4",
+        "title": "Other Considerations",
+        "quote": "",
+        "find": "assistance could be performed by internal"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 694" }
+    },
+    {
+      "id": "c2-u12-q095",
+      "stem": "A school district will not give its users administrator privileges, and it has no time to visit each of its 900 domain PCs. Which of the following would BEST get a new application onto all of them?",
+      "choices": [
+        { "id": "a", "text": "An email to every user with the setup file attached" },
+        { "id": "b", "text": "A web page that users download the setup file from" },
+        { "id": "c", "text": "A shared folder that users run the setup file from" },
+        { "id": "d", "text": "A Group Policy Object that installs from a shared folder" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.10", "1.10.c"],
+      "units": ["12.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.4",
+        "title": "Other Considerations",
+        "quote": "",
+        "find": "remotely install an application from a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 689" }
+    },
+    {
+      "id": "c2-u12-q096",
+      "stem": "At 10:00 a.m., an IT team begins to push a large application to every PC in an office, and soon web pages and shared files open slowly for everyone. Which of the following should the team change?",
+      "choices": [
+        { "id": "a", "text": "The time of day when it pushes applications" },
+        { "id": "b", "text": "The folder that the application installs to" },
+        { "id": "c", "text": "The type of setup file that it pushes" },
+        { "id": "d", "text": "The number of users that the license covers" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.10", "1.10.c"],
+      "units": ["12.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.4",
+        "title": "Other Considerations",
+        "quote": "",
+        "find": "overnight or on weekends to prevent"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 12.0 Q31" }
+    },
+    {
+      "id": "c2-u12-q097",
+      "stem": "A hotel wants to install a new booking application, but the owner fears that it could be a Trojan horse that steals guest data. Which of the following questions should a technician ask to deal with this fear?",
+      "choices": [
+        { "id": "a", "text": "How much network bandwidth does it use?" },
+        { "id": "b", "text": "How many devices does its license cover?" },
+        { "id": "c", "text": "Is it signed by a publisher that we trust?" },
+        { "id": "d", "text": "Is it sold for both Windows and macOS?" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.10", "1.10.c"],
+      "units": ["12.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.4",
+        "title": "Other Considerations",
+        "quote": "",
+        "find": "is only installed from trusted sources"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 691" }
+    },
+    {
+      "id": "c2-u12-q098",
+      "stem": "An IT team pushes a new application to 300 PCs, and the next morning it makes the time clock program on every one of them crash. Which of the following would MOST likely have prevented this?",
+      "choices": [
+        { "id": "a", "text": "Buying a license for each PC" },
+        { "id": "b", "text": "Testing the application in a lab" },
+        { "id": "c", "text": "Pushing the application on a weekend" },
+        { "id": "d", "text": "Checking the installer's digital signature" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.10", "1.10.c"],
+      "units": ["12.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.4",
+        "title": "Other Considerations",
+        "quote": "",
+        "find": "should be tested in a lab"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 673" }
+    },
+    {
+      "id": "c2-u12-q099",
+      "stem": "A firm's license covers a drafting application on 20 devices, but a manager has put it on 26, and it runs well on all of them. Which of the following is the BEST reason to stop this?",
+      "choices": [
+        { "id": "a", "text": "The firm could install a Trojan horse by mistake" },
+        { "id": "b", "text": "The firm could face fines and legal action" },
+        { "id": "c", "text": "The PCs could run short of memory" },
+        { "id": "d", "text": "The application could clash with other programs" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.10", "1.10.c"],
+      "units": ["12.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.4",
+        "title": "Other Considerations",
+        "quote": "",
+        "find": "Installing unlicensed software exposes a company"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 12.3 slide 18" }
+    },
+    {
+      "id": "c2-u12-q100",
+      "stem": "A resort runs its front desk on a complex booking application, and it hires new desk clerks every summer. Which of the following will the resort MOST likely have to pay for again each year?",
+      "choices": [
+        { "id": "a", "text": "Lab testing" },
+        { "id": "b", "text": "Hardware upgrades" },
+        { "id": "c", "text": "User training" },
+        { "id": "d", "text": "Network deployment" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.10", "1.10.c"],
+      "units": ["12.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.4",
+        "title": "Other Considerations",
+        "quote": "",
+        "find": "new employees require initial training"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Review 12.0 slide 66" }
+    },
+    {
+      "id": "c2-u12-q101",
+      "stem": "A worm spreads through a company's network by using a flaw in an application that was installed last week, and the flaw had been public for months. Where could the IT team have learned of the flaw before the installation?",
+      "choices": [
+        { "id": "a", "text": "In the vendor's security advisories" },
+        { "id": "b", "text": "In the installer's digital signature" },
+        { "id": "c", "text": "In the installer's published hash" },
+        { "id": "d", "text": "In the vendor's system requirements" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.10", "1.10.c"],
+      "units": ["12.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.3.4",
+        "title": "Other Considerations",
+        "quote": "",
+        "find": "Research any security advisories associated with"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 12.3 slide 22" }
+    },
+    {
+      "id": "c2-u12-q102",
+      "stem": "A factory's email runs on a server in its own building, and its Internet connection fails several times a week. Which of the following should worry the factory MOST about a move to cloud-based email?",
+      "choices": [
+        { "id": "a", "text": "Staff would have to read email on one assigned PC" },
+        { "id": "b", "text": "Staff would have to give up their email folders" },
+        { "id": "c", "text": "Staff would have to run a second email server" },
+        { "id": "d", "text": "Staff would have to do without email in each outage" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.11", "1.11.a"],
+      "units": ["12.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.1",
+        "title": "Email Systems",
+        "quote": "",
+        "find": "as long as they have an"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 12.0 Q42" }
+    },
+    {
+      "id": "c2-u12-q103",
+      "stem": "On an office PC, an employee sorts a year of messages into folders in the company's cloud-based email. Which of the following will the employee MOST likely see after signing in to the same account on a new phone?",
+      "choices": [
+        { "id": "a", "text": "The same messages, but no folders" },
+        { "id": "b", "text": "The same messages, in the same folders" },
+        { "id": "c", "text": "Only messages that arrive from now on" },
+        { "id": "d", "text": "Only messages that are sent from the phone" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.11", "1.11.a"],
+      "units": ["12.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.1",
+        "title": "Email Systems",
+        "quote": "",
+        "find": "syncs the email and folders across"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 702" }
+    },
+    {
+      "id": "c2-u12-q104",
+      "stem": "An architect's laptop bag is stolen on the way to a client's office, and the only copy of the drawings was on the laptop. Which of the following would have let the architect open the drawings on the client's PC?",
+      "choices": [
+        { "id": "a", "text": "Keeping them in cloud storage" },
+        { "id": "b", "text": "Keeping them in an encrypted folder" },
+        { "id": "c", "text": "Keeping them on a flash drive in the bag" },
+        { "id": "d", "text": "Keeping them on the laptop's second drive" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.11", "1.11.b"],
+      "units": ["12.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.2",
+        "title": "Storage",
+        "quote": "",
+        "find": "any device with internet access is"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 12.0 Q49" }
+    },
+    {
+      "id": "c2-u12-q105",
+      "stem": "A photographer keeps a folder of wedding photos in cloud storage, and a client in another country needs them today. Which of the following is the BEST way to get the photos to the client?",
+      "choices": [
+        { "id": "a", "text": "Mail the client the folder on a flash drive" },
+        { "id": "b", "text": "Show the client the photos in a video call" },
+        { "id": "c", "text": "Share the folder with the client" },
+        { "id": "d", "text": "Give the client the password to the account" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.11", "1.11.b"],
+      "units": ["12.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.2",
+        "title": "Storage",
+        "quote": "",
+        "find": "the ease of sharing and accessing"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 12.0 Q44" }
+    },
+    {
+      "id": "c2-u12-q106",
+      "stem": "A laptop has a Work folder that must stay up to date in the company's cloud storage, and a Family folder that the company does not allow there. Which of the following should a technician do on the laptop?",
+      "choices": [
+        { "id": "a", "text": "Synchronize both folders, then delete Family from the cloud" },
+        { "id": "b", "text": "Synchronize both folders, but pause when Family changes" },
+        { "id": "c", "text": "Select only the Work folder to be synchronized" },
+        { "id": "d", "text": "Put the Family folder inside the Work folder" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.11", "1.11.b"],
+      "units": ["12.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.2",
+        "title": "Storage",
+        "quote": "",
+        "find": "select certain files and folders from"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 706" }
+    },
+    {
+      "id": "c2-u12-q107",
+      "stem": "For which of the following users would it help MOST to pause cloud storage synchronization for a day?",
+      "choices": [
+        { "id": "a", "text": "One who is online through a phone with little data left" },
+        { "id": "b", "text": "One whose coworkers are waiting for changed files" },
+        { "id": "c", "text": "One who has just joined a fast office network" },
+        { "id": "d", "text": "One who edits the same files on a PC and a tablet" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.11", "1.11.b"],
+      "units": ["12.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.2",
+        "title": "Storage",
+        "quote": "",
+        "find": "helpful when utilizing a metered connection"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 708" }
+    },
+    {
+      "id": "c2-u12-q108",
+      "stem": "Before replacing a user's laptop, a technician opens its OneDrive folder in File Explorer and sees a green check mark next to every file. Which of the following does this tell the technician?",
+      "choices": [
+        { "id": "a", "text": "The files have been scanned for malware" },
+        { "id": "b", "text": "The files are synchronized to the cloud" },
+        { "id": "c", "text": "The files are shared with other users" },
+        { "id": "d", "text": "The files are waiting to be uploaded" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.11", "1.11.b"],
+      "units": ["12.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.2",
+        "title": "Storage",
+        "quote": "",
+        "find": "showing the files are synchronized to"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Harder Q116" }
+    },
+    {
+      "id": "c2-u12-q109",
+      "stem": "A sales team keeps its price list in a spreadsheet on one PC, and people wait in line to update it before each meeting. Which of the following would let them all update the same list at once?",
+      "choices": [
+        { "id": "a", "text": "Emailing each person a copy of the list" },
+        { "id": "b", "text": "Installing the spreadsheet application on every PC" },
+        { "id": "c", "text": "Showing the PC's screen in a video call" },
+        { "id": "d", "text": "Opening the list in a cloud-based collaboration tool" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.11", "1.11.c"],
+      "units": ["12.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.3",
+        "title": "Collaboration Tools",
+        "quote": "",
+        "find": "users across the globe can edit"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 12.0 Q46" }
+    },
+    {
+      "id": "c2-u12-q110",
+      "stem": "A company in Ohio is hiring in Spain, and the manager wants to hear each applicant's answers and watch how the applicant gives them. Which of the following BEST fits this need?",
+      "choices": [
+        { "id": "a", "text": "Videoconferencing" },
+        { "id": "b", "text": "Instant messaging" },
+        { "id": "c", "text": "Cloud storage" },
+        { "id": "d", "text": "Cloud-based email" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.11", "1.11.c"],
+      "units": ["12.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.3",
+        "title": "Collaboration Tools",
+        "quote": "",
+        "find": "connect via video and audio calls"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 718" }
+    },
+    {
+      "id": "c2-u12-q111",
+      "stem": "A user who edits documents in the web version of an application cannot find a layout feature that the application's manual describes. Which of the following should the user try FIRST?",
+      "choices": [
+        { "id": "a", "text": "Opening the document in another web browser" },
+        { "id": "b", "text": "Opening the document in the desktop version" },
+        { "id": "c", "text": "Restoring an older version of the document" },
+        { "id": "d", "text": "Pausing synchronization of the document" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.11", "1.11.c"],
+      "units": ["12.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.3",
+        "title": "Collaboration Tools",
+        "quote": "",
+        "find": "is available on the desktop version"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 716" }
+    },
+    {
+      "id": "c2-u12-q112",
+      "stem": "A shop's managers fill each other's inboxes with one-line questions, such as whether the van is back yet, and often wait an hour for a reply. Which of the following would BEST handle these questions?",
+      "choices": [
+        { "id": "a", "text": "A shared spreadsheet" },
+        { "id": "b", "text": "Videoconferencing" },
+        { "id": "c", "text": "Instant messaging" },
+        { "id": "d", "text": "A cloud storage folder" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.11", "1.11.c"],
+      "units": ["12.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.3",
+        "title": "Collaboration Tools",
+        "quote": "",
+        "find": "instant message users when asking questions"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 12.4 slide 11" }
+    },
+    {
+      "id": "c2-u12-q113",
+      "stem": "A musician buys a recording application with a single-installation, single-user license and puts it on a studio PC. Which of the following would MOST likely violate the license?",
+      "choices": [
+        { "id": "a", "text": "Installing the vendor's updates" },
+        { "id": "b", "text": "Using it on the studio PC to record a bandmate's songs" },
+        { "id": "c", "text": "Saving the recordings in cloud storage" },
+        { "id": "d", "text": "Putting a copy on a bandmate's laptop" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.11", "1.11.e"],
+      "units": ["12.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.4",
+        "title": "User Licensing",
+        "quote": "",
+        "find": "authorized to install it on one"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 734" }
+    },
+    {
+      "id": "c2-u12-q114",
+      "stem": "Three clerks take turns at one desk PC, and all of them use a drawing application that the office bought with a single-user license. Which of the following should the office do?",
+      "choices": [
+        { "id": "a", "text": "Do nothing, because the license covers the PC" },
+        { "id": "b", "text": "Buy two more licenses, so that each clerk has one" },
+        { "id": "c", "text": "Install the application on two more PCs" },
+        { "id": "d", "text": "Save the clerks' drawings in cloud storage" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.11", "1.11.e"],
+      "units": ["12.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.4",
+        "title": "User Licensing",
+        "quote": "",
+        "find": "multiple users to use the application"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 732" }
+    },
+    {
+      "id": "c2-u12-q115",
+      "stem": "A design studio is choosing a cloud-based application and wants to be sure that it will own the artwork that it makes with the application. Where should the studio look?",
+      "choices": [
+        { "id": "a", "text": "In the application's system requirements" },
+        { "id": "b", "text": "In the application's license terms" },
+        { "id": "c", "text": "In the application's sync settings" },
+        { "id": "d", "text": "In the admin portal's list of users" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.11", "1.11.e"],
+      "units": ["12.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.4",
+        "title": "User Licensing",
+        "quote": "",
+        "find": "some differences such as who owns"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 12.0 Q45" }
+    },
+    {
+      "id": "c2-u12-q116",
+      "stem": "An intern's account in a cloud productivity suite was given a license for email only, but the intern also needs the suite's spreadsheet application. Which of the following should an administrator do?",
+      "choices": [
+        { "id": "a", "text": "Change the intern's license in the admin portal" },
+        { "id": "b", "text": "Let the intern use a coworker's license" },
+        { "id": "c", "text": "Open the suite in a different web browser" },
+        { "id": "d", "text": "Turn on file synchronization for the intern" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.11", "1.11.e"],
+      "units": ["12.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.4",
+        "title": "User Licensing",
+        "quote": "",
+        "find": "should be corrected by changing the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 733" }
+    },
+    {
+      "id": "c2-u12-q117",
+      "stem": "A design application is sold with either an individual license for personal use or a business license. Which of the following should a bakery's owner buy to make the bakery's ads, if nobody else will use the application?",
+      "choices": [
+        { "id": "a", "text": "The business license, because the use is commercial" },
+        { "id": "b", "text": "The individual license, because there is only one user" },
+        { "id": "c", "text": "The individual license, because the business is small" },
+        { "id": "d", "text": "Either license, because the application is the same" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.11", "1.11.e"],
+      "units": ["12.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.4",
+        "title": "User Licensing",
+        "quote": "",
+        "find": "both individual licenses and also commercial"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 12.0 Harder Q124" }
+    },
+    {
+      "id": "c2-u12-q118",
+      "stem": "Hotel employees use one password on their workstations and another for the hotel's cloud applications, and the help desk spends hours each week resetting the ones that they mix up. Which of the following would BEST solve this?",
+      "choices": [
+        { "id": "a", "text": "Cloud storage synchronization" },
+        { "id": "b", "text": "A business license for each application" },
+        { "id": "c", "text": "Desktop versions of the applications" },
+        { "id": "d", "text": "Identity synchronization" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.11", "1.11.d"],
+      "units": ["12.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.5",
+        "title": "Identity Synchronization",
+        "quote": "",
+        "find": "Having a single set of credentials"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 12.0 Q48" }
+    },
+    {
+      "id": "c2-u12-q119",
+      "stem": "A company uses identity synchronization, and its Managers group can open the budget files both on the company's own servers and in the cloud. What will MOST likely happen to a user's access in the cloud after an administrator removes the user from the group on the company's own servers?",
+      "choices": [
+        { "id": "a", "text": "It will stay until the user's password changes" },
+        { "id": "b", "text": "It will stay until it is removed there separately" },
+        { "id": "c", "text": "It will be removed there too" },
+        { "id": "d", "text": "It will change to read-only access" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.11", "1.11.d"],
+      "units": ["12.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "12.4.5",
+        "title": "Identity Synchronization",
+        "quote": "",
+        "find": "maintained and the same permissions are"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 726" }
+    }
+  ]
+}

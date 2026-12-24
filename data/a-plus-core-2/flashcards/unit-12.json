@@ -1,0 +1,526 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-12", "title": "Unit 12.0 Configuring Windows", "reviewed": false },
+  "flashcards": [
+    {
+      "id": "c2-u12-f001",
+      "term": "Internet Options",
+      "definition": "The Control Panel applet for web browsing settings. Its Security tab limits the risky content that websites are allowed to run.",
+      "objectives": ["1.6", "1.6.a"],
+      "units": ["12.2.10"],
+      "reference": { "source": "certmaster", "section": "12.2.10", "title": "Network Settings" }
+    },
+    {
+      "id": "c2-u12-f002",
+      "term": "Devices and Printers",
+      "definition": "The Control Panel applet for manually adding a scanner or other hardware, with a shortcut to each connected item's settings.",
+      "objectives": ["1.6", "1.6.b"],
+      "units": ["12.2.4"],
+      "reference": { "source": "certmaster", "section": "12.2.4", "title": "Device Settings" }
+    },
+    {
+      "id": "c2-u12-f003",
+      "term": "Programs and Features (Program and Features)",
+      "definition": "The Control Panel applet for removing or changing installed desktop apps, and for turning optional parts of Windows on or off.",
+      "objectives": ["1.6", "1.6.c"],
+      "units": ["12.2.9"],
+      "reference": { "source": "certmaster", "section": "12.2.9", "title": "Apps Settings" }
+    },
+    {
+      "id": "c2-u12-f004",
+      "term": "Network and Sharing Center",
+      "definition": "The Control Panel applet that shows the status of the PC's wired and wireless connections.",
+      "objectives": ["1.6", "1.6.d"],
+      "units": ["12.2.10"],
+      "reference": { "source": "certmaster", "section": "12.2.10", "title": "Network Settings" }
+    },
+    {
+      "id": "c2-u12-f005",
+      "term": "Windows Defender Firewall",
+      "definition": "The built-in filter that decides which programs, protocols, and hosts may communicate with the PC. A Control Panel applet turns it on or off.",
+      "objectives": ["1.6", "1.6.f"],
+      "units": ["12.2.10"],
+      "reference": { "source": "certmaster", "section": "12.2.10", "title": "Network Settings" }
+    },
+    {
+      "id": "c2-u12-f006",
+      "term": "Mail (Control Panel)",
+      "definition": "The Control Panel applet for adding accounts and profiles to classic Outlook, and for managing the data files that hold its messages.",
+      "objectives": ["1.6", "1.6.g"],
+      "units": ["12.2.9"],
+      "reference": { "source": "certmaster", "section": "12.2.9", "title": "Apps Settings" }
+    },
+    {
+      "id": "c2-u12-f007",
+      "term": "Sound (Control Panel)",
+      "definition": "The Control Panel applet for choosing the microphone and the speakers or headphones, and for setting and testing their levels.",
+      "objectives": ["1.6", "1.6.h"],
+      "units": ["12.2.5"],
+      "reference": { "source": "certmaster", "section": "12.2.5", "title": "Display and Sound Settings" }
+    },
+    {
+      "id": "c2-u12-f008",
+      "term": "User Accounts (Control Panel)",
+      "definition": "The Control Panel applet that gives a person administrator rights or takes them away, and sets when Windows asks for approval before a change.",
+      "objectives": ["1.6", "1.6.i"],
+      "units": ["12.1.4"],
+      "reference": { "source": "certmaster", "section": "12.1.4", "title": "Accounts Settings" }
+    },
+    {
+      "id": "c2-u12-f009",
+      "term": "Device Manager",
+      "definition": "The console that shows each piece of hardware's driver, properties, and events, and can update a driver that is not working.",
+      "objectives": ["1.6", "1.6.j"],
+      "units": ["12.2.4"],
+      "reference": { "source": "certmaster", "section": "12.2.4", "title": "Device Settings" }
+    },
+    {
+      "id": "c2-u12-f010",
+      "term": "Indexing Options",
+      "definition": "The Control Panel applet that sets which folders Windows catalogs for fast searches, and rebuilds that catalog when searches miss files.",
+      "objectives": ["1.6", "1.6.k"],
+      "units": ["12.1.12"],
+      "reference": { "source": "certmaster", "section": "12.1.12", "title": "Indexing Options" }
+    },
+    {
+      "id": "c2-u12-f011",
+      "term": "Administrative Tools (Windows Tools)",
+      "definition": "The Control Panel item that opens a folder of shortcuts to the PC's advanced configuration consoles.",
+      "objectives": ["1.6", "1.6.l"],
+      "units": ["12.2.11"],
+      "reference": { "source": "certmaster", "section": "12.2.11", "title": "Administrative Tools" }
+    },
+    {
+      "id": "c2-u12-f012",
+      "term": "Computer Management (compmgmt.msc)",
+      "definition": "The ready-made console that puts the main snap-ins in one window: scheduled tasks, local users and groups, disks, services, and devices.",
+      "objectives": ["1.6", "1.6.l"],
+      "units": ["12.2.11"],
+      "reference": { "source": "certmaster", "section": "12.2.11", "title": "Administrative Tools" }
+    },
+    {
+      "id": "c2-u12-f013",
+      "term": "Local Security Policy (secpol.msc)",
+      "definition": "The console that holds only a PC's protection rules, such as password rules and what each user has the right to do.",
+      "objectives": ["1.6", "1.6.l"],
+      "units": ["12.2.11"],
+      "reference": { "source": "certmaster", "section": "12.2.11", "title": "Administrative Tools" }
+    },
+    {
+      "id": "c2-u12-f014",
+      "term": "Services console (services.msc)",
+      "definition": "The tool for starting, stopping, and pausing programs that run in the background.",
+      "objectives": ["1.6", "1.6.l"],
+      "units": ["12.2.11"],
+      "reference": { "source": "certmaster", "section": "12.2.11", "title": "Administrative Tools" }
+    },
+    {
+      "id": "c2-u12-f015",
+      "term": "File Explorer Options",
+      "definition": "The Control Panel applet that sets how folders and their contents are shown and opened.",
+      "objectives": ["1.6", "1.6.m"],
+      "units": ["12.1.11", "12.1.12"],
+      "reference": { "source": "certmaster", "section": "12.1.11", "title": "File Explorer Options" }
+    },
+    {
+      "id": "c2-u12-f016",
+      "term": "View hidden files",
+      "definition": "The setting that reveals items marked with an attribute that keeps them out of sight by default.",
+      "objectives": ["1.6", "1.6.m"],
+      "units": ["12.1.11"],
+      "reference": { "source": "certmaster", "section": "12.1.11", "title": "File Explorer Options" }
+    },
+    {
+      "id": "c2-u12-f017",
+      "term": "Hide extensions (Hide extensions for known file types)",
+      "definition": "The setting that keeps the end of a file name, such as .exe, out of sight so that it is not typed over when renaming.",
+      "objectives": ["1.6", "1.6.m"],
+      "units": ["12.1.11"],
+      "reference": { "source": "certmaster", "section": "12.1.11", "title": "File Explorer Options" }
+    },
+    {
+      "id": "c2-u12-f018",
+      "term": "General options (File Explorer Options)",
+      "definition": "The tab that sets whether one click or two opens an item, and whether each folder opens in the same window or a new one.",
+      "objectives": ["1.6", "1.6.m"],
+      "units": ["12.1.11"],
+      "reference": { "source": "certmaster", "section": "12.1.11", "title": "File Explorer Options" }
+    },
+    {
+      "id": "c2-u12-f019",
+      "term": "View options (File Explorer Options)",
+      "definition": "The tab that sets whether protected operating system files, file extensions, and items marked as hidden are shown.",
+      "objectives": ["1.6", "1.6.m"],
+      "units": ["12.1.11"],
+      "reference": { "source": "certmaster", "section": "12.1.11", "title": "File Explorer Options" }
+    },
+    {
+      "id": "c2-u12-f020",
+      "term": "Power Options",
+      "definition": "The Control Panel applet that controls how the PC saves energy, including when it sleeps and what its on/off button does.",
+      "objectives": ["1.6", "1.6.n"],
+      "units": ["12.2.6"],
+      "reference": { "source": "certmaster", "section": "12.2.6", "title": "Power Options" }
+    },
+    {
+      "id": "c2-u12-f021",
+      "term": "Hibernate (suspend to disk)",
+      "definition": "The state that writes what is in memory to the drive and turns the PC off, so open programs are kept with no power used.",
+      "objectives": ["1.6", "1.6.n"],
+      "units": ["12.2.6"],
+      "reference": { "source": "certmaster", "section": "12.2.6", "title": "Power Options" }
+    },
+    {
+      "id": "c2-u12-f022",
+      "term": "Power plans",
+      "definition": "Saved sets of energy settings, such as when the screen turns off and when the PC sleeps, that a user can easily switch between.",
+      "objectives": ["1.6", "1.6.n"],
+      "units": ["12.2.6"],
+      "reference": { "source": "certmaster", "section": "12.2.6", "title": "Power Options" }
+    },
+    {
+      "id": "c2-u12-f023",
+      "term": "Sleep/suspend (standby, suspend to RAM)",
+      "definition": "The low-power state that turns off most parts, such as the screen and drives, but keeps the memory powered.",
+      "objectives": ["1.6", "1.6.n"],
+      "units": ["12.2.6"],
+      "reference": { "source": "certmaster", "section": "12.2.6", "title": "Power Options" }
+    },
+    {
+      "id": "c2-u12-f024",
+      "term": "Choose what closing the lid does",
+      "definition": "The setting that tells a laptop to sleep, hibernate, shut down, or stay on when its screen is folded down.",
+      "objectives": ["1.6", "1.6.n"],
+      "units": ["12.2.6"],
+      "reference": { "source": "certmaster", "section": "12.2.6", "title": "Power Options" }
+    },
+    {
+      "id": "c2-u12-f025",
+      "term": "Fast startup",
+      "definition": "The setting that gets a PC ready to use sooner after it was shut down, with the help of a hibernation file.",
+      "objectives": ["1.6", "1.6.n"],
+      "units": ["12.2.6"],
+      "reference": { "source": "certmaster", "section": "12.2.6", "title": "Power Options" }
+    },
+    {
+      "id": "c2-u12-f026",
+      "term": "USB selective suspend",
+      "definition": "The setting that puts each plugged-in peripheral in a low-power state while it is not in use, without affecting the others.",
+      "objectives": ["1.6", "1.6.n"],
+      "units": ["12.2.6"],
+      "reference": { "source": "certmaster", "section": "12.2.6", "title": "Power Options" }
+    },
+    {
+      "id": "c2-u12-f027",
+      "term": "Ease of Access (Accessibility)",
+      "definition": "Settings for a user's vision, hearing, or movement needs, such as magnifying part of the screen or reading text aloud.",
+      "objectives": ["1.6", "1.6.o"],
+      "units": ["12.1.9"],
+      "reference": { "source": "certmaster", "section": "12.1.9", "title": "Ease of Access Settings" }
+    },
+    {
+      "id": "c2-u12-f028",
+      "term": "Time and Language (Settings)",
+      "definition": "The Settings page for the date and clock, the region, and the keyboard input method.",
+      "objectives": ["1.6", "1.6.p"],
+      "units": ["12.1.7"],
+      "reference": { "source": "certmaster", "section": "12.1.7", "title": "Desktop Settings" }
+    },
+    {
+      "id": "c2-u12-f029",
+      "term": "Update and Security (Settings)",
+      "definition": "The Windows 10 Settings page that checks for patches, pauses them for a time, and activates Windows with a product key.",
+      "objectives": ["1.6", "1.6.q"],
+      "units": ["12.2.2"],
+      "reference": { "source": "certmaster", "section": "12.2.2", "title": "Update and Security Settings" }
+    },
+    {
+      "id": "c2-u12-f030",
+      "term": "Personalization (Settings)",
+      "definition": "The Settings page for how the desktop looks: its themes, wallpaper, colors, and lock screen.",
+      "objectives": ["1.6", "1.6.r"],
+      "units": ["12.1.7", "12.1.2"],
+      "reference": { "source": "certmaster", "section": "12.1.7", "title": "Desktop Settings" }
+    },
+    {
+      "id": "c2-u12-f031",
+      "term": "Apps (Settings)",
+      "definition": "The Settings page that sets which software starts with Windows and which program opens each type of file.",
+      "objectives": ["1.6", "1.6.s"],
+      "units": ["12.2.9"],
+      "reference": { "source": "certmaster", "section": "12.2.9", "title": "Apps Settings" }
+    },
+    {
+      "id": "c2-u12-f032",
+      "term": "Privacy (Settings)",
+      "definition": "The Settings page that sets which software may use the camera, microphone, or location, and what usage data Windows collects.",
+      "objectives": ["1.6", "1.6.t"],
+      "units": ["12.1.6"],
+      "reference": { "source": "certmaster", "section": "12.1.6", "title": "Privacy Settings" }
+    },
+    {
+      "id": "c2-u12-f033",
+      "term": "System (Settings)",
+      "definition": "The Settings page for the display and Remote Desktop, with an About page that lists the PC's RAM and Windows edition. A Control Panel applet opens it too.",
+      "objectives": ["1.6", "1.6.u", "1.6.e"],
+      "units": ["12.2.1", "12.2.4"],
+      "reference": { "source": "certmaster", "section": "12.2.1", "title": "System Settings" }
+    },
+    {
+      "id": "c2-u12-f034",
+      "term": "Devices (Settings: Bluetooth & devices)",
+      "definition": "The Settings page for the mouse, keyboard, and pen. It also pairs wireless hardware and links a smartphone to the PC.",
+      "objectives": ["1.6", "1.6.v"],
+      "units": ["12.2.4"],
+      "reference": { "source": "certmaster", "section": "12.2.4", "title": "Device Settings" }
+    },
+    {
+      "id": "c2-u12-f035",
+      "term": "Network and Internet (Settings)",
+      "definition": "The Settings page for changing the IP address properties of each adapter, such as Ethernet or Wi-Fi.",
+      "objectives": ["1.6", "1.6.w"],
+      "units": ["12.2.10"],
+      "reference": { "source": "certmaster", "section": "12.2.10", "title": "Network Settings" }
+    },
+    {
+      "id": "c2-u12-f036",
+      "term": "Gaming (Settings)",
+      "definition": "The Settings page with a mode that gives the PC's resources to 3-D performance and frame rate instead of background software.",
+      "objectives": ["1.6", "1.6.x"],
+      "units": ["12.2.9"],
+      "reference": { "source": "certmaster", "section": "12.2.9", "title": "Apps Settings" }
+    },
+    {
+      "id": "c2-u12-f037",
+      "term": "Accounts (Settings)",
+      "definition": "The Settings page that sets up sign-in with a PIN or fingerprint instead of a password, and lets other people use the PC.",
+      "objectives": ["1.6", "1.6.y"],
+      "units": ["12.1.4"],
+      "reference": { "source": "certmaster", "section": "12.1.4", "title": "Accounts Settings" }
+    },
+    {
+      "id": "c2-u12-f038",
+      "term": "System requirements for applications",
+      "definition": "The hardware and OS a PC must have to run a program, as published by the program's vendor.",
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.1", "12.3.2"],
+      "reference": { "source": "certmaster", "section": "12.3.1", "title": "System Requirements for Applications" }
+    },
+    {
+      "id": "c2-u12-f039",
+      "term": "64-bit application",
+      "definition": "A program that needs both a CPU and an OS of the larger bit size. It cannot be installed on 32-bit Windows.",
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.2", "12.3.1"],
+      "reference": { "source": "certmaster", "section": "12.3.2", "title": "OS Requirements for Applications" }
+    },
+    {
+      "id": "c2-u12-f040",
+      "term": "32-bit application",
+      "definition": "A program of the smaller bit size. It can usually be installed on 64-bit Windows too.",
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.2", "12.3.1"],
+      "reference": { "source": "certmaster", "section": "12.3.2", "title": "OS Requirements for Applications" }
+    },
+    {
+      "id": "c2-u12-f041",
+      "term": "Dedicated graphics card",
+      "definition": "A separate card with its own memory for drawing the screen. Games and design software are likely to need one.",
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.1"],
+      "reference": { "source": "certmaster", "section": "12.3.1", "title": "System Requirements for Applications" }
+    },
+    {
+      "id": "c2-u12-f042",
+      "term": "Integrated graphics",
+      "definition": "Hardware that draws the screen and is built into the CPU or the motherboard chipset, not on a separate card.",
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.1"],
+      "reference": { "source": "certmaster", "section": "12.3.1", "title": "System Requirements for Applications" }
+    },
+    {
+      "id": "c2-u12-f043",
+      "term": "VRAM (video random-access memory)",
+      "definition": "The memory on a graphics card, separate from the PC's main memory. Games and design software may need a minimum amount.",
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.1"],
+      "reference": { "source": "certmaster", "section": "12.3.1", "title": "System Requirements for Applications" }
+    },
+    {
+      "id": "c2-u12-f044",
+      "term": "RAM requirements",
+      "definition": "How much memory a program needs while it runs, counted as if nothing else is open. Running more programs at once takes more.",
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.1"],
+      "reference": { "source": "certmaster", "section": "12.3.1", "title": "System Requirements for Applications" }
+    },
+    {
+      "id": "c2-u12-f045",
+      "term": "CPU (central processing unit) requirements",
+      "definition": "What a program needs from the chip that runs it: a minimum generation, clock speed, or number of cores, or a feature such as virtualization support.",
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.1"],
+      "reference": { "source": "certmaster", "section": "12.3.1", "title": "System Requirements for Applications" }
+    },
+    {
+      "id": "c2-u12-f046",
+      "term": "External hardware tokens",
+      "definition": "Smart cards or USB devices that hold cryptographic data to prove who the user is, used along with a password, PIN, or fingerprint.",
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.1"],
+      "reference": { "source": "certmaster", "section": "12.3.1", "title": "System Requirements for Applications" }
+    },
+    {
+      "id": "c2-u12-f047",
+      "term": "Storage requirements",
+      "definition": "The drive space a program takes up when installed. Leave extra room for the data, temporary files, and logs it creates.",
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.1"],
+      "reference": { "source": "certmaster", "section": "12.3.1", "title": "System Requirements for Applications" }
+    },
+    {
+      "id": "c2-u12-f048",
+      "term": "Application to OS compatibility",
+      "definition": "The system requirement that names the Windows or macOS versions a program is made for. After Windows is upgraded, an old program may need a newer version.",
+      "objectives": ["1.10", "1.10.a"],
+      "units": ["12.3.2"],
+      "reference": { "source": "certmaster", "section": "12.3.2", "title": "OS Requirements for Applications" }
+    },
+    {
+      "id": "c2-u12-f049",
+      "term": "Distribution methods",
+      "definition": "The ways to get a program onto the PCs that will use it: on a disc or USB drive, as an ISO file, as a download, or in a system image.",
+      "objectives": ["1.10", "1.10.b"],
+      "units": ["12.3.3"],
+      "reference": { "source": "certmaster", "section": "12.3.3", "title": "Distribution Methods" }
+    },
+    {
+      "id": "c2-u12-f050",
+      "term": "Physical media",
+      "definition": "A CD, DVD, or USB thumb drive that holds a program's setup file, so it can be installed without a download.",
+      "objectives": ["1.10", "1.10.b"],
+      "units": ["12.3.3"],
+      "reference": { "source": "certmaster", "section": "12.3.3", "title": "Distribution Methods" }
+    },
+    {
+      "id": "c2-u12-f051",
+      "term": "Mountable ISO file",
+      "definition": "The contents of an optical disc in a single file. Windows opens it like a real disc, with its own drive letter.",
+      "objectives": ["1.10", "1.10.b"],
+      "units": ["12.3.3"],
+      "reference": { "source": "certmaster", "section": "12.3.3", "title": "Distribution Methods" }
+    },
+    {
+      "id": "c2-u12-f052",
+      "term": "Downloadable package",
+      "definition": "A setup file from the Internet. Before installing it, check its digital signature or hash and scan it for malware.",
+      "objectives": ["1.10", "1.10.b"],
+      "units": ["12.3.3"],
+      "reference": { "source": "certmaster", "section": "12.3.3", "title": "Distribution Methods" }
+    },
+    {
+      "id": "c2-u12-f053",
+      "term": "Image deployment",
+      "definition": "Copying a whole installation, with the OS, its settings, and all its programs, over the network to many PCs as one unit.",
+      "objectives": ["1.10", "1.10.b"],
+      "units": ["12.3.3"],
+      "reference": { "source": "certmaster", "section": "12.3.3", "title": "Distribution Methods" }
+    },
+    {
+      "id": "c2-u12-f054",
+      "term": "Device impact (new applications)",
+      "definition": "How new software affects the computer it runs on: it may use more CPU and memory than expected or make the PC unstable.",
+      "objectives": ["1.10", "1.10.c"],
+      "units": ["12.3.4"],
+      "reference": { "source": "certmaster", "section": "12.3.4", "title": "Other Considerations" }
+    },
+    {
+      "id": "c2-u12-f055",
+      "term": "Network impact (new applications)",
+      "definition": "How new software affects the connections that all the PCs share, such as by using too much bandwidth.",
+      "objectives": ["1.10", "1.10.c"],
+      "units": ["12.3.4"],
+      "reference": { "source": "certmaster", "section": "12.3.4", "title": "Other Considerations" }
+    },
+    {
+      "id": "c2-u12-f056",
+      "term": "Operation impact (new applications)",
+      "definition": "How new software affects the IT staff: with hundreds of PCs, they need automated tools to deploy and update it.",
+      "objectives": ["1.10", "1.10.c"],
+      "units": ["12.3.4"],
+      "reference": { "source": "certmaster", "section": "12.3.4", "title": "Other Considerations" }
+    },
+    {
+      "id": "c2-u12-f057",
+      "term": "Business impact (new applications)",
+      "definition": "How new software affects a company's costs and legal risk, such as paying for licenses and training its users.",
+      "objectives": ["1.10", "1.10.c"],
+      "units": ["12.3.4"],
+      "reference": { "source": "certmaster", "section": "12.3.4", "title": "Other Considerations" }
+    },
+    {
+      "id": "c2-u12-f058",
+      "term": "Email systems (cloud-based)",
+      "definition": "An inbox hosted on a provider's servers instead of the company's own. It opens in any web browser and syncs across devices.",
+      "objectives": ["1.11", "1.11.a"],
+      "units": ["12.4.1"],
+      "reference": { "source": "certmaster", "section": "12.4.1", "title": "Email Systems" }
+    },
+    {
+      "id": "c2-u12-f059",
+      "term": "Storage (cloud storage)",
+      "definition": "Space on a provider's servers for documents and other files, which can be opened from any device with Internet access.",
+      "objectives": ["1.11", "1.11.b"],
+      "units": ["12.4.2"],
+      "reference": { "source": "certmaster", "section": "12.4.2", "title": "Storage" }
+    },
+    {
+      "id": "c2-u12-f060",
+      "term": "Sync/folder settings",
+      "definition": "Choices about which files on a PC have their changes copied to the cloud. The copying can be paused on a metered connection.",
+      "objectives": ["1.11", "1.11.b"],
+      "units": ["12.4.2"],
+      "reference": { "source": "certmaster", "section": "12.4.2", "title": "Storage" }
+    },
+    {
+      "id": "c2-u12-f061",
+      "term": "Collaboration tools",
+      "definition": "Cloud software for working together in real time: shared spreadsheets, presentations, and word processing, plus videoconferencing and instant messaging.",
+      "objectives": ["1.11", "1.11.c"],
+      "units": ["12.4.3"],
+      "reference": { "source": "certmaster", "section": "12.4.3", "title": "Collaboration Tools" }
+    },
+    {
+      "id": "c2-u12-f062",
+      "term": "Videoconferencing",
+      "definition": "Live calls with cameras and microphones, so people in different places can meet as if they were in the same room.",
+      "objectives": ["1.11", "1.11.c"],
+      "units": ["12.4.3"],
+      "reference": { "source": "certmaster", "section": "12.4.3", "title": "Collaboration Tools" }
+    },
+    {
+      "id": "c2-u12-f063",
+      "term": "Instant messaging",
+      "definition": "Short typed chats with coworkers, good for a quick question or a status update when no meeting is needed.",
+      "objectives": ["1.11", "1.11.c"],
+      "units": ["12.4.3"],
+      "reference": { "source": "certmaster", "section": "12.4.3", "title": "Collaboration Tools" }
+    },
+    {
+      "id": "c2-u12-f064",
+      "term": "Identity synchronization",
+      "definition": "Keeping user accounts the same in the cloud and on the company's own servers, so people use one username and password for both.",
+      "objectives": ["1.11", "1.11.d"],
+      "units": ["12.4.5"],
+      "reference": { "source": "certmaster", "section": "12.4.5", "title": "Identity Synchronization" }
+    },
+    {
+      "id": "c2-u12-f065",
+      "term": "Licensing assignment",
+      "definition": "The step in which an administrator uses an admin portal to give each employee the right to use a cloud app.",
+      "objectives": ["1.11", "1.11.e"],
+      "units": ["12.4.4"],
+      "reference": { "source": "certmaster", "section": "12.4.4", "title": "User Licensing" }
+    }
+  ]
+}
