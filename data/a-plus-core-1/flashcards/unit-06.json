@@ -5,7 +5,7 @@
     {
       "id": "c1-u06-f001",
       "term": "DSL (Digital Subscriber Line)",
-      "definition": "Internet access that uses the higher frequencies of copper telephone lines; the modem's RJ11 port connects to the phone point, and a filter (splitter) in each phone socket separates voice and data.",
+      "definition": "Internet access over the higher frequencies of copper telephone wiring; its modem plugs into the phone jack through an RJ11 port.",
       "objectives": ["2.5", "2.5.h", "2.7", "2.7.a"],
       "units": ["6.1.2"],
       "reference": { "source": "certmaster", "section": "6.1.2", "title": "Digital Subscriber Line Modems" }
@@ -13,7 +13,7 @@
     {
       "id": "c1-u06-f002",
       "term": "Cable (internet connection)",
-      "definition": "Internet access that usually comes as part of a cable access TV (CATV) service, over a hybrid fiber coax (HFC) network: a fiber optic core with copper coax links to customer premises.",
+      "definition": "Internet access, usually part of a TV service, over a hybrid fiber coax (HFC) network: a fiber core with coax links to customers.",
       "objectives": ["2.7", "2.7.a"],
       "units": ["6.1.3"],
       "reference": { "source": "certmaster", "section": "6.1.3", "title": "Cable Modems" }
@@ -21,7 +21,7 @@
     {
       "id": "c1-u06-f003",
       "term": "Cable modem",
-      "definition": "The device that connects to the local router through an RJ45 port and to the provider's network through a short segment of coax with threaded F-type connectors.",
+      "definition": "The device that connects to the local router by RJ45 and to the provider's network over coax with threaded F-type connectors.",
       "objectives": ["2.5", "2.5.g"],
       "units": ["6.1.3"],
       "reference": { "source": "certmaster", "section": "6.1.3", "title": "Cable Modems" }
@@ -29,7 +29,7 @@
     {
       "id": "c1-u06-f004",
       "term": "Fiber (internet connection)",
-      "definition": "Internet access that brings fiber optic links into the last mile; with fiber to the premises (FTTP), the provider's fiber optic cable runs all the way to the customer's building.",
+      "definition": "Internet access that brings optical links into the last mile; with FTTP, they reach all the way into the customer's building.",
       "objectives": ["2.7", "2.7.a"],
       "units": ["6.1.5"],
       "reference": { "source": "certmaster", "section": "6.1.5", "title": "Fiber to the Curb and Fiber to the Premises" }
@@ -37,7 +37,7 @@
     {
       "id": "c1-u06-f005",
       "term": "ONT (Optical Network Terminal)",
-      "definition": "The device at the customer's premises that terminates the provider's fiber and converts the optical signal to an electrical one; it connects to the router with an RJ45 patch cord.",
+      "definition": "The device in the customer's building that turns the fiber signal into an electrical one and connects to the router by RJ45 patch cord.",
       "objectives": ["2.5", "2.5.i"],
       "units": ["6.1.5"],
       "reference": { "source": "certmaster", "section": "6.1.5", "title": "Fiber to the Curb and Fiber to the Premises" }
@@ -45,7 +45,7 @@
     {
       "id": "c1-u06-f006",
       "term": "Satellite (internet connection)",
-      "definition": "Internet access by microwave radio to satellites, covering far bigger areas than other types; high geostationary orbit adds a lot of latency, while low Earth orbit (LEO) satellites have less.",
+      "definition": "Internet access by microwave radio from orbit, with the widest coverage; geostationary orbit has high latency and low Earth orbit (LEO) has less.",
       "objectives": ["2.7", "2.7.a"],
       "units": ["6.1.7"],
       "reference": { "source": "certmaster", "section": "6.1.7", "title": "Fixed Wireless Internet Access" }
@@ -53,7 +53,7 @@
     {
       "id": "c1-u06-f007",
       "term": "WISP (Wireless Internet Service Provider)",
-      "definition": "A provider of ground-based, long-range fixed wireless internet access through a directional antenna at the customer's site; the link needs a clear line of sight and usually has lower latency than satellite.",
+      "definition": "A company that offers long-range internet access by ground-based radio to a directional antenna, which needs a clear line of sight.",
       "objectives": ["2.7", "2.7.a"],
       "units": ["6.1.7"],
       "reference": { "source": "certmaster", "section": "6.1.7", "title": "Fixed Wireless Internet Access" }
@@ -61,7 +61,7 @@
     {
       "id": "c1-u06-f008",
       "term": "Cellular (internet connection)",
-      "definition": "Internet access through a cellular radio that connects to the closest base station, whose service area is called a cell; 4G (LTE) and 5G can also be fixed wireless broadband for homes and businesses.",
+      "definition": "Internet access by radio to the closest base station; 4G (LTE) and 5G can also serve as fixed broadband for homes and businesses.",
       "objectives": ["2.7", "2.7.a"],
       "units": ["6.1.8", "9.1.7"],
       "reference": { "source": "certmaster", "section": "6.1.8", "title": "Cellular Radio Internet Connections" }
@@ -69,7 +69,7 @@
     {
       "id": "c1-u06-f009",
       "term": "Router",
-      "definition": "A device with interfaces in two or more networks, such as the private LAN and the public WAN, that forwards packets between networks using IP addresses.",
+      "definition": "A device with interfaces in two or more networks, such as the LAN and the WAN, that forwards packets between them by IP address.",
       "objectives": ["2.5", "2.5.a"],
       "units": ["6.1.9"],
       "reference": { "source": "certmaster", "section": "6.1.9", "title": "Routers" }
@@ -77,7 +77,7 @@
     {
       "id": "c1-u06-f010",
       "term": "Firewall",
-      "definition": "Filters which hosts and protocols can pass, using rules called an access control list (ACL) that allow or block traffic by network address and protocol type.",
+      "definition": "A security filter that allows or blocks network traffic by address and protocol, using rules called an access control list (ACL).",
       "objectives": ["2.5", "2.5.e"],
       "units": ["6.1.10", "7.2.3"],
       "reference": { "source": "certmaster", "section": "6.1.10", "title": "Firewalls" }
@@ -109,7 +109,7 @@
     {
       "id": "c1-u06-f014",
       "term": "Private address",
-      "definition": "An IPv4 address from a reserved range (10.0.0.0 to 10.255.255.255, 172.16.0.0 to 172.31.255.255, or 192.168.0.0 to 192.168.255.255) that is confined to LANs and cannot route traffic over the Internet.",
+      "definition": "An IPv4 address used only on a LAN and never routed over the Internet: 10.x.x.x, 172.16.x.x to 172.31.x.x, or 192.168.x.x.",
       "objectives": ["2.6", "2.6.a"],
       "units": ["6.2.10"],
       "reference": { "source": "certmaster", "section": "6.2.10", "title": "Public and Private Addressing" }
@@ -117,7 +117,7 @@
     {
       "id": "c1-u06-f015",
       "term": "Public address",
-      "definition": "A unique address, allocated to the customer's network by the ISP, that a host needs to communicate on the Internet, such as the address of a SOHO router's interface to the ISP.",
+      "definition": "A unique address the ISP assigns, which a host needs to communicate on the Internet, such as the one on a SOHO router's ISP side.",
       "objectives": ["2.6", "2.6.a"],
       "units": ["6.2.10", "6.2.14"],
       "reference": { "source": "certmaster", "section": "6.2.10", "title": "Public and Private Addressing" }
@@ -125,7 +125,7 @@
     {
       "id": "c1-u06-f016",
       "term": "Static IP address",
-      "definition": "An IP address an administrator types in by hand on each host; typically used only for systems with a dedicated function, such as router interfaces or servers that need a fixed address.",
+      "definition": "An IP address an administrator types in by hand, typically only for systems that need a fixed one, such as routers and servers.",
       "objectives": ["2.6", "2.6.a"],
       "units": ["6.2.12", "6.2.11"],
       "reference": { "source": "certmaster", "section": "6.2.12", "title": "Static Versus Dynamic Host Address Configuration" }
@@ -141,7 +141,7 @@
     {
       "id": "c1-u06-f018",
       "term": "APIPA (Automatic Private IP Addressing)",
-      "definition": "A 169.254 address a host gives itself at random when it is set to use DHCP but cannot contact a DHCP server; with it, the host cannot reach other networks.",
+      "definition": "A 169.254.x.x address a host picks at random when it cannot contact a DHCP server; with it, the host cannot reach other networks.",
       "objectives": ["2.6", "2.6.a"],
       "units": ["6.2.12", "7.3.6"],
       "reference": { "source": "certmaster", "section": "6.2.12", "title": "Static Versus Dynamic Host Address Configuration" }
@@ -149,7 +149,7 @@
     {
       "id": "c1-u06-f019",
       "term": "IPv6 address",
-      "definition": "A 128-bit address written in hexadecimal as eight 16-bit groups separated by colons; the first 64 bits are the network ID and the last 64 bits identify the interface.",
+      "definition": "A 128-bit hexadecimal address with colons between its eight groups; the first 64 bits are the network ID and the last 64 the interface ID.",
       "objectives": ["2.6", "2.6.a"],
       "units": ["6.2.15"],
       "reference": { "source": "certmaster", "section": "6.2.15", "title": "IPv6 Addressing" }
@@ -157,7 +157,7 @@
     {
       "id": "c1-u06-f020",
       "term": "TCP (Transmission Control Protocol)",
-      "definition": "The connection-oriented transport protocol: it opens a connection with a three-way handshake (SYN, SYN/ACK, ACK), numbers each packet, and can recover from lost or out-of-order packets.",
+      "definition": "The connection-oriented transport protocol: it opens with a three-way handshake (SYN, SYN/ACK, ACK) and can recover lost or out-of-order packets.",
       "objectives": ["2.1", "2.1.b"],
       "units": ["6.3.2", "6.2.4"],
       "reference": { "source": "certmaster", "section": "6.3.2", "title": "Transmission Control Protocol" }
@@ -165,7 +165,7 @@
     {
       "id": "c1-u06-f021",
       "term": "UDP (User Datagram Protocol)",
-      "definition": "The connectionless transport protocol with no sequencing or acknowledgments; its lower overhead makes it faster, so it suits time-sensitive data such as voice and video.",
+      "definition": "The connectionless transport protocol: faster but not guaranteed, with no sequencing or acknowledgments, so it suits voice and video.",
       "objectives": ["2.1", "2.1.b"],
       "units": ["6.3.4", "6.2.4"],
       "reference": { "source": "certmaster", "section": "6.3.4", "title": "User Datagram Protocol" }
@@ -269,7 +269,7 @@
     {
       "id": "c1-u06-f034",
       "term": "DHCP (Dynamic Host Configuration Protocol)",
-      "definition": "Lets a server give hosts their IP address, subnet mask, default gateway, and DNS servers automatically; the server listens on UDP port 67 and the client on UDP port 68.",
+      "definition": "Gives hosts an IP address, subnet mask, default gateway, and DNS servers automatically, over UDP ports 67 (server) and 68 (client).",
       "objectives": ["2.1", "2.1.a", "2.3", "2.3.a", "2.4", "2.4.b"],
       "units": ["6.4.1", "6.3.6", "7.3.6"],
       "reference": { "source": "certmaster", "section": "6.4.1", "title": "DHCP Functions" }
@@ -293,7 +293,7 @@
     {
       "id": "c1-u06-f037",
       "term": "DHCP lease",
-      "definition": "A DHCP server's assignment of an IP address to a client for a limited period only; the client tries to renew it before it expires, and if it cannot, it must release the address and start discovery again.",
+      "definition": "A DHCP server's loan of an IP address to a client for a limited time; the client must renew it before it expires or give it up.",
       "objectives": ["2.4", "2.4.b"],
       "units": ["6.4.1"],
       "reference": { "source": "certmaster", "section": "6.4.1", "title": "DHCP Functions" }
@@ -301,7 +301,7 @@
     {
       "id": "c1-u06-f038",
       "term": "DHCP reservation",
-      "definition": "A DHCP server setting that ties a host's MAC address to a particular IP address, so that host receives the same address every time it joins the network.",
+      "definition": "A DHCP server setting that ties a host's MAC address to one IP address, so the host gets the same address every time it connects.",
       "objectives": ["2.4", "2.4.b"],
       "units": ["6.4.1"],
       "reference": { "source": "certmaster", "section": "6.4.1", "title": "DHCP Functions" }
@@ -333,7 +333,7 @@
     {
       "id": "c1-u06-f042",
       "term": "CNAME (Canonical Name) record",
-      "definition": "The DNS record that links one domain name to another domain name, such as sending visitors of an acquired company's website to the new owner's site.",
+      "definition": "The DNS record that makes one domain name point to another, such as an acquired company's web address to the new owner's site.",
       "objectives": ["2.4", "2.4.a"],
       "units": ["6.4.4"],
       "reference": { "source": "certmaster", "section": "6.4.4", "title": "DNS Record Types" }
@@ -341,7 +341,7 @@
     {
       "id": "c1-u06-f043",
       "term": "MX (Mail Exchanger) record",
-      "definition": "The DNS record that identifies an email server for the domain so other servers can send it messages; when there are several, the lowest preference value is preferred.",
+      "definition": "The DNS record that identifies a domain's email server so other servers can send it messages; the lowest preference value comes first.",
       "objectives": ["2.4", "2.4.a"],
       "units": ["6.4.4"],
       "reference": { "source": "certmaster", "section": "6.4.4", "title": "DNS Record Types" }
@@ -349,7 +349,7 @@
     {
       "id": "c1-u06-f044",
       "term": "TXT (Text) record",
-      "definition": "The DNS record that stores free-form text for other network services; most often used to verify email services and block spoofed and unwanted messages (spam).",
+      "definition": "The DNS record that holds free-form information for other network services, most often to verify email services and block spam messages.",
       "objectives": ["2.4", "2.4.a"],
       "units": ["6.4.5"],
       "reference": { "source": "certmaster", "section": "6.4.5", "title": "DNS Spam Management Records" }
@@ -365,7 +365,7 @@
     {
       "id": "c1-u06-f046",
       "term": "DKIM (DomainKeys Identified Mail)",
-      "definition": "Publishes a public encryption key as a TXT record so receiving organizations can use cryptography to verify that a message came from an authentic server for the domain.",
+      "definition": "Publishes a public key in a TXT record so that receivers can check that a message really came from one of the domain's servers.",
       "objectives": ["2.4", "2.4.a"],
       "units": ["6.4.5"],
       "reference": { "source": "certmaster", "section": "6.4.5", "title": "DNS Spam Management Records" }
@@ -373,7 +373,7 @@
     {
       "id": "c1-u06-f047",
       "term": "DMARC",
-      "definition": "The TXT record policy that makes sure SPF and DKIM are used effectively, sets how failures are treated (flag, quarantine, or reject), and lets receivers report failures to the sender.",
+      "definition": "The TXT record policy that says whether to flag, quarantine, or reject mail that fails SPF or DKIM and lets receivers report failures.",
       "objectives": ["2.4", "2.4.a"],
       "units": ["6.4.5"],
       "reference": { "source": "certmaster", "section": "6.4.5", "title": "DNS Spam Management Records" }
@@ -381,7 +381,7 @@
     {
       "id": "c1-u06-f048",
       "term": "VLAN (Virtual Local Area Network)",
-      "definition": "A managed switch feature that divides its ports into logical groups, each with its own subnet, to reduce broadcast traffic and improve security; traffic between groups must go through a router.",
+      "definition": "A managed switch feature that splits ports into logical groups to cut broadcast traffic and improve security; a router must link the groups.",
       "objectives": ["2.4", "2.4.c"],
       "units": ["6.4.6"],
       "reference": { "source": "certmaster", "section": "6.4.6", "title": "Virtual LANs" }
@@ -389,7 +389,7 @@
     {
       "id": "c1-u06-f049",
       "term": "VPN (Virtual Private Network)",
-      "definition": "A protected, encrypted tunnel through the Internet that lets an authenticated remote host join the LAN as if it were on site; it can also link branch offices to a head office.",
+      "definition": "An encrypted tunnel through the Internet that lets an authenticated remote host join the LAN as if on site; it can also link branch offices.",
       "objectives": ["2.4", "2.4.d"],
       "units": ["6.4.7"],
       "reference": { "source": "certmaster", "section": "6.4.7", "title": "Virtual Private Networks" }

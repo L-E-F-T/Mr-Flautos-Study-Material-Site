@@ -13,7 +13,7 @@
     {
       "id": "c1-u07-f002",
       "term": "Print server",
-      "definition": "Centrally manages printers and print jobs across the network; it queues jobs and can hold one until the user releases it to a printer, so printouts are not left uncollected.",
+      "definition": "Centrally manages paper output for the network: it queues users' jobs and can hold one until the user releases it to a device.",
       "objectives": ["2.3", "2.3.a"],
       "units": ["7.1.1", "10.1.8"],
       "reference": { "source": "certmaster", "section": "7.1.1", "title": "File/Print Servers" }
@@ -21,7 +21,7 @@
     {
       "id": "c1-u07-f003",
       "term": "Database server",
-      "definition": "Stores large amounts of structured and unstructured data that can be queried for reports and used for business decisions; relational (SQL) databases, the most popular type, use tables of rows and columns.",
+      "definition": "Stores large amounts of structured and unstructured data to query for reports; the most popular type, relational (SQL), uses tables.",
       "objectives": ["2.3", "2.3.a"],
       "units": ["7.1.2"],
       "reference": { "source": "certmaster", "section": "7.1.2", "title": "Database Servers" }
@@ -29,7 +29,7 @@
     {
       "id": "c1-u07-f004",
       "term": "Web server",
-      "definition": "Gives clients, usually web browsers, access to websites and web applications over HTTP or HTTPS, on the public Internet or on private intranets and extranets.",
+      "definition": "Gives clients, usually browsers, the pages and applications they request over HTTP or HTTPS, on the Internet or a private network.",
       "objectives": ["2.3", "2.3.a"],
       "units": ["7.1.3"],
       "reference": { "source": "certmaster", "section": "7.1.3", "title": "Web Servers" }
@@ -37,7 +37,7 @@
     {
       "id": "c1-u07-f005",
       "term": "Mail server",
-      "definition": "Processes email: SMTP servers deliver messages from one mail domain to another, and mailbox servers store them for the user's email client to retrieve with POP3 or IMAP.",
+      "definition": "Delivers messages from one domain to another with SMTP and stores them for the user's client software to retrieve with POP3 or IMAP.",
       "objectives": ["2.3", "2.3.a"],
       "units": ["7.1.5", "7.1.6"],
       "reference": { "source": "certmaster", "section": "7.1.5", "title": "Mail Servers" }
@@ -45,7 +45,7 @@
     {
       "id": "c1-u07-f006",
       "term": "AAA (Authentication, Authorization, and Accounting)",
-      "definition": "A server that consolidates authentication for many access devices, such as switches, access points, and VPN gateways, which store no credentials and only pass them along; often run with RADIUS or TACACS+.",
+      "definition": "A server that checks logins for many access devices, such as switches and access points, which store no credentials and only pass them along.",
       "objectives": ["2.3", "2.3.a"],
       "units": ["7.1.8"],
       "reference": { "source": "certmaster", "section": "7.1.8", "title": "Directory and Authentication Servers" }
@@ -61,7 +61,7 @@
     {
       "id": "c1-u07-f008",
       "term": "Syslog",
-      "definition": "A standard protocol for log collection: routers, switches, and servers send their event messages to one log collector so the logs can be reviewed in one place.",
+      "definition": "The standard protocol that routers, switches, and servers use to send event messages to one collector for review in one place.",
       "objectives": ["2.3", "2.3.a"],
       "units": ["7.1.11"],
       "reference": { "source": "certmaster", "section": "7.1.11", "title": "Network Monitoring Servers" }
@@ -69,7 +69,7 @@
     {
       "id": "c1-u07-f009",
       "term": "Proxy server",
-      "definition": "Takes a client's whole request, checks it, and forwards it to the destination server, then checks the reply; it can also filter and cache content.",
+      "definition": "Takes a client's whole request, checks it, and sends it on to the destination server; it can also filter and cache content.",
       "objectives": ["2.3", "2.3.b"],
       "units": ["7.2.1"],
       "reference": { "source": "certmaster", "section": "7.2.1", "title": "Proxy Servers" }
@@ -77,7 +77,7 @@
     {
       "id": "c1-u07-f010",
       "term": "Spam gateway",
-      "definition": "A network server that uses SPF, DKIM, and DMARC to verify mail servers and filters out spoofed, malicious, or unwanted email before it reaches users' inboxes.",
+      "definition": "A server that verifies mail servers with SPF, DKIM, and DMARC and filters out spoofed, malicious, or unwanted email before it reaches inboxes.",
       "objectives": ["2.3", "2.3.b"],
       "units": ["7.2.3"],
       "reference": { "source": "certmaster", "section": "7.2.3", "title": "Spam Gateways and Unified Threat Management" }
@@ -85,7 +85,7 @@
     {
       "id": "c1-u07-f011",
       "term": "UTM (Unified Threat Management)",
-      "definition": "One appliance that combines the work of multiple security functions, such as firewall, intrusion prevention, anti-malware, and spam and content filtering, with simpler configuration and reporting than separate devices.",
+      "definition": "One appliance that combines many security functions, such as a firewall, intrusion prevention, anti-malware, and spam and content filters.",
       "objectives": ["2.3", "2.3.b"],
       "units": ["7.2.3"],
       "reference": { "source": "certmaster", "section": "7.2.3", "title": "Spam Gateways and Unified Threat Management" }
@@ -93,7 +93,7 @@
     {
       "id": "c1-u07-f012",
       "term": "Load balancer",
-      "definition": "Spreads client requests across a farm or pool of servers that provide the same function, for high availability; it sits in front of the servers, and clients connect to its virtual server address.",
+      "definition": "Sits in front of a farm or pool of servers that do the same job and spreads client requests across them, for high availability.",
       "objectives": ["2.3", "2.3.b"],
       "units": ["7.2.4"],
       "reference": { "source": "certmaster", "section": "7.2.4", "title": "Load Balancers" }
@@ -101,7 +101,7 @@
     {
       "id": "c1-u07-f013",
       "term": "Legacy system",
-      "definition": "A system its vendor no longer supports (end-of-life), often kept because migrating it would be too complex or expensive; with no patches coming, isolate it from the rest of the network.",
+      "definition": "A system that its vendor no longer supports (end-of-life); because it gets no new patches, isolate it from the rest of the network.",
       "objectives": ["2.3", "2.3.c"],
       "units": ["7.2.5"],
       "reference": { "source": "certmaster", "section": "7.2.5", "title": "Legacy Systems" }
@@ -109,7 +109,7 @@
     {
       "id": "c1-u07-f014",
       "term": "Embedded system",
-      "definition": "An electronic device designed to perform a specific, dedicated function, such as the microcontroller in an intravenous drip-rate meter, often built for a closed network with no connection to wider data networks.",
+      "definition": "An electronic device built to do one dedicated job, such as the controller inside an IV drip meter, often on a closed network.",
       "objectives": ["2.3", "2.3.c"],
       "units": ["7.2.6"],
       "reference": { "source": "certmaster", "section": "7.2.6", "title": "Embedded Systems and SCADA" }
@@ -117,7 +117,7 @@
     {
       "id": "c1-u07-f015",
       "term": "SCADA (Supervisory Control and Data Acquisition)",
-      "definition": "Software on ordinary computers that manages a large industrial control system (ICS) spread over many sites, gathering data from its plant equipment over WAN links.",
+      "definition": "Software on ordinary computers that manages industrial equipment at many sites, gathering readings over WAN links such as cellular.",
       "objectives": ["2.3", "2.3.c"],
       "units": ["7.2.6"],
       "reference": { "source": "certmaster", "section": "7.2.6", "title": "Embedded Systems and SCADA" }
@@ -125,7 +125,7 @@
     {
       "id": "c1-u07-f016",
       "term": "IoT (Internet of Things) device",
-      "definition": "A wearable, home appliance, vehicle, or other item equipped with sensors, software, and network connectivity, such as a smart thermostat or video doorbell; it usually needs a hub for wireless networking.",
+      "definition": "A wearable, appliance, vehicle, or other item with sensors, software, and a network connection, such as a smart thermostat or doorbell.",
       "objectives": ["2.3", "2.3.d"],
       "units": ["7.2.7"],
       "reference": { "source": "certmaster", "section": "7.2.7", "title": "Internet of Things Devices" }
@@ -133,7 +133,7 @@
     {
       "id": "c1-u07-f017",
       "term": "Port flapping",
-      "definition": "A NIC or switch interface that continually changes between up and down states; often caused by bad cabling, external interference, or a faulty NIC at the host end.",
+      "definition": "A NIC or switch interface that keeps changing between up and down, often because of a bad cable, a faulty NIC, or external interference.",
       "objectives": ["5.5", "5.5.a"],
       "units": ["7.3.1"],
       "reference": { "source": "certmaster", "section": "7.3.1", "title": "Troubleshoot Wired Connectivity" }
@@ -141,7 +141,7 @@
     {
       "id": "c1-u07-f018",
       "term": "Slow network speeds",
-      "definition": "Transfers that run slower than the link should; causes include mismatched duplex settings on the network adapter and switch port, interference, a driver problem, malware, or congestion.",
+      "definition": "Transfers that run below the link's rate; causes include mismatched duplex settings, interference, a driver problem, malware, or congestion.",
       "objectives": ["5.5", "5.5.a"],
       "units": ["7.3.2"],
       "reference": { "source": "certmaster", "section": "7.3.2", "title": "Troubleshoot Network Speed Issues" }
@@ -149,7 +149,7 @@
     {
       "id": "c1-u07-f019",
       "term": "External interference",
-      "definition": "Interference from nearby power lines, fluorescent lighting, motors, or generators, or from a microwave oven near Wi-Fi, that slows or drops links; shielded cable reduces it on a cable run.",
+      "definition": "Electrical noise from nearby power lines, fluorescent lights, motors, or microwave ovens that slows or drops a link; shielded cable reduces it.",
       "objectives": ["5.5", "5.5.a"],
       "units": ["7.3.2", "7.3.4"],
       "reference": { "source": "certmaster", "section": "7.3.2", "title": "Troubleshoot Network Speed Issues" }
@@ -157,7 +157,7 @@
     {
       "id": "c1-u07-f020",
       "term": "Intermittent wireless connectivity",
-      "definition": "A Wi-Fi connection that keeps dropping; first move the devices closer together, and if they are already in range, suspect interference and adjust the channel.",
+      "definition": "A Wi-Fi link that keeps dropping; first move the devices closer, and if they are in range, suspect interference and change the channel.",
       "objectives": ["5.5", "5.5.a"],
       "units": ["7.3.4", "9.4.5"],
       "reference": { "source": "certmaster", "section": "7.3.4", "title": "Troubleshoot Wireless Issues" }
@@ -165,7 +165,7 @@
     {
       "id": "c1-u07-f021",
       "term": "Authentication failures",
-      "definition": "Failing to join a wireless network, usually because the wrong network password was entered or the wrong security standard was selected; check the security settings on both devices.",
+      "definition": "A device cannot join the wireless network, usually because the wrong password was entered or the wrong security standard was selected.",
       "objectives": ["5.5", "5.5.a"],
       "units": ["7.3.4"],
       "reference": { "source": "certmaster", "section": "7.3.4", "title": "Troubleshoot Wireless Issues" }
@@ -173,7 +173,7 @@
     {
       "id": "c1-u07-f022",
       "term": "Poor VoIP (Voice over Internet Protocol) quality",
-      "definition": "Dropouts, echo, or other glitches in voice calls carried over a data network; good call quality needs QoS, with switches, access points, and routers putting voice traffic ahead of bursty data.",
+      "definition": "Dropouts, echo, or other glitches in calls over a data network; good calls need QoS, which puts their packets ahead of bursty data.",
       "objectives": ["5.5", "5.5.a"],
       "units": ["7.3.5"],
       "reference": { "source": "certmaster", "section": "7.3.5", "title": "Troubleshoot VoIP Issues" }
@@ -189,7 +189,7 @@
     {
       "id": "c1-u07-f024",
       "term": "Jitter",
-      "definition": "The variation in delay over time, measured by sampling the time between arriving packets; usually caused by congestion on routers and switches, and VoIP buffering tolerates some of it.",
+      "definition": "How much the delay of arriving packets varies over time; it is usually caused by congestion on routers and switches.",
       "objectives": ["5.5", "5.5.a"],
       "units": ["7.3.5"],
       "reference": { "source": "certmaster", "section": "7.3.5", "title": "Troubleshoot VoIP Issues" }
@@ -197,7 +197,7 @@
     {
       "id": "c1-u07-f025",
       "term": "Limited connectivity",
-      "definition": "A Windows message: the host has a physical link but no DHCP lease, so it has a 169.254.x.y (APIPA) address; if many users get it, suspect the DHCP server.",
+      "definition": "A Windows message that a host has a physical link but no DHCP lease, only an APIPA (169.254.x.y) address; if many get it, suspect the server.",
       "objectives": ["5.5", "5.5.a"],
       "units": ["7.3.6"],
       "reference": { "source": "certmaster", "section": "7.3.6", "title": "Troubleshoot Limited Connectivity" }
