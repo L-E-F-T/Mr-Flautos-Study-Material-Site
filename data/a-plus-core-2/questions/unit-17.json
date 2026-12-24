@@ -1,0 +1,2837 @@
+{
+  "$schema": "../../../schemas/question-pack.schema.json",
+  "pack": { "id": "unit-17", "title": "Unit 17.0 Supporting Other OS", "reviewed": false },
+  "questions": [
+    {
+      "id": "c2-u17-q001",
+      "stem": "On a Linux PC, a program needs to save a file to the disk. Which of the following parts of Linux lets the program work with the hardware?",
+      "choices": [
+        { "id": "a", "text": "The kernel" },
+        { "id": "b", "text": "The systemd service manager" },
+        { "id": "c", "text": "The bootloader" },
+        { "id": "d", "text": "The package manager" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.9", "1.9.i"],
+      "units": ["17.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.1",
+        "title": "Shells, Terminals, and Consoles",
+        "quote": "",
+        "find": "communication between software and hardware"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 17.0 Harder Q1" }
+    },
+    {
+      "id": "c2-u17-q002",
+      "stem": "A Linux PC stops soon after it is turned on, with a message that the kernel cannot be found. Which of the following parts was running when the message appeared?",
+      "choices": [
+        { "id": "a", "text": "The desktop" },
+        { "id": "b", "text": "The shell" },
+        { "id": "c", "text": "The bootloader" },
+        { "id": "d", "text": "The service manager" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.9", "1.9.i"],
+      "units": ["17.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.1",
+        "title": "Shells, Terminals, and Consoles",
+        "quote": "",
+        "find": "loading the kernel into memory"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 17.0 Harder Q2" }
+    },
+    {
+      "id": "c2-u17-q003",
+      "stem": "A trainee finds cp -v in a coworker's notes about a Linux server and wants to know what -v does before typing it. Which of the following should the trainee type?",
+      "choices": [
+        { "id": "a", "text": "cat cp" },
+        { "id": "b", "text": "find cp" },
+        { "id": "c", "text": "man cp" },
+        { "id": "d", "text": "grep cp" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.9", "1.9.f"],
+      "units": ["17.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.2",
+        "title": "Command Interface",
+        "quote": "",
+        "find": "detailed manual pages for any"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 636" }
+    },
+    {
+      "id": "c2-u17-q004",
+      "stem": "On a Linux PC with only a terminal, a trainee has to fix a spelling mistake in the file notes.txt. Which of the following commands lets the trainee change the text?",
+      "choices": [
+        { "id": "a", "text": "cat" },
+        { "id": "b", "text": "grep" },
+        { "id": "c", "text": "man" },
+        { "id": "d", "text": "nano" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.9", "1.9.g"],
+      "units": ["17.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.2",
+        "title": "Command Interface",
+        "quote": "",
+        "find": "nano editor is a simple option"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q1" }
+    },
+    {
+      "id": "c2-u17-q005",
+      "stem": "An error message on a Linux server says that line 48 of app.conf has a mistake. Which of the following opens the file so that a technician can see the line numbers and fix the mistake?",
+      "choices": [
+        { "id": "a", "text": "cat -n app.conf" },
+        { "id": "b", "text": "nano -l app.conf" },
+        { "id": "c", "text": "ls -l app.conf" },
+        { "id": "d", "text": "nano app.conf" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.9", "1.9.g"],
+      "units": ["17.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.2",
+        "title": "Command Interface",
+        "quote": "",
+        "find": "filepath to display line numbers"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 649" }
+    },
+    {
+      "id": "c2-u17-q006",
+      "stem": "A technician on a Linux server has fixed three lines of a long file in nano and wants to save them before working on the rest. Which of the following does this?",
+      "choices": [
+        { "id": "a", "text": "CTRL+O" },
+        { "id": "b", "text": "CTRL+X" },
+        { "id": "c", "text": ":w" },
+        { "id": "d", "text": ":wq" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.9", "1.9.g"],
+      "units": ["17.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.2",
+        "title": "Command Interface",
+        "quote": "",
+        "find": "like CTRL+O to save changes"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 650" }
+    },
+    {
+      "id": "c2-u17-q007",
+      "stem": "On a Linux server, a technician types nano hours.txt in a directory that has no file with that name. Which of the following happens?",
+      "choices": [
+        { "id": "a", "text": "A message says that there is no such file" },
+        { "id": "b", "text": "An empty file opens for typing" },
+        { "id": "c", "text": "A search for the file starts" },
+        { "id": "d", "text": "The manual page of nano opens" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.9", "1.9.g"],
+      "units": ["17.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.2",
+        "title": "Command Interface",
+        "quote": "",
+        "find": "file, use nano filepath"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A31" }
+    },
+    {
+      "id": "c2-u17-q008",
+      "stem": "A trainee types cat notes.txt on a Linux PC and is told that there is no such file, although the file is in /home/ria/class. Which of the following commands shows the directory that the trainee is working in?",
+      "choices": [
+        { "id": "a", "text": "cd" },
+        { "id": "b", "text": "find" },
+        { "id": "c", "text": "ls" },
+        { "id": "d", "text": "pwd" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.3",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "current working directory on the terminal"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 586" }
+    },
+    {
+      "id": "c2-u17-q009",
+      "stem": "Signed in to a Linux PC as kim, a technician types the commands shown, adds three lines to list.txt, and saves it. In which directory is the new file?",
+      "exhibit": { "type": "text", "text": "$ ls /home/kim\nnotes.txt  photos\n$ pwd\n/tmp\n$ nano list.txt" },
+      "choices": [
+        { "id": "a", "text": "/etc" },
+        { "id": "b", "text": "/home" },
+        { "id": "c", "text": "/tmp" },
+        { "id": "d", "text": "/home/kim" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.3",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "working directory is important because commands"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 584" }
+    },
+    {
+      "id": "c2-u17-q010",
+      "stem": "A technician who has worked only with Windows uses dir to see what is in a folder. Which of the following should the technician type for the same job in a Linux directory?",
+      "choices": [
+        { "id": "a", "text": "cat" },
+        { "id": "b", "text": "ls" },
+        { "id": "c", "text": "man" },
+        { "id": "d", "text": "pwd" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.3",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "similar to the dir command in"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 579" }
+    },
+    {
+      "id": "c2-u17-q011",
+      "stem": "While working in /home/maria on a Linux PC, a technician types ls /etc. Which of the following will appear in the terminal?",
+      "choices": [
+        { "id": "a", "text": "A list of the items in /etc" },
+        { "id": "b", "text": "A list of the items in /home/maria" },
+        { "id": "c", "text": "The text of the files in /etc" },
+        { "id": "d", "text": "The size of the /etc directory" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.3",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "The ls command lists directory contents"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 580" }
+    },
+    {
+      "id": "c2-u17-q012",
+      "stem": "On a Linux PC, ls -l shows the owner of each file in a directory but leaves out the hidden file .profile. Which of the following should a technician type to see .profile and its owner?",
+      "choices": [
+        { "id": "a", "text": "cat .profile" },
+        { "id": "b", "text": "ls -a" },
+        { "id": "c", "text": "ls -la" },
+        { "id": "d", "text": "sudo ls -l" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.3",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "show all files, including hidden or"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 581" }
+    },
+    {
+      "id": "c2-u17-q013",
+      "stem": "A coworker sends a script named tidy.sh to a technician, who wants to read every line of it on a Linux PC before running it. Which of the following should the technician type?",
+      "choices": [
+        { "id": "a", "text": "ls -l tidy.sh" },
+        { "id": "b", "text": "cat tidy.sh" },
+        { "id": "c", "text": "man tidy.sh" },
+        { "id": "d", "text": "sudo tidy.sh" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.9", "1.9.f"],
+      "units": ["17.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.3",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "cat command displays the contents of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 637" }
+    },
+    {
+      "id": "c2-u17-q014",
+      "stem": "On a Linux PC, a technician types cat jan.txt feb.txt > year.txt. Which of the following will be in year.txt?",
+      "choices": [
+        { "id": "a", "text": "The names of jan.txt and feb.txt" },
+        { "id": "b", "text": "Only the lines that jan.txt and feb.txt share" },
+        { "id": "c", "text": "The text of jan.txt, then the text of feb.txt" },
+        { "id": "d", "text": "Only the text of feb.txt, the last file named" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.9", "1.9.f"],
+      "units": ["17.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.3",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "(concatenate) multiple files into one"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 639" }
+    },
+    {
+      "id": "c2-u17-q015",
+      "stem": "An administrator must list every file that a former employee's account owns, in any directory under /home on a Linux server. Which of the following commands does this?",
+      "choices": [
+        { "id": "a", "text": "chown" },
+        { "id": "b", "text": "find" },
+        { "id": "c", "text": "grep" },
+        { "id": "d", "text": "su" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.4",
+        "title": "Search Commands",
+        "quote": "",
+        "find": "searches for files using the syntax"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 601" }
+    },
+    {
+      "id": "c2-u17-q016",
+      "stem": "On a Linux PC, the file devices.txt holds the four lines shown. What will a technician see after typing grep room12 devices.txt?",
+      "exhibit": { "type": "text", "text": "printer1  room12\nprinter2  room14\nlaptop7   room12\nscanner3  room9" },
+      "choices": [
+        { "id": "a", "text": "All four lines of the file" },
+        { "id": "b", "text": "The number 2, for two matches" },
+        { "id": "c", "text": "The name of the file, devices.txt" },
+        { "id": "d", "text": "The lines for printer1 and laptop7" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.4",
+        "title": "Search Commands",
+        "quote": "",
+        "find": "displaying lines that match a search"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 599" }
+    },
+    {
+      "id": "c2-u17-q017",
+      "stem": "On a Linux server, du /home prints the sizes of 900 directories. Which of the following shows only the lines of that list with mateo in them?",
+      "choices": [
+        { "id": "a", "text": "du /home > mateo" },
+        { "id": "b", "text": "grep mateo /home" },
+        { "id": "c", "text": "grep mateo | du /home" },
+        { "id": "d", "text": "du /home | grep mateo" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.4",
+        "title": "Search Commands",
+        "quote": "",
+        "find": "pipe output from other commands to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q11" }
+    },
+    {
+      "id": "c2-u17-q018",
+      "stem": "On a Linux server, grep error app.log shows nothing, although a technician can see ERROR in many lines of the log. Which of the following commands would show those lines?",
+      "choices": [
+        { "id": "a", "text": "ls -l app.log | grep error" },
+        { "id": "b", "text": "grep error app.log | more" },
+        { "id": "c", "text": "find app.log -name error" },
+        { "id": "d", "text": "grep -i error app.log" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.4",
+        "title": "Search Commands",
+        "quote": "",
+        "find": "case with the -i option"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C31" }
+    },
+    {
+      "id": "c2-u17-q019",
+      "stem": "A technician signed in to the root account plugs a drive into a Linux server, and it appears as /dev/sdb1. Which of the following lets the technician open the drive's files in the /mnt directory right away?",
+      "choices": [
+        { "id": "a", "text": "mount /dev/sdb1 /mnt" },
+        { "id": "b", "text": "mount /mnt /dev/sdb1" },
+        { "id": "c", "text": "cp /dev/sdb1 /mnt" },
+        { "id": "d", "text": "fsck /dev/sdb1" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.9", "1.9.b"],
+      "units": ["17.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.5",
+        "title": "Filesystem Management",
+        "quote": "",
+        "find": "mount /dev/sda1 /mnt mounts the filesystem"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q7" }
+    },
+    {
+      "id": "c2-u17-q020",
+      "stem": "A drive from a PC that lost power in a storm is connected to a Linux PC as /dev/sdb1. Before mounting it, which of the following should a technician run to find and repair damage to its filesystem?",
+      "choices": [
+        { "id": "a", "text": "sudo cat /dev/sdb1" },
+        { "id": "b", "text": "sudo df /dev/sdb1" },
+        { "id": "c", "text": "sudo fsck /dev/sdb1" },
+        { "id": "d", "text": "sudo find /dev/sdb1" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.9", "1.9.b"],
+      "units": ["17.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.5",
+        "title": "Filesystem Management",
+        "quote": "",
+        "find": "scans the filesystem for errors and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 609" }
+    },
+    {
+      "id": "c2-u17-q021",
+      "stem": "A Linux PC is unplugged by accident while it is running, and its next start takes several minutes longer than usual. Which of the following is MOST likely the reason?",
+      "choices": [
+        { "id": "a", "text": "The bootloader is loading the kernel" },
+        { "id": "b", "text": "fsck is checking the filesystem for errors" },
+        { "id": "c", "text": "systemd is starting the PC's services" },
+        { "id": "d", "text": "apt is installing newer versions of programs" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.9", "1.9.b"],
+      "units": ["17.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.5",
+        "title": "Filesystem Management",
+        "quote": "",
+        "find": "often run automatically at boot"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 610" }
+    },
+    {
+      "id": "c2-u17-q022",
+      "stem": "After every restart of a Linux server, a technician has to type a mount command before anyone can open the files on its second drive. Which of the following would make this step unnecessary?",
+      "choices": [
+        { "id": "a", "text": "Adding the drive to /etc/hosts" },
+        { "id": "b", "text": "Checking the drive with fsck" },
+        { "id": "c", "text": "Changing the drive's owner with chown" },
+        { "id": "d", "text": "Adding the drive to /etc/fstab" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.9", "1.9.h"],
+      "units": ["17.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.5",
+        "title": "Filesystem Management",
+        "quote": "",
+        "find": "should be mounted automatically at boot"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q8" }
+    },
+    {
+      "id": "c2-u17-q023",
+      "stem": "On a Linux server, cp menu.conf /backup works, but cp photos /backup copies nothing, because photos is a directory. Which of the following should a technician type to copy it?",
+      "choices": [
+        { "id": "a", "text": "mv photos /backup" },
+        { "id": "b", "text": "cp -r photos /backup" },
+        { "id": "c", "text": "rm -r photos /backup" },
+        { "id": "d", "text": "cp -v photos /backup" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.6",
+        "title": "File Management Commands",
+        "quote": "",
+        "find": "also used to copy directories"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 589" }
+    },
+    {
+      "id": "c2-u17-q024",
+      "stem": "On a Linux PC, Ana types cp /home/ana/plan.txt /tmp/plan.old. Which of the following is true afterward?",
+      "choices": [
+        { "id": "a", "text": "plan.txt is deleted, and plan.old is in /tmp" },
+        { "id": "b", "text": "plan.txt is in /home/ana, and also in /tmp" },
+        { "id": "c", "text": "plan.old is in /home/ana, and also in /tmp" },
+        { "id": "d", "text": "plan.txt is in /home/ana, and plan.old is in /tmp" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.6",
+        "title": "File Management Commands",
+        "quote": "",
+        "find": "either in the same or different"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q4" }
+    },
+    {
+      "id": "c2-u17-q025",
+      "stem": "A clinic keeps the one and only copy of each finished report in /srv/done on a Linux server. Which of the following should a technician type for report7.txt, which is finished and is in the current directory?",
+      "choices": [
+        { "id": "a", "text": "cp report7.txt /srv/done" },
+        { "id": "b", "text": "mv report7.txt /srv/done" },
+        { "id": "c", "text": "mv /srv/done report7.txt" },
+        { "id": "d", "text": "cat report7.txt /srv/done" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.6",
+        "title": "File Management Commands",
+        "quote": "",
+        "find": "to either move files from one"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q3" }
+    },
+    {
+      "id": "c2-u17-q026",
+      "stem": "The drive of a Linux PC is full, and its user no longer needs 40 old videos on it. Which of the following commands should a technician use to make room on the drive?",
+      "choices": [
+        { "id": "a", "text": "df" },
+        { "id": "b", "text": "du" },
+        { "id": "c", "text": "fsck" },
+        { "id": "d", "text": "rm" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.6",
+        "title": "File Management Commands",
+        "quote": "",
+        "find": "can be used to delete files"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 2013" }
+    },
+    {
+      "id": "c2-u17-q027",
+      "stem": "On a Linux server, a technician types mv access.log access_old.log, and a program then reports that access.log does not exist. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "The file is now empty" },
+        { "id": "b", "text": "The file now has only its new name" },
+        { "id": "c", "text": "The file is now in another directory" },
+        { "id": "d", "text": "The file is now a hidden file" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.6",
+        "title": "File Management Commands",
+        "quote": "",
+        "find": "to another or rename a file"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B49" }
+    },
+    {
+      "id": "c2-u17-q028",
+      "stem": "An administrator types sudo rm -r /srv/old on a Linux server and presses ENTER. Which of the following happens?",
+      "choices": [
+        { "id": "a", "text": "The directory and everything in it are deleted at once" },
+        { "id": "b", "text": "The files are moved to a place where they can be restored" },
+        { "id": "c", "text": "The administrator is asked to confirm each file" },
+        { "id": "d", "text": "The directory is kept because there are files in it" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.6",
+        "title": "File Management Commands",
+        "quote": "",
+        "find": "Linux commands do not prompt for"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 17.0 Harder Q33" }
+    },
+    {
+      "id": "c2-u17-q029",
+      "stem": "A design program needs 15 GB of drive space on a Linux PC. Which of the following commands tells a technician, before the installation, whether the drive has that much left?",
+      "choices": [
+        { "id": "a", "text": "df" },
+        { "id": "b", "text": "du" },
+        { "id": "c", "text": "mount" },
+        { "id": "d", "text": "top" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.9", "1.9.f"],
+      "units": ["17.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.6",
+        "title": "File Management Commands",
+        "quote": "",
+        "find": "you to view the device's free"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 645" }
+    },
+    {
+      "id": "c2-u17-q030",
+      "stem": "On a Linux PC, df shows that 80 GB of the drive is in use, but the user's home directory holds only 5 GB of files. Which of the following BEST explains the difference?",
+      "choices": [
+        { "id": "a", "text": "df adds the PC's memory to the drive's figures" },
+        { "id": "b", "text": "df counts the drive's total size as used space" },
+        { "id": "c", "text": "df counts what is stored on the whole drive" },
+        { "id": "d", "text": "df counts only the files that the root account owns" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.9", "1.9.f"],
+      "units": ["17.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.6",
+        "title": "File Management Commands",
+        "quote": "",
+        "find": "percentage value of space used"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 646" }
+    },
+    {
+      "id": "c2-u17-q031",
+      "stem": "The df command shows that the drive of a Linux file server is 97% full. Which of the following should a technician run NEXT to see which directories in /home take the most space?",
+      "choices": [
+        { "id": "a", "text": "sudo df /home" },
+        { "id": "b", "text": "sudo du /home" },
+        { "id": "c", "text": "sudo ls /home" },
+        { "id": "d", "text": "sudo mount /home" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.9", "1.9.f"],
+      "units": ["17.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.6",
+        "title": "File Management Commands",
+        "quote": "",
+        "find": "including the size of directory trees"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 647" }
+    },
+    {
+      "id": "c2-u17-q032",
+      "stem": "An administrator who is signed in to a Linux PC with a regular account has to do a job that only the root account may do. Which of the following commands can give the administrator those rights without signing out?",
+      "choices": [
+        { "id": "a", "text": "chmod" },
+        { "id": "b", "text": "chown" },
+        { "id": "c", "text": "su" },
+        { "id": "d", "text": "sudo" },
+        { "id": "e", "text": "systemctl" }
+      ],
+      "answer": ["c", "d"],
+      "objectives": ["1.9", "1.9.c"],
+      "units": ["17.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.8",
+        "title": "User Account Management",
+        "quote": "",
+        "find": "To switch to the root account"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q15" }
+    },
+    {
+      "id": "c2-u17-q033",
+      "stem": "On a Linux PC, a technician types the two commands shown, one after the other. Which of the following BEST explains why the second one was refused?",
+      "exhibit": { "type": "text", "text": "$ sudo apt update\nReading lists... Done\n$ apt upgrade\nPermission denied" },
+      "choices": [
+        { "id": "a", "text": "sudo covers only the command typed after it" },
+        { "id": "b", "text": "The technician is missing from /etc/sudoers" },
+        { "id": "c", "text": "apt upgrade has to come before apt update" },
+        { "id": "d", "text": "apt upgrade works only after a restart" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.9", "1.9.c"],
+      "units": ["17.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.8",
+        "title": "User Account Management",
+        "quote": "",
+        "find": "enter sudo followed by the desired"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 615" }
+    },
+    {
+      "id": "c2-u17-q034",
+      "stem": "Only three of a school's ten technicians should be able to run commands as the superuser on a Linux server, each from their own account. In which of the following files should an administrator list the three?",
+      "choices": [
+        { "id": "a", "text": "/etc/hosts" },
+        { "id": "b", "text": "/etc/passwd" },
+        { "id": "c", "text": "/etc/shadow" },
+        { "id": "d", "text": "/etc/sudoers" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.9", "1.9.c"],
+      "units": ["17.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.8",
+        "title": "User Account Management",
+        "quote": "",
+        "find": "users listed in the /etc/sudoers file"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 616" }
+    },
+    {
+      "id": "c2-u17-q035",
+      "stem": "Each time an administrator leaves, a company has to change the root account's password on its Linux server and tell the others the new one. Which of the following commands would end this and still give them that account's rights?",
+      "choices": [
+        { "id": "a", "text": "chown" },
+        { "id": "b", "text": "su" },
+        { "id": "c", "text": "sudo" },
+        { "id": "d", "text": "chmod" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.9", "1.9.c"],
+      "units": ["17.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.8",
+        "title": "User Account Management",
+        "quote": "",
+        "find": "main advantage of sudo over su"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 17.0 Harder Q41" }
+    },
+    {
+      "id": "c2-u17-q036",
+      "stem": "A student opens the /etc/passwd file of a Linux PC and is surprised that there are no passwords in it. Which of the following does the file hold?",
+      "choices": [
+        { "id": "a", "text": "The settings of each user's account" },
+        { "id": "b", "text": "The commands each user has typed" },
+        { "id": "c", "text": "The hash of each user's password" },
+        { "id": "d", "text": "The size of each user's files" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.9", "1.9.h"],
+      "units": ["17.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.8",
+        "title": "User Account Management",
+        "quote": "",
+        "find": "User settings are stored in the"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 17.0 Q42" }
+    },
+    {
+      "id": "c2-u17-q037",
+      "stem": "An attacker who copied one file from a Linux server is trying to work out the users' passwords from the hashes in it. Which of the following files did the attacker copy?",
+      "choices": [
+        { "id": "a", "text": "/etc/passwd" },
+        { "id": "b", "text": "/etc/group" },
+        { "id": "c", "text": "/etc/sudoers" },
+        { "id": "d", "text": "/etc/shadow" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.9", "1.9.h"],
+      "units": ["17.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.8",
+        "title": "User Account Management",
+        "quote": "",
+        "find": "hashes in the /etc/shadow file"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 17.0 Harder Q43" }
+    },
+    {
+      "id": "c2-u17-q038",
+      "stem": "On a Linux server, the permissions of a file let only its owner, dana, open it, and dana has left the company. Which of the following people can still open the file?",
+      "choices": [
+        { "id": "a", "text": "A user signed in to the root account" },
+        { "id": "b", "text": "A user who can see the file with ls -l" },
+        { "id": "c", "text": "A user who types the file's full path" },
+        { "id": "d", "text": "A user who is in the file's group" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.9", "1.9.j"],
+      "units": ["17.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.8",
+        "title": "User Account Management",
+        "quote": "",
+        "find": "has full administrative privileges and can"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 17.0 Q36" }
+    },
+    {
+      "id": "c2-u17-q039",
+      "stem": "A new administrator signs in to a Linux server with the root account every morning and does all of the day's work in it. Which of the following is the BEST reason to use a regular account instead?",
+      "choices": [
+        { "id": "a", "text": "Files of other users cannot be opened with the root account" },
+        { "id": "b", "text": "Nobody else can sign in while the root account is in use" },
+        { "id": "c", "text": "Programs installed with the root account work for nobody else" },
+        { "id": "d", "text": "A mistake made with the root account can harm the whole system" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.9", "1.9.j"],
+      "units": ["17.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.8",
+        "title": "User Account Management",
+        "quote": "",
+        "find": "It should be used only when"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 17.0 Harder Q37" }
+    },
+    {
+      "id": "c2-u17-q040",
+      "stem": "On a Linux PC, Kim can open a script and save changes to it, but Permission denied appears when Kim tries to run it. Which of the following is Kim MOST likely missing?",
+      "choices": [
+        { "id": "a", "text": "Read permission" },
+        { "id": "b", "text": "Execute permission" },
+        { "id": "c", "text": "Write permission" },
+        { "id": "d", "text": "Ownership of the script" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.9",
+        "title": "File Permissions Commands",
+        "quote": "",
+        "find": "Allows running an executable file or"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 595" }
+    },
+    {
+      "id": "c2-u17-q041",
+      "stem": "On a Linux server, the owner of report.sh must be able to read, change, and run it, the file's group may only read it, and all other users get no access. Which of the following commands sets this?",
+      "choices": [
+        { "id": "a", "text": "chmod 470 report.sh" },
+        { "id": "b", "text": "chmod 640 report.sh" },
+        { "id": "c", "text": "chmod 704 report.sh" },
+        { "id": "d", "text": "chmod 740 report.sh" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.9",
+        "title": "File Permissions Commands",
+        "quote": "",
+        "find": "Permissions are set for the owner"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 594" }
+    },
+    {
+      "id": "c2-u17-q042",
+      "stem": "On a newspaper's Linux server, the editors belong to a file's group and can open the file, but every change that they try to save is refused. Which of the following should the file's owner use to fix this?",
+      "choices": [
+        { "id": "a", "text": "chmod" },
+        { "id": "b", "text": "chown" },
+        { "id": "c", "text": "groupmod" },
+        { "id": "d", "text": "nano" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.9",
+        "title": "File Permissions Commands",
+        "quote": "",
+        "find": "changes file and directory permissions using"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q5" }
+    },
+    {
+      "id": "c2-u17-q043",
+      "stem": "To get rid of a Permission denied message, a trainee types sudo chmod 777 pay.txt on a Linux server that the whole company uses. Which of the following is the MOST serious result?",
+      "choices": [
+        { "id": "a", "text": "The file now belongs to every user" },
+        { "id": "b", "text": "The file's owner can no longer open it" },
+        { "id": "c", "text": "Every user can now change the file" },
+        { "id": "d", "text": "The file is now hidden from other users" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.9",
+        "title": "File Permissions Commands",
+        "quote": "",
+        "find": "Owner has all rights"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q6" }
+    },
+    {
+      "id": "c2-u17-q044",
+      "stem": "On a Linux server, a technician used sudo to make report.txt for a user named lena, so the root account owns the file. Which of the following should the technician type to make lena its owner?",
+      "choices": [
+        { "id": "a", "text": "sudo chmod lena report.txt" },
+        { "id": "b", "text": "sudo chown lena report.txt" },
+        { "id": "c", "text": "sudo chown :lena report.txt" },
+        { "id": "d", "text": "sudo mv report.txt lena" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.9",
+        "title": "File Permissions Commands",
+        "quote": "",
+        "find": "of a file: chown username file.txt"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 596" }
+    },
+    {
+      "id": "c2-u17-q045",
+      "stem": "Pat is not in the sales group and cannot open the file shown, which is on a Linux server. What can Pat do with the file after an administrator types sudo chown pat plan.txt?",
+      "exhibit": { "type": "text", "text": "FILE: plan.txt\nOwner  sam    rw-\nGroup  sales  r--\nOthers        ---" },
+      "choices": [
+        { "id": "a", "text": "Nothing at all" },
+        { "id": "b", "text": "Read it only" },
+        { "id": "c", "text": "Read it and change it" },
+        { "id": "d", "text": "Read it, change it, and run it" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.9",
+        "title": "File Permissions Commands",
+        "quote": "",
+        "find": "to change the owner of a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 597" }
+    },
+    {
+      "id": "c2-u17-q046",
+      "stem": "An administrator types sudo chown ruiz:dispatch log.txt on a Linux server. Which of the following describes log.txt now?",
+      "choices": [
+        { "id": "a", "text": "Its owner is ruiz, and its group is dispatch" },
+        { "id": "b", "text": "Its owner is dispatch, and its group is ruiz" },
+        { "id": "c", "text": "Its owners are ruiz and dispatch, with no group" },
+        { "id": "d", "text": "Its owner is ruiz, and its group is unchanged" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.9",
+        "title": "File Permissions Commands",
+        "quote": "",
+        "find": "Change both the owner and group:"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 598" }
+    },
+    {
+      "id": "c2-u17-q047",
+      "stem": "On a Linux server, the file budget.txt belongs to the user lee and the group office. Which of the following commands gives it to the group finance and leaves lee as its owner?",
+      "choices": [
+        { "id": "a", "text": "sudo chown :finance budget.txt" },
+        { "id": "b", "text": "sudo chown lee:office budget.txt" },
+        { "id": "c", "text": "sudo chown finance:lee budget.txt" },
+        { "id": "d", "text": "sudo chown finance budget.txt" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.9",
+        "title": "File Permissions Commands",
+        "quote": "",
+        "find": "Change only the group (using"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C11" }
+    },
+    {
+      "id": "c2-u17-q048",
+      "stem": "A user who has moved from Windows to Linux asks which part of the system installs programs, keeps them up to date, and removes them. Which of the following is the BEST answer?",
+      "choices": [
+        { "id": "a", "text": "The bootloader" },
+        { "id": "b", "text": "The kernel" },
+        { "id": "c", "text": "The software repository" },
+        { "id": "d", "text": "The package manager" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.9", "1.9.d"],
+      "units": ["17.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.1",
+        "title": "Package Management Commands",
+        "quote": "",
+        "find": "handle installing, uninstalling, and updating software"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q21" }
+    },
+    {
+      "id": "c2-u17-q049",
+      "stem": "Whenever an accounting firm's Linux PCs are updated, their browser changes to a beta version, but the firm wants only stable programs. Which of the following should a technician check?",
+      "choices": [
+        { "id": "a", "text": "The permissions on the browser's files" },
+        { "id": "b", "text": "The repositories that the package manager uses" },
+        { "id": "c", "text": "The services that start when a PC boots" },
+        { "id": "d", "text": "The filesystems that are listed in /etc/fstab" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.9", "1.9.d"],
+      "units": ["17.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.1",
+        "title": "Package Management Commands",
+        "quote": "",
+        "find": "configured with the web addresses of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 618" }
+    },
+    {
+      "id": "c2-u17-q050",
+      "stem": "A technician follows a guide and types sudo dnf install gimp, but the PC has Ubuntu, a Debian-based Linux distribution, and dnf is not found. Which of the following should the technician type instead?",
+      "choices": [
+        { "id": "a", "text": "sudo apt install gimp" },
+        { "id": "b", "text": "sudo yum install gimp" },
+        { "id": "c", "text": "sudo apt update gimp" },
+        { "id": "d", "text": "sudo systemctl start gimp" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.9", "1.9.d"],
+      "units": ["17.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.1",
+        "title": "Package Management Commands",
+        "quote": "",
+        "find": "Install new application: apt install PackageName"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q20" }
+    },
+    {
+      "id": "c2-u17-q051",
+      "stem": "On a Debian-based Linux PC, sudo apt update finishes with no errors, but every program is still the same version as before. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "The command only refreshes the package information" },
+        { "id": "b", "text": "The command takes effect only after a restart" },
+        { "id": "c", "text": "The command works only on Red Hat-based Linux" },
+        { "id": "d", "text": "The command changes only the Linux kernel" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.9", "1.9.d"],
+      "units": ["17.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.1",
+        "title": "Package Management Commands",
+        "quote": "",
+        "find": "Refresh package information: apt update"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 620" }
+    },
+    {
+      "id": "c2-u17-q052",
+      "stem": "Thirty packages on a Red Hat-based Linux server have newer versions in the repository. Which of the following commands would bring all thirty to the newest version?",
+      "choices": [
+        { "id": "a", "text": "sudo apt upgrade" },
+        { "id": "b", "text": "sudo dnf check-update" },
+        { "id": "c", "text": "sudo dnf install" },
+        { "id": "d", "text": "sudo dnf update" },
+        { "id": "e", "text": "sudo dnf upgrade" }
+      ],
+      "answer": ["d", "e"],
+      "objectives": ["1.9", "1.9.d"],
+      "units": ["17.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.1",
+        "title": "Package Management Commands",
+        "quote": "",
+        "find": "dnf update or dnf upgrade"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 621" }
+    },
+    {
+      "id": "c2-u17-q053",
+      "stem": "The staff no longer use a chat program named pidgin on a PC with Fedora, a Red Hat-based Linux distribution. Which of the following should a technician type to take the program off the PC?",
+      "choices": [
+        { "id": "a", "text": "sudo dnf remove pidgin" },
+        { "id": "b", "text": "sudo apt remove pidgin" },
+        { "id": "c", "text": "sudo rm pidgin" },
+        { "id": "d", "text": "sudo systemctl stop pidgin" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.9", "1.9.d"],
+      "units": ["17.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.1",
+        "title": "Package Management Commands",
+        "quote": "",
+        "find": "Remove an application: dnf remove PackageName"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q25" }
+    },
+    {
+      "id": "c2-u17-q054",
+      "stem": "A vendor offers its program for Linux as two files, inventory.deb and inventory.rpm. Which of the following tells a technician which file a Linux PC needs?",
+      "choices": [
+        { "id": "a", "text": "The version of its kernel" },
+        { "id": "b", "text": "The filesystem on its drive" },
+        { "id": "c", "text": "The desktop environment that it uses" },
+        { "id": "d", "text": "The package manager that it uses" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.9", "1.9.d"],
+      "units": ["17.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.1",
+        "title": "Package Management Commands",
+        "quote": "",
+        "find": "Debian-based distributions, working with .deb"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 17.0 Harder Q59" }
+    },
+    {
+      "id": "c2-u17-q055",
+      "stem": "More than 200 processes are running on a Linux server, but when an administrator types ps with no options, only two are listed. Which processes are these?",
+      "choices": [
+        { "id": "a", "text": "The ones that began at boot" },
+        { "id": "b", "text": "The ones that use the most CPU" },
+        { "id": "c", "text": "The ones run by the current shell" },
+        { "id": "d", "text": "The ones run by other users" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.9", "1.9.f"],
+      "units": ["17.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.2",
+        "title": "Process Monitoring Commands",
+        "quote": "",
+        "find": "Without options, it shows processes run"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 624" }
+    },
+    {
+      "id": "c2-u17-q056",
+      "stem": "A Linux PC sends email in the middle of the night, so an administrator thinks that an unknown program is running on it. Which of the following commands, with the right options, can list every program that is running?",
+      "choices": [
+        { "id": "a", "text": "find" },
+        { "id": "b", "text": "ls" },
+        { "id": "c", "text": "man" },
+        { "id": "d", "text": "ps" },
+        { "id": "e", "text": "top" }
+      ],
+      "answer": ["d", "e"],
+      "objectives": ["1.9", "1.9.f"],
+      "units": ["17.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.2",
+        "title": "Process Monitoring Commands",
+        "quote": "",
+        "find": "lists all running processes on a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 641" }
+    },
+    {
+      "id": "c2-u17-q057",
+      "stem": "During a ten-minute test of a Linux server, a technician wants to watch how much of the CPU each process uses from moment to moment. Which of the following commands is BEST for this?",
+      "choices": [
+        { "id": "a", "text": "du" },
+        { "id": "b", "text": "ps" },
+        { "id": "c", "text": "systemctl" },
+        { "id": "d", "text": "top" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.9", "1.9.f"],
+      "units": ["17.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.2",
+        "title": "Process Monitoring Commands",
+        "quote": "",
+        "find": "view of process statuses"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q23" }
+    },
+    {
+      "id": "c2-u17-q058",
+      "stem": "A technician wants one command that shows how long a Linux server has been running, how much of its memory is in use, and which processes are using it. Which of the following does all of this?",
+      "choices": [
+        { "id": "a", "text": "ps" },
+        { "id": "b", "text": "top" },
+        { "id": "c", "text": "df" },
+        { "id": "d", "text": "ip" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.9", "1.9.f"],
+      "units": ["17.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.2",
+        "title": "Process Monitoring Commands",
+        "quote": "",
+        "find": "section shows total system details"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 642" }
+    },
+    {
+      "id": "c2-u17-q059",
+      "stem": "In top on a Linux PC, a technician sees that a video program, started by mistake, is using almost all of the CPU. Which of the following can the technician do without leaving top?",
+      "choices": [
+        { "id": "a", "text": "End the program's process" },
+        { "id": "b", "text": "Uninstall the program" },
+        { "id": "c", "text": "Keep the program from starting at boot" },
+        { "id": "d", "text": "Move the program to another directory" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.9", "1.9.f"],
+      "units": ["17.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.2",
+        "title": "Process Monitoring Commands",
+        "quote": "",
+        "find": "interactively prioritize, sort, or terminate processes"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q24" }
+    },
+    {
+      "id": "c2-u17-q060",
+      "stem": "On a Linux server, a technician types sudo systemctl start cups to turn on the printing service, and the prompt comes back with no message. Which of the following would show whether the service is running now?",
+      "choices": [
+        { "id": "a", "text": "ping cups" },
+        { "id": "b", "text": "man cups" },
+        { "id": "c", "text": "systemctl status cups" },
+        { "id": "d", "text": "systemctl enable cups" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.9", "1.9.i"],
+      "units": ["17.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.2",
+        "title": "Process Monitoring Commands",
+        "quote": "",
+        "find": "Check the status of a service"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q22" }
+    },
+    {
+      "id": "c2-u17-q061",
+      "stem": "The web server program nginx is running on a Linux server when an administrator types sudo systemctl disable nginx. Which of the following is true of nginx now?",
+      "choices": [
+        { "id": "a", "text": "It is stopped, and it will stay off after a restart" },
+        { "id": "b", "text": "It is stopped, and it will start again after a restart" },
+        { "id": "c", "text": "It is running, and it will start again after a restart" },
+        { "id": "d", "text": "It is running, and it will stay off after a restart" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.9", "1.9.i"],
+      "units": ["17.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.2",
+        "title": "Process Monitoring Commands",
+        "quote": "",
+        "find": "Disable a service from starting automatically"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 17.0 Harder Q80" }
+    },
+    {
+      "id": "c2-u17-q062",
+      "stem": "The notes for a new Linux distribution say that it uses systemd. Which of the following jobs does systemd do?",
+      "choices": [
+        { "id": "a", "text": "Loading the system's kernel" },
+        { "id": "b", "text": "Managing the system's services" },
+        { "id": "c", "text": "Repairing the system's drives" },
+        { "id": "d", "text": "Installing the system's packages" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.9", "1.9.i"],
+      "units": ["17.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.2",
+        "title": "Process Monitoring Commands",
+        "quote": "",
+        "find": "an init system and service manager"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 17.0 Harder Q75" }
+    },
+    {
+      "id": "c2-u17-q063",
+      "stem": "A Linux server can reach the PCs on its own network but nothing beyond it. Which of the following commands would show a technician where the server sends traffic for other networks?",
+      "choices": [
+        { "id": "a", "text": "cat /etc/resolv.conf" },
+        { "id": "b", "text": "ip addr show" },
+        { "id": "c", "text": "ip link set ens33 up" },
+        { "id": "d", "text": "ip route show" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.9", "1.9.e"],
+      "units": ["17.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.3",
+        "title": "Network Management Commands",
+        "quote": "",
+        "find": "Display the routing table"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q19" }
+    },
+    {
+      "id": "c2-u17-q064",
+      "stem": "A Linux PC cannot open the folders on a file server, so a technician pings three devices from it by IP address, with the results shown. Which of the following do the results BEST support?",
+      "exhibit": { "type": "text", "text": "PING RESULTS\nFile server  no reply\nPrinter      reply\nFront desk   reply" },
+      "choices": [
+        { "id": "a", "text": "The PC has lost its network connection" },
+        { "id": "b", "text": "The DNS server gives out a wrong address" },
+        { "id": "c", "text": "The permissions on the folders are wrong" },
+        { "id": "d", "text": "The server is turned off or disconnected" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.9", "1.9.e"],
+      "units": ["17.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.3",
+        "title": "Network Management Commands",
+        "quote": "",
+        "find": "used to test the reachability of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 628" }
+    },
+    {
+      "id": "c2-u17-q065",
+      "stem": "From a Linux PC, a security tester has to learn the IP address of the web server www.harbor.example without sending anything to that server. Which of the following should the tester type?",
+      "choices": [
+        { "id": "a", "text": "curl http://www.harbor.example" },
+        { "id": "b", "text": "dig www.harbor.example" },
+        { "id": "c", "text": "ping www.harbor.example" },
+        { "id": "d", "text": "traceroute www.harbor.example" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.9", "1.9.e"],
+      "units": ["17.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.3",
+        "title": "Network Management Commands",
+        "quote": "",
+        "find": "performs DNS lookups and displays the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 633" }
+    },
+    {
+      "id": "c2-u17-q066",
+      "stem": "A store's website will not open on a Linux PC, although dig shows the site's correct IP address there. Pings to that address get no reply, so which of the following can a technician rule out?",
+      "choices": [
+        { "id": "a", "text": "A DNS server that does not know the name" },
+        { "id": "b", "text": "A web server that is turned off" },
+        { "id": "c", "text": "A router on the way that has failed" },
+        { "id": "d", "text": "A firewall that blocks the server's replies" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.9", "1.9.e"],
+      "units": ["17.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.3",
+        "title": "Network Management Commands",
+        "quote": "",
+        "find": "answers returned by the DNS server"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 630" }
+    },
+    {
+      "id": "c2-u17-q067",
+      "stem": "A technician works on a Linux server that has only a terminal and needs the list of events that a museum posts at http://events.museum.example. Which of the following commands can get it?",
+      "choices": [
+        { "id": "a", "text": "apt" },
+        { "id": "b", "text": "cp" },
+        { "id": "c", "text": "curl" },
+        { "id": "d", "text": "find" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.9", "1.9.e"],
+      "units": ["17.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.3",
+        "title": "Network Management Commands",
+        "quote": "",
+        "find": "for transferring data from or to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 629" }
+    },
+    {
+      "id": "c2-u17-q068",
+      "stem": "Pages from a supplier's server reach a Linux PC very slowly, and traceroute shows the round-trip time from the PC to each hop, as listed. Between which two hops is MOST of the delay added?",
+      "exhibit": { "type": "text", "text": "1  10.0.0.1       2 ms\n2  172.16.4.1     9 ms\n3  172.16.9.5    11 ms\n4  192.0.2.40   188 ms\n5  192.0.2.77   190 ms" },
+      "choices": [
+        { "id": "a", "text": "Hops 1 and 2" },
+        { "id": "b", "text": "Hops 2 and 3" },
+        { "id": "c", "text": "Hops 3 and 4" },
+        { "id": "d", "text": "Hops 4 and 5" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.9", "1.9.e"],
+      "units": ["17.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.3",
+        "title": "Network Management Commands",
+        "quote": "",
+        "find": "display each hop along the route"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 634" }
+    },
+    {
+      "id": "c2-u17-q069",
+      "stem": "On the phone, a technician needs a user to read out the IP address of a Linux PC. Which of the following commands should the user type?",
+      "choices": [
+        { "id": "a", "text": "ipconfig" },
+        { "id": "b", "text": "ping localhost" },
+        { "id": "c", "text": "ip addr show" },
+        { "id": "d", "text": "dig localhost" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.9", "1.9.e"],
+      "units": ["17.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.3",
+        "title": "Network Management Commands",
+        "quote": "",
+        "find": "all network interfaces and their IP"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 17.0 Harder Q89" }
+    },
+    {
+      "id": "c2-u17-q070",
+      "stem": "One Linux PC must be able to reach a scanner by the name scan.local, which no DNS server knows. The scanner's address is 192.168.1.40, so which of the following lines should a technician add to /etc/hosts?",
+      "choices": [
+        { "id": "a", "text": "scan.local 192.168.1.40" },
+        { "id": "b", "text": "nameserver 192.168.1.40" },
+        { "id": "c", "text": "192.168.1.40 scan.local" },
+        { "id": "d", "text": "nameserver scan.local" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.9", "1.9.h"],
+      "units": ["17.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.3",
+        "title": "Network Management Commands",
+        "quote": "",
+        "find": "text file that maps hostnames to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 652" }
+    },
+    {
+      "id": "c2-u17-q071",
+      "stem": "After a website moves, one Linux PC still opens the old server, although dig on that PC shows the site's new address. Which of the following files should a technician check on the PC?",
+      "choices": [
+        { "id": "a", "text": "/etc/fstab" },
+        { "id": "b", "text": "/etc/hosts" },
+        { "id": "c", "text": "/etc/passwd" },
+        { "id": "d", "text": "/etc/resolv.conf" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.9", "1.9.h"],
+      "units": ["17.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.3",
+        "title": "Network Management Commands",
+        "quote": "",
+        "find": "resolution before querying DNS servers"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 625" }
+    },
+    {
+      "id": "c2-u17-q072",
+      "stem": "On a Linux PC, the file /etc/resolv.conf holds the lines shown. What do these lines tell the PC?",
+      "exhibit": { "type": "text", "text": "nameserver 10.1.1.5\nnameserver 10.1.1.6" },
+      "choices": [
+        { "id": "a", "text": "Which DNS servers to ask" },
+        { "id": "b", "text": "Which IP addresses are its own" },
+        { "id": "c", "text": "Which names go with which addresses" },
+        { "id": "d", "text": "Which routers lead to other networks" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.9", "1.9.h"],
+      "units": ["17.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.3",
+        "title": "Network Management Commands",
+        "quote": "",
+        "find": "the DNS servers that the system"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 654" }
+    },
+    {
+      "id": "c2-u17-q073",
+      "stem": "A baker who has moved from a Windows PC to a Mac wants four installed apps to stay one click away all day, as they were on the taskbar. To which of the following should a technician add the apps?",
+      "choices": [
+        { "id": "a", "text": "The Apple menu" },
+        { "id": "b", "text": "The Applications folder" },
+        { "id": "c", "text": "The menu bar" },
+        { "id": "d", "text": "The Dock" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.1",
+        "title": "Interface Features",
+        "quote": "",
+        "find": "access to favorite apps and files"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q31" }
+    },
+    {
+      "id": "c2-u17-q074",
+      "stem": "On a borrowed Mac, a substitute teacher needs a drawing app and a saved worksheet but has no idea where either one is. Which of the following can find both?",
+      "choices": [
+        { "id": "a", "text": "iCloud Drive" },
+        { "id": "b", "text": "Mission Control" },
+        { "id": "c", "text": "Spotlight" },
+        { "id": "d", "text": "The App Store" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.1",
+        "title": "Interface Features",
+        "quote": "",
+        "find": "to find almost anything on macOS"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q30" }
+    },
+    {
+      "id": "c2-u17-q075",
+      "stem": "A tutor's Mac has one screen, and the windows of a lesson app and a chat app keep covering each other. Which of the following would keep the two apps apart but let the tutor change between them quickly?",
+      "choices": [
+        { "id": "a", "text": "A desktop for each app" },
+        { "id": "b", "text": "A Dock icon for each app" },
+        { "id": "c", "text": "A folder for each app" },
+        { "id": "d", "text": "A user account for each app" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.1",
+        "title": "Interface Features",
+        "quote": "",
+        "find": "allows setting up multiple desktops with"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 547" }
+    },
+    {
+      "id": "c2-u17-q076",
+      "stem": "A Mac user tells the help desk that after one wrong key, every open window turned small and a row of desktops appeared at the top of the screen. Which of the following did the user open?",
+      "choices": [
+        { "id": "a", "text": "Mission Control" },
+        { "id": "b", "text": "Force Quit" },
+        { "id": "c", "text": "Spotlight" },
+        { "id": "d", "text": "System Preferences" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.1",
+        "title": "Interface Features",
+        "quote": "",
+        "find": "Mission Control manages windows and allows"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 548" }
+    },
+    {
+      "id": "c2-u17-q077",
+      "stem": "The mouse of a Mac has stopped working, and the user wants to search the Mac for a file. Which of the following should the user press?",
+      "choices": [
+        { "id": "a", "text": "F3" },
+        { "id": "b", "text": "COMMAND+OPTION+ESC" },
+        { "id": "c", "text": "CONTROL+RIGHT ARROW" },
+        { "id": "d", "text": "COMMAND+SPACE" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.1",
+        "title": "Interface Features",
+        "quote": "",
+        "find": "menu bar or pressing COMMAND+SPACE"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 17.0 Q101" }
+    },
+    {
+      "id": "c2-u17-q078",
+      "stem": "On a MacBook, a teacher keeps the lesson slides on one desktop and private notes on the next one. Which of the following takes the teacher from the slides to the notes?",
+      "choices": [
+        { "id": "a", "text": "A press of COMMAND+SPACE on the keyboard" },
+        { "id": "b", "text": "A click on the Finder icon in the Dock" },
+        { "id": "c", "text": "A click on the Apple menu at the top" },
+        { "id": "d", "text": "A swipe with three fingers on the trackpad" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.1",
+        "title": "Interface Features",
+        "quote": "",
+        "find": "or a 3-/4-finger swipe gesture"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 17.3 slide 5" }
+    },
+    {
+      "id": "c2-u17-q079",
+      "stem": "An app will not open on a user's Mac, and its maker asks the user to run the command shown and send back the result. Where should the user type the command?",
+      "exhibit": { "type": "text", "text": "ls -la /Library" },
+      "choices": [
+        { "id": "a", "text": "In Mission Control" },
+        { "id": "b", "text": "In Spotlight" },
+        { "id": "c", "text": "In System Preferences" },
+        { "id": "d", "text": "In Terminal" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.i"],
+      "units": ["17.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.1",
+        "title": "Interface Features",
+        "quote": "",
+        "find": "environment via the Terminal"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 570" }
+    },
+    {
+      "id": "c2-u17-q080",
+      "stem": "A sign shop's Mac has four user accounts, and each of them needs the same new fonts. In which folder should a technician put the fonts so that one copy serves all four accounts?",
+      "choices": [
+        { "id": "a", "text": "/Library" },
+        { "id": "b", "text": "/Applications" },
+        { "id": "c", "text": "/System" },
+        { "id": "d", "text": "/Users/Library" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.b"],
+      "units": ["17.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.2",
+        "title": "System Folders and Finder",
+        "quote": "",
+        "find": "such as fonts, application support files"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 487" }
+    },
+    {
+      "id": "c2-u17-q081",
+      "stem": "Two people share a Mac, each with a separate account, and a technician deletes a game's files from the /Users/Library folder of one account. Which of the following is the MOST likely result?",
+      "choices": [
+        { "id": "a", "text": "Both accounts lose the game itself" },
+        { "id": "b", "text": "Both accounts lose their settings in the game" },
+        { "id": "c", "text": "That account alone loses the game itself" },
+        { "id": "d", "text": "That account alone loses its settings in the game" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.b"],
+      "units": ["17.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.2",
+        "title": "System Folders and Finder",
+        "quote": "",
+        "find": "application support files, preferences, caches"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q37" }
+    },
+    {
+      "id": "c2-u17-q082",
+      "stem": "A drawing program has to open for all three people who share a Mac. In which of the following folders should a technician put it?",
+      "choices": [
+        { "id": "a", "text": "/Library" },
+        { "id": "b", "text": "/Users" },
+        { "id": "c", "text": "/Applications" },
+        { "id": "d", "text": "/System" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.b"],
+      "units": ["17.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.2",
+        "title": "System Folders and Finder",
+        "quote": "",
+        "find": "Contains applications installed for all users"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B11" }
+    },
+    {
+      "id": "c2-u17-q083",
+      "stem": "To free up space on a Mac, a user wants to delete files from the /System folder. Which of the following is the BEST reason to leave them alone?",
+      "choices": [
+        { "id": "a", "text": "They are the backups that Time Machine has made" },
+        { "id": "b", "text": "They are the settings of the installed apps" },
+        { "id": "c", "text": "They are the personal files of the other users" },
+        { "id": "d", "text": "They are the core files that macOS needs to run" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.b"],
+      "units": ["17.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.2",
+        "title": "System Folders and Finder",
+        "quote": "",
+        "find": "core system files and resources essential"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 17.0 Harder Q108" }
+    },
+    {
+      "id": "c2-u17-q084",
+      "stem": "Three students share a Mac, and each has an account. Which of the following will a technician find in the Mac's /Users folder?",
+      "choices": [
+        { "id": "a", "text": "The documents that each student has saved" },
+        { "id": "b", "text": "The settings that apply to the whole Mac" },
+        { "id": "c", "text": "The apps that all three accounts share" },
+        { "id": "d", "text": "The fonts that all three accounts share" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.b"],
+      "units": ["17.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.2",
+        "title": "System Folders and Finder",
+        "quote": "",
+        "find": "with each user having a personal"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 17.0 Harder Q109" }
+    },
+    {
+      "id": "c2-u17-q085",
+      "stem": "A Windows user on a new Mac wants to make a folder on the Mac's drive and move ten files into it but sees no File Explorer. Which of the following is the BEST tool for this on the Mac?",
+      "choices": [
+        { "id": "a", "text": "Disk Utility" },
+        { "id": "b", "text": "Finder" },
+        { "id": "c", "text": "iCloud Drive" },
+        { "id": "d", "text": "System Preferences" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.2",
+        "title": "System Folders and Finder",
+        "quote": "",
+        "find": "the macOS equivalent of File Explorer"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 563" }
+    },
+    {
+      "id": "c2-u17-q086",
+      "stem": "A technician gets the list shown of changes to make on a user's new Mac. Which of the following should the technician open to make all four?",
+      "exhibit": { "type": "text", "text": "Join the office Wi-Fi\nAdd the scanner\nSet the brightness\nEnlarge the cursor" },
+      "choices": [
+        { "id": "a", "text": "Disk Utility" },
+        { "id": "b", "text": "Keychain Access" },
+        { "id": "c", "text": "Mission Control" },
+        { "id": "d", "text": "System Preferences" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["17.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.3",
+        "title": "System Settings",
+        "quote": "",
+        "find": "hub for changing settings, configuring network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q32" }
+    },
+    {
+      "id": "c2-u17-q087",
+      "stem": "The colors on a photographer's Mac do not match the printed photos, although the printer is known to be correct. In which pane of System Preferences should a technician calibrate the colors?",
+      "choices": [
+        { "id": "a", "text": "Accessibility" },
+        { "id": "b", "text": "Displays" },
+        { "id": "c", "text": "Printers & Scanners" },
+        { "id": "d", "text": "Privacy & Security" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["17.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.3",
+        "title": "System Settings",
+        "quote": "",
+        "find": "calibrate color profiles, and configure Night"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 531" }
+    },
+    {
+      "id": "c2-u17-q088",
+      "stem": "After a child presses some keys on a Mac, it reads aloud everything that is on the screen. In which pane of System Preferences can a technician turn this off?",
+      "choices": [
+        { "id": "a", "text": "Displays" },
+        { "id": "b", "text": "Keyboard" },
+        { "id": "c", "text": "Accessibility" },
+        { "id": "d", "text": "Trackpad" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["17.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.3",
+        "title": "System Settings",
+        "quote": "",
+        "find": "such as VoiceOver for screen narration"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 538" }
+    },
+    {
+      "id": "c2-u17-q089",
+      "stem": "On a MacBook, a web page often goes back to the one before it when the user's fingers slide sideways by accident. Which of the following should a technician change?",
+      "choices": [
+        { "id": "a", "text": "The cursor size in the Accessibility pane" },
+        { "id": "b", "text": "The gestures in the Trackpad pane" },
+        { "id": "c", "text": "The key mapping in the Keyboard pane" },
+        { "id": "d", "text": "The scaling in the Displays pane" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.3",
+        "title": "System Settings",
+        "quote": "",
+        "find": "To view or change available gestures"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 562" }
+    },
+    {
+      "id": "c2-u17-q090",
+      "stem": "The Mac in a museum lobby has one local account for visitors, which has no Apple ID linked to it. Which of the following can a visitor do with this account alone?",
+      "choices": [
+        { "id": "a", "text": "Get a free app from the App Store" },
+        { "id": "b", "text": "Open a file from iCloud Drive" },
+        { "id": "c", "text": "Save a file in the Documents folder" },
+        { "id": "d", "text": "Use a password from iCloud Keychain" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.c"],
+      "units": ["17.3.4", "17.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.4",
+        "title": "Security and User Management",
+        "quote": "",
+        "find": "used for App Store purchases, iCloud"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 556" }
+    },
+    {
+      "id": "c2-u17-q091",
+      "stem": "A salesperson linked a personal Apple ID to the local account on a company MacBook, and a coworker will use that account next. Which of the following would keep the salesperson's iCloud private?",
+      "choices": [
+        { "id": "a", "text": "Deleting passwords in Keychain" },
+        { "id": "b", "text": "Hiding files in /Users/Library" },
+        { "id": "c", "text": "Signing out in System Preferences" },
+        { "id": "d", "text": "Turning on FileVault for the disk" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.c"],
+      "units": ["17.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.4",
+        "title": "Security and User Management",
+        "quote": "",
+        "find": "Apple ID via the System Preferences"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 528" }
+    },
+    {
+      "id": "c2-u17-q092",
+      "stem": "A technician has four changes to make on a user's Mac. Which of them is made in the Privacy & Security pane?",
+      "choices": [
+        { "id": "a", "text": "Adding the user's second email account" },
+        { "id": "b", "text": "Keeping a game from using the location" },
+        { "id": "c", "text": "Making an account for a second user" },
+        { "id": "d", "text": "Turning on captions for videos" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["17.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.4",
+        "title": "Security and User Management",
+        "quote": "",
+        "find": "location services, camera, contacts, and calendar"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 536" }
+    },
+    {
+      "id": "c2-u17-q093",
+      "stem": "A MacBook has joined a user's home Wi-Fi by itself for a year, and now the user needs the Wi-Fi password for a new TV but has forgotten it. Which of the following can show the password?",
+      "choices": [
+        { "id": "a", "text": "FileVault" },
+        { "id": "b", "text": "Internet Accounts" },
+        { "id": "c", "text": "Keychain" },
+        { "id": "d", "text": "Time Machine" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.4",
+        "title": "Security and User Management",
+        "quote": "",
+        "find": "manages passwords for these accounts, websites"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q36" }
+    },
+    {
+      "id": "c2-u17-q094",
+      "stem": "A user saves a new website password on a MacBook, but the user's iPhone asks for that password again. Which of the following would keep the saved passwords the same on both devices?",
+      "choices": [
+        { "id": "a", "text": "iCloud Keychain" },
+        { "id": "b", "text": "Handoff" },
+        { "id": "c", "text": "iCloud Drive" },
+        { "id": "d", "text": "Universal Clipboard" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.4",
+        "title": "Security and User Management",
+        "quote": "",
+        "find": "Keychain syncs passwords across macOS and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 549" }
+    },
+    {
+      "id": "c2-u17-q095",
+      "stem": "A technician has to encrypt the whole drive of each of a charity's laptops, and the list shows what is turned on so far. Which of the laptops is already done?",
+      "exhibit": { "type": "text", "text": "LAPTOP TURNED ON\nMac 1  iCloud Keychain\nMac 2  FileVault\nPC 1   EFS\nPC 2   Windows Hello" },
+      "choices": [
+        { "id": "a", "text": "Mac 1" },
+        { "id": "b", "text": "Mac 2" },
+        { "id": "c", "text": "PC 1" },
+        { "id": "d", "text": "PC 2" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.h"],
+      "units": ["17.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.4",
+        "title": "Security and User Management",
+        "quote": "",
+        "find": "FileVault encrypts disk data to protect"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 568" }
+    },
+    {
+      "id": "c2-u17-q096",
+      "stem": "A technician wants to turn on FileVault on a Mac that has the four accounts shown. Which account has to be changed for this?",
+      "exhibit": { "type": "text", "text": "Ana: administrator\nBen: no Apple ID\nCam: no password\nDee: 90 GB of files" },
+      "choices": [
+        { "id": "a", "text": "Ana's" },
+        { "id": "b", "text": "Ben's" },
+        { "id": "c", "text": "Cam's" },
+        { "id": "d", "text": "Dee's" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.h"],
+      "units": ["17.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.4",
+        "title": "Security and User Management",
+        "quote": "",
+        "find": "each user account requires a password"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 569" }
+    },
+    {
+      "id": "c2-u17-q097",
+      "stem": "A user turns on FileVault on a Mac and has to keep the recovery key somewhere. Which of the following places should the user avoid?",
+      "choices": [
+        { "id": "a", "text": "A text file on that Mac's own desktop" },
+        { "id": "b", "text": "The user's iCloud account" },
+        { "id": "c", "text": "A sheet of paper in a locked drawer" },
+        { "id": "d", "text": "A file on another Mac at home" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.h"],
+      "units": ["17.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.4",
+        "title": "Security and User Management",
+        "quote": "",
+        "find": "recorded locally (avoid saving it on"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 17.0 Harder Q119" }
+    },
+    {
+      "id": "c2-u17-q098",
+      "stem": "An older MacBook has a strong sign-in password, but a thief could take out its drive and read it on another computer. Which of the following would prevent this?",
+      "choices": [
+        { "id": "a", "text": "Time Machine" },
+        { "id": "b", "text": "FileVault" },
+        { "id": "c", "text": "Keychain" },
+        { "id": "d", "text": "Disk Utility" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.h"],
+      "units": ["17.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.4",
+        "title": "Security and User Management",
+        "quote": "",
+        "find": "FileVault encrypts disk data to protect"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B60" }
+    },
+    {
+      "id": "c2-u17-q099",
+      "stem": "A user corrects a client's phone number in the contacts on an iPhone, and soon the user's MacBook shows the new number too. Which of the following MOST likely changed it there?",
+      "choices": [
+        { "id": "a", "text": "AirDrop" },
+        { "id": "b", "text": "iCloud" },
+        { "id": "c", "text": "Time Machine" },
+        { "id": "d", "text": "Universal Clipboard" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.5",
+        "title": "iCloud and Continuity",
+        "quote": "",
+        "find": "a central location for mail, contacts"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 560" }
+    },
+    {
+      "id": "c2-u17-q100",
+      "stem": "Four customers ask whether the Continuity features of macOS would help them. Which of the customers would get the MOST use out of these features?",
+      "choices": [
+        { "id": "a", "text": "One who goes back and forth between a MacBook and an iPhone" },
+        { "id": "b", "text": "One who needs a Mac to keep running when the power fails" },
+        { "id": "c", "text": "One who runs both Windows and macOS on the same Mac" },
+        { "id": "d", "text": "One who shares a single Mac with three coworkers" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.5",
+        "title": "iCloud and Continuity",
+        "quote": "",
+        "find": "a set of features in macOS"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q28" }
+    },
+    {
+      "id": "c2-u17-q101",
+      "stem": "A florist follows the steps shown, and the photo appears in the flyer. Which of the following features made this work?",
+      "exhibit": { "type": "text", "text": "1. iPhone: copy photo\n2. Mac: open flyer\n3. Mac: paste photo" },
+      "choices": [
+        { "id": "a", "text": "Continuity Camera" },
+        { "id": "b", "text": "Handoff" },
+        { "id": "c", "text": "Instant Hotspot" },
+        { "id": "d", "text": "Universal Clipboard" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.5",
+        "title": "iCloud and Continuity",
+        "quote": "",
+        "find": "copy content (text, images, etc.) on"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 557" }
+    },
+    {
+      "id": "c2-u17-q102",
+      "stem": "A coach begins an email on an iPhone, but Handoff never offers to finish it on the coach's MacBook. Both devices are on the same Wi-Fi network with Bluetooth on, so which of the following should a technician check NEXT?",
+      "choices": [
+        { "id": "a", "text": "Whether both devices have the same password" },
+        { "id": "b", "text": "Whether both devices use the same Apple ID" },
+        { "id": "c", "text": "Whether the iPhone has a cellular plan" },
+        { "id": "d", "text": "Whether the MacBook has FileVault turned on" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.5",
+        "title": "iCloud and Continuity",
+        "quote": "",
+        "find": "signed in to the same Apple"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q29" }
+    },
+    {
+      "id": "c2-u17-q103",
+      "stem": "A user's contacts and passwords already appear on all of the user's Apple devices, but the documents on the Mac do not. Which of the following parts of iCloud should the user turn on?",
+      "choices": [
+        { "id": "a", "text": "Photos" },
+        { "id": "b", "text": "iCloud Keychain" },
+        { "id": "c", "text": "iCloud Drive" },
+        { "id": "d", "text": "Notes" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.5",
+        "title": "iCloud and Continuity",
+        "quote": "",
+        "find": "iCloud Drive allows users to store"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 17.0 Harder Q124" }
+    },
+    {
+      "id": "c2-u17-q104",
+      "stem": "A user wants to write a few lines on a Mac, add two photos, and send them to a relative's iPhone in another city. Which of the following should the user choose?",
+      "choices": [
+        { "id": "a", "text": "Handoff" },
+        { "id": "b", "text": "FaceTime" },
+        { "id": "c", "text": "Keychain" },
+        { "id": "d", "text": "iMessage" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.5",
+        "title": "iCloud and Continuity",
+        "quote": "",
+        "find": "send texts, photos, videos, and more"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 17.0 Harder Q125" }
+    },
+    {
+      "id": "c2-u17-q105",
+      "stem": "A buyer with a MacBook wants to watch live while an agent walks through a house with an iPhone, and to ask questions on the way. Which of the following should they use?",
+      "choices": [
+        { "id": "a", "text": "AirDrop" },
+        { "id": "b", "text": "iCloud Drive" },
+        { "id": "c", "text": "FaceTime" },
+        { "id": "d", "text": "iMessage" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.5",
+        "title": "iCloud and Continuity",
+        "quote": "",
+        "find": "FaceTime is a video and audio"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 17.0 Harder Q126" }
+    },
+    {
+      "id": "c2-u17-q106",
+      "stem": "A technician who has installed programs only on PCs lists the steps for getting an app from its maker's website onto a Mac. Which of these steps is MOST likely unnecessary?",
+      "choices": [
+        { "id": "a", "text": "Downloading the macOS version of the app" },
+        { "id": "b", "text": "Finding the app in the Downloads folder" },
+        { "id": "c", "text": "Dragging the app to the Applications folder" },
+        { "id": "d", "text": "Running a setup program for the app" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["17.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.6",
+        "title": "App Installation and Management",
+        "quote": "",
+        "find": "Applications folder to install it"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q26" }
+    },
+    {
+      "id": "c2-u17-q107",
+      "stem": "A Mac installs apps from the App Store but blocks a free game that the user downloaded from a hobby programmer's website. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "The game's file is a disk image" },
+        { "id": "b", "text": "The Mac's backup drive is full" },
+        { "id": "c", "text": "The game's developer is unidentified" },
+        { "id": "d", "text": "The Mac's disk is encrypted" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["17.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.6",
+        "title": "App Installation and Management",
+        "quote": "",
+        "find": "the App Store and identified developers"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q27" }
+    },
+    {
+      "id": "c2-u17-q108",
+      "stem": "A Mac user opens a download, and it appears like a small disk with one app on it, ready to be copied. Which of the following types of file is the download?",
+      "choices": [
+        { "id": "a", "text": ".app" },
+        { "id": "b", "text": ".dmg" },
+        { "id": "c", "text": ".msi" },
+        { "id": "d", "text": ".pkg" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["17.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.6",
+        "title": "App Installation and Management",
+        "quote": "",
+        "find": "disk image contents are copied to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 479" }
+    },
+    {
+      "id": "c2-u17-q109",
+      "stem": "A technician has installed a notes app on a Mac from a disk image and now needs to free some space on the drive. Which of the following can be deleted with no effect on the app?",
+      "choices": [
+        { "id": "a", "text": "The app's preferences in /Users/Library" },
+        { "id": "b", "text": "The app's support files in /Library" },
+        { "id": "c", "text": "notes.app in the Applications folder" },
+        { "id": "d", "text": "notes.dmg in the Downloads folder" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["17.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.6",
+        "title": "App Installation and Management",
+        "quote": "",
+        "find": "simple installs where disk image contents"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 480" }
+    },
+    {
+      "id": "c2-u17-q110",
+      "stem": "Most of a company's Mac apps come as .dmg files, but its printer app comes as a .pkg file. Which of the following BEST explains the difference?",
+      "choices": [
+        { "id": "a", "text": "The printer app must be copied by hand" },
+        { "id": "b", "text": "The printer app must come from the App Store" },
+        { "id": "c", "text": "The printer app must put files in several folders" },
+        { "id": "d", "text": "The printer app must open files made in Windows" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["17.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.6",
+        "title": "App Installation and Management",
+        "quote": "",
+        "find": "installs requiring additional actions"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 484" }
+    },
+    {
+      "id": "c2-u17-q111",
+      "stem": "A user deletes a game from the Applications folder and installs it again a month later, and the game still has all of the old settings. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "Deleting the game left some of its files behind" },
+        { "id": "b", "text": "Deleting the game only hid it from the user" },
+        { "id": "c", "text": "The game's settings are a part of macOS" },
+        { "id": "d", "text": "The game's settings are kept in the App Store" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["17.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.6",
+        "title": "App Installation and Management",
+        "quote": "",
+        "find": "often leaves behind associated or cached"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 490" }
+    },
+    {
+      "id": "c2-u17-q112",
+      "stem": "A Mac user wants to start a drawing program that is already installed. Which of the following should the user open?",
+      "choices": [
+        { "id": "a", "text": "Sketch.dmg" },
+        { "id": "b", "text": "Sketch.exe" },
+        { "id": "c", "text": "Sketch.pkg" },
+        { "id": "d", "text": "Sketch.app" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["17.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.6",
+        "title": "App Installation and Management",
+        "quote": "",
+        "find": "a directory with an APP extension"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 17.0 Harder Q112" }
+    },
+    {
+      "id": "c2-u17-q113",
+      "stem": "A Mac user no longer wants an app that came in a .dmg file. Which of the following should a technician do to uninstall it?",
+      "choices": [
+        { "id": "a", "text": "Delete the app from the Applications folder" },
+        { "id": "b", "text": "Close the app with Force Quit" },
+        { "id": "c", "text": "Take the app's icon out of the Dock" },
+        { "id": "d", "text": "Delete the .dmg file that the app came in" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["17.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.6",
+        "title": "App Installation and Management",
+        "quote": "",
+        "find": "To uninstall an app, use Finder"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 17.0 Harder Q105" }
+    },
+    {
+      "id": "c2-u17-q114",
+      "stem": "With the same Apple ID, an employee can install a free game from the App Store on a Mac at home but not on the company's Mac. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "The company restricts the apps on its Macs" },
+        { "id": "b", "text": "The company's Mac has FileVault turned on" },
+        { "id": "c", "text": "The Apple ID works on only one Mac at a time" },
+        { "id": "d", "text": "The game's developer is not identified to Apple" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.c"],
+      "units": ["17.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.6",
+        "title": "App Installation and Management",
+        "quote": "",
+        "find": "device/endpoint management suite, allowing restrictions"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 17.0 Q114" }
+    },
+    {
+      "id": "c2-u17-q115",
+      "stem": "A fake security alert on a web page leads a Mac user to install a cleaning app that is really a Trojan. Which of the following would MOST likely have caught the Trojan?",
+      "choices": [
+        { "id": "a", "text": "Disk Utility" },
+        { "id": "b", "text": "FileVault encryption" },
+        { "id": "c", "text": "Antivirus software" },
+        { "id": "d", "text": "iCloud Keychain" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.d"],
+      "units": ["17.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.6",
+        "title": "App Installation and Management",
+        "quote": "",
+        "find": "to detect macOS malware and Windows"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 523" }
+    },
+    {
+      "id": "c2-u17-q116",
+      "stem": "A manager says that the office's Macs need no antivirus software, because Windows viruses do nothing to them. Which of the following is the BEST reason to install it anyway?",
+      "choices": [
+        { "id": "a", "text": "The Macs can still pass the viruses on to PCs" },
+        { "id": "b", "text": "The software also encrypts the Macs' drives" },
+        { "id": "c", "text": "The software also installs macOS updates" },
+        { "id": "d", "text": "The Macs run Windows viruses the way PCs do" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.d"],
+      "units": ["17.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.6",
+        "title": "App Installation and Management",
+        "quote": "",
+        "find": "host can transmit Windows viruses to"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 17.0 Harder Q122" }
+    },
+    {
+      "id": "c2-u17-q117",
+      "stem": "Several apps crash every day on a user's Mac, and a technician's first check of the Mac gives the results shown. Which of the following should the technician do NEXT?",
+      "exhibit": { "type": "text", "text": "Disk errors: 0\nFree space: 310 GB\nMalware found: 0\nUpdates waiting: 14" },
+      "choices": [
+        { "id": "a", "text": "Delete files to free up space" },
+        { "id": "b", "text": "Install the macOS and app updates" },
+        { "id": "c", "text": "Remove malware with antivirus software" },
+        { "id": "d", "text": "Repair the disk with Disk Utility" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.d"],
+      "units": ["17.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.7",
+        "title": "OS and App Updates",
+        "quote": "",
+        "find": "for maintaining security and performance"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q35" }
+    },
+    {
+      "id": "c2-u17-q118",
+      "stem": "On a school's Macs, each patch for macOS waits until a technician installs it by hand. Where in System Settings can the technician set these patches to install by themselves?",
+      "choices": [
+        { "id": "a", "text": "In Privacy & Security" },
+        { "id": "b", "text": "In Software Update" },
+        { "id": "c", "text": "In Time Machine" },
+        { "id": "d", "text": "In Users & Groups" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.d"],
+      "units": ["17.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.7",
+        "title": "OS and App Updates",
+        "quote": "",
+        "find": "Software Update and configure automatic"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 486" }
+    },
+    {
+      "id": "c2-u17-q119",
+      "stem": "The Macs in a shop offer a Rapid Security Response (RSR), and the staff fear another long wait like the last macOS upgrade. Which of the following is the BEST answer for them?",
+      "choices": [
+        { "id": "a", "text": "It is quick, because it holds only urgent fixes" },
+        { "id": "b", "text": "It is quick, because it updates only the apps" },
+        { "id": "c", "text": "It is slow, because it adds new features" },
+        { "id": "d", "text": "It is slow, because it installs macOS again" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.d"],
+      "units": ["17.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.7",
+        "title": "OS and App Updates",
+        "quote": "",
+        "find": "RSR updates are smaller and quicker"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 527" }
+    },
+    {
+      "id": "c2-u17-q120",
+      "stem": "An office has 12 Windows PCs, 4 MacBooks, and 2 Linux servers. On how many of these computers should a technician look for a new Rapid Security Response (RSR)?",
+      "choices": [
+        { "id": "a", "text": "2" },
+        { "id": "b", "text": "4" },
+        { "id": "c", "text": "12" },
+        { "id": "d", "text": "18" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.d"],
+      "units": ["17.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.7",
+        "title": "OS and App Updates",
+        "quote": "",
+        "find": "(RSR) in macOS delivers important"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C21" }
+    },
+    {
+      "id": "c2-u17-q121",
+      "stem": "A Rapid Security Response (RSR) is ready for a clinic's Macs, which will be upgraded to the next version of macOS in a month. Which of the following should a technician do?",
+      "choices": [
+        { "id": "a", "text": "Install the upgrade in a month and skip the response" },
+        { "id": "b", "text": "Install both of them together in a month" },
+        { "id": "c", "text": "Install the response now and the upgrade in a month" },
+        { "id": "d", "text": "Install the upgrade first and the response after it" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.d"],
+      "units": ["17.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.7",
+        "title": "OS and App Updates",
+        "quote": "",
+        "find": "without needing a full"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 17.0 Harder Q120" }
+    },
+    {
+      "id": "c2-u17-q122",
+      "stem": "Every laptop in a coffee shop is online except one MacBook, which has joined the Wi-Fi but opens no web pages. Which pane of System Preferences should a technician open FIRST?",
+      "choices": [
+        { "id": "a", "text": "Internet Accounts" },
+        { "id": "b", "text": "Network" },
+        { "id": "c", "text": "Privacy & Security" },
+        { "id": "d", "text": "Users & Groups" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["17.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.8",
+        "title": "Network and Device Settings",
+        "quote": "",
+        "find": "in the Network prefpane to configure"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q33" }
+    },
+    {
+      "id": "c2-u17-q123",
+      "stem": "A technician connects a multifunction device to a real estate agent's Mac with a USB cable. Which pane of System Preferences is the one for adding this device?",
+      "choices": [
+        { "id": "a", "text": "Displays" },
+        { "id": "b", "text": "Network" },
+        { "id": "c", "text": "Printers & Scanners" },
+        { "id": "d", "text": "Trackpad" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["17.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.8",
+        "title": "Network and Device Settings",
+        "quote": "",
+        "find": "prefpane to add and manage print"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 534" }
+    },
+    {
+      "id": "c2-u17-q124",
+      "stem": "A USB drive was pulled out of a Mac in the middle of a copy, and now some of its folders will not open. Which of the following can check the drive and repair the damage?",
+      "choices": [
+        { "id": "a", "text": "Disk Utility" },
+        { "id": "b", "text": "FileVault" },
+        { "id": "c", "text": "Finder" },
+        { "id": "d", "text": "Time Machine" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.g"],
+      "units": ["17.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.8",
+        "title": "Network and Device Settings",
+        "quote": "",
+        "find": "can verify or repair a disk"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 567" }
+    },
+    {
+      "id": "c2-u17-q125",
+      "stem": "A technician gets a company's old Macs ready for new owners by following the steps shown. For which of the steps is Disk Utility the right tool?",
+      "exhibit": { "type": "text", "text": "1. Back up the files\n2. Sign out of iCloud\n3. Erase the drive\n4. Reinstall macOS" },
+      "choices": [
+        { "id": "a", "text": "Step 1" },
+        { "id": "b", "text": "Step 2" },
+        { "id": "c", "text": "Step 3" },
+        { "id": "d", "text": "Step 4" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.g"],
+      "units": ["17.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.8",
+        "title": "Network and Device Settings",
+        "quote": "",
+        "find": "erase a disk with security"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 566" }
+    },
+    {
+      "id": "c2-u17-q126",
+      "stem": "A designer's Mac has backed up to the same external drive for three years, and the drive is now full. What does Time Machine do at the next backup?",
+      "choices": [
+        { "id": "a", "text": "It asks the designer which backups to delete" },
+        { "id": "b", "text": "It deletes the oldest backups to make room" },
+        { "id": "c", "text": "It makes no backup until there is a larger drive" },
+        { "id": "d", "text": "It saves the new backup in iCloud Drive" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["17.3.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.9",
+        "title": "Time Machine Backup",
+        "quote": "",
+        "find": "deletes the oldest backups to free"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 522" }
+    },
+    {
+      "id": "c2-u17-q127",
+      "stem": "A theater wants its Mac to save backups to a USB drive every hour, with nobody having to remember it. Which of the following should a technician set up?",
+      "choices": [
+        { "id": "a", "text": "AirDrop" },
+        { "id": "b", "text": "Disk Utility" },
+        { "id": "c", "text": "iCloud Drive" },
+        { "id": "d", "text": "Time Machine" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["17.3.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.9",
+        "title": "Time Machine Backup",
+        "quote": "",
+        "find": "hourly backups for the past 24"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 541" }
+    },
+    {
+      "id": "c2-u17-q128",
+      "stem": "On a train, a user deletes a file from a MacBook by mistake and gets it back with Time Machine, although the backup drive is at home. How was this possible?",
+      "choices": [
+        { "id": "a", "text": "Time Machine also keeps snapshots on the internal drive" },
+        { "id": "b", "text": "Time Machine also keeps its backups in iCloud" },
+        { "id": "c", "text": "Time Machine rebuilds files from a drive's free space" },
+        { "id": "d", "text": "Time Machine takes files back out of the Trash" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["17.3.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.9",
+        "title": "Time Machine Backup",
+        "quote": "",
+        "find": "also stores backups as local snapshots"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 539" }
+    },
+    {
+      "id": "c2-u17-q129",
+      "stem": "Time Machine has backed up a user's Mac every day for a month. On Thursday, the user notices that a report was overwritten with the wrong text on Monday, so which of the following is true of the original report?",
+      "choices": [
+        { "id": "a", "text": "It is lost, because each backup replaces the last one" },
+        { "id": "b", "text": "It is lost, because only deleted files are backed up" },
+        { "id": "c", "text": "It can be restored only with the whole disk" },
+        { "id": "d", "text": "It can be restored from an earlier backup" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["17.3.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.9",
+        "title": "Time Machine Backup",
+        "quote": "",
+        "find": "slide the timeline back to the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 542" }
+    },
+    {
+      "id": "c2-u17-q130",
+      "stem": "Time Machine has backed up a Mac with its default settings for a year. Which of the following does it still have for a day two weeks ago?",
+      "choices": [
+        { "id": "a", "text": "A backup for each hour of that day" },
+        { "id": "b", "text": "One backup for that day" },
+        { "id": "c", "text": "One backup for that whole week" },
+        { "id": "d", "text": "One backup for that whole month" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["17.3.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.9",
+        "title": "Time Machine Backup",
+        "quote": "",
+        "find": "daily backups for the past month"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B9" }
+    },
+    {
+      "id": "c2-u17-q131",
+      "stem": "An editor whose Mac is backed up by Time Machine deleted a folder on Monday and has saved new work every day since. Which of the following is the BEST way to get the folder back on Friday?",
+      "choices": [
+        { "id": "a", "text": "Repair the Mac's disk with Disk Utility" },
+        { "id": "b", "text": "Restore the whole Mac with Time Machine" },
+        { "id": "c", "text": "Restore only the folder with Time Machine" },
+        { "id": "d", "text": "Search for the folder with Spotlight" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["17.3.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.10",
+        "title": "Troubleshoot Crashes and Boot Issues",
+        "quote": "",
+        "find": "restore the entire system or specific"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q39" }
+    },
+    {
+      "id": "c2-u17-q132",
+      "stem": "A macOS upgrade has left a Mac with broken apps and missing files, and its user wants the apps, settings, and files back as they were last week. Which of the following would do this?",
+      "choices": [
+        { "id": "a", "text": "Repairing the drive with Disk Utility" },
+        { "id": "b", "text": "Restoring a Time Machine backup" },
+        { "id": "c", "text": "Signing in to iCloud with the user's Apple ID" },
+        { "id": "d", "text": "Reinstalling macOS from the Recovery menu" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["17.3.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.10",
+        "title": "Troubleshoot Crashes and Boot Issues",
+        "quote": "",
+        "find": "Time Machine lets you restore the"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A45" }
+    },
+    {
+      "id": "c2-u17-q133",
+      "stem": "Four Mac users each report a problem with a photo app. Which of the problems should be solved with Force Quit?",
+      "choices": [
+        { "id": "a", "text": "The app has not reacted to a click for ten minutes" },
+        { "id": "b", "text": "The app's settings are still there after it was deleted" },
+        { "id": "c", "text": "The spinning wait cursor shows for a few seconds when a large photo opens" },
+        { "id": "d", "text": "The app is an older version than the one on its maker's website" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.j"],
+      "units": ["17.3.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.10",
+        "title": "Troubleshoot Crashes and Boot Issues",
+        "quote": "",
+        "find": "it remains visible for an extended"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 571" }
+    },
+    {
+      "id": "c2-u17-q134",
+      "stem": "A game that fills the whole screen of a Mac stops responding, and the user is unable to reach the Apple menu. Which of the following should the user press to close the game?",
+      "choices": [
+        { "id": "a", "text": "COMMAND+SPACE" },
+        { "id": "b", "text": "CONTROL+LEFT ARROW" },
+        { "id": "c", "text": "CTRL+ALT+DELETE" },
+        { "id": "d", "text": "COMMAND+OPTION+ESC" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.j"],
+      "units": ["17.3.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.3.10",
+        "title": "Troubleshoot Crashes and Boot Issues",
+        "quote": "",
+        "find": "from the Apple menu or press"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 17.0 Q40" }
+    }
+  ]
+}

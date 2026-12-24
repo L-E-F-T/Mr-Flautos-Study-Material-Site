@@ -1,0 +1,598 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-17", "title": "Unit 17.0 Supporting Other OS", "reviewed": false },
+  "flashcards": [
+    {
+      "id": "c2-u17-f001",
+      "term": "ls",
+      "definition": "The Linux command that shows what is in a directory. Its options can add details, such as each file's owner, or include hidden files.",
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.3", "17.1.9"],
+      "reference": { "source": "certmaster", "section": "17.1.3", "title": "Navigation Commands" }
+    },
+    {
+      "id": "c2-u17-f002",
+      "term": "pwd",
+      "definition": "The Linux command that shows which directory you are in now. A command looks there for a file you name without a path.",
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.3"],
+      "reference": { "source": "certmaster", "section": "17.1.3", "title": "Navigation Commands" }
+    },
+    {
+      "id": "c2-u17-f003",
+      "term": "mv",
+      "definition": "The Linux command that puts a file in another directory, or gives it a new name. No copy stays behind.",
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.6"],
+      "reference": { "source": "certmaster", "section": "17.1.6", "title": "File Management Commands" }
+    },
+    {
+      "id": "c2-u17-f004",
+      "term": "cp",
+      "definition": "The Linux command that duplicates a file, in another directory or under a new name. With an option, it duplicates a whole directory.",
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.6"],
+      "reference": { "source": "certmaster", "section": "17.1.6", "title": "File Management Commands" }
+    },
+    {
+      "id": "c2-u17-f005",
+      "term": "rm",
+      "definition": "The Linux command that deletes files. With an option, it deletes a directory and everything in it, without asking first.",
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.6"],
+      "reference": { "source": "certmaster", "section": "17.1.6", "title": "File Management Commands" }
+    },
+    {
+      "id": "c2-u17-f006",
+      "term": "chmod",
+      "definition": "The Linux command that sets what a file's owner, its group, and everyone else may do with the file: read, write, or run it.",
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.9"],
+      "reference": { "source": "certmaster", "section": "17.1.9", "title": "File Permissions Commands" }
+    },
+    {
+      "id": "c2-u17-f007",
+      "term": "chown",
+      "definition": "The Linux command that makes a file or directory belong to another user, which takes superuser rights. It can set the group too.",
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.9"],
+      "reference": { "source": "certmaster", "section": "17.1.9", "title": "File Permissions Commands" }
+    },
+    {
+      "id": "c2-u17-f008",
+      "term": "grep",
+      "definition": "The Linux command that searches the text in a file, such as a long log, and shows only the lines that match.",
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.4"],
+      "reference": { "source": "certmaster", "section": "17.1.4", "title": "Search Commands" }
+    },
+    {
+      "id": "c2-u17-f009",
+      "term": "find (command)",
+      "definition": "The Linux command that looks for files by name, size, owner, or permissions, starting from the directory you give it.",
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.4"],
+      "reference": { "source": "certmaster", "section": "17.1.4", "title": "Search Commands" }
+    },
+    {
+      "id": "c2-u17-f010",
+      "term": "fsck (filesystem check)",
+      "definition": "The Linux command that scans a drive or partition for errors after a bad shutdown or disk corruption, and tries to repair them.",
+      "objectives": ["1.9", "1.9.b"],
+      "units": ["17.1.5"],
+      "reference": { "source": "certmaster", "section": "17.1.5", "title": "Filesystem Management" }
+    },
+    {
+      "id": "c2-u17-f011",
+      "term": "mount (command)",
+      "definition": "The Linux command that attaches a drive or partition to a directory, so that you can use the files on it.",
+      "objectives": ["1.9", "1.9.b"],
+      "units": ["17.1.5"],
+      "reference": { "source": "certmaster", "section": "17.1.5", "title": "Filesystem Management" }
+    },
+    {
+      "id": "c2-u17-f012",
+      "term": "su (switch user)",
+      "definition": "The Linux command that changes to another account, or to the root account if you name none. It asks for that account's password.",
+      "objectives": ["1.9", "1.9.c"],
+      "units": ["17.1.8"],
+      "reference": { "source": "certmaster", "section": "17.1.8", "title": "User Account Management" }
+    },
+    {
+      "id": "c2-u17-f013",
+      "term": "sudo (superuser do)",
+      "definition": "Typed before a Linux command to run just that one with the root account's rights. It may ask for your own password, so nobody shares the root password.",
+      "objectives": ["1.9", "1.9.c"],
+      "units": ["17.1.8"],
+      "reference": { "source": "certmaster", "section": "17.1.8", "title": "User Account Management" }
+    },
+    {
+      "id": "c2-u17-f014",
+      "term": "Package management (package manager)",
+      "definition": "The way Linux installs, updates, and removes software: a tool such as apt or dnf gets it ready-made from the distribution's repositories.",
+      "objectives": ["1.9", "1.9.d"],
+      "units": ["17.2.1"],
+      "reference": { "source": "certmaster", "section": "17.2.1", "title": "Package Management Commands" }
+    },
+    {
+      "id": "c2-u17-f015",
+      "term": "apt (Advanced Packaging Tool)",
+      "definition": "The command that installs, upgrades, and removes software on Debian-based Linux distributions, which use .deb files.",
+      "objectives": ["1.9", "1.9.d"],
+      "units": ["17.2.1"],
+      "reference": { "source": "certmaster", "section": "17.2.1", "title": "Package Management Commands" }
+    },
+    {
+      "id": "c2-u17-f016",
+      "term": "dnf (Dandified YUM)",
+      "definition": "The command that installs, upgrades, and removes software on Red Hat-based Linux distributions, which use .rpm files.",
+      "objectives": ["1.9", "1.9.d"],
+      "units": ["17.2.1"],
+      "reference": { "source": "certmaster", "section": "17.2.1", "title": "Package Management Commands" }
+    },
+    {
+      "id": "c2-u17-f017",
+      "term": "ip (command)",
+      "definition": "The Linux command that shows or sets a computer's network addresses and routes, and manages its network adapters.",
+      "objectives": ["1.9", "1.9.e"],
+      "units": ["17.2.3"],
+      "reference": { "source": "certmaster", "section": "17.2.3", "title": "Network Management Commands" }
+    },
+    {
+      "id": "c2-u17-f018",
+      "term": "curl",
+      "definition": "The Linux command that gets data from a server or sends data to it over HTTP, HTTPS, or FTP, often to test a web service.",
+      "objectives": ["1.9", "1.9.e"],
+      "units": ["17.2.3"],
+      "reference": { "source": "certmaster", "section": "17.2.3", "title": "Network Management Commands" }
+    },
+    {
+      "id": "c2-u17-f019",
+      "term": "dig (Domain Information Groper)",
+      "definition": "The Linux command that asks a DNS server a question, such as which IP address a name has, and shows the answer.",
+      "objectives": ["1.9", "1.9.e"],
+      "units": ["17.2.3"],
+      "reference": { "source": "certmaster", "section": "17.2.3", "title": "Network Management Commands" }
+    },
+    {
+      "id": "c2-u17-f020",
+      "term": "traceroute",
+      "definition": "The Linux command that lists each hop on the way to another host, with its IP address and how long it took.",
+      "objectives": ["1.9", "1.9.e"],
+      "units": ["17.2.3"],
+      "reference": { "source": "certmaster", "section": "17.2.3", "title": "Network Management Commands" }
+    },
+    {
+      "id": "c2-u17-f021",
+      "term": "man (command)",
+      "definition": "The Linux command that opens the detailed help pages for any other command.",
+      "objectives": ["1.9", "1.9.f"],
+      "units": ["17.1.2"],
+      "reference": { "source": "certmaster", "section": "17.1.2", "title": "Command Interface" }
+    },
+    {
+      "id": "c2-u17-f022",
+      "term": "cat (command)",
+      "definition": "The Linux command that shows what is in a file, right in the terminal. It can also join two or more files into one.",
+      "objectives": ["1.9", "1.9.f"],
+      "units": ["17.1.3"],
+      "reference": { "source": "certmaster", "section": "17.1.3", "title": "Navigation Commands" }
+    },
+    {
+      "id": "c2-u17-f023",
+      "term": "top (command)",
+      "definition": "The Linux command that shows a live list of all running processes with their CPU and memory use. You can sort it or end a process.",
+      "objectives": ["1.9", "1.9.f"],
+      "units": ["17.2.2"],
+      "reference": { "source": "certmaster", "section": "17.2.2", "title": "Process Monitoring Commands" }
+    },
+    {
+      "id": "c2-u17-f024",
+      "term": "ps",
+      "definition": "The Linux command that prints a table of running processes with their IDs (PIDs). With no options, it shows only those of your own shell.",
+      "objectives": ["1.9", "1.9.f"],
+      "units": ["17.2.2"],
+      "reference": { "source": "certmaster", "section": "17.2.2", "title": "Process Monitoring Commands" }
+    },
+    {
+      "id": "c2-u17-f025",
+      "term": "du (disk usage)",
+      "definition": "The Linux command that shows how much space each directory and the files in it take up.",
+      "objectives": ["1.9", "1.9.f"],
+      "units": ["17.1.6"],
+      "reference": { "source": "certmaster", "section": "17.1.6", "title": "File Management Commands" }
+    },
+    {
+      "id": "c2-u17-f026",
+      "term": "df (disk free)",
+      "definition": "The Linux command that shows how much space is left on a drive, with its total size and mount point.",
+      "objectives": ["1.9", "1.9.f"],
+      "units": ["17.1.6"],
+      "reference": { "source": "certmaster", "section": "17.1.6", "title": "File Management Commands" }
+    },
+    {
+      "id": "c2-u17-f027",
+      "term": "nano",
+      "definition": "The simple Linux text editor that runs in the terminal. Use it to change what a configuration file says.",
+      "objectives": ["1.9", "1.9.g"],
+      "units": ["17.1.2"],
+      "reference": { "source": "certmaster", "section": "17.1.2", "title": "Command Interface" }
+    },
+    {
+      "id": "c2-u17-f028",
+      "term": "/etc/passwd",
+      "definition": "The Linux file that holds the settings of each user account. The hashes that check each sign-in are in another file, /etc/shadow.",
+      "objectives": ["1.9", "1.9.h"],
+      "units": ["17.1.8"],
+      "reference": { "source": "certmaster", "section": "17.1.8", "title": "User Account Management" }
+    },
+    {
+      "id": "c2-u17-f029",
+      "term": "/etc/shadow",
+      "definition": "The Linux file that holds each account's password hash, with settings such as the password's age and expiration date.",
+      "objectives": ["1.9", "1.9.h"],
+      "units": ["17.1.8"],
+      "reference": { "source": "certmaster", "section": "17.1.8", "title": "User Account Management" }
+    },
+    {
+      "id": "c2-u17-f030",
+      "term": "/etc/hosts",
+      "definition": "The Linux file that lists names and their IP addresses, and is read before any DNS server is asked.",
+      "objectives": ["1.9", "1.9.h"],
+      "units": ["17.2.3"],
+      "reference": { "source": "certmaster", "section": "17.2.3", "title": "Network Management Commands" }
+    },
+    {
+      "id": "c2-u17-f031",
+      "term": "/etc/fstab",
+      "definition": "The Linux file that says which filesystems to mount when the computer starts, and at which directory.",
+      "objectives": ["1.9", "1.9.h"],
+      "units": ["17.1.5"],
+      "reference": { "source": "certmaster", "section": "17.1.5", "title": "Filesystem Management" }
+    },
+    {
+      "id": "c2-u17-f032",
+      "term": "/etc/resolv.conf",
+      "definition": "The Linux file that lists the DNS servers to ask when the computer needs the IP address of a name.",
+      "objectives": ["1.9", "1.9.h"],
+      "units": ["17.2.3"],
+      "reference": { "source": "certmaster", "section": "17.2.3", "title": "Network Management Commands" }
+    },
+    {
+      "id": "c2-u17-f033",
+      "term": "systemd",
+      "definition": "The Linux service manager. It gets the computer running and controls its services, such as which ones start at boot.",
+      "objectives": ["1.9", "1.9.i"],
+      "units": ["17.2.2"],
+      "reference": { "source": "certmaster", "section": "17.2.2", "title": "Process Monitoring Commands" }
+    },
+    {
+      "id": "c2-u17-f034",
+      "term": "Kernel",
+      "definition": "The core of an operating system. It manages the hardware and lets software use it.",
+      "objectives": ["1.9", "1.9.i"],
+      "units": ["17.1.1"],
+      "reference": { "source": "certmaster", "section": "17.1.1", "title": "Shells, Terminals, and Consoles" }
+    },
+    {
+      "id": "c2-u17-f035",
+      "term": "Bootloader",
+      "definition": "The program that runs before the operating system, puts its kernel into memory, and starts it.",
+      "objectives": ["1.9", "1.9.i"],
+      "units": ["17.1.1"],
+      "reference": { "source": "certmaster", "section": "17.1.1", "title": "Shells, Terminals, and Consoles" }
+    },
+    {
+      "id": "c2-u17-f036",
+      "term": "Root account (superuser)",
+      "definition": "The Linux account that can do anything on the system. Use it only when you must, and a regular account for daily work.",
+      "objectives": ["1.9", "1.9.j"],
+      "units": ["17.1.8"],
+      "reference": { "source": "certmaster", "section": "17.1.8", "title": "User Account Management" }
+    },
+    {
+      "id": "c2-u17-f037",
+      "term": ".dmg (disk image)",
+      "definition": "The macOS file type for a simple install: you open it and copy what is inside to the Applications folder.",
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["17.3.6"],
+      "reference": { "source": "certmaster", "section": "17.3.6", "title": "App Installation and Management" }
+    },
+    {
+      "id": "c2-u17-f038",
+      "term": ".pkg",
+      "definition": "The macOS file type for an install that does more than copy a program, such as start services or write to several folders.",
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["17.3.6"],
+      "reference": { "source": "certmaster", "section": "17.3.6", "title": "App Installation and Management" }
+    },
+    {
+      "id": "c2-u17-f039",
+      "term": ".app",
+      "definition": "The extension of the directory that holds an installed Mac program. In Finder, you delete that directory to uninstall it.",
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["17.3.6"],
+      "reference": { "source": "certmaster", "section": "17.3.6", "title": "App Installation and Management" }
+    },
+    {
+      "id": "c2-u17-f040",
+      "term": "App Store (macOS)",
+      "definition": "Apple's own source of free and paid programs for the Mac. You need an Apple ID to use it, and it also updates what you get from it.",
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["17.3.6", "17.3.7"],
+      "reference": { "source": "certmaster", "section": "17.3.6", "title": "App Installation and Management" }
+    },
+    {
+      "id": "c2-u17-f041",
+      "term": "Uninstallation process (macOS)",
+      "definition": "Taking a program off a Mac: delete its .app directory in Finder. Some cached or related files may stay behind.",
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["17.3.6"],
+      "reference": { "source": "certmaster", "section": "17.3.6", "title": "App Installation and Management" }
+    },
+    {
+      "id": "c2-u17-f042",
+      "term": "/Applications",
+      "definition": "The macOS folder that holds the programs installed for all users of the Mac.",
+      "objectives": ["1.8", "1.8.b"],
+      "units": ["17.3.2"],
+      "reference": { "source": "certmaster", "section": "17.3.2", "title": "System Folders and Finder" }
+    },
+    {
+      "id": "c2-u17-f043",
+      "term": "/Users",
+      "definition": "The macOS folder that holds a personal folder for each account, with that person's documents, settings, and data.",
+      "objectives": ["1.8", "1.8.b"],
+      "units": ["17.3.2"],
+      "reference": { "source": "certmaster", "section": "17.3.2", "title": "System Folders and Finder" }
+    },
+    {
+      "id": "c2-u17-f044",
+      "term": "/Library",
+      "definition": "The macOS folder of resources and settings that the whole Mac shares, such as fonts and support files for programs.",
+      "objectives": ["1.8", "1.8.b"],
+      "units": ["17.3.2"],
+      "reference": { "source": "certmaster", "section": "17.3.2", "title": "System Folders and Finder" }
+    },
+    {
+      "id": "c2-u17-f045",
+      "term": "/System",
+      "definition": "The macOS folder with the core files that the Mac needs to run. macOS manages it, and people generally do not change it.",
+      "objectives": ["1.8", "1.8.b"],
+      "units": ["17.3.2"],
+      "reference": { "source": "certmaster", "section": "17.3.2", "title": "System Folders and Finder" }
+    },
+    {
+      "id": "c2-u17-f046",
+      "term": "/Users/Library",
+      "definition": "The hidden macOS folder inside each person's home folder, with that person's own program settings and caches.",
+      "objectives": ["1.8", "1.8.b"],
+      "units": ["17.3.2"],
+      "reference": { "source": "certmaster", "section": "17.3.2", "title": "System Folders and Finder" }
+    },
+    {
+      "id": "c2-u17-f047",
+      "term": "Apple ID",
+      "definition": "The account that signs a Mac in to iCloud and the App Store. Use the same one on all your devices so they can work together.",
+      "objectives": ["1.8", "1.8.c"],
+      "units": ["17.3.4", "17.3.5"],
+      "reference": { "source": "certmaster", "section": "17.3.4", "title": "Security and User Management" }
+    },
+    {
+      "id": "c2-u17-f048",
+      "term": "Corporate restrictions (macOS)",
+      "definition": "Limits that a company sets on its Macs through a device management suite, such as no installing or removing apps.",
+      "objectives": ["1.8", "1.8.c"],
+      "units": ["17.3.6"],
+      "reference": { "source": "certmaster", "section": "17.3.6", "title": "App Installation and Management" }
+    },
+    {
+      "id": "c2-u17-f049",
+      "term": "Antivirus (macOS)",
+      "definition": "Protection that is worth having on a Mac too: it finds Trojans and other malware, and Windows malware that the Mac could pass on.",
+      "objectives": ["1.8", "1.8.d"],
+      "units": ["17.3.6"],
+      "reference": { "source": "certmaster", "section": "17.3.6", "title": "App Installation and Management" }
+    },
+    {
+      "id": "c2-u17-f050",
+      "term": "Updates/patches (macOS)",
+      "definition": "Installing the newest fixes for macOS (in System Settings) and for apps (in the App Store), so known security holes are closed.",
+      "objectives": ["1.8", "1.8.d"],
+      "units": ["17.3.7", "17.3.6"],
+      "reference": { "source": "certmaster", "section": "17.3.7", "title": "OS and App Updates" }
+    },
+    {
+      "id": "c2-u17-f051",
+      "term": "Rapid Security Response (RSR)",
+      "definition": "A small macOS fix for a serious flaw. It comes sooner than a normal update and does not need a full OS update.",
+      "objectives": ["1.8", "1.8.d"],
+      "units": ["17.3.7"],
+      "reference": { "source": "certmaster", "section": "17.3.7", "title": "OS and App Updates" }
+    },
+    {
+      "id": "c2-u17-f052",
+      "term": "System Preferences (System Settings)",
+      "definition": "The main place on a Mac to change how it works: displays, networks, printers, scanners, privacy, accessibility, and Time Machine.",
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["17.3.3"],
+      "reference": { "source": "certmaster", "section": "17.3.3", "title": "System Settings" }
+    },
+    {
+      "id": "c2-u17-f053",
+      "term": "Displays (System Preferences)",
+      "definition": "The Mac settings pane for the screen: its scaling, brightness, and color profile.",
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["17.3.3"],
+      "reference": { "source": "certmaster", "section": "17.3.3", "title": "System Settings" }
+    },
+    {
+      "id": "c2-u17-f054",
+      "term": "Networks (System Preferences)",
+      "definition": "The Mac settings pane for Wi-Fi, IP addresses, DNS, and proxy servers.",
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["17.3.8"],
+      "reference": { "source": "certmaster", "section": "17.3.8", "title": "Network and Device Settings" }
+    },
+    {
+      "id": "c2-u17-f055",
+      "term": "Printers & Scanners (System Preferences)",
+      "definition": "The Mac settings pane for adding and managing devices that put documents on paper or turn paper into files.",
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["17.3.8"],
+      "reference": { "source": "certmaster", "section": "17.3.8", "title": "Network and Device Settings" }
+    },
+    {
+      "id": "c2-u17-f056",
+      "term": "Privacy (System Preferences)",
+      "definition": "The Mac settings pane that decides which apps may use your location, camera, contacts, or calendar, and what usage data is shared.",
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["17.3.4"],
+      "reference": { "source": "certmaster", "section": "17.3.4", "title": "Security and User Management" }
+    },
+    {
+      "id": "c2-u17-f057",
+      "term": "Accessibility (System Preferences)",
+      "definition": "The Mac settings pane that helps people see and hear, such as by zooming in, adding captions, or reading the screen aloud.",
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["17.3.3"],
+      "reference": { "source": "certmaster", "section": "17.3.3", "title": "System Settings" }
+    },
+    {
+      "id": "c2-u17-f058",
+      "term": "Time Machine",
+      "definition": "The macOS backup tool. It saves to another drive or partition, and can restore one file or the whole Mac to an earlier date.",
+      "objectives": ["1.8", "1.8.d", "1.8.e"],
+      "units": ["17.3.9", "17.3.10"],
+      "reference": { "source": "certmaster", "section": "17.3.9", "title": "Time Machine Backup" }
+    },
+    {
+      "id": "c2-u17-f059",
+      "term": "Multiple desktops (macOS)",
+      "definition": "Separate work areas on one Mac, each with its own apps and background, that the user can switch between.",
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.1"],
+      "reference": { "source": "certmaster", "section": "17.3.1", "title": "Interface Features" }
+    },
+    {
+      "id": "c2-u17-f060",
+      "term": "Mission Control",
+      "definition": "The macOS view of all your open windows, where you also add desktops and move windows between them.",
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.1"],
+      "reference": { "source": "certmaster", "section": "17.3.1", "title": "Interface Features" }
+    },
+    {
+      "id": "c2-u17-f061",
+      "term": "Keychain",
+      "definition": "The macOS feature that stores your passwords for accounts, websites, and Wi-Fi. Through iCloud, your other Apple devices get them too.",
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.4"],
+      "reference": { "source": "certmaster", "section": "17.3.4", "title": "Security and User Management" }
+    },
+    {
+      "id": "c2-u17-f062",
+      "term": "Spotlight",
+      "definition": "The macOS search tool that finds almost anything on the Mac, such as an app or a file.",
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.1"],
+      "reference": { "source": "certmaster", "section": "17.3.1", "title": "Interface Features" }
+    },
+    {
+      "id": "c2-u17-f063",
+      "term": "iCloud",
+      "definition": "Apple's online storage. It keeps photos, mail, Drive files, iMessage chats, and FaceTime call history the same on all your devices.",
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.5"],
+      "reference": { "source": "certmaster", "section": "17.3.5", "title": "iCloud and Continuity" }
+    },
+    {
+      "id": "c2-u17-f064",
+      "term": "iMessage",
+      "definition": "The Apple service for sending texts, photos, and videos to other Apple devices.",
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.5"],
+      "reference": { "source": "certmaster", "section": "17.3.5", "title": "iCloud and Continuity" }
+    },
+    {
+      "id": "c2-u17-f065",
+      "term": "FaceTime",
+      "definition": "The Apple service for video and audio calls over the Internet.",
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.5"],
+      "reference": { "source": "certmaster", "section": "17.3.5", "title": "iCloud and Continuity" }
+    },
+    {
+      "id": "c2-u17-f066",
+      "term": "iCloud Drive",
+      "definition": "The part of Apple's online storage that holds your documents and other files, so you can open them on any of your devices.",
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.5"],
+      "reference": { "source": "certmaster", "section": "17.3.5", "title": "iCloud and Continuity" }
+    },
+    {
+      "id": "c2-u17-f067",
+      "term": "Gestures (macOS)",
+      "definition": "Finger movements on a trackpad that control a Mac, such as a swipe to go to another desktop.",
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.3", "17.3.1"],
+      "reference": { "source": "certmaster", "section": "17.3.3", "title": "System Settings" }
+    },
+    {
+      "id": "c2-u17-f068",
+      "term": "Finder",
+      "definition": "The macOS app for going through files and folders, like File Explorer in Windows. It is always open in the Dock.",
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.2"],
+      "reference": { "source": "certmaster", "section": "17.3.2", "title": "System Folders and Finder" }
+    },
+    {
+      "id": "c2-u17-f069",
+      "term": "Dock (macOS)",
+      "definition": "The bar at the bottom of a Mac's screen that opens favorite apps and files with one click, like the Windows taskbar.",
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.1"],
+      "reference": { "source": "certmaster", "section": "17.3.1", "title": "Interface Features" }
+    },
+    {
+      "id": "c2-u17-f070",
+      "term": "Continuity (macOS)",
+      "definition": "The Apple features that link your devices: start an email on one and finish it on another, or copy on one and paste on the other.",
+      "objectives": ["1.8", "1.8.f"],
+      "units": ["17.3.5"],
+      "reference": { "source": "certmaster", "section": "17.3.5", "title": "iCloud and Continuity" }
+    },
+    {
+      "id": "c2-u17-f071",
+      "term": "Disk Utility",
+      "definition": "The macOS tool that checks, repairs, formats, or erases a drive, such as before you sell a Mac.",
+      "objectives": ["1.8", "1.8.g"],
+      "units": ["17.3.8"],
+      "reference": { "source": "certmaster", "section": "17.3.8", "title": "Network and Device Settings" }
+    },
+    {
+      "id": "c2-u17-f072",
+      "term": "FileVault",
+      "definition": "The macOS feature that encrypts the disk, so nobody can read the data if the Mac is stolen. Keep the recovery key off that disk.",
+      "objectives": ["1.8", "1.8.h"],
+      "units": ["17.3.4"],
+      "reference": { "source": "certmaster", "section": "17.3.4", "title": "Security and User Management" }
+    },
+    {
+      "id": "c2-u17-f073",
+      "term": "Terminal (macOS)",
+      "definition": "The macOS app that opens the command line, for typing commands instead of using the mouse.",
+      "objectives": ["1.8", "1.8.i"],
+      "units": ["17.3.1"],
+      "reference": { "source": "certmaster", "section": "17.3.1", "title": "Interface Features" }
+    },
+    {
+      "id": "c2-u17-f074",
+      "term": "Force Quit",
+      "definition": "The macOS way to close an app that has stopped responding, without restarting the Mac.",
+      "objectives": ["1.8", "1.8.j"],
+      "units": ["17.3.10"],
+      "reference": { "source": "certmaster", "section": "17.3.10", "title": "Troubleshoot Crashes and Boot Issues" }
+    }
+  ]
+}
