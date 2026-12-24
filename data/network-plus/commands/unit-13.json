@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schemas/command-pack.schema.json",
+  "pack": { "id": "unit-13", "title": "Unit 13.0 Comparing Remote Access Methods", "reviewed": false, "lastCommand": 2, "lastVersion": 2 },
+  "commands": [
+    {
+      "id": "n-u13-c001",
+      "typedFormOf": ["n-u13-q064"],
+      "system": "linux",
+      "task": "On a marina's server at 10.58.3.7, only the account named harbor can restart the tide display. Which command, run on a Linux workstation where the administrator has a different username, starts an SSH session on the server with that account?",
+      "accept": [
+        { "lines": ["ssh harbor@10.58.3.7"] }
+      ],
+      "alsoWorks": ["ssh -l harbor 10.58.3.7"],
+      "versions": [
+        {
+          "id": "n-u13-v001",
+          "outputs": [
+            { "text": "harbor@10.58.3.7's\n  password:\nLast login: Tue Mar 10\n  09:14:31 2026 from\n  10.58.3.21\nharbor@tides:~$" }
+          ]
+        }
+      ],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "Secure Shell",
+        "quote": "",
+        "find": "server running at Host with a"
+      }
+    }
+  ]
+}

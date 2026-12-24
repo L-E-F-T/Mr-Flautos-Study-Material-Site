@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/command-pack.schema.json",
+  "pack": { "id": "unit-13-extra", "title": "Unit 13.0 Comparing Remote Access Methods", "set": "extra", "reviewed": false, "lastCommand": 2, "lastVersion": 2 },
+  "commands": [
+    {
+      "id": "n-u13-c002",
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q169" },
+      "system": "linux",
+      "task": "A technician has the same username on a Linux laptop and on a bowling alley's server, lanes.example. Which one command, typed on the laptop, runs cat scores.txt on the server over an encrypted connection without opening a shell session there?",
+      "accept": [
+        { "lines": ["ssh lanes.example \"cat scores.txt\""] }
+      ],
+      "versions": [
+        {
+          "id": "n-u13-v002",
+          "outputs": [
+            { "text": "Monday league, week 9\nStrikers      2184\nPin Pals      2097\nNight Owls    1986" }
+          ]
+        }
+      ],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "Secure Shell",
+        "quote": "",
+        "find": "to execute a command or script"
+      }
+    }
+  ]
+}
