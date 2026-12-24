@@ -39,7 +39,7 @@
       "term": "Encryption",
       "definition": "Scrambling data so only someone with the right key can read it, which keeps it confidential even if it is stolen or intercepted.",
       "objectives": ["1.4", "1.4.b", "3.3", "3.3.d"],
-      "units": ["3.3.1"],
+      "units": ["3.3.1", "16.1.8"],
       "reference": { "source": "certmaster", "section": "3.3.1", "title": "Encryption Supporting Confidentiality" }
     },
     {
@@ -215,7 +215,7 @@
       "term": "Tokenization",
       "definition": "Replacing a database value with a random stand-in; the original is kept in a separate vault, where an authorized app can get it back.",
       "objectives": ["1.4", "1.4.d", "3.3", "3.3.d"],
-      "units": ["3.3.8"],
+      "units": ["3.3.8", "16.1.8"],
       "reference": { "source": "certmaster", "section": "3.3.8", "title": "Obfuscation" }
     },
     {
@@ -223,7 +223,7 @@
       "term": "Data masking",
       "definition": "Redacting all or part of a database field, such as by replacing everything after the dialing prefix of a phone number with x.",
       "objectives": ["1.4", "1.4.d", "3.3", "3.3.d"],
-      "units": ["3.3.8"],
+      "units": ["3.3.8", "16.1.8"],
       "reference": { "source": "certmaster", "section": "3.3.8", "title": "Obfuscation" }
     },
     {
@@ -231,7 +231,7 @@
       "term": "Hashing",
       "definition": "Turning data of any length into a fixed-length digest that cannot be reversed; if a new digest does not match, the data was changed.",
       "objectives": ["1.4", "1.4.e", "3.3", "3.3.d"],
-      "units": ["3.1.5", "12.2.5"],
+      "units": ["3.1.5", "12.2.5", "16.1.8"],
       "reference": { "source": "certmaster", "section": "3.1.5", "title": "Hashing" }
     },
     {
@@ -351,7 +351,7 @@
       "term": "Data at rest",
       "definition": "The state of data kept in persistent storage, such as on a drive, rather than being sent over a network or loaded in memory.",
       "objectives": ["3.3", "3.3.c"],
-      "units": ["3.3.1"],
+      "units": ["3.3.1", "16.1.8"],
       "reference": { "source": "certmaster", "section": "3.3.1", "title": "Encryption Supporting Confidentiality" }
     },
     {
@@ -359,7 +359,7 @@
       "term": "Data in transit",
       "definition": "The state of data while it is being sent over a network, where someone could intercept it on the way.",
       "objectives": ["3.3", "3.3.c"],
-      "units": ["3.3.1"],
+      "units": ["3.3.1", "16.1.8"],
       "reference": { "source": "certmaster", "section": "3.3.1", "title": "Encryption Supporting Confidentiality" }
     },
     {
@@ -367,7 +367,7 @@
       "term": "Data in use",
       "definition": "The state of data while it is loaded in volatile memory, such as RAM or CPU registers, so it can be processed.",
       "objectives": ["3.3", "3.3.c"],
-      "units": ["3.3.1"],
+      "units": ["3.3.1", "16.1.8"],
       "reference": { "source": "certmaster", "section": "3.3.1", "title": "Encryption Supporting Confidentiality" }
     }
   ]

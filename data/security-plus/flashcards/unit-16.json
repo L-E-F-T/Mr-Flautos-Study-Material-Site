@@ -1,0 +1,470 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-16", "title": "Unit 16.0 Summarize Data Protection and Compliance Concepts", "reviewed": false, "notes": "Needs revision: written hands-off; Mr. Flauto has not checked it yet." },
+  "flashcards": [
+    {
+      "id": "s-u16-f001",
+      "term": "Regulated data",
+      "definition": "Data that must be handled, stored, and protected the way a law or an industry's rules require, such as credit card details.",
+      "objectives": ["3.3", "3.3.a"],
+      "units": ["16.1.1"],
+      "reference": { "source": "certmaster", "section": "16.1.1", "title": "Data Types" }
+    },
+    {
+      "id": "s-u16-f002",
+      "term": "Trade secret",
+      "definition": "Information, such as a formula or a customer list, that gives a business an edge only because outsiders do not know it.",
+      "objectives": ["3.3", "3.3.a"],
+      "units": ["16.1.1"],
+      "reference": { "source": "certmaster", "section": "16.1.1", "title": "Data Types" }
+    },
+    {
+      "id": "s-u16-f003",
+      "term": "Intellectual property (IP)",
+      "definition": "Information that a company created and owns, typically about its products or services, such as a design, a song, or a book.",
+      "objectives": ["3.3", "3.3.a"],
+      "units": ["16.1.2", "16.1.5"],
+      "reference": { "source": "certmaster", "section": "16.1.2", "title": "Data Classifications" }
+    },
+    {
+      "id": "s-u16-f004",
+      "term": "Legal information",
+      "definition": "Contracts, court records, and official filings: documents about an organization's agreements, lawsuits, and duties under the law.",
+      "objectives": ["3.3", "3.3.a"],
+      "units": ["16.1.1"],
+      "reference": { "source": "certmaster", "section": "16.1.1", "title": "Data Types" }
+    },
+    {
+      "id": "s-u16-f005",
+      "term": "Financial information",
+      "definition": "Data about an organization's money, such as balance sheets, budgets, tax records, and what it owes and is owed.",
+      "objectives": ["3.3", "3.3.a"],
+      "units": ["16.1.1"],
+      "reference": { "source": "certmaster", "section": "16.1.1", "title": "Data Types" }
+    },
+    {
+      "id": "s-u16-f006",
+      "term": "Human-readable data",
+      "definition": "Data that a person can easily understand as it is, such as text or an image, with no extra processing.",
+      "objectives": ["3.3", "3.3.a"],
+      "units": ["16.1.1"],
+      "reference": { "source": "certmaster", "section": "16.1.1", "title": "Data Types" }
+    },
+    {
+      "id": "s-u16-f007",
+      "term": "Non-human-readable data",
+      "definition": "Data that people cannot easily understand in its raw form, such as binary code or encrypted data, until software decodes it.",
+      "objectives": ["3.3", "3.3.a"],
+      "units": ["16.1.1"],
+      "reference": { "source": "certmaster", "section": "16.1.1", "title": "Data Types" }
+    },
+    {
+      "id": "s-u16-f008",
+      "term": "Data classification",
+      "definition": "Tagging each piece of data with labels, often by how closely it must be guarded, so it can be managed for its whole life.",
+      "objectives": ["3.3", "3.3.b"],
+      "units": ["16.1.2"],
+      "reference": { "source": "certmaster", "section": "16.1.2", "title": "Data Classifications" }
+    },
+    {
+      "id": "s-u16-f009",
+      "term": "Sensitive (data classification)",
+      "definition": "The label for personal facts, such as religion, politics, or health, that could harm someone if exposed or bias decisions about them.",
+      "objectives": ["3.3", "3.3.b"],
+      "units": ["16.1.2"],
+      "reference": { "source": "certmaster", "section": "16.1.2", "title": "Data Classifications" }
+    },
+    {
+      "id": "s-u16-f010",
+      "term": "Confidential (data classification)",
+      "definition": "The label for data that only approved people inside the organization, and trusted outsiders who signed an NDA, may view.",
+      "objectives": ["3.3", "3.3.b"],
+      "units": ["16.1.2"],
+      "reference": { "source": "certmaster", "section": "16.1.2", "title": "Data Classifications" }
+    },
+    {
+      "id": "s-u16-f011",
+      "term": "Public (data classification)",
+      "definition": "The label for data that anyone may view, because the organization loses nothing if outsiders see it.",
+      "objectives": ["3.3", "3.3.b"],
+      "units": ["16.1.2"],
+      "reference": { "source": "certmaster", "section": "16.1.2", "title": "Data Classifications" }
+    },
+    {
+      "id": "s-u16-f012",
+      "term": "Restricted (data classification)",
+      "definition": "The label that tightly limits access: only a few people may open the data, because a leak could badly hurt people or companies.",
+      "objectives": ["3.3", "3.3.b"],
+      "units": ["16.1.2"],
+      "reference": { "source": "certmaster", "section": "16.1.2", "title": "Data Classifications" }
+    },
+    {
+      "id": "s-u16-f013",
+      "term": "Private (data classification)",
+      "definition": "The classification label put on data that relates to one person's identity, such as names, addresses, and financial details.",
+      "objectives": ["3.3", "3.3.b"],
+      "units": ["16.1.2"],
+      "reference": { "source": "certmaster", "section": "16.1.2", "title": "Data Classifications" }
+    },
+    {
+      "id": "s-u16-f014",
+      "term": "Data sovereignty",
+      "definition": "A country's or state's rule that bans or limits storing and processing data on systems outside its borders.",
+      "objectives": ["3.3", "3.3.c"],
+      "units": ["16.1.3"],
+      "reference": { "source": "certmaster", "section": "16.1.3", "title": "Data Sovereignty and Geographical Considerations" }
+    },
+    {
+      "id": "s-u16-f015",
+      "term": "Geolocation",
+      "definition": "Finding out where a user or data physically is, so that rules based on place can be applied, such as who may open a file.",
+      "objectives": ["3.3", "3.3.c"],
+      "units": ["16.1.3"],
+      "reference": { "source": "certmaster", "section": "16.1.3", "title": "Data Sovereignty and Geographical Considerations" }
+    },
+    {
+      "id": "s-u16-f016",
+      "term": "Geographic restrictions",
+      "definition": "A method of securing data by place: an organization lets it be opened or stored only in approved parts of the world.",
+      "objectives": ["3.3", "3.3.d"],
+      "units": ["16.1.8"],
+      "reference": { "source": "certmaster", "section": "16.1.8", "title": "Data Protection" }
+    },
+    {
+      "id": "s-u16-f017",
+      "term": "Segmentation (data protection)",
+      "definition": "A method of securing data by dividing it into isolated parts, so that each worker reaches only the parts their job calls for.",
+      "objectives": ["3.3", "3.3.d"],
+      "units": ["16.1.8"],
+      "reference": { "source": "certmaster", "section": "16.1.8", "title": "Data Protection" }
+    },
+    {
+      "id": "s-u16-f018",
+      "term": "Permission restrictions",
+      "definition": "A method of securing data by user rights: only approved people or roles can view it, change it, or work with it.",
+      "objectives": ["3.3", "3.3.d"],
+      "units": ["16.1.8"],
+      "reference": { "source": "certmaster", "section": "16.1.8", "title": "Data Protection" }
+    },
+    {
+      "id": "s-u16-f019",
+      "term": "Security compliance",
+      "definition": "Doing what the laws, standards, and best practices that apply to an organization require, so its information stays safe.",
+      "objectives": ["5.4"],
+      "units": ["16.1.6"],
+      "reference": { "source": "certmaster", "section": "16.1.6", "title": "Compliance" }
+    },
+    {
+      "id": "s-u16-f020",
+      "term": "Compliance reporting",
+      "definition": "Telling managers, regulators, or business partners how well an organization follows the laws and rules that apply to it.",
+      "objectives": ["5.4", "5.4.a"],
+      "units": ["16.1.7"],
+      "reference": { "source": "certmaster", "section": "16.1.7", "title": "Monitoring and Reporting" }
+    },
+    {
+      "id": "s-u16-f021",
+      "term": "Internal (compliance reporting)",
+      "definition": "Compliance reports for an organization's own managers and executives, with the working details that help them make decisions.",
+      "objectives": ["5.4", "5.4.a"],
+      "units": ["16.1.7"],
+      "reference": { "source": "certmaster", "section": "16.1.7", "title": "Monitoring and Reporting" }
+    },
+    {
+      "id": "s-u16-f022",
+      "term": "External (compliance reporting)",
+      "definition": "Compliance reports for regulators, customers, and shareholders: broad summaries, written the way regulations require.",
+      "objectives": ["5.4", "5.4.a"],
+      "units": ["16.1.7"],
+      "reference": { "source": "certmaster", "section": "16.1.7", "title": "Monitoring and Reporting" }
+    },
+    {
+      "id": "s-u16-f023",
+      "term": "Fines",
+      "definition": "Money that a regulator can make an organization pay as a penalty for breaking data protection laws.",
+      "objectives": ["5.4", "5.4.b"],
+      "units": ["16.1.5", "16.1.6"],
+      "reference": { "source": "certmaster", "section": "16.1.5", "title": "Privacy Breaches and Data Breaches" }
+    },
+    {
+      "id": "s-u16-f024",
+      "term": "Sanctions",
+      "definition": "Any penalty, discipline, or other measure that an authority imposes for breaking laws or rules; it does not have to be money.",
+      "objectives": ["5.4", "5.4.b"],
+      "units": ["16.1.6"],
+      "reference": { "source": "certmaster", "section": "16.1.6", "title": "Compliance" }
+    },
+    {
+      "id": "s-u16-f025",
+      "term": "Reputational damage",
+      "definition": "Lost trust after a breach or a broken rule: bad publicity spreads, and customers may take their business elsewhere.",
+      "objectives": ["5.4", "5.4.b"],
+      "units": ["16.1.5", "16.1.6"],
+      "reference": { "source": "certmaster", "section": "16.1.5", "title": "Privacy Breaches and Data Breaches" }
+    },
+    {
+      "id": "s-u16-f026",
+      "term": "Loss of license",
+      "definition": "A vendor or an authority takes back a permission it gave, such as the right to use a program after too many copies were installed.",
+      "objectives": ["5.4", "5.4.b"],
+      "units": ["16.1.6"],
+      "reference": { "source": "certmaster", "section": "16.1.6", "title": "Compliance" }
+    },
+    {
+      "id": "s-u16-f027",
+      "term": "Contractual impacts",
+      "definition": "What breaking an agreement can bring: the other side may end it, charge a penalty, or demand payment for its losses.",
+      "objectives": ["5.4", "5.4.b"],
+      "units": ["16.1.6"],
+      "reference": { "source": "certmaster", "section": "16.1.6", "title": "Compliance" }
+    },
+    {
+      "id": "s-u16-f028",
+      "term": "Compliance monitoring (internal and external)",
+      "definition": "Keeping watch on whether an organization follows laws, standards, and its own policies; its staff or outsiders can do it.",
+      "objectives": ["5.4", "5.4.c"],
+      "units": ["16.1.7"],
+      "reference": { "source": "certmaster", "section": "16.1.7", "title": "Monitoring and Reporting" }
+    },
+    {
+      "id": "s-u16-f029",
+      "term": "Due diligence/care (data protection)",
+      "definition": "Thoroughly examining how well an organization guards its data, and taking reasonable steps to keep that data safe.",
+      "objectives": ["5.4", "5.4.c"],
+      "units": ["16.1.6", "16.1.7"],
+      "reference": { "source": "certmaster", "section": "16.1.6", "title": "Compliance" }
+    },
+    {
+      "id": "s-u16-f030",
+      "term": "Attestation and acknowledgement",
+      "definition": "People or companies formally state, such as by signing an agreement, that they understand the rules and will follow them.",
+      "objectives": ["5.4", "5.4.c"],
+      "units": ["16.1.7"],
+      "reference": { "source": "certmaster", "section": "16.1.7", "title": "Monitoring and Reporting" }
+    },
+    {
+      "id": "s-u16-f031",
+      "term": "Automation (compliance monitoring)",
+      "definition": "Having software collect, analyze, and report compliance data, so that broken rules are found quickly and with fewer mistakes.",
+      "objectives": ["5.4", "5.4.c"],
+      "units": ["16.1.7"],
+      "reference": { "source": "certmaster", "section": "16.1.7", "title": "Monitoring and Reporting" }
+    },
+    {
+      "id": "s-u16-f032",
+      "term": "Local/regional (privacy laws)",
+      "definition": "Privacy laws that cover only one part of a country, such as a state or a city.",
+      "objectives": ["5.4", "5.4.d"],
+      "units": ["16.1.5", "16.1.4"],
+      "reference": { "source": "certmaster", "section": "16.1.5", "title": "Privacy Breaches and Data Breaches" }
+    },
+    {
+      "id": "s-u16-f033",
+      "term": "National (privacy laws)",
+      "definition": "Privacy laws that cover one whole country and are enforced by that country's own authorities.",
+      "objectives": ["5.4", "5.4.d"],
+      "units": ["16.1.4", "16.1.5"],
+      "reference": { "source": "certmaster", "section": "16.1.4", "title": "Privacy Data" }
+    },
+    {
+      "id": "s-u16-f034",
+      "term": "Global (privacy laws)",
+      "definition": "Privacy laws that reach across borders: the EU's GDPR also binds companies elsewhere that handle the data of people in the EU.",
+      "objectives": ["5.4", "5.4.d"],
+      "units": ["16.1.4"],
+      "reference": { "source": "certmaster", "section": "16.1.4", "title": "Privacy Data" }
+    },
+    {
+      "id": "s-u16-f035",
+      "term": "Data subject",
+      "definition": "The person that personal data is about, who has rights under privacy laws, such as to see it, correct it, or have it erased.",
+      "objectives": ["5.4", "5.4.d"],
+      "units": ["16.1.4"],
+      "reference": { "source": "certmaster", "section": "16.1.4", "title": "Privacy Data" }
+    },
+    {
+      "id": "s-u16-f036",
+      "term": "Ownership (privacy data)",
+      "definition": "The question of whose personal data it is: the person it describes keeps the rights, and a company that holds it is only a caretaker.",
+      "objectives": ["5.4", "5.4.d"],
+      "units": ["16.1.4"],
+      "reference": { "source": "certmaster", "section": "16.1.4", "title": "Privacy Data" }
+    },
+    {
+      "id": "s-u16-f037",
+      "term": "Data inventory",
+      "definition": "A detailed list of the personal data an organization holds, with its purpose, the legal grounds for using it, and who receives it.",
+      "objectives": ["5.4", "5.4.d"],
+      "units": ["16.1.4"],
+      "reference": { "source": "certmaster", "section": "16.1.4", "title": "Privacy Data" }
+    },
+    {
+      "id": "s-u16-f038",
+      "term": "Data retention (privacy data)",
+      "definition": "Keeping personal data only as long as the reason for collecting it, or a law, requires, and deleting it after that.",
+      "objectives": ["5.4", "5.4.d"],
+      "units": ["16.1.4"],
+      "reference": { "source": "certmaster", "section": "16.1.4", "title": "Privacy Data" }
+    },
+    {
+      "id": "s-u16-f039",
+      "term": "Right to be forgotten",
+      "definition": "A person can ask to have their personal data erased, and the organization must do it unless it has a valid reason to keep it.",
+      "objectives": ["5.4", "5.4.d"],
+      "units": ["16.1.4"],
+      "reference": { "source": "certmaster", "section": "16.1.4", "title": "Privacy Data" }
+    },
+    {
+      "id": "s-u16-f040",
+      "term": "Phishing campaigns",
+      "definition": "Mock scam messages that an organization sends to its own staff, to teach them the danger and to measure how many are fooled.",
+      "objectives": ["5.6", "5.6.a"],
+      "units": ["16.2.3", "16.2.4"],
+      "reference": { "source": "certmaster", "section": "16.2.3", "title": "Training Topics and Techniques" }
+    },
+    {
+      "id": "s-u16-f041",
+      "term": "Recognizing a phishing attempt",
+      "definition": "Spotting the signs that a message is a scam, such as an urgent demand, a faked sender, or a very tempting offer.",
+      "objectives": ["5.6", "5.6.a"],
+      "units": ["16.2.3"],
+      "reference": { "source": "certmaster", "section": "16.2.3", "title": "Training Topics and Techniques" }
+    },
+    {
+      "id": "s-u16-f042",
+      "term": "Responding to suspicious messages",
+      "definition": "What to do with an email that may be a scam: report it to IT, do not click or open anything in it, and check the request another way.",
+      "objectives": ["5.6", "5.6.a"],
+      "units": ["16.2.3"],
+      "reference": { "source": "certmaster", "section": "16.2.3", "title": "Training Topics and Techniques" }
+    },
+    {
+      "id": "s-u16-f043",
+      "term": "Anomalous behavior recognition",
+      "definition": "Noticing when people or systems act in ways far from normal, such as strange account activity, network traffic, or payments.",
+      "objectives": ["5.6", "5.6.b"],
+      "units": ["16.2.3"],
+      "reference": { "source": "certmaster", "section": "16.2.3", "title": "Training Topics and Techniques" }
+    },
+    {
+      "id": "s-u16-f044",
+      "term": "Risky (behavior)",
+      "definition": "Behavior that puts data or systems in danger through unsafe habits, such as weak passwords, shared logins, or ignored updates.",
+      "objectives": ["5.6", "5.6.b"],
+      "units": ["16.2.3"],
+      "reference": { "source": "certmaster", "section": "16.2.3", "title": "Training Topics and Techniques" }
+    },
+    {
+      "id": "s-u16-f045",
+      "term": "Unintentional (behavior)",
+      "definition": "Behavior with no bad purpose that can still do harm, such as leaking data by accident or falling for an attacker's trick.",
+      "objectives": ["5.6", "5.6.b"],
+      "units": ["16.2.3"],
+      "reference": { "source": "certmaster", "section": "16.2.3", "title": "Training Topics and Techniques" }
+    },
+    {
+      "id": "s-u16-f046",
+      "term": "User guidance and training",
+      "definition": "Teaching people at every level of an organization how to handle data safely and spot attacks.",
+      "objectives": ["5.6", "5.6.c"],
+      "units": ["16.2.2"],
+      "reference": { "source": "certmaster", "section": "16.2.2", "title": "User and Role-Based Training" }
+    },
+    {
+      "id": "s-u16-f047",
+      "term": "Policy/handbooks (training)",
+      "definition": "Training on the organization's own rules and procedures for handling data and using its technology, and why to follow them.",
+      "objectives": ["5.6", "5.6.c"],
+      "units": ["16.2.3"],
+      "reference": { "source": "certmaster", "section": "16.2.3", "title": "Training Topics and Techniques" }
+    },
+    {
+      "id": "s-u16-f048",
+      "term": "Situational awareness (training)",
+      "definition": "Training to stay alert: watch what is going on around you and report anything unusual right away.",
+      "objectives": ["5.6", "5.6.c"],
+      "units": ["16.2.3"],
+      "reference": { "source": "certmaster", "section": "16.2.3", "title": "Training Topics and Techniques" }
+    },
+    {
+      "id": "s-u16-f049",
+      "term": "Insider threat (training)",
+      "definition": "Training on the signs that a coworker may be a danger to the organization, and on reporting what looks suspicious.",
+      "objectives": ["5.6", "5.6.c"],
+      "units": ["16.2.3"],
+      "reference": { "source": "certmaster", "section": "16.2.3", "title": "Training Topics and Techniques" }
+    },
+    {
+      "id": "s-u16-f050",
+      "term": "Password management (training)",
+      "definition": "Training on keeping logins safe: make each one strong, never use the same one twice, and add multifactor authentication.",
+      "objectives": ["5.6", "5.6.c"],
+      "units": ["16.2.3"],
+      "reference": { "source": "certmaster", "section": "16.2.3", "title": "Training Topics and Techniques" }
+    },
+    {
+      "id": "s-u16-f051",
+      "term": "Removable media and cables (training)",
+      "definition": "Training on the dangers of lost or stolen USB drives, and of rigged charging cords that give an attacker access to a device.",
+      "objectives": ["5.6", "5.6.c"],
+      "units": ["16.2.3"],
+      "reference": { "source": "certmaster", "section": "16.2.3", "title": "Training Topics and Techniques" }
+    },
+    {
+      "id": "s-u16-f052",
+      "term": "Social engineering (training)",
+      "definition": "Training on the tricks that attackers play on people, such as pretexting and phishing, and on doubting unusual requests.",
+      "objectives": ["5.6", "5.6.c"],
+      "units": ["16.2.3"],
+      "reference": { "source": "certmaster", "section": "16.2.3", "title": "Training Topics and Techniques" }
+    },
+    {
+      "id": "s-u16-f053",
+      "term": "Operational security (training)",
+      "definition": "Training on good habits in everyday work: guarding the building and workstations, labeling data, and sending it safely.",
+      "objectives": ["5.6", "5.6.c"],
+      "units": ["16.2.3"],
+      "reference": { "source": "certmaster", "section": "16.2.3", "title": "Training Topics and Techniques" }
+    },
+    {
+      "id": "s-u16-f054",
+      "term": "Hybrid/remote work environments (training)",
+      "definition": "Training on keeping data safe when you work from home or outside the office: secure access, safe Wi-Fi, and a guarded workspace.",
+      "objectives": ["5.6", "5.6.c"],
+      "units": ["16.2.3"],
+      "reference": { "source": "certmaster", "section": "16.2.3", "title": "Training Topics and Techniques" }
+    },
+    {
+      "id": "s-u16-f055",
+      "term": "Initial (training effectiveness)",
+      "definition": "How much people learned from training, measured right after it ends, such as by comparing quizzes from before and after.",
+      "objectives": ["5.6", "5.6.d"],
+      "units": ["16.2.4"],
+      "reference": { "source": "certmaster", "section": "16.2.4", "title": "Security Awareness Training Lifecycle" }
+    },
+    {
+      "id": "s-u16-f056",
+      "term": "Recurring (training effectiveness)",
+      "definition": "Whether people still remember what training taught them and use it in their daily work, checked over a long period.",
+      "objectives": ["5.6", "5.6.d"],
+      "units": ["16.2.4"],
+      "reference": { "source": "certmaster", "section": "16.2.4", "title": "Security Awareness Training Lifecycle" }
+    },
+    {
+      "id": "s-u16-f057",
+      "term": "Development (security awareness training)",
+      "definition": "Making the training materials, after the plan is set and before anyone sits down to learn.",
+      "objectives": ["5.6", "5.6.e"],
+      "units": ["16.2.4"],
+      "reference": { "source": "certmaster", "section": "16.2.4", "title": "Security Awareness Training Lifecycle" }
+    },
+    {
+      "id": "s-u16-f058",
+      "term": "Execution (security awareness training)",
+      "definition": "Giving the finished training to staff by the methods the plan chose, such as classes held in person.",
+      "objectives": ["5.6", "5.6.f"],
+      "units": ["16.2.4"],
+      "reference": { "source": "certmaster", "section": "16.2.4", "title": "Security Awareness Training Lifecycle" }
+    }
+  ]
+}
