@@ -1014,6 +1014,71 @@
         "find": "does not need resource access"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q10" }
+    },
+    {
+      "id": "s-u10-q049",
+      "stem": "A company turned off its server's unneeded services, cut each user's rights to the minimum, and installed every update, yet it learned only by chance that an intruder had turned a service back on months earlier. Which of the following mitigation techniques is the company MOST likely missing?",
+      "choices": [
+        { "id": "a", "text": "Monitoring" },
+        { "id": "b", "text": "Patching" },
+        { "id": "c", "text": "Least privilege" },
+        { "id": "d", "text": "Hardening" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.5", "2.5.g"],
+      "units": ["10.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.4",
+        "title": "Endpoint Configuration",
+        "quote": "",
+        "find": "monitoring tools can alert analysts of"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 10.1.4 (monitoring a hardened device)" }
+    },
+    {
+      "id": "s-u10-q050",
+      "stem": "An auditor asks when a company last proved that its hardened tablets matched their baseline. If none of the records shown lists a problem, which of the following dates should the company give?",
+      "exhibit": { "type": "text", "text": "TABLET RECORDS\nApr 3 Setup checklist\nMay 1 Status report\nAug 1 Status report\nOct 9 Change approval\nNov 2 Baseline edits" },
+      "choices": [
+        { "id": "a", "text": "April 3" },
+        { "id": "b", "text": "August 1" },
+        { "id": "c", "text": "October 9" },
+        { "id": "d", "text": "November 2" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.5", "2.5.g"],
+      "units": ["10.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.1.4",
+        "title": "Endpoint Configuration",
+        "quote": "",
+        "find": "status of endpoint devices can verify"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 10.1.4 (monitoring reports as proof)" }
+    },
+    {
+      "id": "s-u10-q051",
+      "stem": "A snowplow service has adopted the choose your own device (CYOD) model for its drivers' phones. Which of the following will be true under this model?",
+      "choices": [
+        { "id": "a", "text": "Drivers who quit will keep their phones" },
+        { "id": "b", "text": "The phones will be company property" },
+        { "id": "c", "text": "Drivers will pick any phone that they like" },
+        { "id": "d", "text": "Drivers will pick a phone from a set list" },
+        { "id": "e", "text": "Every driver will get the same kind of phone" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["4.1", "4.1.d"],
+      "units": ["10.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "10.2.1",
+        "title": "Mobile Hardening Techniques",
+        "quote": "",
+        "find": "similar to COPE except the employee"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q614" }
     }
   ]
 }
