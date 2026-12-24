@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/command-pack.schema.json",
-  "pack": { "id": "unit-03-extra", "title": "Unit 3.0 Configuring Interfaces and Switches", "set": "extra", "reviewed": false, "lastCommand": 7, "lastVersion": 7 },
+  "pack": { "id": "unit-03-extra", "title": "Unit 3.0 Configuring Interfaces and Switches", "set": "extra", "reviewed": false, "lastCommand": 8, "lastVersion": 8 },
   "commands": [
     {
       "id": "n-u03-c007",
@@ -27,6 +27,33 @@
         "title": "Switch Show Commands",
         "quote": "",
         "find": "different from the running configuration"
+      }
+    },
+    {
+      "id": "n-u03-c008",
+      "help": false,
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 3.0 Q66" },
+      "system": "switch",
+      "task": "A technician at a veterinary clinic must change the settings of one port on a switch and is already in privileged mode, where the prompt ends in #. Which command should the technician run next to reach the mode for typing changes to the switch's settings?",
+      "accept": [
+        { "lines": ["configure terminal"] }
+      ],
+      "versions": [
+        {
+          "id": "n-u03-v008",
+          "outputs": [
+            { "text": "Enter configuration\n  commands, one per line.\n  End with CNTL/Z.\nSwitch(config)#" }
+          ]
+        }
+      ],
+      "objectives": ["2.2", "2.2.b"],
+      "units": ["3.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "3.2.5",
+        "title": "Switch Interface Configuration",
+        "quote": "",
+        "find": "using the configure terminal command"
       }
     }
   ]

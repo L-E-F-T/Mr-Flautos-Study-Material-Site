@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/command-pack.schema.json",
-  "pack": { "id": "unit-04-extra", "title": "Unit 4.0 Configuring Network Addressing", "set": "extra", "reviewed": false, "lastCommand": 15, "lastVersion": 16 },
+  "pack": { "id": "unit-04-extra", "title": "Unit 4.0 Configuring Network Addressing", "set": "extra", "reviewed": false, "lastCommand": 16, "lastVersion": 17 },
   "commands": [
     {
       "id": "n-u04-c015",
@@ -27,6 +27,33 @@
         "title": "ipconfig",
         "quote": "",
         "find": "obtained from a DHCP server"
+      }
+    },
+    {
+      "id": "n-u04-c016",
+      "help": false,
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 4.0 Q417" },
+      "system": "linux",
+      "task": "A garden center's watering system at 10.53.4.20 did not turn on today. Which command runs a basic connectivity test from a Linux server to that system and ends by itself after exactly 3 packets?",
+      "accept": [
+        { "lines": ["ping -c 3 10.53.4.20"] }
+      ],
+      "versions": [
+        {
+          "id": "n-u04-v017",
+          "outputs": [
+            { "text": "PING 10.53.4.20\n  (10.53.4.20)\n  56(84) bytes of data.\n64 bytes from 10.53.4.20:\n  icmp_seq=1 time=1.52 ms\n64 bytes from 10.53.4.20:\n  icmp_seq=2 time=1.38 ms\n64 bytes from 10.53.4.20:\n  icmp_seq=3 time=1.41 ms\n3 packets transmitted,\n  3 received, 0% packet\n  loss, time 2003ms" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["4.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "4.4.4",
+        "title": "ping",
+        "quote": "",
+        "find": "with the number of packets set"
       }
     }
   ]

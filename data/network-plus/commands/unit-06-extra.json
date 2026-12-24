@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/command-pack.schema.json",
-  "pack": { "id": "unit-06-extra", "title": "Unit 6.0 Implementing Network Services", "set": "extra", "reviewed": false, "lastCommand": 14, "lastVersion": 14 },
+  "pack": { "id": "unit-06-extra", "title": "Unit 6.0 Implementing Network Services", "set": "extra", "reviewed": false, "lastCommand": 18, "lastVersion": 18 },
   "commands": [
     {
       "id": "n-u06-c012",
@@ -79,6 +79,112 @@
         "title": "netstat",
         "quote": "",
         "find": "where nn is the refresh"
+      }
+    },
+    {
+      "id": "n-u06-c015",
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q7" },
+      "system": "linux",
+      "task": "A call center's Linux server misses some calls. Which netstat command uses three switches to list the server's active TCP and UDP connections and its TCP and UDP ports in the listening state, and nothing else?",
+      "accept": [
+        { "lines": ["netstat -tua"] }
+      ],
+      "versions": [
+        {
+          "id": "n-u06-v015",
+          "outputs": [
+            { "text": "Proto Recv-Q Send-Q\n  Local Address\n  Foreign Address  State\ntcp        0      0\n  0.0.0.0:https\n  0.0.0.0:*  LISTEN\ntcp        0      0\n  10.55.3.8:https\n  pc31:50386  ESTABLISHED\nudp        0      0\n  0.0.0.0:sip\n  0.0.0.0:*" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["6.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.5",
+        "title": "netstat",
+        "quote": "",
+        "find": "shows listening and established Internet connections"
+      }
+    },
+    {
+      "id": "n-u06-c016",
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q63" },
+      "system": "linux",
+      "task": "After installing a photo upload program on a newspaper office's Linux server, a technician wants to see ports of every type that are waiting for a connection, but no connections that are already open. Which netstat command does this with only one switch?",
+      "accept": [
+        { "lines": ["netstat -l"] }
+      ],
+      "versions": [
+        {
+          "id": "n-u06-v016",
+          "outputs": [
+            { "text": "Active Internet\n  connections (only\n  servers)\nProto Recv-Q Send-Q\n  Local Address\n  Foreign Address  State\ntcp        0      0\n  0.0.0.0:ftps\n  0.0.0.0:*  LISTEN\nudp        0      0\n  0.0.0.0:ntp\n  0.0.0.0:*" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["6.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.5",
+        "title": "netstat",
+        "quote": "",
+        "find": "only ports in the listening state"
+      }
+    },
+    {
+      "id": "n-u06-c017",
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q70" },
+      "system": "linux",
+      "task": "During a charity show at a TV studio, a technician wants a Linux server to print netstat's default list of active connections again and again until someone stops it. Which netstat command does this with one switch and no other change to the list?",
+      "accept": [
+        { "lines": ["netstat -c"] }
+      ],
+      "versions": [
+        {
+          "id": "n-u06-v017",
+          "outputs": [
+            { "text": "Proto Recv-Q Send-Q\n  Local Address\n  Foreign Address  State\ntcp        0      0\n  10.56.2.9:https\n  pc24:49820  ESTABLISHED\nProto Recv-Q Send-Q\n  Local Address\n  Foreign Address  State\ntcp        0      0\n  10.56.2.9:https\n  pc24:49820  TIME_WAIT" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["6.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.5",
+        "title": "netstat",
+        "quote": "",
+        "find": "in Linux, run netstat"
+      }
+    },
+    {
+      "id": "n-u06-c018",
+      "help": false,
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q8" },
+      "system": "linux",
+      "task": "Before a courthouse turns off IPv6 on a Linux server, a technician wants netstat's default list of active connections, but with only the IPv6 ones in it. Which netstat command uses one switch to do this and changes nothing else about the list?",
+      "accept": [
+        { "lines": ["netstat -6"] }
+      ],
+      "alsoWorks": ["netstat -A inet6"],
+      "versions": [
+        {
+          "id": "n-u06-v018",
+          "outputs": [
+            { "text": "Proto Recv-Q Send-Q\n  Local Address\n  Foreign Address  State\ntcp6       0      0\n  2001:db8:57::12:https\n  2001:db8:57::25:51344\n  ESTABLISHED\ntcp6       0      0\n  2001:db8:57::12:imaps\n  2001:db8:57::31:50917\n  ESTABLISHED" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["6.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "6.1.5",
+        "title": "netstat",
+        "quote": "",
+        "find": "filters sockets by IPv4 or IPv6"
       }
     }
   ]

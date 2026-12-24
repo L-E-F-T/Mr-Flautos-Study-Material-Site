@@ -118,12 +118,43 @@
     },
     {
       "system": "linux",
+      "command": "ping",
+      "does": "Tests basic connectivity to a host",
+      "syntax": "ping <IP or host name>",
+      "section": "4.4.4",
+      "switches": [
+        { "switch": "-c", "does": "Sets how many packets to send" }
+      ]
+    },
+    {
+      "system": "linux",
       "command": "traceroute",
       "does": "Tests the whole path between nodes",
       "section": "5.1.8",
       "switches": [
         { "switch": "-I", "does": "Uses ICMP probes instead of UDP" },
         { "switch": "-6", "does": "Tests paths on IPv6 networks" }
+      ]
+    },
+    {
+      "system": "linux",
+      "command": "netstat",
+      "does": "Checks the state of local ports",
+      "section": "6.1.5",
+      "switches": [
+        { "switch": "-t", "does": "Shows TCP connections" },
+        { "switch": "-u", "does": "Shows UDP connections" },
+        { "switch": "-w", "does": "Shows raw connections" },
+        { "switch": "-x", "does": "Shows UNIX sockets" },
+        { "switch": "-a", "does": "Shows all connections and listening ports" },
+        { "switch": "-l", "does": "Shows only listening ports" },
+        { "switch": "-n", "does": "Shows addresses and ports as numbers" },
+        { "switch": "-4", "does": "Shows only sockets with IPv4 addresses" },
+        { "switch": "-6", "does": "Shows only sockets with IPv6 addresses" },
+        { "switch": "-p", "does": "Shows the PID and process name" },
+        { "switch": "-s", "does": "Reports statistics for each protocol" },
+        { "switch": "-r", "does": "Displays the routing table" },
+        { "switch": "-c", "does": "Runs the command continuously" }
       ]
     },
     {
@@ -165,6 +196,7 @@
       "section": "8.5.2",
       "switches": [
         { "switch": "-i", "does": "Sets the interface to listen on" },
+        { "switch": "any", "does": "Stands for all interfaces, after -i" },
         { "switch": "-w", "does": "Writes captured packets to a file" },
         { "switch": "-r", "does": "Reads a saved capture file" },
         { "switch": "-v", "does": "Shows more detail per frame" },
@@ -184,7 +216,10 @@
         { "switch": "tcp", "does": "Captures only TCP traffic" },
         { "switch": "udp", "does": "Captures only UDP traffic" },
         { "switch": "and", "does": "Joins filters; both must match" },
+        { "switch": "&&", "does": "Same as and: both must match" },
         { "switch": "or", "does": "Joins filters; either can match" },
+        { "switch": "||", "does": "Same as or: either can match" },
+        { "switch": "!", "does": "Same as not: leaves out matches" },
         { "switch": "not", "does": "Leaves out traffic that matches" }
       ]
     },
@@ -197,8 +232,18 @@
         { "switch": "route", "does": "Displays the active routing table" },
         { "switch": "ip route", "does": "Same as route: displays routing table" },
         { "switch": "ipv6 route", "does": "Displays the IPv6 routing table" },
+        { "switch": "cdp neighbors", "does": "Lists neighboring devices found by CDP", "section": "8.2.4" },
         { "switch": "arp", "does": "Lists the router's ARP cache" },
         { "switch": "ip arp", "does": "Same as arp: lists the cache" }
+      ]
+    },
+    {
+      "system": "switch",
+      "command": "configure",
+      "does": "Allows changes to the switch's settings",
+      "section": "3.2.5",
+      "switches": [
+        { "switch": "terminal", "does": "Enters global configuration mode" }
       ]
     },
     {
@@ -212,10 +257,12 @@
         { "switch": "running-config", "does": "Shows settings now in use" },
         { "switch": "interface", "does": "Reports port status and traffic statistics" },
         { "switch": "etherchannel", "does": "Investigates link aggregation group problems" },
+        { "switch": "spanning-tree", "does": "Reports the current spanning tree configuration", "section": "3.3.4" },
         { "switch": "mac address-table", "does": "Finds MAC addresses learned on ports", "section": "3.4.5" },
         { "switch": "mac-address-table", "does": "Same as mac address-table: lists addresses", "section": "3.4.5" },
         { "switch": "power inline", "does": "Reports PoE power budget and use", "section": "3.4.7" },
         { "switch": "power", "does": "Same as power inline: reports budget", "section": "3.4.7" },
+        { "switch": "cdp neighbors", "does": "Lists neighboring devices found by CDP", "section": "8.2.4" },
         { "switch": "vlan", "does": "Lists VLAN IDs and assigned ports", "section": "5.6.2" }
       ]
     }

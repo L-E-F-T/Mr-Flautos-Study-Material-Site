@@ -1,0 +1,249 @@
+{
+  "$schema": "../../../schemas/command-pack.schema.json",
+  "pack": { "id": "unit-08-extra", "title": "Unit 8.0 Supporting Network Management", "set": "extra", "reviewed": false, "lastCommand": 19, "lastVersion": 19 },
+  "commands": [
+    {
+      "id": "n-u08-c011",
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q355" },
+      "system": "switch",
+      "task": "A furniture factory is replacing its oldest Cisco equipment. Which command, run on a Cisco switch, uses the announcements the switch has saved to print a short table with the name, model, and port of each Cisco device connected directly to it?",
+      "accept": [
+        { "lines": ["show cdp neighbors"] }
+      ],
+      "alsoWorks": ["show cdp neighbors detail"],
+      "versions": [
+        {
+          "id": "n-u08-v011",
+          "outputs": [
+            { "text": "Device ID\n  Local Intrfce  Holdtme\n  Capability  Platform\n  Port ID\nPaint-SW2\n  Gig 0/1        157\n  S I         WS-C2960-\n  Gig 0/1\nOffice-R1\n  Gig 0/2        134\n  R S I       CISCO1941\n  Gig 0/0" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["8.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.2.4",
+        "title": "Discovery Protocols",
+        "quote": "",
+        "find": "reports information from the CDP cache"
+      }
+    },
+    {
+      "id": "n-u08-c012",
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q320" },
+      "system": "linux",
+      "task": "A ski resort uses ICMP to check that its chairlift controls are online. On the Linux server that links the resort's subnets, which tcpdump command displays only ICMP traffic, on all of the server's interfaces at once, in the default level of detail?",
+      "accept": [
+        { "lines": ["tcpdump -i any icmp"] }
+      ],
+      "alsoWorks": ["tcpdump -n -i any icmp", "tcpdump -i any ip proto 1"],
+      "versions": [
+        {
+          "id": "n-u08-v012",
+          "outputs": [
+            { "text": "07:52:19.340627 eth0  In\n  IP 10.82.4.7 >\n  10.86.30.9: ICMP echo\n  request, id 5, seq 1,\n  length 64\n07:52:19.340674 eth2  Out\n  IP 10.82.4.7 >\n  10.86.30.9: ICMP echo\n  request, id 5, seq 1,\n  length 64" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["8.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.5.2",
+        "title": "tcpdump",
+        "quote": "",
+        "find": "substitute with the keyword any"
+      }
+    },
+    {
+      "id": "n-u08-c013",
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q283" },
+      "system": "linux",
+      "task": "Song uploads to a recording studio's Linux server keep stopping halfway. Which tcpdump command displays all traffic on the server's enp3s0 interface with the highest of tcpdump's three levels of added detail, but without Ethernet headers?",
+      "accept": [
+        { "lines": ["tcpdump -vvv -i enp3s0"] }
+      ],
+      "alsoWorks": ["tcpdump -n -vvv -i enp3s0"],
+      "versions": [
+        {
+          "id": "n-u08-v013",
+          "outputs": [
+            { "text": "16:08:27.451893 IP (tos\n  0x0, ttl 128, id 38215,\n  offset 0, flags [DF],\n  proto TCP (6), length\n  40)\n    10.91.3.20.50444 >\n    10.91.3.5.https:\n    Flags [.], cksum\n    0xa648 (correct),\n    seq 1573920846,\n    ack 2804416173,\n    win 1026, length 0" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["8.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.5.2",
+        "title": "tcpdump",
+        "quote": "",
+        "find": "increase the amount of detail shown"
+      }
+    },
+    {
+      "id": "n-u08-c014",
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q316" },
+      "system": "linux",
+      "task": "A credit union is testing a new ATM at 172.21.8.40. On a Linux server's eth2 interface, which tcpdump command displays only the packets to and from that address, in the default level of detail, with a filter that names the address once?",
+      "accept": [
+        { "lines": ["tcpdump -i eth2 host 172.21.8.40"] }
+      ],
+      "alsoWorks": ["tcpdump -n -i eth2 host 172.21.8.40", "tcpdump -i eth2 net 172.21.8.40"],
+      "versions": [
+        {
+          "id": "n-u08-v014",
+          "outputs": [
+            { "text": "08:17:30.402118 IP\n  172.21.8.40.38260 >\n  172.21.8.5.domain:\n  5211+ A?\n  cash.example. (30)\n08:17:30.402673 IP\n  172.21.8.5.domain >\n  172.21.8.40.38260:\n  5211 1/0/0\n  A 172.21.9.7 (46)" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["8.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.5.2",
+        "title": "tcpdump",
+        "quote": "",
+        "find": "Filter by host"
+      }
+    },
+    {
+      "id": "n-u08-c015",
+      "origin": { "kind": "teacher", "basedOn": "Review 8.0 slide 74" },
+      "system": "linux",
+      "task": "A soccer stadium's scoreboard clock ran slow, so a technician saved its packets in a file named clock.pcap. On a Linux laptop, which tcpdump command displays all the packets in that file, in the default level of detail, without capturing new ones?",
+      "accept": [
+        { "lines": ["tcpdump -r clock.pcap"] }
+      ],
+      "alsoWorks": ["tcpdump -n -r clock.pcap"],
+      "versions": [
+        {
+          "id": "n-u08-v015",
+          "outputs": [
+            { "text": "reading from file\n  clock.pcap, link-type\n  EN10MB (Ethernet),\n  snapshot length 262144\n19:42:11.204518 IP\n  10.85.2.30.ntp >\n  10.85.2.5.ntp: NTPv4,\n  Client, length 48\n19:42:11.204937 IP\n  10.85.2.5.ntp >\n  10.85.2.30.ntp: NTPv4,\n  Server, length 48" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["8.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.5.2",
+        "title": "tcpdump",
+        "quote": "",
+        "find": "the contents of a capture file"
+      }
+    },
+    {
+      "id": "n-u08-c016",
+      "origin": { "kind": "teacher", "basedOn": "Deck 8.4-8.5 slide 20" },
+      "system": "linux",
+      "task": "A hospital lab's machines, all on subnet 10.88.40.0/24, send results late. Which tcpdump command, on a Linux server's eth3 interface, displays only packets to and from that subnet, in the default level of detail, with a filter that names the subnet once?",
+      "accept": [
+        { "lines": ["tcpdump -i eth3 net 10.88.40.0/24"] }
+      ],
+      "alsoWorks": ["tcpdump -n -i eth3 net 10.88.40.0/24", "tcpdump -i eth3 net 10.88.40"],
+      "versions": [
+        {
+          "id": "n-u08-v016",
+          "outputs": [
+            { "text": "11:31:09.284615 IP\n  10.88.7.20.https >\n  10.88.40.22.50174:\n  Flags [.],\n  ack 1955320871,\n  win 501, length 0\n11:31:09.297340 IP\n  10.88.40.15.49820 >\n  10.88.7.20.https:\n  Flags [.],\n  ack 702418365,\n  win 1026, length 0" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["8.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.5.2",
+        "title": "tcpdump",
+        "quote": "",
+        "find": "Filter by host"
+      }
+    },
+    {
+      "id": "n-u08-c017",
+      "origin": { "kind": "teacher", "basedOn": "Blooket 8.0 Q148" },
+      "system": "linux",
+      "task": "Calls from new desk phones at a city bus depot never connect. Which tcpdump command displays only SIP packets (TCP or UDP 5060), in both directions, on a Linux server's eth0 interface, in the default level of detail, with a filter that names 5060 once and names no protocol?",
+      "accept": [
+        { "lines": ["tcpdump -i eth0 port 5060"] }
+      ],
+      "alsoWorks": ["tcpdump -n -i eth0 port 5060", "tcpdump -i eth0 src or dst port 5060"],
+      "versions": [
+        {
+          "id": "n-u08-v017",
+          "outputs": [
+            { "text": "09:06:18.271530 IP\n  10.87.3.21.sip >\n  10.87.3.5.sip: SIP:\n  REGISTER sip:10.87.3.5\n  SIP/2.0\n09:06:18.273902 IP\n  10.87.3.5.sip >\n  10.87.3.21.sip: SIP:\n  SIP/2.0 403 Forbidden" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["8.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.5.2",
+        "title": "tcpdump",
+        "quote": "",
+        "find": "Filter by host"
+      }
+    },
+    {
+      "id": "n-u08-c018",
+      "origin": { "kind": "teacher", "basedOn": "Blooket 8.0 Q157" },
+      "system": "linux",
+      "task": "A film festival's main projector, at 10.9.4.7, reports its temperature to a Linux server. Which tcpdump command displays only the packets the projector sends, and none that it receives, on the server's eth2 interface, in the default level of detail?",
+      "accept": [
+        { "lines": ["tcpdump -i eth2 src host 10.9.4.7"] }
+      ],
+      "alsoWorks": ["tcpdump -i eth2 src 10.9.4.7", "tcpdump -n -i eth2 src host 10.9.4.7", "tcpdump -n -i eth2 src 10.9.4.7"],
+      "versions": [
+        {
+          "id": "n-u08-v018",
+          "outputs": [
+            { "text": "18:40:05.733416 IP\n  10.9.4.7.41562 >\n  10.9.4.10.syslog:\n  SYSLOG local0.info,\n  length: 58\n18:41:05.741230 IP\n  10.9.4.7.41562 >\n  10.9.4.10.syslog:\n  SYSLOG local0.info,\n  length: 58" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["8.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.5.2",
+        "title": "tcpdump",
+        "quote": "",
+        "find": "Filter by source (src) or destination"
+      }
+    },
+    {
+      "id": "n-u08-c019",
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q298" },
+      "system": "linux",
+      "task": "A technician is signed in to a print shop's Linux server over SSH, which uses TCP 22. Which tcpdump command displays all the traffic on the server's enp3s0 interface except that SSH traffic, in the default level of detail, with a filter that names 22 once and names no protocol?",
+      "accept": [
+        { "lines": ["tcpdump -i enp3s0 not port 22", "tcpdump -i enp3s0 ! port 22"] }
+      ],
+      "alsoWorks": ["tcpdump -n -i enp3s0 not port 22"],
+      "versions": [
+        {
+          "id": "n-u08-v019",
+          "outputs": [
+            { "text": "13:26:44.905127 ARP,\n  Request who-has\n  10.94.2.1 tell\n  10.94.2.36, length 46\n13:26:44.912390 IP\n  10.94.2.9.41877 >\n  10.94.2.5.domain: 6093+\n  A? ink.example. (29)\n13:26:44.913844 IP\n  10.94.2.50 > 10.94.2.9:\n  ICMP echo request,\n  id 3, seq 1, length 64" }
+          ]
+        }
+      ],
+      "objectives": ["5.5", "5.5.a"],
+      "units": ["8.5.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.5.2",
+        "title": "tcpdump",
+        "quote": "",
+        "find": "combined by using Boolean operators"
+      }
+    }
+  ]
+}
