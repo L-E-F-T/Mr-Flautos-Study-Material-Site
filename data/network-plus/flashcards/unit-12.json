@@ -1,0 +1,542 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-12", "title": "Unit 12.0 Configuring Wireless Networks", "reviewed": false },
+  "flashcards": [
+    {
+      "id": "n-u12-f001",
+      "term": "802.11 standards (Wi-Fi)",
+      "definition": "The family of IEEE specs for wireless LANs; they define how data is sent by radio, and each new version changes the signaling.",
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["12.1.1"],
+      "reference": { "source": "certmaster", "section": "12.1.1", "title": "IEEE 802.11 Wireless Standards" }
+    },
+    {
+      "id": "n-u12-f002",
+      "term": "CSMA/CA (Carrier Sense Multiple Access with Collision Avoidance)",
+      "definition": "How Wi-Fi devices take turns on a shared channel: the receiver sends an ACK for each good frame, and with no ACK the sender resends it.",
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["12.1.1"],
+      "reference": { "source": "certmaster", "section": "12.1.1", "title": "IEEE 802.11 Wireless Standards" }
+    },
+    {
+      "id": "n-u12-f003",
+      "term": "2.4 GHz band",
+      "definition": "The Wi-Fi band that reaches farther and gets through walls better than 5 GHz, but it has few channels, is often crowded, and is slower.",
+      "objectives": ["2.3", "2.3.b"],
+      "units": ["12.1.2", "12.1.3"],
+      "reference": { "source": "certmaster", "section": "12.1.2", "title": "IEEE 802.11a and 5GHz Channel Bandwidth" }
+    },
+    {
+      "id": "n-u12-f004",
+      "term": "5 GHz band",
+      "definition": "The band 802.11a uses: it has more channels, less crowding, and faster rates than 2.4 GHz, but walls block it more, so its range is shorter.",
+      "objectives": ["2.3", "2.3.b"],
+      "units": ["12.1.2"],
+      "reference": { "source": "certmaster", "section": "12.1.2", "title": "IEEE 802.11a and 5GHz Channel Bandwidth" }
+    },
+    {
+      "id": "n-u12-f005",
+      "term": "Channel (Wi-Fi channel)",
+      "definition": "One of the smaller ranges of frequencies that a band such as 2.4 GHz is divided into; each radio is set to use one.",
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["12.1.2", "12.1.3"],
+      "reference": { "source": "certmaster", "section": "12.1.2", "title": "IEEE 802.11a and 5GHz Channel Bandwidth" }
+    },
+    {
+      "id": "n-u12-f006",
+      "term": "Regulatory impacts",
+      "definition": "How each country's rules affect Wi-Fi: they say which channels may be used and cap the power output, which limits range.",
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["12.1.2", "12.1.3"],
+      "reference": { "source": "certmaster", "section": "12.1.2", "title": "IEEE 802.11a and 5GHz Channel Bandwidth" }
+    },
+    {
+      "id": "n-u12-f007",
+      "term": "802.11h",
+      "definition": "The standard for Dynamic Frequency Selection (DFS): an access point scans for radar signals and stays off the channels radar is using.",
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["12.1.2"],
+      "reference": { "source": "certmaster", "section": "12.1.2", "title": "IEEE 802.11a and 5GHz Channel Bandwidth" }
+    },
+    {
+      "id": "n-u12-f008",
+      "term": "802.11a",
+      "definition": "The Wi-Fi standard that uses the 5 GHz band and OFDM for rates of up to 54 Mbps.",
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["12.1.2"],
+      "reference": { "source": "certmaster", "section": "12.1.2", "title": "IEEE 802.11a and 5GHz Channel Bandwidth" }
+    },
+    {
+      "id": "n-u12-f009",
+      "term": "802.11b",
+      "definition": "The Wi-Fi standard that uses the 2.4 GHz band and DSSS, with a top rate of just 11 Mbps.",
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["12.1.3"],
+      "reference": { "source": "certmaster", "section": "12.1.3", "title": "IEEE 802.11b/g and 2.4GHz Channel Bandwidth" }
+    },
+    {
+      "id": "n-u12-f010",
+      "term": "802.11g",
+      "definition": "The Wi-Fi standard that uses the 2.4 GHz band and OFDM for rates of up to 54 Mbps; it also supports older 802.11b devices.",
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["12.1.3"],
+      "reference": { "source": "certmaster", "section": "12.1.3", "title": "IEEE 802.11b/g and 2.4GHz Channel Bandwidth" }
+    },
+    {
+      "id": "n-u12-f011",
+      "term": "Non-overlapping channels",
+      "definition": "Channels spaced far enough apart that nearby access points do not interfere, such as 1, 6, and 11 in the 2.4 GHz band.",
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["12.1.3", "12.4.3"],
+      "reference": { "source": "certmaster", "section": "12.1.3", "title": "IEEE 802.11b/g and 2.4GHz Channel Bandwidth" }
+    },
+    {
+      "id": "n-u12-f012",
+      "term": "802.11n (Wi-Fi 4)",
+      "definition": "The Wi-Fi standard that uses MIMO and bonded channels for rates of up to 600 Mbps; it works in both the 2.4 GHz and 5 GHz bands.",
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["12.1.4"],
+      "reference": { "source": "certmaster", "section": "12.1.4", "title": "IEEE 802.11n, MIMO, and Channel Bonding" }
+    },
+    {
+      "id": "n-u12-f013",
+      "term": "MIMO (multiple input multiple output)",
+      "definition": "Using several antennas at once to speed up the link with one device, or to make its signal stronger so it reaches farther.",
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["12.1.4"],
+      "reference": { "source": "certmaster", "section": "12.1.4", "title": "IEEE 802.11n, MIMO, and Channel Bonding" }
+    },
+    {
+      "id": "n-u12-f014",
+      "term": "Channel width",
+      "definition": "How much frequency space one channel takes up, such as 20 MHz; bonding two adjacent channels makes it 40 MHz, for higher data rates.",
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["12.1.4"],
+      "reference": { "source": "certmaster", "section": "12.1.4", "title": "IEEE 802.11n, MIMO, and Channel Bonding" }
+    },
+    {
+      "id": "n-u12-f015",
+      "term": "802.11ac (Wi-Fi 5)",
+      "definition": "The Wi-Fi standard that uses only the 5 GHz band, with bonded channels of up to 160 MHz and up to eight spatial streams.",
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["12.1.5"],
+      "reference": { "source": "certmaster", "section": "12.1.5", "title": "Wi-Fi 5 and Wi-Fi 6" }
+    },
+    {
+      "id": "n-u12-f016",
+      "term": "802.11ax (Wi-Fi 6)",
+      "definition": "The first Wi-Fi standard that can use the 6 GHz band; its OFDMA splits a channel into parts so more devices can send at once.",
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["12.1.5"],
+      "reference": { "source": "certmaster", "section": "12.1.5", "title": "Wi-Fi 5 and Wi-Fi 6" }
+    },
+    {
+      "id": "n-u12-f017",
+      "term": "6 GHz band",
+      "definition": "The newest Wi-Fi band, added with 802.11ax; tri-band radios use it along with 2.4 GHz and 5 GHz.",
+      "objectives": ["2.3", "2.3.b"],
+      "units": ["12.1.5", "12.1.6"],
+      "reference": { "source": "certmaster", "section": "12.1.5", "title": "Wi-Fi 5 and Wi-Fi 6" }
+    },
+    {
+      "id": "n-u12-f018",
+      "term": "MU-MIMO (multiuser MIMO)",
+      "definition": "Lets an 802.11ac or 802.11ax access point serve several devices at the same time, using separate spatial streams.",
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["12.1.6"],
+      "reference": { "source": "certmaster", "section": "12.1.6", "title": "Multiuser MIMO and Band Steering" }
+    },
+    {
+      "id": "n-u12-f019",
+      "term": "Band steering",
+      "definition": "An access point feature that makes clients more likely to join at 5 GHz or 6 GHz, leaving 2.4 GHz to devices with no other radio.",
+      "objectives": ["2.3", "2.3.b"],
+      "units": ["12.1.6"],
+      "reference": { "source": "certmaster", "section": "12.1.6", "title": "Multiuser MIMO and Band Steering" }
+    },
+    {
+      "id": "n-u12-f020",
+      "term": "Cellular",
+      "definition": "Wireless service run by a telecom provider: a device with a SIM card connects to the nearest base station, as with 4G and 5G.",
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["12.1.7"],
+      "reference": { "source": "certmaster", "section": "12.1.7", "title": "Cellular Technologies" }
+    },
+    {
+      "id": "n-u12-f021",
+      "term": "4G (LTE, Long Term Evolution)",
+      "definition": "The first cellular generation with one standard used worldwide, unlike 2G and 3G; it is faster than they are but slower than 5G.",
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["12.1.7"],
+      "reference": { "source": "certmaster", "section": "12.1.7", "title": "Cellular Technologies" }
+    },
+    {
+      "id": "n-u12-f022",
+      "term": "5G",
+      "definition": "The newest cellular generation: its high band, mmWave, has a short range and cannot get through walls, so it needs many small antennas.",
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["12.1.7"],
+      "reference": { "source": "certmaster", "section": "12.1.7", "title": "Cellular Technologies" }
+    },
+    {
+      "id": "n-u12-f023",
+      "term": "Satellite Internet",
+      "definition": "Getting online through a microwave dish aimed at the sky; it suits rural areas where DSL or cable is not available.",
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["12.1.8"],
+      "reference": { "source": "certmaster", "section": "12.1.8", "title": "Satellite Technologies" }
+    },
+    {
+      "id": "n-u12-f024",
+      "term": "Geostationary satellite",
+      "definition": "The kind of satellite that stays over the same spot, so its dish needs no realigning; it is so high up that it adds the most latency.",
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["12.1.8"],
+      "reference": { "source": "certmaster", "section": "12.1.8", "title": "Satellite Technologies" }
+    },
+    {
+      "id": "n-u12-f025",
+      "term": "LEO (low Earth orbit) satellite",
+      "definition": "The kind of satellite closest to the ground: it adds less latency, but it moves across the sky, so a dish links to one after another.",
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["12.1.8"],
+      "reference": { "source": "certmaster", "section": "12.1.8", "title": "Satellite Technologies" }
+    },
+    {
+      "id": "n-u12-f026",
+      "term": "Infrastructure network (infrastructure mode)",
+      "definition": "The Wi-Fi setup in which every device connects through an access point, which passes traffic between them; most sites use it.",
+      "objectives": ["2.3", "2.3.d"],
+      "units": ["12.2.1"],
+      "reference": { "source": "certmaster", "section": "12.2.1", "title": "Infrastructure Network Type" }
+    },
+    {
+      "id": "n-u12-f027",
+      "term": "SSID (service set identifier)",
+      "definition": "The name of a Wi-Fi network, which a user picks from the list of those in range or types in if it is not listed.",
+      "objectives": ["2.3", "2.3.c"],
+      "units": ["12.2.1", "12.2.4"],
+      "reference": { "source": "certmaster", "section": "12.2.1", "title": "Infrastructure Network Type" }
+    },
+    {
+      "id": "n-u12-f028",
+      "term": "BSSID (basic service set identifier)",
+      "definition": "A MAC address, based on one of an access point's radios, that clients use to tell one access point from another.",
+      "objectives": ["2.3", "2.3.c"],
+      "units": ["12.2.1"],
+      "reference": { "source": "certmaster", "section": "12.2.1", "title": "Infrastructure Network Type" }
+    },
+    {
+      "id": "n-u12-f029",
+      "term": "ESSID (extended service set identifier)",
+      "definition": "One network name that several access points share, so a device can move between them and stay connected.",
+      "objectives": ["2.3", "2.3.c"],
+      "units": ["12.2.1", "12.2.4"],
+      "reference": { "source": "certmaster", "section": "12.2.1", "title": "Infrastructure Network Type" }
+    },
+    {
+      "id": "n-u12-f030",
+      "term": "RSSI (Received Signal Strength Indicator)",
+      "definition": "How strongly a wireless client hears the access point, as a negative dBm value; closer to zero is better.",
+      "objectives": ["5.4", "5.4.g"],
+      "units": ["12.2.2"],
+      "reference": { "source": "certmaster", "section": "12.2.2", "title": "Range and Signal Strength" }
+    },
+    {
+      "id": "n-u12-f031",
+      "term": "Wireless survey (wireless site survey)",
+      "definition": "The planning work for a WLAN: studying floor plans, inspecting the building, and measuring signals to decide where access points go.",
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["12.2.3"],
+      "reference": { "source": "certmaster", "section": "12.2.3", "title": "Wireless Surveys and Heat Maps" }
+    },
+    {
+      "id": "n-u12-f032",
+      "term": "Heat map",
+      "definition": "A floor plan colored to show how strong the Wi-Fi signal is in each spot, so dead zones are easy to see.",
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["12.2.3"],
+      "reference": { "source": "certmaster", "section": "12.2.3", "title": "Wireless Surveys and Heat Maps" }
+    },
+    {
+      "id": "n-u12-f033",
+      "term": "SSID broadcast",
+      "definition": "An access point advertising its network name so users can pick it; turning this off is weak protection, as a sniffer can still find the name.",
+      "objectives": ["2.3", "2.3.c"],
+      "units": ["12.2.4", "12.2.1"],
+      "reference": { "source": "certmaster", "section": "12.2.4", "title": "Wireless Roaming" }
+    },
+    {
+      "id": "n-u12-f034",
+      "term": "Autonomous access point (autonomous AP)",
+      "definition": "An access point that works by itself: it keeps its own settings and handles clients without a wireless controller.",
+      "objectives": ["2.3", "2.3.i"],
+      "units": ["12.2.5"],
+      "reference": { "source": "certmaster", "section": "12.2.5", "title": "Wireless Controllers" }
+    },
+    {
+      "id": "n-u12-f035",
+      "term": "Lightweight access point (lightweight AP)",
+      "definition": "An access point that cannot work without a wireless controller, which sends it an SSID, channel, and security settings.",
+      "objectives": ["2.3", "2.3.i"],
+      "units": ["12.2.5"],
+      "reference": { "source": "certmaster", "section": "12.2.5", "title": "Wireless Controllers" }
+    },
+    {
+      "id": "n-u12-f036",
+      "term": "Wireless controller (WLAN controller)",
+      "definition": "The device that sets up and monitors all of a company's access points from one place, instead of one at a time.",
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["12.2.5"],
+      "reference": { "source": "certmaster", "section": "12.2.5", "title": "Wireless Controllers" }
+    },
+    {
+      "id": "n-u12-f037",
+      "term": "CAPWAP (Control And Provisioning of Wireless Access Points)",
+      "definition": "A protocol a wireless controller can use to communicate with its access points and send them their settings; it is based on LWAPP.",
+      "objectives": ["2.3", "2.3.i"],
+      "units": ["12.2.5"],
+      "reference": { "source": "certmaster", "section": "12.2.5", "title": "Wireless Controllers" }
+    },
+    {
+      "id": "n-u12-f038",
+      "term": "Omnidirectional antenna",
+      "definition": "The antenna type that sends and receives on all sides, in a donut-shaped pattern, to reach clients all around it.",
+      "objectives": ["2.3", "2.3.h"],
+      "units": ["12.2.6"],
+      "reference": { "source": "certmaster", "section": "12.2.6", "title": "Antenna Types" }
+    },
+    {
+      "id": "n-u12-f039",
+      "term": "Directional antenna (unidirectional antenna)",
+      "definition": "The antenna type that focuses its signal one way, such as a Yagi or parabolic dish; it suits a link between two buildings.",
+      "objectives": ["2.3", "2.3.h"],
+      "units": ["12.2.6"],
+      "reference": { "source": "certmaster", "section": "12.2.6", "title": "Antenna Types" }
+    },
+    {
+      "id": "n-u12-f040",
+      "term": "Polarization (antenna polarization)",
+      "definition": "Which way an antenna's waves are turned, vertical or horizontal; for the best signal, both ends of a link should match.",
+      "objectives": ["2.3", "2.3.h"],
+      "units": ["12.2.6"],
+      "reference": { "source": "certmaster", "section": "12.2.6", "title": "Antenna Types" }
+    },
+    {
+      "id": "n-u12-f041",
+      "term": "Ad hoc network",
+      "definition": "Wireless devices connected straight to each other, with no access point; they must all be in range of one another.",
+      "objectives": ["2.3", "2.3.d"],
+      "units": ["12.2.7"],
+      "reference": { "source": "certmaster", "section": "12.2.7", "title": "Other Wireless Network Types" }
+    },
+    {
+      "id": "n-u12-f042",
+      "term": "Point to point (wireless point-to-point link)",
+      "definition": "A one-to-one radio connection that joins two places, such as two office buildings where no cable can run, with an antenna at each end aimed at the other.",
+      "objectives": ["2.3", "2.3.d"],
+      "units": ["12.2.7"],
+      "reference": { "source": "certmaster", "section": "12.2.7", "title": "Other Wireless Network Types" }
+    },
+    {
+      "id": "n-u12-f043",
+      "term": "Mesh network (wireless mesh network)",
+      "definition": "Wireless devices that find one another and relay traffic, so two that are out of each other's range can still communicate.",
+      "objectives": ["2.3", "2.3.d"],
+      "units": ["12.2.7"],
+      "reference": { "source": "certmaster", "section": "12.2.7", "title": "Other Wireless Network Types" }
+    },
+    {
+      "id": "n-u12-f044",
+      "term": "WEP (Wired Equivalent Privacy)",
+      "definition": "The oldest Wi-Fi encryption standard: it uses the RC4 cipher with no TKIP, and it is no longer secure enough to use.",
+      "objectives": ["2.3", "2.3.e"],
+      "units": ["12.3.1"],
+      "reference": { "source": "certmaster", "section": "12.3.1", "title": "Wi-Fi Encryption Standards" }
+    },
+    {
+      "id": "n-u12-f045",
+      "term": "WPA (Wi-Fi Protected Access)",
+      "definition": "The Wi-Fi security standard that kept the RC4 cipher but added TKIP; it is no longer secure enough to use.",
+      "objectives": ["2.3", "2.3.e"],
+      "units": ["12.3.1"],
+      "reference": { "source": "certmaster", "section": "12.3.1", "title": "Wi-Fi Encryption Standards" }
+    },
+    {
+      "id": "n-u12-f046",
+      "term": "TKIP (Temporal Key Integrity Protocol)",
+      "definition": "What WPA added to the RC4 cipher to try to stop the attacks on WEP; in WPA2, CCMP replaced it.",
+      "objectives": ["2.3", "2.3.e"],
+      "units": ["12.3.1"],
+      "reference": { "source": "certmaster", "section": "12.3.1", "title": "Wi-Fi Encryption Standards" }
+    },
+    {
+      "id": "n-u12-f047",
+      "term": "WPA2 (Wi-Fi Protected Access 2)",
+      "definition": "The Wi-Fi security standard that replaced RC4 with AES and TKIP with CCMP; a four-way handshake sets up its keys.",
+      "objectives": ["2.3", "2.3.e"],
+      "units": ["12.3.1"],
+      "reference": { "source": "certmaster", "section": "12.3.1", "title": "Wi-Fi Encryption Standards" }
+    },
+    {
+      "id": "n-u12-f048",
+      "term": "AES (Advanced Encryption Standard)",
+      "definition": "The cipher that replaced the weaker RC4 when WPA2 came out; the CCMP protocol uses it to encrypt Wi-Fi traffic.",
+      "objectives": ["2.3", "2.3.e"],
+      "units": ["12.3.1"],
+      "reference": { "source": "certmaster", "section": "12.3.1", "title": "Wi-Fi Encryption Standards" }
+    },
+    {
+      "id": "n-u12-f049",
+      "term": "CCMP (Counter Mode with Cipher Block Chaining Message Authentication Code Protocol)",
+      "definition": "The WPA2 protocol that encrypts Wi-Fi traffic with the AES cipher; it replaced TKIP and makes replay attacks harder.",
+      "objectives": ["2.3", "2.3.e"],
+      "units": ["12.3.1"],
+      "reference": { "source": "certmaster", "section": "12.3.1", "title": "Wi-Fi Encryption Standards" }
+    },
+    {
+      "id": "n-u12-f050",
+      "term": "WPA3 (Wi-Fi Protected Access 3)",
+      "definition": "The newest Wi-Fi security standard: it uses SAE when devices join with a passphrase and requires defenses against spoofed management frames.",
+      "objectives": ["2.3", "2.3.e"],
+      "units": ["12.3.1"],
+      "reference": { "source": "certmaster", "section": "12.3.1", "title": "Wi-Fi Encryption Standards" }
+    },
+    {
+      "id": "n-u12-f051",
+      "term": "SAE (Simultaneous Authentication of Equals)",
+      "definition": "The sign-in method WPA3-Personal uses in place of WPA2's pre-shared key exchange, making it harder for attackers to recover the key.",
+      "objectives": ["2.3", "2.3.e"],
+      "units": ["12.3.1", "12.3.2"],
+      "reference": { "source": "certmaster", "section": "12.3.1", "title": "Wi-Fi Encryption Standards" }
+    },
+    {
+      "id": "n-u12-f052",
+      "term": "PSK (pre-shared key)",
+      "definition": "Wi-Fi sign-in with one passphrase for everyone, set on the access point and on each device that joins, as in WPA2-Personal.",
+      "objectives": ["2.3", "2.3.g"],
+      "units": ["12.3.2"],
+      "reference": { "source": "certmaster", "section": "12.3.2", "title": "Personal Authentication" }
+    },
+    {
+      "id": "n-u12-f053",
+      "term": "Enterprise authentication (WPA2-Enterprise or WPA3-Enterprise)",
+      "definition": "The Wi-Fi security mode in which each user signs in with their own account, checked through 802.1X by an AAA server.",
+      "objectives": ["2.3", "2.3.g"],
+      "units": ["12.3.3"],
+      "reference": { "source": "certmaster", "section": "12.3.3", "title": "Enterprise Authentication" }
+    },
+    {
+      "id": "n-u12-f054",
+      "term": "Captive portal",
+      "definition": "The web page that guests are sent to after joining an open hotspot, to sign in, accept terms, or pay before they get access.",
+      "objectives": ["2.3", "2.3.f"],
+      "units": ["12.3.4"],
+      "reference": { "source": "certmaster", "section": "12.3.4", "title": "Guest Networks and Captive Portals" }
+    },
+    {
+      "id": "n-u12-f055",
+      "term": "BYOD (bring your own device)",
+      "definition": "Letting people use personal phones and tablets for work; IT does not fully control them, but mobile device management can enforce rules.",
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["12.3.5"],
+      "reference": { "source": "certmaster", "section": "12.3.5", "title": "Bring Your Own Device Issues" }
+    },
+    {
+      "id": "n-u12-f056",
+      "term": "AUP (acceptable use policy)",
+      "definition": "The rules users must agree to about what they may and may not do with company data and any device they use for work, such as which apps they can install.",
+      "objectives": ["3.1"],
+      "units": ["12.3.5"],
+      "reference": { "source": "certmaster", "section": "12.3.5", "title": "Bring Your Own Device Issues" }
+    },
+    {
+      "id": "n-u12-f057",
+      "term": "Rogue access point (rogue AP)",
+      "definition": "An access point added to a network without permission, whether to do harm or not; it can open a backdoor for attackers.",
+      "objectives": ["4.2", "4.2.h"],
+      "units": ["12.3.6"],
+      "reference": { "source": "certmaster", "section": "12.3.6", "title": "Wireless Network Attacks" }
+    },
+    {
+      "id": "n-u12-f058",
+      "term": "Evil twin",
+      "definition": "A fake access point that copies or imitates a real network's name, so users join it and give up their passphrase or credentials.",
+      "objectives": ["4.2", "4.2.i"],
+      "units": ["12.3.6"],
+      "reference": { "source": "certmaster", "section": "12.3.6", "title": "Wireless Network Attacks" }
+    },
+    {
+      "id": "n-u12-f059",
+      "term": "Deauthentication attack (disassociation attack)",
+      "definition": "Spoofed management frames that force clients off an access point; an attacker may then lure them to an evil twin or keep them offline.",
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["12.3.6", "12.4.5"],
+      "reference": { "source": "certmaster", "section": "12.3.6", "title": "Wireless Network Attacks" }
+    },
+    {
+      "id": "n-u12-f060",
+      "term": "Wi-Fi analyzer",
+      "definition": "The tool that finds nearby access points and shows the channels they use, how strong their signals are, and how much noise there is.",
+      "objectives": ["5.5", "5.5.b"],
+      "units": ["12.4.1"],
+      "reference": { "source": "certmaster", "section": "12.4.1", "title": "Wireless Performance Assessment" }
+    },
+    {
+      "id": "n-u12-f061",
+      "term": "Insufficient wireless coverage",
+      "definition": "Spots in a building with a weak Wi-Fi signal or none; if nothing else helps, add an access point or a range extender to fill the gap.",
+      "objectives": ["5.4", "5.4.g"],
+      "units": ["12.4.2"],
+      "reference": { "source": "certmaster", "section": "12.4.2", "title": "Insufficient Wireless Coverage Issues" }
+    },
+    {
+      "id": "n-u12-f062",
+      "term": "EIRP (Effective Isotropic Radiated Power)",
+      "definition": "How much signal a radio and its antenna send out together: transmit power, minus cable loss, plus antenna gain.",
+      "objectives": ["5.4", "5.4.g"],
+      "units": ["12.4.2"],
+      "reference": { "source": "certmaster", "section": "12.4.2", "title": "Insufficient Wireless Coverage Issues" }
+    },
+    {
+      "id": "n-u12-f063",
+      "term": "Channel overlap",
+      "definition": "Interference between nearby access points: co-channel if they share a channel, adjacent channel if they use close ones, such as 1 and 3.",
+      "objectives": ["5.4", "5.4.g"],
+      "units": ["12.4.3"],
+      "reference": { "source": "certmaster", "section": "12.4.3", "title": "Channel Overlap Issues" }
+    },
+    {
+      "id": "n-u12-f064",
+      "term": "Absorption",
+      "definition": "Walls and people soaking up some of the energy of radio waves that pass through them; concrete soaks up the most.",
+      "objectives": ["5.4", "5.4.g"],
+      "units": ["12.4.4"],
+      "reference": { "source": "certmaster", "section": "12.4.4", "title": "Interference Issues" }
+    },
+    {
+      "id": "n-u12-f065",
+      "term": "Refraction",
+      "definition": "Radio waves bending as they pass through something such as water and taking a different path to the receiver, which can slow the link.",
+      "objectives": ["5.4", "5.4.g"],
+      "units": ["12.4.4"],
+      "reference": { "source": "certmaster", "section": "12.4.4", "title": "Interference Issues" }
+    },
+    {
+      "id": "n-u12-f066",
+      "term": "Client disassociation issues",
+      "definition": "Devices unexpectedly dropping off an access point; rule out roaming, interference, and a standards mismatch before suspecting an attack.",
+      "objectives": ["5.4", "5.4.g"],
+      "units": ["12.4.5"],
+      "reference": { "source": "certmaster", "section": "12.4.5", "title": "Roaming and Client Disassociation Issues" }
+    },
+    {
+      "id": "n-u12-f067",
+      "term": "Roaming misconfiguration",
+      "definition": "Wrong settings for moving between access points, such as network names that differ: devices drop off, stick to a weak signal, or keep switching.",
+      "objectives": ["5.4", "5.4.g"],
+      "units": ["12.4.5", "12.2.4"],
+      "reference": { "source": "certmaster", "section": "12.4.5", "title": "Roaming and Client Disassociation Issues" }
+    }
+  ]
+}
