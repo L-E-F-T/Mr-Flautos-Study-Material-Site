@@ -31,7 +31,7 @@
       "term": "GRE (Generic Routing Encapsulation)",
       "definition": "Runs directly on IP to tunnel packets across an intermediate network through virtual point-to-point links, as some VPNs do; it can carry IPv4 and IPv6 over IPv4.",
       "objectives": ["1.4", "1.4.b"],
-      "units": ["4.1.1", "4.5.7"],
+      "units": ["4.1.1", "4.5.7", "13.2.2"],
       "reference": { "source": "certmaster", "section": "4.1.1", "title": "IPv4 Datagram Header" }
     },
     {
@@ -164,7 +164,7 @@
     },
     {
       "id": "n-u04-f021",
-      "term": "Tunneling",
+      "term": "Tunneling (IPv6)",
       "definition": "Inserting IPv6 packets into IPv4 packets to carry them across an IPv4 network, as 6to4, Teredo, and GRE do; it has high overhead and is less efficient than dual stack.",
       "objectives": ["1.8", "1.8.f"],
       "units": ["4.5.7"],

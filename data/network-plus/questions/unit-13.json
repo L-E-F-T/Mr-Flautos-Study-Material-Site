@@ -1,0 +1,2145 @@
+{
+  "$schema": "../../../schemas/question-pack.schema.json",
+  "pack": { "id": "unit-13", "title": "Unit 13.0 Comparing Remote Access Methods", "reviewed": false },
+  "questions": [
+    {
+      "id": "n-u13-q001",
+      "stem": "To save money, an office manager wants to return the provider's modem and connect the provider's copper WAN cable directly to the office's switch. Which of the following does the modem do that the switch does NOT?",
+      "choices": [
+        { "id": "a", "text": "Turns data into signals for the provider's line" },
+        { "id": "b", "text": "Blocks unwanted traffic from the provider's network" },
+        { "id": "c", "text": "Gives each PC in the office a private IP address" },
+        { "id": "d", "text": "Sends each frame only to the device it is for" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.1", "1.1.a"],
+      "units": ["13.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.1",
+        "title": "Wide Area Networks and the OSI Model",
+        "quote": "",
+        "find": "modulation of outgoing signals"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q11" }
+    },
+    {
+      "id": "n-u13-q002",
+      "stem": "A seed store's only backup for its WAN link is an analog (dial-up) modem on a voice telephone line. Which of the following jobs is the BEST fit for the modem if the main link fails?",
+      "choices": [
+        { "id": "a", "text": "Sending a text file of the day's sales totals" },
+        { "id": "b", "text": "Streaming training videos for the staff" },
+        { "id": "c", "text": "Copying the server's drives to the cloud" },
+        { "id": "d", "text": "Holding video calls with the main office" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.1", "1.1.a"],
+      "units": ["13.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.1",
+        "title": "Wide Area Networks and the OSI Model",
+        "quote": "",
+        "find": "modem only supports low"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q25" }
+    },
+    {
+      "id": "n-u13-q003",
+      "stem": "A branch office's copper WAN link is down, and a technician is working up from the bottom of the OSI model. The cable passes every test, so which of the following should the technician check NEXT?",
+      "choices": [
+        { "id": "a", "text": "The DNS server's records" },
+        { "id": "b", "text": "The firewall's list of open ports" },
+        { "id": "c", "text": "The modem's signal" },
+        { "id": "d", "text": "The router's public IP address" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.1", "1.1.a"],
+      "units": ["13.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.1",
+        "title": "Wide Area Networks and the OSI Model",
+        "quote": "",
+        "find": "working only at the Physical"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Harder Q64" }
+    },
+    {
+      "id": "n-u13-q004",
+      "stem": "A trainee sees that the frames on a company's WAN link have a simpler format than the Ethernet frames on its LAN. Which of the following BEST explains why a simpler protocol is enough for the WAN link?",
+      "choices": [
+        { "id": "a", "text": "It belongs to a service provider" },
+        { "id": "b", "text": "It carries modulated signals" },
+        { "id": "c", "text": "It is slower than the LAN" },
+        { "id": "d", "text": "It joins only two sites" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["13.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.1",
+        "title": "Wide Area Networks and the OSI Model",
+        "quote": "",
+        "find": "links are more likely"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q6" }
+    },
+    {
+      "id": "n-u13-q005",
+      "stem": "A technician is setting up the customer edge (CE) router for a dental office's first WAN link, and the router needs a public IPv4 address. Which of the following should supply this address?",
+      "choices": [
+        { "id": "a", "text": "The office's DHCP server" },
+        { "id": "b", "text": "The office's DNS server" },
+        { "id": "c", "text": "The router's manufacturer" },
+        { "id": "d", "text": "The service provider" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.1", "1.1.c"],
+      "units": ["13.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.1",
+        "title": "Wide Area Networks and the OSI Model",
+        "quote": "",
+        "find": "provider allocates public IPv4/IPv6 addresses"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q19" }
+    },
+    {
+      "id": "n-u13-q006",
+      "stem": "A router's WAN port uses High-Level Data Link Control (HDLC) at the Data Link layer. Which of the following is the port MOST likely connected to?",
+      "choices": [
+        { "id": "a", "text": "A cable Internet line" },
+        { "id": "b", "text": "A satellite link" },
+        { "id": "c", "text": "A T1 leased line" },
+        { "id": "d", "text": "An ADSL line" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["13.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.2",
+        "title": "Internet Access Types",
+        "quote": "",
+        "find": "T1 leased lines typically use either"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q17" }
+    },
+    {
+      "id": "n-u13-q007",
+      "stem": "A branch office with ADSL service has its own file server, and staff at the main office say that copying files from it is slow. Which of the following changes would BEST fix this?",
+      "choices": [
+        { "id": "a", "text": "Give the branch ADSL with a faster downlink" },
+        { "id": "b", "text": "Give the branch a symmetric type of DSL" },
+        { "id": "c", "text": "Give the branch a second, dial-up line" },
+        { "id": "d", "text": "Give the branch more public IP addresses" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["13.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.2",
+        "title": "Internet Access Types",
+        "quote": "",
+        "find": "the same uplink and downlink speeds"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q14" }
+    },
+    {
+      "id": "n-u13-q008",
+      "stem": "A backhoe cuts the telephone lines under a street but misses the coax lines that carry TV to the same homes. Which of the following homes will MOST likely stay online?",
+      "choices": [
+        { "id": "a", "text": "One that uses ADSL" },
+        { "id": "b", "text": "One that uses cable Internet" },
+        { "id": "c", "text": "One that uses dial-up" },
+        { "id": "d", "text": "One that uses symmetric DSL" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["13.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.2",
+        "title": "Internet Access Types",
+        "quote": "",
+        "find": "available along with Cable Access TV"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q211" }
+    },
+    {
+      "id": "n-u13-q009",
+      "stem": "Four employees open the same folder on their company's file server. Which of the following employees is using remote network access?",
+      "choices": [
+        { "id": "a", "text": "A buyer at the diner next door, on the diner's Wi-Fi" },
+        { "id": "b", "text": "A clerk in the basement, on a cable to the company's switch" },
+        { "id": "c", "text": "A guard at the farthest gate, on the company's outdoor Wi-Fi" },
+        { "id": "d", "text": "An intern in the warehouse, on the company's wireless LAN" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["13.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.1",
+        "title": "Remote Access Considerations",
+        "quote": "",
+        "find": "over or through an intermediate network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q65" }
+    },
+    {
+      "id": "n-u13-q010",
+      "stem": "A network manager is writing a remote access policy for a company. Which of the following belongs in this policy?",
+      "choices": [
+        { "id": "a", "text": "The sales group may connect from 6 AM to 8 PM" },
+        { "id": "b", "text": "The VPN gateways use ESP in tunnel mode" },
+        { "id": "c", "text": "The two routers share one passphrase for IKE" },
+        { "id": "d", "text": "The backup line uses PPP at the Data Link layer" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["13.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.1",
+        "title": "Remote Access Considerations",
+        "quote": "",
+        "find": "access to defined users or groups"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q97" }
+    },
+    {
+      "id": "n-u13-q011",
+      "stem": "An accountant at home asks the company's remote access server to let a laptop onto the network. Which of the following should be true before the server does so?",
+      "choices": [
+        { "id": "a", "text": "The laptop is cabled to the company's LAN" },
+        { "id": "b", "text": "The server has verified the accountant's identity" },
+        { "id": "c", "text": "The accountant has full rights on the network" },
+        { "id": "d", "text": "The accountant is on the list of approved users" },
+        { "id": "e", "text": "The laptop uses the same ISP as the company" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["13.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.1",
+        "title": "Remote Access Considerations",
+        "quote": "",
+        "find": "authorized users who have successfully authenticated"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 4727" }
+    },
+    {
+      "id": "n-u13-q012",
+      "stem": "The routers at the two ends of a serial WAN line cannot agree on their PPP settings, so no IP packets cross it. At which of the following OSI layers is the problem?",
+      "choices": [
+        { "id": "a", "text": "Layer 1 (Physical)" },
+        { "id": "b", "text": "Layer 2 (Data link)" },
+        { "id": "c", "text": "Layer 3 (Network)" },
+        { "id": "d", "text": "Layer 4 (Transport)" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["13.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.2",
+        "title": "Tunneling Protocols",
+        "quote": "",
+        "find": "works at the Data Link layer"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q59" }
+    },
+    {
+      "id": "n-u13-q013",
+      "stem": "A remote access server has just removed the public headers from a packet that came through a VPN tunnel. Which of the following will the server do NEXT?",
+      "choices": [
+        { "id": "a", "text": "Forward the packet to a host on the local network" },
+        { "id": "b", "text": "Decrypt the local packet that was inside" },
+        { "id": "c", "text": "Encrypt the packet with a new secret key" },
+        { "id": "d", "text": "Change the packet's private address to a public one" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["13.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.2",
+        "title": "Tunneling Protocols",
+        "quote": "",
+        "find": "extracts and decrypts the local packet"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q122" }
+    },
+    {
+      "id": "n-u13-q014",
+      "stem": "A sales rep on a hotel's Wi-Fi uses a VPN to save a document on a server in the company's LAN. On which of the following parts of its trip does the document travel outside the VPN tunnel?",
+      "choices": [
+        { "id": "a", "text": "From the laptop to the hotel's router" },
+        { "id": "b", "text": "From the hotel's ISP to the company's ISP" },
+        { "id": "c", "text": "From the company's ISP to the remote access server" },
+        { "id": "d", "text": "From the remote access server to the file server" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["13.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.2",
+        "title": "Tunneling Protocols",
+        "quote": "",
+        "find": "forwards it over the local network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q62" }
+    },
+    {
+      "id": "n-u13-q015",
+      "stem": "A firewall filters traffic by the protocol number in each packet's IP header, and it is blocking a new GRE tunnel between two warehouses. Which of the following protocol numbers should the administrator allow?",
+      "choices": [
+        { "id": "a", "text": "6" },
+        { "id": "b", "text": "17" },
+        { "id": "c", "text": "47" },
+        { "id": "d", "text": "50" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.2",
+        "title": "Tunneling Protocols",
+        "quote": "",
+        "find": "assigned protocol number 47"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q72" }
+    },
+    {
+      "id": "n-u13-q016",
+      "stem": "An auditor says that a company's two plants should not send private traffic across the Internet through a GRE tunnel alone. Which of the following BEST supports this advice?",
+      "choices": [
+        { "id": "a", "text": "GRE cannot confirm which device is at the other end" },
+        { "id": "b", "text": "GRE cannot carry packets of more than one protocol" },
+        { "id": "c", "text": "GRE cannot pass through another company's routers" },
+        { "id": "d", "text": "GRE cannot be used along with other protocols" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.2",
+        "title": "Tunneling Protocols",
+        "quote": "",
+        "find": "any mechanisms for authenticating users"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q88" }
+    },
+    {
+      "id": "n-u13-q017",
+      "stem": "An intruder gives a laptop the IP address of a payroll server that is down for repairs. The staff PCs use IPSec for every connection to this server, so which of the following will happen when one of them tries to connect?",
+      "choices": [
+        { "id": "a", "text": "The connection will work, because the IP address is right" },
+        { "id": "b", "text": "The connection will work, but the laptop will see encrypted data" },
+        { "id": "c", "text": "The connection will fail, because IPSec hides the IP address" },
+        { "id": "d", "text": "The connection will fail, because the laptop cannot authenticate" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.2",
+        "title": "Tunneling Protocols",
+        "quote": "",
+        "find": "hosts and encrypt packets"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q131" }
+    },
+    {
+      "id": "n-u13-q018",
+      "stem": "A brewery's two sites must send private packets to each other across the Internet, so the router at each site will wrap every packet inside another packet. Which of the following is NOT able to wrap packets this way?",
+      "choices": [
+        { "id": "a", "text": "GRE" },
+        { "id": "b", "text": "IPSec" },
+        { "id": "c", "text": "TLS" },
+        { "id": "d", "text": "NAT" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.2",
+        "title": "Tunneling Protocols",
+        "quote": "",
+        "find": "The tunnel encapsulates the packet for"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q220" }
+    },
+    {
+      "id": "n-u13-q019",
+      "stem": "Two radio stations exchange payroll files across the Internet through VPN gateways that use IPSec in tunnel mode. Which of the following can IPSec do to protect the files on the way?",
+      "choices": [
+        { "id": "a", "text": "Confirm which gateway sent each packet" },
+        { "id": "b", "text": "Resend each packet that is lost" },
+        { "id": "c", "text": "Scan each packet for malware" },
+        { "id": "d", "text": "Show whether a packet was changed" },
+        { "id": "e", "text": "Wrap each whole packet inside a new packet" }
+      ],
+      "answer": ["a", "d", "e"],
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["13.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.3",
+        "title": "Internet Protocol Security",
+        "quote": "",
+        "find": "for both confidentiality (symmetric cipher) and"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 3 Q179" }
+    },
+    {
+      "id": "n-u13-q020",
+      "stem": "IPSec can protect the traffic of a museum's five old applications, even though none of them has any security settings of its own. Which of the following BEST explains why?",
+      "choices": [
+        { "id": "a", "text": "It works at the Physical layer, on the signals in the cable" },
+        { "id": "b", "text": "It works at the Data Link layer, on the frames of the LAN" },
+        { "id": "c", "text": "It works at the Network layer, on the packets of any application" },
+        { "id": "d", "text": "It works at the Application layer, on the settings of each program" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.3",
+        "title": "Internet Protocol Security",
+        "quote": "",
+        "find": "IPSec operates at the Network layer"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q103" }
+    },
+    {
+      "id": "n-u13-q021",
+      "stem": "An administrator sets up an IPSec policy for two servers, but a capture of the traffic between them still shows readable data. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The policy uses transport mode" },
+        { "id": "b", "text": "The policy uses AH but not ESP" },
+        { "id": "c", "text": "The policy uses ESP but not AH" },
+        { "id": "d", "text": "The policy uses a pre-shared key" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.3",
+        "title": "Internet Protocol Security",
+        "quote": "",
+        "find": "The payload is not encrypted so"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q49" }
+    },
+    {
+      "id": "n-u13-q022",
+      "stem": "An IPSec policy for a credit union's servers uses ESP with a symmetric cipher and a hash function. Which of the following will the policy do for the data in each packet?",
+      "choices": [
+        { "id": "a", "text": "Keep it secret and detect any change to it" },
+        { "id": "b", "text": "Keep it secret but miss any change to it" },
+        { "id": "c", "text": "Detect any change to it but leave it readable" },
+        { "id": "d", "text": "Leave it readable until AH is added as well" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.3",
+        "title": "Internet Protocol Security",
+        "quote": "",
+        "find": "algorithms for both confidentiality (symmetric cipher)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q43" }
+    },
+    {
+      "id": "n-u13-q023",
+      "stem": "Two servers will use IPSec in transport mode, and each must be able to detect a change to a packet's IP header as well as to its data. Which of the following meets this need?",
+      "choices": [
+        { "id": "a", "text": "IKE with a pre-shared key" },
+        { "id": "b", "text": "ESP with a symmetric cipher" },
+        { "id": "c", "text": "ESP with a hash function" },
+        { "id": "d", "text": "AH with a shared secret key" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.3",
+        "title": "Internet Protocol Security",
+        "quote": "",
+        "find": "cryptographic hash on the whole packet"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q87" }
+    },
+    {
+      "id": "n-u13-q024",
+      "stem": "The IPSec settings shown are from the VPN gateways of two offices, whose LANs must exchange private data across the Internet. Which of the following should a technician change?",
+      "exhibit": { "type": "text", "text": "Authentication: certs\nKey size: 256 bits\nProtocol: ESP\nMode: transport" },
+      "choices": [
+        { "id": "a", "text": "Authentication, from certificates to a pre-shared key" },
+        { "id": "b", "text": "Key size, from 256 bits to 128 bits" },
+        { "id": "c", "text": "Protocol, from ESP to AH" },
+        { "id": "d", "text": "Mode, from transport to tunnel" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.3",
+        "title": "Internet Protocol Security",
+        "quote": "",
+        "find": "used for communications between VPN gateways"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q41" }
+    },
+    {
+      "id": "n-u13-q025",
+      "stem": "A PC at a school sends a packet to a server at the district office through two VPN gateways that use ESP in tunnel mode. Which of the following could someone who captures the packet on the Internet read?",
+      "choices": [
+        { "id": "a", "text": "The IP addresses of the PC and the server" },
+        { "id": "b", "text": "The IP addresses of the two gateways" },
+        { "id": "c", "text": "The data that the PC sent to the server" },
+        { "id": "d", "text": "The secret key that the gateways share" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.3",
+        "title": "Internet Protocol Security",
+        "quote": "",
+        "find": "whole IP packet (header and payload)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q79" }
+    },
+    {
+      "id": "n-u13-q026",
+      "stem": "A company that protects its IPv4 traffic with IPSec is moving to IPv6. Which of the following will be different after the move?",
+      "choices": [
+        { "id": "a", "text": "AH and ESP will be carried in extension headers" },
+        { "id": "b", "text": "AH and ESP will work at the Transport layer" },
+        { "id": "c", "text": "ESP will no longer encrypt the payload" },
+        { "id": "d", "text": "IKE will no longer check each peer's identity" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.3",
+        "title": "Internet Protocol Security",
+        "quote": "",
+        "find": "makes use of extension headers"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q42" }
+    },
+    {
+      "id": "n-u13-q027",
+      "stem": "An intern must find out how much of a school's traffic is protected by IPSec. Which of the following protocols should the intern look for in a packet capture?",
+      "choices": [
+        { "id": "a", "text": "GRE" },
+        { "id": "b", "text": "ESP" },
+        { "id": "c", "text": "PPP" },
+        { "id": "d", "text": "AH" },
+        { "id": "e", "text": "TLS" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.3",
+        "title": "Internet Protocol Security",
+        "quote": "",
+        "find": "There are two core protocols in"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q139" }
+    },
+    {
+      "id": "n-u13-q028",
+      "stem": "An attacker changes a packet that AH protects and swaps its hash for one worked out from the changed packet. Which of the following facts lets the recipient detect the change anyway?",
+      "choices": [
+        { "id": "a", "text": "The right hash also depends on a secret key" },
+        { "id": "b", "text": "The right hash is also sent in a second packet" },
+        { "id": "c", "text": "The hash leaves out the header of the packet" },
+        { "id": "d", "text": "The payload of the packet is also encrypted" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.3",
+        "title": "Internet Protocol Security",
+        "quote": "",
+        "find": "shared secret key (known only to"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 6 Q27" }
+    },
+    {
+      "id": "n-u13-q029",
+      "stem": "AH protects the traffic between two servers, and an administrator must change this protection to ESP. Which of the following should the administrator edit?",
+      "choices": [
+        { "id": "a", "text": "The digital certificate on each server" },
+        { "id": "b", "text": "The settings of each server application" },
+        { "id": "c", "text": "The IPSec policy on each server" },
+        { "id": "d", "text": "The remote access policy for the servers" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.4",
+        "title": "Internet Key Exchange",
+        "quote": "",
+        "find": "An IPSec policy sets the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q78" }
+    },
+    {
+      "id": "n-u13-q030",
+      "stem": "Two routers are about to set up their first IPSec connection to each other. Which of the following does Internet Key Exchange (IKE) do for them?",
+      "choices": [
+        { "id": "a", "text": "Confirms the identity of each router" },
+        { "id": "b", "text": "Encrypts the payload of each packet" },
+        { "id": "c", "text": "Assigns a public address to each router" },
+        { "id": "d", "text": "Picks ciphers that both routers support" },
+        { "id": "e", "text": "Finds the best path between the routers" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.4",
+        "title": "Internet Key Exchange",
+        "quote": "",
+        "find": "cryptographic ciphers are mutually supported by"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q80" }
+    },
+    {
+      "id": "n-u13-q031",
+      "stem": "A technician is checking why an IPSec session between two gateways failed. Based on the status shown, at which of the following points did the IKE negotiation stop?",
+      "exhibit": { "type": "text", "text": "Peer identity: OK\nSecure channel: OK\nESP cipher: no match\nIPSec session: failed" },
+      "choices": [
+        { "id": "a", "text": "Before Phase I began" },
+        { "id": "b", "text": "During Phase I" },
+        { "id": "c", "text": "During Phase II" },
+        { "id": "d", "text": "After Phase II ended" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.4",
+        "title": "Internet Key Exchange",
+        "quote": "",
+        "find": "establish which ciphers and key sizes"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q74" }
+    },
+    {
+      "id": "n-u13-q032",
+      "stem": "Two clinics' routers must prove their identity to each other before they start an IPSec session, but the clinics have no certificate authority that they both trust. Which of the following should a technician do?",
+      "choices": [
+        { "id": "a", "text": "Set a different passphrase on each router" },
+        { "id": "b", "text": "Set each router to issue its own certificate" },
+        { "id": "c", "text": "Set the same passphrase on both routers" },
+        { "id": "d", "text": "Set both routers to use transport mode" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.4",
+        "title": "Internet Key Exchange",
+        "quote": "",
+        "find": "the same passphrase is configured on"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q57" }
+    },
+    {
+      "id": "n-u13-q033",
+      "stem": "A technician must choose IKEv1 or IKEv2 for an IPSec VPN that only employees' laptops will use. Which of the following is the BEST reason to choose IKEv2?",
+      "choices": [
+        { "id": "a", "text": "It needs no other protocol to support remote users" },
+        { "id": "b", "text": "It encrypts the payload without using AH or ESP" },
+        { "id": "c", "text": "It skips the check of each peer's identity" },
+        { "id": "d", "text": "It works at layer 2, so it fits any WAN link" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.4",
+        "title": "Internet Key Exchange",
+        "quote": "",
+        "find": "requires a supporting protocol to implement"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q119" }
+    },
+    {
+      "id": "n-u13-q034",
+      "stem": "Some employees cannot bring up an IPSec tunnel from home, where a router replaces each laptop's private address with one public address. Which of the following IKEv2 features BEST deals with this problem?",
+      "choices": [
+        { "id": "a", "text": "MOBIKE multihoming" },
+        { "id": "b", "text": "NAT traversal" },
+        { "id": "c", "text": "EAP authentication" },
+        { "id": "d", "text": "Diffie-Hellman key agreement" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.4",
+        "title": "Internet Key Exchange",
+        "quote": "",
+        "find": "to configure a tunnel allowed by"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q45" }
+    },
+    {
+      "id": "n-u13-q035",
+      "stem": "A delivery driver's phone reaches the company through an IKEv2 VPN that supports MOBIKE. Which of the following will happen to the VPN when the phone switches from the depot's Wi-Fi to a cellular network?",
+      "choices": [
+        { "id": "a", "text": "It will drop until the phone is back on Wi-Fi" },
+        { "id": "b", "text": "It will drop until the driver signs in again" },
+        { "id": "c", "text": "It will stay up, but its data will no longer be encrypted" },
+        { "id": "d", "text": "It will stay up, and its data will still be encrypted" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.4",
+        "title": "Internet Key Exchange",
+        "quote": "",
+        "find": "can keep the IPSec connection"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q96" }
+    },
+    {
+      "id": "n-u13-q036",
+      "stem": "An administrator gives a company's new VPN gateway the settings shown. Which of the following is this VPN set up to do?",
+      "exhibit": { "type": "text", "text": "VPN GATEWAY SETTINGS\nListens on: Internet\nRemote gateway: none\nUsers: 45 employees\nSign-in: each user\nClient app: required" },
+      "choices": [
+        { "id": "a", "text": "Join a branch office's network to the company's network" },
+        { "id": "b", "text": "Let employees reach the company's network from home" },
+        { "id": "c", "text": "Let employees open company apps with only a web browser" },
+        { "id": "d", "text": "Keep two departments on the company's LAN apart" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.5", "3.5.b"],
+      "units": ["13.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.5",
+        "title": "Client-to-Site VPNs",
+        "quote": "",
+        "find": "employees working in the field"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q107" }
+    },
+    {
+      "id": "n-u13-q037",
+      "stem": "A building inspector's laptop has a VPN client, but at a work site the client cannot connect to the city's VPN gateway, and no website opens either. Which of the following should a technician do FIRST?",
+      "choices": [
+        { "id": "a", "text": "Reinstall the VPN client on the laptop" },
+        { "id": "b", "text": "Restart the VPN gateway at city hall" },
+        { "id": "c", "text": "Reset the inspector's network password" },
+        { "id": "d", "text": "Restore the laptop's Internet access" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.5", "3.5.b"],
+      "units": ["13.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.5",
+        "title": "Client-to-Site VPNs",
+        "quote": "",
+        "find": "connects over the public network to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q98" }
+    },
+    {
+      "id": "n-u13-q038",
+      "stem": "A design for a client-to-site VPN lists Layer 2 Tunneling Protocol (L2TP) as its only protocol. Which of the following is MOST likely missing from the design?",
+      "choices": [
+        { "id": "a", "text": "IPSec" },
+        { "id": "b", "text": "PPTP" },
+        { "id": "c", "text": "SSTP" },
+        { "id": "d", "text": "SSH" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.5", "3.5.b"],
+      "units": ["13.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.5",
+        "title": "Client-to-Site VPNs",
+        "quote": "",
+        "find": "in conjunction with IPSec"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q47" }
+    },
+    {
+      "id": "n-u13-q039",
+      "stem": "A theater company's traveling staff use a VPN that runs on PPTP, and the director wants it to be safe for sending payroll files. Which of the following is the BEST way to do this?",
+      "choices": [
+        { "id": "a", "text": "Give each PPTP user a longer password" },
+        { "id": "b", "text": "Move the PPTP server to a screened subnet" },
+        { "id": "c", "text": "Send all web traffic through the PPTP tunnel" },
+        { "id": "d", "text": "Replace PPTP with SSTP on the VPN server" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.5", "3.5.b"],
+      "units": ["13.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.5",
+        "title": "Client-to-Site VPNs",
+        "quote": "",
+        "find": "security flaws to be deployed safely"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q101" }
+    },
+    {
+      "id": "n-u13-q040",
+      "stem": "A bank employee works from home on the bank's VPN, but the log of the bank's web filter lists none of the websites that the employee opens. Which of the following changes would put those sites in the log?",
+      "choices": [
+        { "id": "a", "text": "Switch the VPN from a full tunnel to a split tunnel" },
+        { "id": "b", "text": "Switch the VPN from a split tunnel to a full tunnel" },
+        { "id": "c", "text": "Switch the VPN from L2TP with IPSec to SSTP" },
+        { "id": "d", "text": "Switch the VPN from client-to-site to site-to-site" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.5", "3.5.b"],
+      "units": ["13.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.5",
+        "title": "Client-to-Site VPNs",
+        "quote": "",
+        "find": "Internet access is mediated by the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q52" }
+    },
+    {
+      "id": "n-u13-q041",
+      "stem": "To meet a new security rule, a company moves its remote staff from a split tunnel to a full tunnel. Which of the following problems are the staff MOST likely to notice?",
+      "choices": [
+        { "id": "a", "text": "Office file servers can no longer be reached" },
+        { "id": "b", "text": "Websites take longer to open than before" },
+        { "id": "c", "text": "Company apps open only in a web browser" },
+        { "id": "d", "text": "Some cloud services stop working properly" },
+        { "id": "e", "text": "Each website asks for the VPN password" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["3.5", "3.5.b"],
+      "units": ["13.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.5",
+        "title": "Client-to-Site VPNs",
+        "quote": "",
+        "find": "may cause problems with some websites"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q71" }
+    },
+    {
+      "id": "n-u13-q042",
+      "stem": "A company's DNS servers will be down for an hour tonight, but its VPN and the rest of its network will stay up. Which of the following home workers is MOST likely to have trouble opening public websites by name?",
+      "choices": [
+        { "id": "a", "text": "One who is signed out of the VPN" },
+        { "id": "b", "text": "One who uses a clientless VPN" },
+        { "id": "c", "text": "One whose VPN uses a full tunnel" },
+        { "id": "d", "text": "One whose VPN uses a split tunnel" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.5", "3.5.b"],
+      "units": ["13.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.5",
+        "title": "Client-to-Site VPNs",
+        "quote": "",
+        "find": "IP address and DNS servers"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 6.0 Q413" }
+    },
+    {
+      "id": "n-u13-q043",
+      "stem": "A newspaper is adding a client-to-site VPN for its 30 reporters. Which of the following BEST describes what a technician must set up?",
+      "choices": [
+        { "id": "a", "text": "A VPN client on each reporter's laptop and on each of the newspaper's servers" },
+        { "id": "b", "text": "A VPN gateway at each reporter's home and one more at the newspaper" },
+        { "id": "c", "text": "A VPN client on each reporter's laptop and one VPN gateway at the newspaper" },
+        { "id": "d", "text": "A VPN gateway on each reporter's laptop and one VPN client at the newspaper" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.5", "3.5.b"],
+      "units": ["13.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.5",
+        "title": "Client-to-Site VPNs",
+        "quote": "",
+        "find": "connects over the public network to"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 3 Q172" }
+    },
+    {
+      "id": "n-u13-q044",
+      "stem": "A small publisher needs a VPN gateway for its traveling editors but has no money for a new device. Which of the following devices that it already owns could BEST do this job?",
+      "choices": [
+        { "id": "a", "text": "The access point that its laptops join" },
+        { "id": "b", "text": "The router that links its LAN to the Internet" },
+        { "id": "c", "text": "The modem on its provider's line" },
+        { "id": "d", "text": "The switch that its office PCs plug into" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.5", "3.5.b"],
+      "units": ["13.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.5",
+        "title": "Client-to-Site VPNs",
+        "quote": "",
+        "find": "VPN gateway (a VPN-enabled router)"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 2 Q29" }
+    },
+    {
+      "id": "n-u13-q045",
+      "stem": "Websites open quickly on home workers' laptops until the workers connect to the company's full tunnel VPN, and then every website is slow. Which of the following upgrades would help MOST?",
+      "choices": [
+        { "id": "a", "text": "A faster file server at the company" },
+        { "id": "b", "text": "A faster Internet plan at each home" },
+        { "id": "c", "text": "A faster processor in each laptop" },
+        { "id": "d", "text": "A faster Internet link at the company" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.5", "3.5.b"],
+      "units": ["13.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.5",
+        "title": "Client-to-Site VPNs",
+        "quote": "",
+        "find": "is mediated by the corporate network"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 3 Q170" }
+    },
+    {
+      "id": "n-u13-q046",
+      "stem": "A county has the four VPN gateways shown, and every digital certificate on them expires tonight. Which of the following gateways will no longer be able to set up secure tunnels?",
+      "exhibit": { "type": "text", "text": "SITE   VPN\neast   IPSec, PSK\nnorth  L2TP/IPSec, PSK\nsouth  GRE tunnel only\nwest   SSL/TLS\n\nPSK = pre-shared key" },
+      "choices": [
+        { "id": "a", "text": "East" },
+        { "id": "b", "text": "North" },
+        { "id": "c", "text": "South" },
+        { "id": "d", "text": "West" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["13.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.5",
+        "title": "Client-to-Site VPNs",
+        "quote": "",
+        "find": "uses certificates to establish the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q82" }
+    },
+    {
+      "id": "n-u13-q047",
+      "stem": "A substitute teacher finds no VPN program on a borrowed PC and calls the help desk of a school district that uses a clientless VPN. Which of the following should the technician tell the teacher to do?",
+      "choices": [
+        { "id": "a", "text": "Install the district's VPN client on the PC" },
+        { "id": "b", "text": "Enter the district's VPN gateway in Remote Desktop" },
+        { "id": "c", "text": "Open the district's VPN portal in a web browser" },
+        { "id": "d", "text": "Set the district's VPN gateway as the default gateway" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.5", "3.5.b"],
+      "units": ["13.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.6",
+        "title": "Clientless VPNs",
+        "quote": "",
+        "find": "allows ordinary browser software to connect"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q40" }
+    },
+    {
+      "id": "n-u13-q048",
+      "stem": "A company runs four VPNs, and a firewall update starts blocking the WebSockets protocol. Which of the following VPNs will MOST likely stop working?",
+      "choices": [
+        { "id": "a", "text": "The clientless VPN that contractors use" },
+        { "id": "b", "text": "The IKEv2 VPN that managers' phones use" },
+        { "id": "c", "text": "The L2TP VPN that sales laptops use" },
+        { "id": "d", "text": "The site-to-site VPN that a branch office uses" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.5", "3.5.b"],
+      "units": ["13.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.6",
+        "title": "Clientless VPNs",
+        "quote": "",
+        "find": "which enables bidirectional messages to be"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q117" }
+    },
+    {
+      "id": "n-u13-q049",
+      "stem": "A site-to-site VPN joins a law firm's two offices, and a lawyer's laptop can open the firm's case files at either one. Which of the following BEST explains why the same laptop cannot open the files from a hotel?",
+      "choices": [
+        { "id": "a", "text": "The VPN lets only one laptop connect to an office at a time" },
+        { "id": "b", "text": "The VPN works only while a laptop is plugged in with a cable" },
+        { "id": "c", "text": "The VPN needs a web browser, which the hotel's network blocks" },
+        { "id": "d", "text": "The VPN links one office network to the other, but not to the hotel's" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.5", "3.5.a"],
+      "units": ["13.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.7",
+        "title": "Site-to-Site VPNs",
+        "quote": "",
+        "find": "connect two or more private networks"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q83" }
+    },
+    {
+      "id": "n-u13-q050",
+      "stem": "A site-to-site VPN joins a bike company's main office and its repair shop, which use the networks shown. Which of the following will cross the VPN tunnel?",
+      "exhibit": { "type": "text", "text": "Main  10.1.0.0/16\nShop  10.2.0.0/16\n\nFLOW FROM     TO\n1    10.2.4.8 10.2.4.3\n2    10.1.6.2 10.1.9.5\n3    10.2.4.8 10.1.9.5\n4    10.1.6.2 10.1.7.7" },
+      "choices": [
+        { "id": "a", "text": "Flow 1" },
+        { "id": "b", "text": "Flow 2" },
+        { "id": "c", "text": "Flow 3" },
+        { "id": "d", "text": "Flow 4" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.5", "3.5.a"],
+      "units": ["13.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.7",
+        "title": "Site-to-Site VPNs",
+        "quote": "",
+        "find": "send it over the VPN tunnel"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q124" }
+    },
+    {
+      "id": "n-u13-q051",
+      "stem": "A technician builds a site-to-site VPN but sets one site's gateway to use IPSec and the other site's gateway to use TLS. Which of the following is the MOST likely result?",
+      "choices": [
+        { "id": "a", "text": "The gateways send traffic in only one direction" },
+        { "id": "b", "text": "The gateways cannot set up a secure connection" },
+        { "id": "c", "text": "The gateways connect, but without any encryption" },
+        { "id": "d", "text": "The gateways let each PC choose its own protocol" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.5", "3.5.a"],
+      "units": ["13.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.7",
+        "title": "Site-to-Site VPNs",
+        "quote": "",
+        "find": "The gateways exchange security information using"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q36" }
+    },
+    {
+      "id": "n-u13-q052",
+      "stem": "A technician sets up a site-to-site VPN between the routers of two dental offices. Which of the following VPN settings do the PCs need before staff can open files at the other office?",
+      "choices": [
+        { "id": "a", "text": "None, because routing sends the traffic into the tunnel" },
+        { "id": "b", "text": "A VPN client, because each PC has to start its own tunnel" },
+        { "id": "c", "text": "A VPN account, because each user has to sign in to the router" },
+        { "id": "d", "text": "A VPN certificate, because each PC has to prove its identity" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.5", "3.5.a"],
+      "units": ["13.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.7",
+        "title": "Site-to-Site VPNs",
+        "quote": "",
+        "find": "configured with any information about the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q93" }
+    },
+    {
+      "id": "n-u13-q053",
+      "stem": "A carrier's network is shared by the site-to-site VPNs of 60 companies, and their data never crosses the Internet. Which of the following BEST explains how each company's data is kept apart from the rest?",
+      "choices": [
+        { "id": "a", "text": "Each company's users sign in to the carrier's jump box" },
+        { "id": "b", "text": "Each company's PCs run VPN client software from the carrier" },
+        { "id": "c", "text": "The carrier isolates each company's traffic much as VLANs do" },
+        { "id": "d", "text": "The carrier runs a separate cable between each company's sites" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.5", "3.5.a"],
+      "units": ["13.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.7",
+        "title": "Site-to-Site VPNs",
+        "quote": "",
+        "find": "technology to isolate a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q54" }
+    },
+    {
+      "id": "n-u13-q054",
+      "stem": "A manager says that a VPN cannot set a steel mill's SCADA traffic apart from the rest of the traffic on the mill's LAN, because none of it crosses the Internet. Which of the following is the BEST reply?",
+      "choices": [
+        { "id": "a", "text": "The manager is right, because a VPN needs an Internet link" },
+        { "id": "b", "text": "A VPN can do this, but only if the LAN is wireless" },
+        { "id": "c", "text": "A VPN can do this, because it can also segment a LAN" },
+        { "id": "d", "text": "The manager is right, because a VPN only joins two offices" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.f"],
+      "units": ["13.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.7",
+        "title": "Site-to-Site VPNs",
+        "quote": "",
+        "find": "deployed on local networks as a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q104" }
+    },
+    {
+      "id": "n-u13-q055",
+      "stem": "After an audit, a company's firewall blocks TCP port 3389 from the Internet, but administrators at home must still control the desktops of the office's Windows servers. Which of the following should the administrators do?",
+      "choices": [
+        { "id": "a", "text": "Turn on Network Level Authentication, and then use RDP" },
+        { "id": "b", "text": "Use SSH in place of RDP to see the servers' desktops" },
+        { "id": "c", "text": "Use the servers' DNS names in place of their addresses" },
+        { "id": "d", "text": "Start a VPN connection, and then use RDP" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["13.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.1",
+        "title": "Remote Host Access",
+        "quote": "",
+        "find": "extending local network access over an"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q194" }
+    },
+    {
+      "id": "n-u13-q056",
+      "stem": "From home, a bookkeeper connects to the office with a remote access VPN, and a designer connects with Remote Desktop. Which of the following BEST describes the difference between the two?",
+      "choices": [
+        { "id": "a", "text": "The bookkeeper's laptop joins the office network, and the designer operates one computer" },
+        { "id": "b", "text": "The bookkeeper operates one computer, and the designer's laptop joins the office network" },
+        { "id": "c", "text": "The bookkeeper gets a command line, and the designer gets a full graphical desktop" },
+        { "id": "d", "text": "The bookkeeper can reach only websites, and the designer can reach every office server" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.1",
+        "title": "Remote Host Access",
+        "quote": "",
+        "find": "effectively joined to the local network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q152" }
+    },
+    {
+      "id": "n-u13-q057",
+      "stem": "An administrator can move files to a Linux server with either scp or sftp. Which of the following is true of sftp but NOT of scp?",
+      "choices": [
+        { "id": "a", "text": "It encrypts the files that it moves" },
+        { "id": "b", "text": "It needs an SSH server to connect to" },
+        { "id": "c", "text": "It takes commands like those of FTP" },
+        { "id": "d", "text": "It uses the same TCP ports as FTP" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "Secure Shell",
+        "quote": "",
+        "find": "transfer client with FTP-like command interface"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q166" }
+    },
+    {
+      "id": "n-u13-q058",
+      "stem": "A Linux database server has no graphical desktop, and a technician in another building must sign in to it over an encrypted connection to restart a service. Which of the following should the technician use?",
+      "choices": [
+        { "id": "a", "text": "RDP" },
+        { "id": "b", "text": "SFTP" },
+        { "id": "c", "text": "SSH" },
+        { "id": "d", "text": "Telnet" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "Secure Shell",
+        "quote": "",
+        "find": "principal means of obtaining secure remote"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q158" }
+    },
+    {
+      "id": "n-u13-q059",
+      "stem": "An administrator's SSH client saved a server's host key last year, and today it warns that the server's key no longer matches the saved one. Which of the following is the BEST reason to stop before signing in?",
+      "choices": [
+        { "id": "a", "text": "Another computer may be posing as the server" },
+        { "id": "b", "text": "The administrator's account may have been deleted" },
+        { "id": "c", "text": "The administrator's private key may have been stolen" },
+        { "id": "d", "text": "The server may be using a port other than 22" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "Secure Shell",
+        "quote": "",
+        "find": "SSH server is identified by a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q134" }
+    },
+    {
+      "id": "n-u13-q060",
+      "stem": "A new Linux server answers pings, but no one can open an SSH session to it, and a scan finds nothing listening on its TCP port 22. Which of the following commands should an administrator run on the server?",
+      "choices": [
+        { "id": "a", "text": "sftp" },
+        { "id": "b", "text": "ssh-agent" },
+        { "id": "c", "text": "ssh-keygen" },
+        { "id": "d", "text": "sshd" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "Secure Shell",
+        "quote": "",
+        "find": "the SSH Daemon (server)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q206" }
+    },
+    {
+      "id": "n-u13-q061",
+      "stem": "From a laptop, a technician signs in to 20 switches over SSH with a password and now wants to use public key authentication instead. Which of the following commands should the technician run FIRST?",
+      "choices": [
+        { "id": "a", "text": "ssh-add" },
+        { "id": "b", "text": "ssh-copy-id" },
+        { "id": "c", "text": "scp" },
+        { "id": "d", "text": "ssh-keygen" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "Secure Shell",
+        "quote": "",
+        "find": "Create a key pair to use"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q201" }
+    },
+    {
+      "id": "n-u13-q062",
+      "stem": "To sign in to a router over SSH without a password, a new administrator creates a key pair on a laptop and copies the private key to the router. Which of the following BEST describes the mistake?",
+      "choices": [
+        { "id": "a", "text": "The public key should have gone to the router" },
+        { "id": "b", "text": "Both keys should have gone to the router" },
+        { "id": "c", "text": "Both keys should have stayed on the laptop" },
+        { "id": "d", "text": "The pair should have been created on the router" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "Secure Shell",
+        "quote": "",
+        "find": "The public key must be copied"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q208" }
+    },
+    {
+      "id": "n-u13-q063",
+      "stem": "An administrator has a separate key pair for each of 12 SSH servers and adds the 12 private keys to ssh-agent on a laptop. Which of the following are results of this step?",
+      "choices": [
+        { "id": "a", "text": "The keys are stored securely on the laptop" },
+        { "id": "b", "text": "The keys are copied to each of the servers" },
+        { "id": "c", "text": "One key pair takes the place of all 12 pairs" },
+        { "id": "d", "text": "The keys' passphrases are asked for less often" },
+        { "id": "e", "text": "The servers stop checking for public keys" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "Secure Shell",
+        "quote": "",
+        "find": "stores the private key for each"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q149" }
+    },
+    {
+      "id": "n-u13-q064",
+      "stem": "A technician is signed in to a laptop as rosa but has to sign in to the switch at 10.9.0.4 with the switch's netadmin account. Which of the following commands should the technician use to open an SSH session?",
+      "choices": [
+        { "id": "a", "text": "ssh 10.9.0.4" },
+        { "id": "b", "text": "ssh 10.9.0.4@netadmin" },
+        { "id": "c", "text": "ssh netadmin@10.9.0.4" },
+        { "id": "d", "text": "ssh rosa@10.9.0.4" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "Secure Shell",
+        "quote": "",
+        "find": "server running at Host with a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q161" }
+    },
+    {
+      "id": "n-u13-q065",
+      "stem": "To check a server's free disk space, an administrator types ssh web4 \"df -h\" on a laptop. Which of the following will happen when the administrator presses Enter?",
+      "choices": [
+        { "id": "a", "text": "The command will run on web4 without opening a shell" },
+        { "id": "b", "text": "A shell will open on web4 and wait for a command" },
+        { "id": "c", "text": "The command will run on the laptop and report to web4" },
+        { "id": "d", "text": "A file named df -h will be copied from web4" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "Secure Shell",
+        "quote": "",
+        "find": "SSH client to execute a command"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q155" }
+    },
+    {
+      "id": "n-u13-q066",
+      "stem": "A technician must send a saved configuration file to a Linux server over an encrypted connection but gets an error with ssh-copy-id. Which of the following commands should the technician use instead?",
+      "choices": [
+        { "id": "a", "text": "ftp" },
+        { "id": "b", "text": "telnet" },
+        { "id": "c", "text": "ssh-agent" },
+        { "id": "d", "text": "scp" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "Secure Shell",
+        "quote": "",
+        "find": "remote copy/rcp-like command interface"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q136" }
+    },
+    {
+      "id": "n-u13-q067",
+      "stem": "To stop password guessing, an administrator turns off password sign-in on an SSH server. Which of the following can users still use to prove who they are to the server?",
+      "choices": [
+        { "id": "a", "text": "An ACL entry for their PC" },
+        { "id": "b", "text": "Kerberos credentials" },
+        { "id": "c", "text": "Network Level Authentication" },
+        { "id": "d", "text": "The server's host key" },
+        { "id": "e", "text": "Their own key pair" }
+      ],
+      "answer": ["b", "e"],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "Secure Shell",
+        "quote": "",
+        "find": "methods can be enabled or disabled"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 13.3 slide 8" }
+    },
+    {
+      "id": "n-u13-q068",
+      "stem": "An administrator is writing firewall rules that will let technicians at the main office control the computers at a branch office. Which of the following protocols does NOT belong in these rules?",
+      "choices": [
+        { "id": "a", "text": "SFTP" },
+        { "id": "b", "text": "RDP" },
+        { "id": "c", "text": "SSH" },
+        { "id": "d", "text": "VNC" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "Secure Shell",
+        "quote": "",
+        "find": "secure file transfer protocol (SFTP)"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 3 Q157" }
+    },
+    {
+      "id": "n-u13-q069",
+      "stem": "A technician's lost laptop holds the private key that the technician uses to sign in to the company's firewalls over SSH. Which of the following should an administrator do FIRST?",
+      "choices": [
+        { "id": "a", "text": "Change the host key on each firewall" },
+        { "id": "b", "text": "Copy a new public key to each firewall" },
+        { "id": "c", "text": "Create a new key pair on a replacement laptop" },
+        { "id": "d", "text": "Delete the technician's public key from each firewall" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.3", "4.3.c"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "Secure Shell",
+        "quote": "",
+        "find": "compromised, delete the public key"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q176" }
+    },
+    {
+      "id": "n-u13-q070",
+      "stem": "A former administrator signed in to a company's switches over SSH last night, although the account's password was changed when the administrator left. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The administrator's private key is still on the switches" },
+        { "id": "b", "text": "The switches still use TCP port 22 for SSH" },
+        { "id": "c", "text": "The switches still have the same host keys" },
+        { "id": "d", "text": "The administrator's public key is still on the switches" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.3", "4.3.c"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "Secure Shell",
+        "quote": "",
+        "find": "Always delete public keys if the"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Q163" }
+    },
+    {
+      "id": "n-u13-q071",
+      "stem": "The uninterruptible power supply (UPS) in a server room can be managed only with Telnet. Which of the following should a technician expect to use after connecting to it?",
+      "choices": [
+        { "id": "a", "text": "A desktop that responds to a mouse" },
+        { "id": "b", "text": "A web page with menus and buttons" },
+        { "id": "c", "text": "Folders that hold its log files" },
+        { "id": "d", "text": "Typed commands that get text replies" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["13.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.3",
+        "title": "Telnet",
+        "quote": "",
+        "find": "tool that transmits shell commands"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q184" }
+    },
+    {
+      "id": "n-u13-q072",
+      "stem": "A technician says that it is safe to manage a switch with Telnet because the switch asks for a strong password. Which of the following BEST explains why the technician is wrong?",
+      "choices": [
+        { "id": "a", "text": "Telnet lets a client skip the password prompt" },
+        { "id": "b", "text": "Telnet encrypts the password but not the commands" },
+        { "id": "c", "text": "Telnet sends the password and commands in plain text" },
+        { "id": "d", "text": "Telnet starts encrypting only after the sign-in" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.3",
+        "title": "Telnet",
+        "quote": "",
+        "find": "the password and other communications"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q132" }
+    },
+    {
+      "id": "n-u13-q073",
+      "stem": "A company changes from Telnet to SSH for managing its routers. Which of the following attacks does this change do the LEAST to stop?",
+      "choices": [
+        { "id": "a", "text": "Guessing a weak password at a router's sign-in prompt" },
+        { "id": "b", "text": "Learning a router's settings from captured packets" },
+        { "id": "c", "text": "Reading an administrator's password with a sniffer" },
+        { "id": "d", "text": "Replaying a recorded sign-in to a router" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.3",
+        "title": "Telnet",
+        "quote": "",
+        "find": "vulnerable to packet sniffing and replay"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q173" }
+    },
+    {
+      "id": "n-u13-q074",
+      "stem": "A team has moved all of its remote server work to SSH and wants to make sure that no one can use Telnet on the servers again. Which of the following should the team do?",
+      "choices": [
+        { "id": "a", "text": "Block TCP port 22 at the firewall" },
+        { "id": "b", "text": "Block TCP port 23 at the firewall" },
+        { "id": "c", "text": "Move the Telnet service to another port" },
+        { "id": "d", "text": "Require a longer password for Telnet" },
+        { "id": "e", "text": "Uninstall the Telnet service" }
+      ],
+      "answer": ["b", "e"],
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["13.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.3",
+        "title": "Telnet",
+        "quote": "",
+        "find": "uninstalled or disabled, and block access"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q163" }
+    },
+    {
+      "id": "n-u13-q075",
+      "stem": "An attacker opens hundreds of Remote Desktop connections to a Windows server but never signs in, and the server runs out of memory setting up a desktop for each one. Which of the following settings would BEST prevent this?",
+      "choices": [
+        { "id": "a", "text": "Limit which users may sign in over RDP" },
+        { "id": "b", "text": "Require Network Level Authentication for RDP" },
+        { "id": "c", "text": "Raise the encryption level for RDP" },
+        { "id": "d", "text": "Turn on Restricted Admin mode for RDP" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["13.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.4",
+        "title": "Remote Desktop Protocol",
+        "quote": "",
+        "find": "authenticates the user before committing any"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q139" }
+    },
+    {
+      "id": "n-u13-q076",
+      "stem": "An architecture firm wants its staff to use a design program on 40 laptops, but the program may be installed only on a server. Which of the following can the firm do with RDP to meet this need?",
+      "choices": [
+        { "id": "a", "text": "Copy the program from the server to the laptops" },
+        { "id": "b", "text": "Take control of each laptop's desktop from the server" },
+        { "id": "c", "text": "Open a command line on the server from each laptop" },
+        { "id": "d", "text": "Publish the program from the server to the laptops" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["13.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.4",
+        "title": "Remote Desktop Protocol",
+        "quote": "",
+        "find": "publish software applications on a server"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q157" }
+    },
+    {
+      "id": "n-u13-q077",
+      "stem": "An administrator is signed in to a Windows server over SSH but has to run a backup program that opens only in a window. Which of the following BEST explains why the administrator should switch to RDP?",
+      "choices": [
+        { "id": "a", "text": "SSH is for copying files, while RDP is for running programs" },
+        { "id": "b", "text": "SSH gives a command line, while RDP gives a graphical desktop" },
+        { "id": "c", "text": "SSH works inside one LAN, while RDP works across the Internet" },
+        { "id": "d", "text": "SSH signs in as a guest, while RDP signs in as an administrator" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.4",
+        "title": "Remote Desktop Protocol",
+        "quote": "",
+        "find": "terminal emulation for command line shells"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q137" }
+    },
+    {
+      "id": "n-u13-q078",
+      "stem": "An administrator is choosing a remote management tool for each host in the list shown. For which of the following hosts is Remote Desktop Protocol (RDP) the BEST choice?",
+      "exhibit": { "type": "text", "text": "HOST  SYSTEM  SCREEN\nsw03  Cisco   CLI only\nart4  macOS   desktop\nfs01  Windows desktop\nweb1  Linux   CLI only" },
+      "choices": [
+        { "id": "a", "text": "sw03" },
+        { "id": "b", "text": "art4" },
+        { "id": "c", "text": "fs01" },
+        { "id": "d", "text": "web1" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.4",
+        "title": "Remote Desktop Protocol",
+        "quote": "",
+        "find": "remote GUI connections to a Windows"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q191" }
+    },
+    {
+      "id": "n-u13-q079",
+      "stem": "The help desk at a design studio controls Windows PCs with Remote Desktop, and the studio is adding 15 Linux workstations that have graphical desktops. Which of the following would let the help desk control these new desktops?",
+      "choices": [
+        { "id": "a", "text": "Secure Shell (SSH)" },
+        { "id": "b", "text": "Secure Socket Tunneling Protocol (SSTP)" },
+        { "id": "c", "text": "Virtual Network Computing (VNC)" },
+        { "id": "d", "text": "Simple Network Management Protocol (SNMP)" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.4",
+        "title": "Remote Desktop Protocol",
+        "quote": "",
+        "find": "Virtual Network Computing (VNC)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q160" }
+    },
+    {
+      "id": "n-u13-q080",
+      "stem": "From home, 200 workers each control a PC at the office, and the company wants to replace those PCs with virtual ones on its servers. Which of the following would BEST give the workers access to the virtual PCs?",
+      "choices": [
+        { "id": "a", "text": "A secure administrative workstation" },
+        { "id": "b", "text": "A remote desktop gateway" },
+        { "id": "c", "text": "A jump box" },
+        { "id": "d", "text": "A terminal emulator" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.4",
+        "title": "Remote Desktop Protocol",
+        "quote": "",
+        "find": "remote desktop gateway that facilitates access"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q147" }
+    },
+    {
+      "id": "n-u13-q081",
+      "stem": "From home, an analyst must search a 60 GB log file that is stored on an office PC, but the home Internet link is slow. Which of the following facts makes Remote Desktop a better choice than copying the file home?",
+      "choices": [
+        { "id": "a", "text": "The file crosses the link once and then stays at home" },
+        { "id": "b", "text": "The file is made smaller before it crosses the link" },
+        { "id": "c", "text": "The link carries only the parts of the file that change" },
+        { "id": "d", "text": "The link carries screen images, keystrokes, and mouse clicks" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.4",
+        "title": "Remote Desktop Protocol",
+        "quote": "",
+        "find": "sends screen and audio data from"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 6 Q48" }
+    },
+    {
+      "id": "n-u13-q082",
+      "stem": "A technician manages servers over RDP from the same PC that the technician uses for email and web browsing. Which of the following would BEST protect the technician's server password from malware on that PC?",
+      "choices": [
+        { "id": "a", "text": "Managing the servers from a secure administrative workstation" },
+        { "id": "b", "text": "Requiring Network Level Authentication on the servers" },
+        { "id": "c", "text": "Connecting to the servers through a full tunnel VPN" },
+        { "id": "d", "text": "Using Virtual Network Computing in place of RDP" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["13.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.4",
+        "title": "Remote Desktop Protocol",
+        "quote": "",
+        "find": "secure administrative workstation (SAW) is a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q156" }
+    },
+    {
+      "id": "n-u13-q083",
+      "stem": "A technician joins a laptop to a router's console port with an ordinary patch cord, but no command prompt ever appears on the laptop. Which of the following should the technician do NEXT?",
+      "choices": [
+        { "id": "a", "text": "Give the console port an IP address" },
+        { "id": "b", "text": "Use a rollover cable for this connection" },
+        { "id": "c", "text": "Turn on the router's SSH service" },
+        { "id": "d", "text": "Use a crossover cable for this connection" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.5",
+        "title": "Console Connections and Out-of-Bound Management",
+        "quote": "",
+        "find": "using a special console (or rollover)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 2769" }
+    },
+    {
+      "id": "n-u13-q084",
+      "stem": "A technician must change one setting on each of 30 switches and plans to use a laptop and the switches' console ports. Which of the following is a drawback of this plan?",
+      "choices": [
+        { "id": "a", "text": "Each switch needs an IP address before the change" },
+        { "id": "b", "text": "The commands cross the network without encryption" },
+        { "id": "c", "text": "The cable must be moved from one switch to the next" },
+        { "id": "d", "text": "The production network must be up during the change" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.5",
+        "title": "Console Connections and Out-of-Bound Management",
+        "quote": "",
+        "find": "management method; the link is limited"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 2770" }
+    },
+    {
+      "id": "n-u13-q085",
+      "stem": "A technician cables a laptop to the console port of a new router. Which of the following programs does the technician need on the laptop to reach the router's command line?",
+      "choices": [
+        { "id": "a", "text": "A remote desktop client" },
+        { "id": "b", "text": "A terminal emulator" },
+        { "id": "c", "text": "A VPN client" },
+        { "id": "d", "text": "A web browser" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.5",
+        "title": "Console Connections and Out-of-Bound Management",
+        "quote": "",
+        "find": "running terminal emulator software to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q165" }
+    },
+    {
+      "id": "n-u13-q086",
+      "stem": "An administrator has four tasks to do today, as shown. Which of the following lists the BEST connection method for each task, in order from 1 to 4?",
+      "exhibit": { "type": "text", "text": "1 Fix a switch that\n  lost its IP address\n2 Use the desktop of a\n  Windows server\n3 Type commands on a\n  distant Linux server\n4 Post JSON requests\n  to a cloud firewall" },
+      "choices": [
+        { "id": "a", "text": "Console cable, API, SSH, RDP" },
+        { "id": "b", "text": "Console cable, RDP, SSH, API" },
+        { "id": "c", "text": "Console cable, SSH, RDP, API" },
+        { "id": "d", "text": "SSH, RDP, console cable, API" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.4", "13.3.5", "13.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.5",
+        "title": "Console Connections and Out-of-Bound Management",
+        "quote": "",
+        "find": "a special console (or rollover) cable"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Review 13.0 slide 113" }
+    },
+    {
+      "id": "n-u13-q087",
+      "stem": "A remote pumping station has a telephone line but no Internet link, and engineers in the city must be able to reach the command line of its router. Which of the following should a technician install at the station?",
+      "choices": [
+        { "id": "a", "text": "An analog modem on the router's AUX port" },
+        { "id": "b", "text": "A cable modem on the router's Ethernet port" },
+        { "id": "c", "text": "A laptop on the router's console port" },
+        { "id": "d", "text": "An unmanaged switch on the router's management port" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.5", "3.5.e"],
+      "units": ["13.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.5",
+        "title": "Console Connections and Out-of-Bound Management",
+        "quote": "",
+        "find": "designed to connect to an analog"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q142" }
+    },
+    {
+      "id": "n-u13-q088",
+      "stem": "A technician runs a cable from a router's dedicated management port to the same switch that serves the staff's PCs. Which of the following BEST describes this management link?",
+      "choices": [
+        { "id": "a", "text": "In-band, because it runs over an Ethernet cable" },
+        { "id": "b", "text": "In-band, because it shares the production network" },
+        { "id": "c", "text": "Out-of-band, because the port is only for management" },
+        { "id": "d", "text": "Out-of-band, because the port has its own IP address" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.5", "3.5.e"],
+      "units": ["13.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.5",
+        "title": "Console Connections and Out-of-Bound Management",
+        "quote": "",
+        "find": "one that shares traffic with other"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q162" }
+    },
+    {
+      "id": "n-u13-q089",
+      "stem": "An administrator manages 10 routers with SSH over the same network that the staff use. Which of the following changes would make this management out-of-band?",
+      "choices": [
+        { "id": "a", "text": "Allow SSH only from the administrator's own PC" },
+        { "id": "b", "text": "Carry the SSH sessions on separate cables and switches" },
+        { "id": "c", "text": "Connect with SSH to a loopback address on each router" },
+        { "id": "d", "text": "Use the routers' HTTPS pages in place of SSH" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.5", "3.5.e"],
+      "units": ["13.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.5",
+        "title": "Console Connections and Out-of-Bound Management",
+        "quote": "",
+        "find": "connecting the port used for management"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q177" }
+    },
+    {
+      "id": "n-u13-q090",
+      "stem": "A hotel has one LAN for all of its traffic, and an auditor lists how each network device is managed, as shown. Which of the following devices is managed out-of-band?",
+      "exhibit": { "type": "text", "text": "DEVICE   MANAGED BY\nrouter   SSH on LAN\nfirewall HTTPS on LAN\nswitch   console port\nAP       Telnet on LAN" },
+      "choices": [
+        { "id": "a", "text": "The access point" },
+        { "id": "b", "text": "The firewall" },
+        { "id": "c", "text": "The router" },
+        { "id": "d", "text": "The switch" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.5", "3.5.e"],
+      "units": ["13.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.5",
+        "title": "Console Connections and Out-of-Bound Management",
+        "quote": "",
+        "find": "The console port is a physically"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q116" }
+    },
+    {
+      "id": "n-u13-q091",
+      "stem": "A small office decides to manage its three switches in-band instead of out-of-band. Which of the following is the MOST likely reason for this choice?",
+      "choices": [
+        { "id": "a", "text": "To avoid the cost of a second network" },
+        { "id": "b", "text": "To keep access to the switches during an outage" },
+        { "id": "c", "text": "To keep eavesdroppers away from the sessions" },
+        { "id": "d", "text": "To manage switches that have no IP address" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.5", "3.5.e"],
+      "units": ["13.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.5",
+        "title": "Console Connections and Out-of-Bound Management",
+        "quote": "",
+        "find": "this is costly to implement"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q141" }
+    },
+    {
+      "id": "n-u13-q092",
+      "stem": "An administrator moves all switch management sessions out of the staff VLAN and into a VLAN of their own. Which of the following weaknesses remains?",
+      "choices": [
+        { "id": "a", "text": "Each switch needs a second set of cables for the sessions" },
+        { "id": "b", "text": "Staff PCs still share a broadcast domain with the sessions" },
+        { "id": "c", "text": "A failure of the whole network would cut off the sessions" },
+        { "id": "d", "text": "The sessions can be opened only at a console port" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.5", "3.5.e"],
+      "units": ["13.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.5",
+        "title": "Console Connections and Out-of-Bound Management",
+        "quote": "",
+        "find": "compromised by a system-wide network failure"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q140" }
+    },
+    {
+      "id": "n-u13-q093",
+      "stem": "Four switches are still managed with Telnet, and a technician has time to change only one of them to SSH today. Which of the following switches should the technician change FIRST?",
+      "choices": [
+        { "id": "a", "text": "One managed over a cable from the technician's own laptop" },
+        { "id": "b", "text": "One managed over a network that carries only management traffic" },
+        { "id": "c", "text": "One managed over a VLAN that no other traffic uses" },
+        { "id": "d", "text": "One managed over the network that staff and guests use" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.5", "3.5.e"],
+      "units": ["13.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.5",
+        "title": "Console Connections and Out-of-Bound Management",
+        "quote": "",
+        "find": "it is critical for in-band management"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q189" }
+    },
+    {
+      "id": "n-u13-q094",
+      "stem": "A bank allows only secure management sessions to its switches, and a scan of one switch gives the results shown. Which of the following should a technician turn off on the switch?",
+      "exhibit": { "type": "text", "text": "PORT     SERVICE\n22/tcp   ssh\n23/tcp   telnet\n80/tcp   http\n443/tcp  https" },
+      "choices": [
+        { "id": "a", "text": "SSH and HTTPS" },
+        { "id": "b", "text": "Telnet and HTTP" },
+        { "id": "c", "text": "HTTP and HTTPS" },
+        { "id": "d", "text": "SSH and Telnet" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["13.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.5",
+        "title": "Console Connections and Out-of-Bound Management",
+        "quote": "",
+        "find": "HTTPS rather than HTTP, or SSH"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 10.0 Q175" }
+    },
+    {
+      "id": "n-u13-q095",
+      "stem": "Fourteen administrators manage a city's 30 cloud servers from their own PCs, and checking which PCs may reach each server has become too complex. Which of the following would BEST simplify this?",
+      "choices": [
+        { "id": "a", "text": "Sending every admin session through one jump box" },
+        { "id": "b", "text": "Adding a second admin interface to every server" },
+        { "id": "c", "text": "Giving every administrator a split tunnel VPN" },
+        { "id": "d", "text": "Listing every administrator's PC in each server's ACL" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.5", "3.5.d"],
+      "units": ["13.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.6",
+        "title": "Jump Boxes",
+        "quote": "",
+        "find": "add a single administration server"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q150" }
+    },
+    {
+      "id": "n-u13-q096",
+      "stem": "Administrators sign in to a jump box with SSH and manage a hospital's cloud servers from it. Which of the following would BEST protect the jump box from attack?",
+      "choices": [
+        { "id": "a", "text": "Allowing only its address in each server's ACL" },
+        { "id": "b", "text": "Blocking every port on it except TCP port 22" },
+        { "id": "c", "text": "Keeping a copy of every server's files on it" },
+        { "id": "d", "text": "Moving it from the servers' zone to the staff's LAN" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.5", "3.5.d"],
+      "units": ["13.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.6",
+        "title": "Jump Boxes",
+        "quote": "",
+        "find": "only runs the necessary administrative port"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q182" }
+    },
+    {
+      "id": "n-u13-q097",
+      "stem": "After a company replaces its jump box with one at a new IP address, administrators can sign in to the new jump box, but every server behind it refuses their connections. Which of the following MOST likely needs to change on the servers?",
+      "choices": [
+        { "id": "a", "text": "The port that each admin interface listens on" },
+        { "id": "b", "text": "The gateway address that each server uses" },
+        { "id": "c", "text": "The address that each admin interface's ACL allows" },
+        { "id": "d", "text": "The password that each administrator types" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.5", "3.5.d"],
+      "units": ["13.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.6",
+        "title": "Jump Boxes",
+        "quote": "",
+        "find": "has a single entry in its"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q207" }
+    },
+    {
+      "id": "n-u13-q098",
+      "stem": "An online ticket seller runs 20 application servers in a cloud network, and its administrators at the main office will manage them through a jump box. Which of the following is the BEST place for the jump box?",
+      "choices": [
+        { "id": "a", "text": "At the main office, beside the administrators' PCs" },
+        { "id": "b", "text": "At the main office, on each of the administrators' PCs" },
+        { "id": "c", "text": "In the cloud network, beside the application servers" },
+        { "id": "d", "text": "In the cloud network, on each of the application servers" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.5", "3.5.d"],
+      "units": ["13.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.6",
+        "title": "Jump Boxes",
+        "quote": "",
+        "find": "add a single administration server, or"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Q156" }
+    },
+    {
+      "id": "n-u13-q099",
+      "stem": "To add a rule to a cloud firewall, an administrator's program sends the firewall the text shown. Which of the following connection methods is the program using?",
+      "exhibit": { "type": "text", "text": "POST /v1/firewalls\n{\n  \"name\": \"no-telnet\",\n  \"port\": 23,\n  \"action\": \"deny\"\n}" },
+      "choices": [
+        { "id": "a", "text": "API" },
+        { "id": "b", "text": "Console" },
+        { "id": "c", "text": "Graphical user interface (GUI)" },
+        { "id": "d", "text": "SSH" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.7",
+        "title": "API Connection Methods",
+        "quote": "",
+        "find": "post it to the firewall API"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q146" }
+    },
+    {
+      "id": "n-u13-q100",
+      "stem": "A developer asks for help on a public website by posting a script that contains the secret key for a cloud firewall's API. Which of the following is the MOST likely danger?",
+      "choices": [
+        { "id": "a", "text": "An outsider could pose as the firewall to its administrators" },
+        { "id": "b", "text": "An outsider could change the firewall's rules from anywhere" },
+        { "id": "c", "text": "An outsider could sign in to the developer's own laptop" },
+        { "id": "d", "text": "An outsider could decrypt the web traffic that passes the firewall" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.7",
+        "title": "API Connection Methods",
+        "quote": "",
+        "find": "APIs are exposed to remote access"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q170" }
+    },
+    {
+      "id": "n-u13-q101",
+      "stem": "Any computer on the Internet can send requests to the API of a city's cloud firewall. Which of the following should an administrator configure so that only the city's automation servers can send them?",
+      "choices": [
+        { "id": "a", "text": "An account with least privileges for each script" },
+        { "id": "b", "text": "HTTPS in place of HTTP for the requests" },
+        { "id": "c", "text": "Mutual authentication and access controls" },
+        { "id": "d", "text": "JSON formatting for all of the requests" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.7",
+        "title": "API Connection Methods",
+        "quote": "",
+        "find": "API requests can only be issued"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q179" }
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-13", "title": "Unit 13.0 Comparing Remote Access Methods", "reviewed": false },
+  "flashcards": [
+    {
+      "id": "n-u13-f001",
+      "term": "Modem",
+      "definition": "The Physical layer device that converts between digital data and the signals carried by a phone, cable, or satellite link.",
+      "objectives": ["1.1", "1.1.a", "1.2"],
+      "units": ["13.1.1"],
+      "reference": { "source": "certmaster", "section": "13.1.1", "title": "Wide Area Networks and the OSI Model" }
+    },
+    {
+      "id": "n-u13-f002",
+      "term": "SDSL (symmetric DSL)",
+      "definition": "Internet access over phone lines with equal upload and download speeds, for businesses and branch offices that upload a lot.",
+      "objectives": ["1.5"],
+      "units": ["13.1.2"],
+      "reference": { "source": "certmaster", "section": "13.1.2", "title": "Internet Access Types" }
+    },
+    {
+      "id": "n-u13-f003",
+      "term": "Tunneling (VPN)",
+      "definition": "Wrapping a private network's packet, usually encrypted, inside another packet so it can cross a public network; the far end takes the wrapping off.",
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["13.2.2"],
+      "reference": { "source": "certmaster", "section": "13.2.2", "title": "Tunneling Protocols" }
+    },
+    {
+      "id": "n-u13-f004",
+      "term": "IPSec (Internet Protocol Security)",
+      "definition": "A set of protocols (AH, ESP, and IKE) for VPNs and LANs that can authenticate hosts and encrypt packets at the Network layer, so applications need no setup.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.2.3", "13.2.2"],
+      "reference": { "source": "certmaster", "section": "13.2.3", "title": "Internet Protocol Security" }
+    },
+    {
+      "id": "n-u13-f005",
+      "term": "AH (Authentication Header)",
+      "definition": "The IPSec protocol that uses a hash and a shared key to prove a packet was not changed (integrity); it encrypts nothing.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.2.3"],
+      "reference": { "source": "certmaster", "section": "13.2.3", "title": "Internet Protocol Security" }
+    },
+    {
+      "id": "n-u13-f006",
+      "term": "ESP (Encapsulating Security Payload)",
+      "definition": "The IPSec protocol that can encrypt the data a packet carries (confidentiality), usually with a hash for integrity as well.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.2.3"],
+      "reference": { "source": "certmaster", "section": "13.2.3", "title": "Internet Protocol Security" }
+    },
+    {
+      "id": "n-u13-f007",
+      "term": "IKE (Internet Key Exchange)",
+      "definition": "The IPSec protocol that sets up a security association: two peers confirm each other's identity and agree on ciphers and a shared secret.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.2.4"],
+      "reference": { "source": "certmaster", "section": "13.2.4", "title": "Internet Key Exchange" }
+    },
+    {
+      "id": "n-u13-f008",
+      "term": "Client-to-site VPN (remote access VPN)",
+      "definition": "Connects one user, such as a telecommuter, to the company network through a secure tunnel (split or full), using installed software or only a web browser.",
+      "objectives": ["3.5", "3.5.b"],
+      "units": ["13.2.5", "13.2.6", "13.3.1"],
+      "reference": { "source": "certmaster", "section": "13.2.5", "title": "Client-to-Site VPNs" }
+    },
+    {
+      "id": "n-u13-f009",
+      "term": "VPN gateway (VPN concentrator)",
+      "definition": "The router at the company's end of a secure tunnel; remote users connect to it, and two linked offices each have one.",
+      "objectives": ["3.5", "3.5.b"],
+      "units": ["13.2.5", "13.2.7"],
+      "reference": { "source": "certmaster", "section": "13.2.5", "title": "Client-to-Site VPNs" }
+    },
+    {
+      "id": "n-u13-f010",
+      "term": "PPTP (Point-to-Point Tunneling Protocol)",
+      "definition": "An obsolete VPN protocol: it was once very widely used, but it has too many security flaws to use safely.",
+      "objectives": ["3.5", "3.5.b"],
+      "units": ["13.2.5"],
+      "reference": { "source": "certmaster", "section": "13.2.5", "title": "Client-to-Site VPNs" }
+    },
+    {
+      "id": "n-u13-f011",
+      "term": "L2TP (Layer 2 Tunneling Protocol)",
+      "definition": "A VPN protocol for remote users that, unlike PPTP, is still widely used; it works together with IPSec.",
+      "objectives": ["3.5", "3.5.b"],
+      "units": ["13.2.5"],
+      "reference": { "source": "certmaster", "section": "13.2.5", "title": "Client-to-Site VPNs" }
+    },
+    {
+      "id": "n-u13-f012",
+      "term": "SSL/TLS VPN",
+      "definition": "A remote access VPN that uses digital certificates to set up its secure tunnel, the way an HTTPS website does.",
+      "objectives": ["3.5", "3.5.b"],
+      "units": ["13.2.5"],
+      "reference": { "source": "certmaster", "section": "13.2.5", "title": "Client-to-Site VPNs" }
+    },
+    {
+      "id": "n-u13-f013",
+      "term": "Split tunnel",
+      "definition": "A VPN setup that sends the user's Internet traffic straight out through their own ISP, not through the company network.",
+      "objectives": ["3.5", "3.5.b"],
+      "units": ["13.2.5"],
+      "reference": { "source": "certmaster", "section": "13.2.5", "title": "Client-to-Site VPNs" }
+    },
+    {
+      "id": "n-u13-f014",
+      "term": "Full tunnel",
+      "definition": "A VPN setup that sends all of the user's Internet traffic through the company network; it is more secure but can add latency.",
+      "objectives": ["3.5", "3.5.b"],
+      "units": ["13.2.5"],
+      "reference": { "source": "certmaster", "section": "13.2.5", "title": "Client-to-Site VPNs" }
+    },
+    {
+      "id": "n-u13-f015",
+      "term": "Clientless VPN (HTML5 VPN)",
+      "definition": "Gives a user a secure tunnel to a remote desktop or a portal of company web apps using only an ordinary web browser, with nothing to install.",
+      "objectives": ["3.5", "3.5.b"],
+      "units": ["13.2.6"],
+      "reference": { "source": "certmaster", "section": "13.2.6", "title": "Clientless VPNs" }
+    },
+    {
+      "id": "n-u13-f016",
+      "term": "Site-to-site VPN",
+      "definition": "Joins two or more private networks, such as two offices, through a secure tunnel between their routers; the hosts need no setup.",
+      "objectives": ["3.5", "3.5.a"],
+      "units": ["13.2.7"],
+      "reference": { "source": "certmaster", "section": "13.2.7", "title": "Site-to-Site VPNs" }
+    },
+    {
+      "id": "n-u13-f017",
+      "term": "Remote desktop gateway",
+      "definition": "The entry point where users outside the network connect to get virtual desktops or single apps that run on the network's servers.",
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.1", "13.2.6", "13.3.4"],
+      "reference": { "source": "certmaster", "section": "13.3.1", "title": "Remote Host Access" }
+    },
+    {
+      "id": "n-u13-f018",
+      "term": "Virtual desktop",
+      "definition": "A user's operating system and apps kept on the company's servers and used over the network, not installed on the user's own computer.",
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.1"],
+      "reference": { "source": "certmaster", "section": "13.3.1", "title": "Remote Host Access" }
+    },
+    {
+      "id": "n-u13-f019",
+      "term": "GUI (graphical user interface)",
+      "definition": "The connection method that gives you a desktop to control with a mouse instead of a command line; RDP and VNC work this way.",
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.4"],
+      "reference": { "source": "certmaster", "section": "13.3.4", "title": "Remote Desktop Protocol" }
+    },
+    {
+      "id": "n-u13-f020",
+      "term": "VNC (Virtual Network Computing)",
+      "definition": "Like RDP, it lets you control another computer's desktop with your mouse and keyboard, but it also works with macOS and Linux, and several companies make it.",
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.4"],
+      "reference": { "source": "certmaster", "section": "13.3.4", "title": "Remote Desktop Protocol" }
+    },
+    {
+      "id": "n-u13-f021",
+      "term": "Console (console port)",
+      "definition": "The port on a switch or router where a laptop plugs in with a special cable to reach the command line through a terminal emulator.",
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.5"],
+      "reference": { "source": "certmaster", "section": "13.3.5", "title": "Console Connections and Out-of-Bound Management" }
+    },
+    {
+      "id": "n-u13-f022",
+      "term": "Rollover cable (console cable)",
+      "definition": "The special cable that links a laptop directly to a switch or router to configure it, not to connect the laptop to the network.",
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.5"],
+      "reference": { "source": "certmaster", "section": "13.3.5", "title": "Console Connections and Out-of-Bound Management" }
+    },
+    {
+      "id": "n-u13-f023",
+      "term": "In-band management",
+      "definition": "Managing a device over the same production network that other traffic uses, so a network failure can cut off your access.",
+      "objectives": ["3.5", "3.5.e"],
+      "units": ["13.3.5"],
+      "reference": { "source": "certmaster", "section": "13.3.5", "title": "Console Connections and Out-of-Bound Management" }
+    },
+    {
+      "id": "n-u13-f024",
+      "term": "Out-of-band management (OOB)",
+      "definition": "Managing a device through a console port or a physically separate network, so you can still reach it when the production network fails.",
+      "objectives": ["3.5", "3.5.e"],
+      "units": ["13.3.5"],
+      "reference": { "source": "certmaster", "section": "13.3.5", "title": "Console Connections and Out-of-Bound Management" }
+    },
+    {
+      "id": "n-u13-f025",
+      "term": "Jump box (jump host, jump server)",
+      "definition": "The one server in a secure zone, such as a screened subnet, that administrators must go through to manage the others; those accept admin access only from it.",
+      "objectives": ["3.5", "3.5.d"],
+      "units": ["13.3.6"],
+      "reference": { "source": "certmaster", "section": "13.3.6", "title": "Jump Boxes" }
+    },
+    {
+      "id": "n-u13-f026",
+      "term": "API (application programming interface)",
+      "definition": "The connection method that lets a script or another program configure a device, instead of a person doing it by hand.",
+      "objectives": ["3.5", "3.5.c"],
+      "units": ["13.3.7"],
+      "reference": { "source": "certmaster", "section": "13.3.7", "title": "API Connection Methods" }
+    }
+  ]
+}
