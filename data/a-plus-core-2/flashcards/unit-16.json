@@ -1,0 +1,278 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-16", "title": "Unit 16.0 Installing Operating Systems", "reviewed": false },
+  "flashcards": [
+    {
+      "id": "c2-u16-f001",
+      "term": "Boot method (OS setup)",
+      "definition": "What a PC starts from to put an operating system on it: a USB or other external drive, the network, the Internet, or a partition on its own drive.",
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["16.2.3"],
+      "reference": { "source": "certmaster", "section": "16.2.3", "title": "Boot Devices" }
+    },
+    {
+      "id": "c2-u16-f002",
+      "term": "Universal Serial Bus (USB, boot method)",
+      "definition": "Starting setup from a drive in the kind of port a mouse or keyboard uses. It is more common now that fewer PCs have a disc drive.",
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["16.2.3"],
+      "reference": { "source": "certmaster", "section": "16.2.3", "title": "Boot Devices" }
+    },
+    {
+      "id": "c2-u16-f003",
+      "term": "Network (boot method)",
+      "definition": "Starting setup from a server in the building with PXE, so nobody has to bring a setup disc or USB drive to each PC.",
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["16.2.3"],
+      "reference": { "source": "certmaster", "section": "16.2.3", "title": "Boot Devices" }
+    },
+    {
+      "id": "c2-u16-f004",
+      "term": "Solid-state/flash drives (boot method)",
+      "definition": "Starting setup from storage that has no moving parts, such as a thumb drive with the Windows setup files on it.",
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["16.2.3"],
+      "reference": { "source": "certmaster", "section": "16.2.3", "title": "Boot Devices" }
+    },
+    {
+      "id": "c2-u16-f005",
+      "term": "Internet-based (boot method)",
+      "definition": "Starting setup with files that come from a web server, instead of one in the building.",
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["16.2.3"],
+      "reference": { "source": "certmaster", "section": "16.2.3", "title": "Boot Devices" }
+    },
+    {
+      "id": "c2-u16-f006",
+      "term": "External/hot-swappable drive (boot method)",
+      "definition": "Starting setup from a disk outside the case that can be connected or removed while the PC is running.",
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["16.2.3"],
+      "reference": { "source": "certmaster", "section": "16.2.3", "title": "Boot Devices" }
+    },
+    {
+      "id": "c2-u16-f007",
+      "term": "Internal hard drive (partition, boot method)",
+      "definition": "Starting from the disk inside the case. Put it first in the startup order once the OS is installed, so a forgotten USB drive is not used.",
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["16.2.3"],
+      "reference": { "source": "certmaster", "section": "16.2.3", "title": "Boot Devices" }
+    },
+    {
+      "id": "c2-u16-f008",
+      "term": "Multiboot",
+      "definition": "A PC with two or more operating systems, each on its own partition. A menu at startup lets the user pick one.",
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["16.2.3"],
+      "reference": { "source": "certmaster", "section": "16.2.3", "title": "Boot Devices" }
+    },
+    {
+      "id": "c2-u16-f009",
+      "term": "Clean install",
+      "definition": "Reformats the drive and puts a new copy of the OS on it. None of the old files, programs, settings, or malware is left.",
+      "objectives": ["1.2", "1.2.b", "1.3", "1.3.e"],
+      "units": ["16.2.1"],
+      "reference": { "source": "certmaster", "section": "16.2.1", "title": "Installation and Upgrade Considerations" }
+    },
+    {
+      "id": "c2-u16-f010",
+      "term": "Remote network installation",
+      "definition": "Puts an OS on many PCs at the same time from the company's own server, with no setup drive and no visit to each PC.",
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["16.2.2"],
+      "reference": { "source": "certmaster", "section": "16.2.2", "title": "Unattended Installations" }
+    },
+    {
+      "id": "c2-u16-f011",
+      "term": "Zero-touch deployment",
+      "definition": "A new PC sets itself up from a cloud service as soon as it goes online, with no technician.",
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["16.2.2"],
+      "reference": { "source": "certmaster", "section": "16.2.2", "title": "Unattended Installations" }
+    },
+    {
+      "id": "c2-u16-f012",
+      "term": "Recovery partition",
+      "definition": "The part of the internal drive where the PC maker keeps files that put the PC back to its factory state.",
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["16.2.5"],
+      "reference": { "source": "certmaster", "section": "16.2.5", "title": "Repair Installation" }
+    },
+    {
+      "id": "c2-u16-f013",
+      "term": "Repair installation",
+      "definition": "Puts Windows' system files on a PC again when it will not start, or runs badly and nobody can find the cause.",
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["16.2.5"],
+      "reference": { "source": "certmaster", "section": "16.2.5", "title": "Repair Installation" }
+    },
+    {
+      "id": "c2-u16-f014",
+      "term": "Third-party drivers",
+      "definition": "Software from a hardware maker, not Microsoft, that setup may need before it can see a disk or a network adapter.",
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["16.2.1"],
+      "reference": { "source": "certmaster", "section": "16.2.1", "title": "Installation and Upgrade Considerations" }
+    },
+    {
+      "id": "c2-u16-f015",
+      "term": "Partitioning",
+      "definition": "Dividing a drive into separate storage areas, in the GPT or MBR style. A new drive needs at least one area before it can be formatted.",
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["16.2.4"],
+      "reference": { "source": "certmaster", "section": "16.2.4", "title": "Disk Configuration" }
+    },
+    {
+      "id": "c2-u16-f016",
+      "term": "GUID partition table (GPT)",
+      "definition": "The newer way to divide a disk: up to 128 primary partitions in Windows and sizes over 2 TB. A PC needs UEFI to start from it.",
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["16.2.4"],
+      "reference": { "source": "certmaster", "section": "16.2.4", "title": "Disk Configuration" }
+    },
+    {
+      "id": "c2-u16-f017",
+      "term": "Master boot record (MBR)",
+      "definition": "The older way to divide a disk: four primary partitions at most, none larger than 2 TB. A PC with legacy BIOS starts from it.",
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["16.2.4"],
+      "reference": { "source": "certmaster", "section": "16.2.4", "title": "Disk Configuration" }
+    },
+    {
+      "id": "c2-u16-f018",
+      "term": "Drive format",
+      "definition": "The file system put on a partition before an OS goes on it: NTFS for Windows, APFS for macOS, or ext4 for Linux.",
+      "objectives": ["1.2", "1.2.d"],
+      "units": ["16.2.4"],
+      "reference": { "source": "certmaster", "section": "16.2.4", "title": "Disk Configuration" }
+    },
+    {
+      "id": "c2-u16-f019",
+      "term": "Backup files and user preferences",
+      "definition": "What to copy to another place before setup runs, because a clean install erases it and an upgrade can go wrong.",
+      "objectives": ["1.2", "1.2.e"],
+      "units": ["16.2.1"],
+      "reference": { "source": "certmaster", "section": "16.2.1", "title": "Installation and Upgrade Considerations" }
+    },
+    {
+      "id": "c2-u16-f020",
+      "term": "Application and driver support/backward compatibility",
+      "definition": "Checking that the programs in use now, and the software that runs each device, will work with the new OS.",
+      "objectives": ["1.2", "1.2.e"],
+      "units": ["16.2.1"],
+      "reference": { "source": "certmaster", "section": "16.2.1", "title": "Installation and Upgrade Considerations" }
+    },
+    {
+      "id": "c2-u16-f021",
+      "term": "Feature updates",
+      "definition": "Yearly Windows releases that bring new tools and a changed desktop. Each gets security fixes for a limited time, then the PC must move to a newer one.",
+      "objectives": ["1.2", "1.2.f"],
+      "units": ["16.2.1", "16.1.5"],
+      "reference": { "source": "certmaster", "section": "16.2.1", "title": "Installation and Upgrade Considerations" }
+    },
+    {
+      "id": "c2-u16-f022",
+      "term": "Home (Windows edition)",
+      "definition": "The Windows edition for personal PCs. It cannot join a domain or accept Remote Desktop connections, and it has no BitLocker or Group Policy Editor.",
+      "objectives": ["1.3", "1.3.a", "1.3.b"],
+      "units": ["16.1.2", "16.1.3"],
+      "reference": { "source": "certmaster", "section": "16.1.2", "title": "Windows Home Edition" }
+    },
+    {
+      "id": "c2-u16-f023",
+      "term": "Pro (Windows edition)",
+      "definition": "The Windows edition for small and medium businesses. It can join a domain, accept Remote Desktop connections, and use BitLocker and Group Policy Editor.",
+      "objectives": ["1.3", "1.3.a", "1.3.b"],
+      "units": ["16.1.3"],
+      "reference": { "source": "certmaster", "section": "16.1.3", "title": "Work and Education Features" }
+    },
+    {
+      "id": "c2-u16-f024",
+      "term": "Pro for Workstations (Windows edition)",
+      "definition": "The Windows edition for advanced users with high-performance PCs. It can use up to 6 TB of RAM.",
+      "objectives": ["1.3", "1.3.a"],
+      "units": ["16.1.4", "16.1.1"],
+      "reference": { "source": "certmaster", "section": "16.1.4", "title": "Windows Pro and Enterprise Editions" }
+    },
+    {
+      "id": "c2-u16-f025",
+      "term": "Enterprise (Windows edition)",
+      "definition": "The Windows edition for large organizations. It is sold only through volume licensing.",
+      "objectives": ["1.3", "1.3.a", "1.3.b"],
+      "units": ["16.1.3"],
+      "reference": { "source": "certmaster", "section": "16.1.3", "title": "Work and Education Features" }
+    },
+    {
+      "id": "c2-u16-f026",
+      "term": "N versions",
+      "definition": "Copies of Windows for Europe that leave out Microsoft's media apps, such as its video player, to follow EU rules.",
+      "objectives": ["1.3", "1.3.c"],
+      "units": ["16.1.1"],
+      "reference": { "source": "certmaster", "section": "16.1.1", "title": "Windows Versions" }
+    },
+    {
+      "id": "c2-u16-f027",
+      "term": "Desktop styles/user interface",
+      "definition": "What you see and click in Windows, such as the Start menu and taskbar. Windows 11 puts the taskbar icons in the center.",
+      "objectives": ["1.3", "1.3.d"],
+      "units": ["16.1.1"],
+      "reference": { "source": "certmaster", "section": "16.1.1", "title": "Windows Versions" }
+    },
+    {
+      "id": "c2-u16-f028",
+      "term": "Random-access memory (RAM) support limitations",
+      "definition": "The most memory that Windows can use: 4 GB if it is 32-bit. In 64-bit, Home can use 128 GB, Pro 2 TB, and Enterprise 6 TB.",
+      "objectives": ["1.3", "1.3.d"],
+      "units": ["16.1.1", "16.1.2", "16.1.4"],
+      "reference": { "source": "certmaster", "section": "16.1.1", "title": "Windows Versions" }
+    },
+    {
+      "id": "c2-u16-f029",
+      "term": "BitLocker",
+      "definition": "The Windows feature that encrypts a whole drive, so a thief cannot read a stolen laptop. Windows Home does not have it.",
+      "objectives": ["1.3", "1.3.d"],
+      "units": ["16.1.3"],
+      "reference": { "source": "certmaster", "section": "16.1.3", "title": "Work and Education Features" }
+    },
+    {
+      "id": "c2-u16-f030",
+      "term": "Upgrade path",
+      "definition": "The moves allowed from one Windows version to a newer one. The new edition must be the same or higher, but Home cannot go straight to Enterprise.",
+      "objectives": ["1.3", "1.3.e"],
+      "units": ["16.1.5"],
+      "reference": { "source": "certmaster", "section": "16.1.5", "title": "Windows Upgrade Paths and Feature Updates" }
+    },
+    {
+      "id": "c2-u16-f031",
+      "term": "In-place upgrade",
+      "definition": "Puts a newer version of the OS over the old one and keeps the user's programs, settings, and files.",
+      "objectives": ["1.2", "1.2.b", "1.3", "1.3.e"],
+      "units": ["16.2.1", "16.1.5"],
+      "reference": { "source": "certmaster", "section": "16.2.1", "title": "Installation and Upgrade Considerations" }
+    },
+    {
+      "id": "c2-u16-f032",
+      "term": "Hardware requirements (Windows 11)",
+      "definition": "What a PC needs before setup will put Windows 11 on it: a 64-bit CPU on Microsoft's list, TPM 2.0, and UEFI with Secure Boot.",
+      "objectives": ["1.3", "1.3.f"],
+      "units": ["16.1.5", "16.1.1"],
+      "reference": { "source": "certmaster", "section": "16.1.5", "title": "Windows Upgrade Paths and Feature Updates" }
+    },
+    {
+      "id": "c2-u16-f033",
+      "term": "Trusted platform module (TPM)",
+      "definition": "A security chip that keeps a PC's encryption keys safe. Windows 11 needs version 2.0 of it.",
+      "objectives": ["1.3", "1.3.f"],
+      "units": ["16.1.5"],
+      "reference": { "source": "certmaster", "section": "16.1.5", "title": "Windows Upgrade Paths and Feature Updates" }
+    },
+    {
+      "id": "c2-u16-f034",
+      "term": "Unified Extensible Firmware Interface (UEFI)",
+      "definition": "What replaced legacy BIOS. A PC needs it to start from a GPT disk, and its Secure Boot starts only trusted software.",
+      "objectives": ["1.3", "1.3.f"],
+      "units": ["16.1.5", "16.2.4"],
+      "reference": { "source": "certmaster", "section": "16.1.5", "title": "Windows Upgrade Paths and Feature Updates" }
+    }
+  ]
+}

@@ -1,0 +1,1233 @@
+{
+  "$schema": "../../../schemas/question-pack.schema.json",
+  "pack": { "id": "unit-16", "title": "Unit 16.0 Installing Operating Systems", "reviewed": false },
+  "questions": [
+    {
+      "id": "c2-u16-q001",
+      "stem": "A technician in Spain can order laptops with Windows 11 Pro or Windows 11 Pro N, and a coworker asks why Microsoft makes the N edition. Which of the following is the BEST answer?",
+      "choices": [
+        { "id": "a", "text": "European rules let buyers choose other media software" },
+        { "id": "b", "text": "European laws require stronger encryption on each drive" },
+        { "id": "c", "text": "European schools asked for an edition with fewer settings" },
+        { "id": "d", "text": "European networks need another way to join a domain" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.3", "1.3.c"],
+      "units": ["16.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.1",
+        "title": "Windows Versions",
+        "quote": "",
+        "find": "created to comply with European Union"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 16.0 Q9" }
+    },
+    {
+      "id": "c2-u16-q002",
+      "stem": "A laptop bought in France came with no app to play music or video, but the same model bought in the United States has one. Which of the following is MOST likely true of the laptop from France?",
+      "choices": [
+        { "id": "a", "text": "It has Windows Home, not Windows Pro" },
+        { "id": "b", "text": "It has no TPM 2.0 chip" },
+        { "id": "c", "text": "It has a 64-bit edition of Windows" },
+        { "id": "d", "text": "It has an N version of Windows" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.3", "1.3.c"],
+      "units": ["16.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.1",
+        "title": "Windows Versions",
+        "quote": "",
+        "find": "multimedia applications, such as Windows"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A77" }
+    },
+    {
+      "id": "c2-u16-q003",
+      "stem": "A program on a PC with an N version of Windows fails because it relies on Windows Media Player. Which of the following should a technician add?",
+      "choices": [
+        { "id": "a", "text": "The Media Feature Pack" },
+        { "id": "b", "text": "The Media Creation Tool" },
+        { "id": "c", "text": "The Windows Boot Manager" },
+        { "id": "d", "text": "The Group Policy Editor" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.3", "1.3.c"],
+      "units": ["16.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.1",
+        "title": "Windows Versions",
+        "quote": "",
+        "find": "downloading the Media Feature Pack from"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 16.0 Q22" }
+    },
+    {
+      "id": "c2-u16-q004",
+      "stem": "On a phone call, a technician needs to find out whether a user's PC runs Windows 10 or Windows 11. Which of the following would tell the technician that it is Windows 11?",
+      "choices": [
+        { "id": "a", "text": "The notification area shows the time" },
+        { "id": "b", "text": "The icons on the taskbar are in the center" },
+        { "id": "c", "text": "The Start menu opens from the taskbar" },
+        { "id": "d", "text": "The desktop uses a dark theme" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.3", "1.3.d"],
+      "units": ["16.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.1",
+        "title": "Windows Versions",
+        "quote": "",
+        "find": "taskbar and a redesigned Start menu"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 119" }
+    },
+    {
+      "id": "c2-u16-q005",
+      "stem": "The staff of a law office will move from Windows 10 to Windows 11, and a trainer has ten minutes to show them the new user interface. Which of the following should the trainer show?",
+      "choices": [
+        { "id": "a", "text": "The updates and the device drivers" },
+        { "id": "b", "text": "The printers and the shared folders" },
+        { "id": "c", "text": "The Start menu and the taskbar" },
+        { "id": "d", "text": "The passwords and the file permissions" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.3", "1.3.d"],
+      "units": ["16.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.1",
+        "title": "Windows Versions",
+        "quote": "",
+        "find": "revolves around the desktop, Start menu"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 120" }
+    },
+    {
+      "id": "c2-u16-q006",
+      "stem": "A map maker's new program needs at least 32 GB of RAM, and a technician will set up a PC to run it. Which of the following must the technician install?",
+      "choices": [
+        { "id": "a", "text": "A 64-bit edition of Windows" },
+        { "id": "b", "text": "A 32-bit edition of Windows" },
+        { "id": "c", "text": "An N version of Windows" },
+        { "id": "d", "text": "An Enterprise edition of Windows" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.3", "1.3.d"],
+      "units": ["16.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.1",
+        "title": "Windows Versions",
+        "quote": "",
+        "find": "limited to 4 GB of RAM"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 16.0 Q4" }
+    },
+    {
+      "id": "c2-u16-q007",
+      "stem": "The exhibit shows the type of Windows and the RAM in four PCs. On which of the PCs can Windows NOT use all of the RAM?",
+      "exhibit": { "type": "text", "text": "PC       OS     RAM\nCutting  32-bit 2 GB\nFront    32-bit 16 GB\nOffice   64-bit 16 GB\nShipping 64-bit 32 GB" },
+      "choices": [
+        { "id": "a", "text": "Cutting" },
+        { "id": "b", "text": "Front" },
+        { "id": "c", "text": "Office" },
+        { "id": "d", "text": "Shipping" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.3", "1.3.d"],
+      "units": ["16.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.1",
+        "title": "Windows Versions",
+        "quote": "",
+        "find": "limited to 4 GB of RAM"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C75" }
+    },
+    {
+      "id": "c2-u16-q008",
+      "stem": "The owner of an old PC with a 32-bit CPU will pay for any edition of Windows 11 that can run on it. Which of the following should a technician say?",
+      "choices": [
+        { "id": "a", "text": "Home will run, because it needs the least hardware" },
+        { "id": "b", "text": "None will run, because they are all 64-bit" },
+        { "id": "c", "text": "Enterprise will run, because it comes in 32-bit and 64-bit" },
+        { "id": "d", "text": "All will run, if the PC has 4 GB of RAM" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.3", "1.3.f"],
+      "units": ["16.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.1",
+        "title": "Windows Versions",
+        "quote": "",
+        "find": "as well as Windows 11, are"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 16.0 Q25" }
+    },
+    {
+      "id": "c2-u16-q009",
+      "stem": "A shopper asks how Windows Home compares with Windows Pro. Which of the following should a technician answer?",
+      "choices": [
+        { "id": "a", "text": "Home has fewer features than Pro and none of its own" },
+        { "id": "b", "text": "Home has the same features as Pro but needs less RAM" },
+        { "id": "c", "text": "Home has fewer features than Pro but adds domain access" },
+        { "id": "d", "text": "Home has fewer features than Pro but adds BitLocker" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.3", "1.3.a"],
+      "units": ["16.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.2",
+        "title": "Windows Home Edition",
+        "quote": "",
+        "find": "has fewer capabilities than other editions"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 92" }
+    },
+    {
+      "id": "c2-u16-q010",
+      "stem": "A PC has 256 GB of RAM, but Windows can use only half of it. Which of the following does the PC MOST likely have?",
+      "choices": [
+        { "id": "a", "text": "64-bit Windows 11 Enterprise" },
+        { "id": "b", "text": "64-bit Windows 11 Pro" },
+        { "id": "c", "text": "32-bit Windows 10 Pro" },
+        { "id": "d", "text": "64-bit Windows 11 Home" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.3", "1.3.d"],
+      "units": ["16.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.2",
+        "title": "Windows Home Edition",
+        "quote": "",
+        "find": "limited to 128 GB of RAM"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 16.0 Q16" }
+    },
+    {
+      "id": "c2-u16-q011",
+      "stem": "A salesperson must match each customer to an edition of Windows 11. Which of the following customers is the BEST match for Windows 11 Pro?",
+      "choices": [
+        { "id": "a", "text": "A family that wants one PC for games and photos" },
+        { "id": "b", "text": "A film studio that needs 5 TB of RAM in one PC" },
+        { "id": "c", "text": "A dentist who wants BitLocker on 12 office PCs" },
+        { "id": "d", "text": "A bank with 9,000 workers and a volume license" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.3", "1.3.b"],
+      "units": ["16.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.3",
+        "title": "Work and Education Features",
+        "quote": "",
+        "find": "Windows Pro: Designed for small and"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 16.0 Q2" }
+    },
+    {
+      "id": "c2-u16-q012",
+      "stem": "A company has PCs with different editions of Windows and wants to join them to its new domain. Which of the following PCs can join as they are now?",
+      "choices": [
+        { "id": "a", "text": "A PC with Windows 11 Pro" },
+        { "id": "b", "text": "A PC with Windows 11 Home" },
+        { "id": "c", "text": "A PC with Windows 11 Home N" },
+        { "id": "d", "text": "A PC with Windows 11 Enterprise" },
+        { "id": "e", "text": "A PC with Windows 10 Home" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["1.3", "1.3.d"],
+      "units": ["16.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.3",
+        "title": "Work and Education Features",
+        "quote": "",
+        "find": "These editions can join a domain"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 97" }
+    },
+    {
+      "id": "c2-u16-q013",
+      "stem": "A branch office needs a PC that staff in other cities can connect to with Remote Desktop. Which of the following editions of Windows would NOT work on that PC?",
+      "choices": [
+        { "id": "a", "text": "Windows 10 Enterprise" },
+        { "id": "b", "text": "Windows 11 Home" },
+        { "id": "c", "text": "Windows 11 Pro for Workstations" },
+        { "id": "d", "text": "Windows 11 Pro" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.3", "1.3.d"],
+      "units": ["16.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.3",
+        "title": "Work and Education Features",
+        "quote": "",
+        "find": "Windows Home only includes the RDP"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 121" }
+    },
+    {
+      "id": "c2-u16-q014",
+      "stem": "A user upgrades a laptop from Windows 11 Home to Windows 11 Pro. Which of the following tools did the laptop NOT have before the upgrade?",
+      "choices": [
+        { "id": "a", "text": "Device Manager (devmgmt.msc)" },
+        { "id": "b", "text": "Task Scheduler (taskschd.msc)" },
+        { "id": "c", "text": "Group Policy Editor (gpedit.msc)" },
+        { "id": "d", "text": "Disk Management (diskmgmt.msc)" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.3", "1.3.d"],
+      "units": ["16.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.3",
+        "title": "Work and Education Features",
+        "quote": "",
+        "find": "Not available in Windows Home"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 127" }
+    },
+    {
+      "id": "c2-u16-q015",
+      "stem": "A bank's rule says that every file on a laptop must be encrypted, even the files of Windows itself. Which of the following meets this rule?",
+      "choices": [
+        { "id": "a", "text": "Secure Boot" },
+        { "id": "b", "text": "NTFS permissions" },
+        { "id": "c", "text": "TPM 2.0" },
+        { "id": "d", "text": "BitLocker" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.3", "1.3.d"],
+      "units": ["16.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.3",
+        "title": "Work and Education Features",
+        "quote": "",
+        "find": "BitLocker: Provides disk encryption to protect"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 124" }
+    },
+    {
+      "id": "c2-u16-q016",
+      "stem": "A salesperson's laptop is stolen from a car, but the company is sure that the thief cannot read the customer files on its drive. Which of the following BEST explains why?",
+      "choices": [
+        { "id": "a", "text": "The laptop was joined to a domain" },
+        { "id": "b", "text": "Secure Boot was turned on" },
+        { "id": "c", "text": "The files were also saved on a server" },
+        { "id": "d", "text": "BitLocker was turned on" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.3", "1.3.d"],
+      "units": ["16.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.3",
+        "title": "Work and Education Features",
+        "quote": "",
+        "find": "even if a device is stolen"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 126" }
+    },
+    {
+      "id": "c2-u16-q017",
+      "stem": "A client insists that a law office encrypt the drive of each laptop with BitLocker, but one laptop runs Windows 11 Home. Which of the following is the lowest edition that would let the office do this?",
+      "choices": [
+        { "id": "a", "text": "Windows 11 Enterprise" },
+        { "id": "b", "text": "Windows 11 Pro" },
+        { "id": "c", "text": "Windows 11 Pro for Workstations" },
+        { "id": "d", "text": "Windows 11 Home N" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.3", "1.3.d"],
+      "units": ["16.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.3",
+        "title": "Work and Education Features",
+        "quote": "",
+        "find": "stolen. Not supported in"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 125" }
+    },
+    {
+      "id": "c2-u16-q018",
+      "stem": "A photographer works for a studio and has a laptop with Windows 11 Home. Which of the following can the photographer do without a change of edition?",
+      "choices": [
+        { "id": "a", "text": "Use Remote Desktop to reach a studio PC with Pro" },
+        { "id": "b", "text": "Turn on BitLocker for the laptop's drive" },
+        { "id": "c", "text": "Set rules for the laptop with Group Policy Editor" },
+        { "id": "d", "text": "Join the laptop to the studio's domain" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.3", "1.3.d"],
+      "units": ["16.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.3",
+        "title": "Work and Education Features",
+        "quote": "",
+        "find": "Windows Home only includes the RDP"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 16.0 Q13" }
+    },
+    {
+      "id": "c2-u16-q019",
+      "stem": "A weather station's new PC has memory modules (NVDIMM) that keep their data when the power goes out. Which of the following editions of Windows is made for advanced hardware like this?",
+      "choices": [
+        { "id": "a", "text": "Home" },
+        { "id": "b", "text": "Pro N" },
+        { "id": "c", "text": "Pro for Workstations" },
+        { "id": "d", "text": "Pro" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.3", "1.3.a"],
+      "units": ["16.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.4",
+        "title": "Windows Pro and Enterprise Editions",
+        "quote": "",
+        "find": "advanced hardware like persistent system RAM"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 100" }
+    },
+    {
+      "id": "c2-u16-q020",
+      "stem": "The owner of a two-person shop wants one copy of Windows 11 Enterprise for a laptop. Which of the following BEST explains why no store can sell it to the owner?",
+      "choices": [
+        { "id": "a", "text": "It is sold only through volume licenses" },
+        { "id": "b", "text": "It is sold only with a domain controller" },
+        { "id": "c", "text": "It is sold only in European countries" },
+        { "id": "d", "text": "It is sold only on brand-new PCs" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.3", "1.3.b"],
+      "units": ["16.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.4",
+        "title": "Windows Pro and Enterprise Editions",
+        "quote": "",
+        "find": "Only available via volume licensing"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 16.0 Q10" }
+    },
+    {
+      "id": "c2-u16-q021",
+      "stem": "A film studio's PC runs 64-bit Windows 11 Pro and has 3 TB of RAM installed. Which of the following is the MOST RAM that Windows can use on this PC?",
+      "choices": [
+        { "id": "a", "text": "4 GB" },
+        { "id": "b", "text": "128 GB" },
+        { "id": "c", "text": "2 TB" },
+        { "id": "d", "text": "3 TB" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.3", "1.3.d"],
+      "units": ["16.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.4",
+        "title": "Windows Pro and Enterprise Editions",
+        "quote": "",
+        "find": "Pro and Education: Up to 2"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 16.0 Q2" }
+    },
+    {
+      "id": "c2-u16-q022",
+      "stem": "A research lab's program will need 4 TB of RAM on one PC. Which of the following editions of Windows 11 should a technician install on that PC?",
+      "choices": [
+        { "id": "a", "text": "Home" },
+        { "id": "b", "text": "Pro N" },
+        { "id": "c", "text": "Pro" },
+        { "id": "d", "text": "Enterprise" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.3", "1.3.d"],
+      "units": ["16.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.4",
+        "title": "Windows Pro and Enterprise Editions",
+        "quote": "",
+        "find": "and Enterprise: Up to 6 TB"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 16.0 Q18" }
+    },
+    {
+      "id": "c2-u16-q023",
+      "stem": "A shop's PC runs Windows 10 Home, and a technician wants to upgrade it in place, in one step, to an edition that accepts Remote Desktop connections. Which of the following should the technician choose?",
+      "choices": [
+        { "id": "a", "text": "Windows 11 Enterprise" },
+        { "id": "b", "text": "Windows 11 Home N" },
+        { "id": "c", "text": "Windows 11 Home" },
+        { "id": "d", "text": "Windows 11 Pro" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.3", "1.3.e"],
+      "units": ["16.1.5", "16.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.5",
+        "title": "Windows Upgrade Paths and Feature Updates",
+        "quote": "",
+        "find": "you cannot upgrade from Home to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 96" }
+    },
+    {
+      "id": "c2-u16-q024",
+      "stem": "The PC in the exhibit cannot be upgraded to Windows 11. Which of the following is the MOST likely reason?",
+      "exhibit": { "type": "text", "text": "CPU      64-bit, 3 GHz\nRAM      16 GB\nTPM      2.0\nFIRMWARE UEFI\nWINDOWS  10 Pro" },
+      "choices": [
+        { "id": "a", "text": "Its TPM version is too old" },
+        { "id": "b", "text": "Its firmware is legacy BIOS" },
+        { "id": "c", "text": "Its CPU is not on Microsoft's list" },
+        { "id": "d", "text": "Its edition of Windows is too low" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.3", "1.3.f"],
+      "units": ["16.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.5",
+        "title": "Windows Upgrade Paths and Feature Updates",
+        "quote": "",
+        "find": "Only specific processors listed by Microsoft"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 16.0 Q8" }
+    },
+    {
+      "id": "c2-u16-q025",
+      "stem": "A company wants the encryption keys of its laptops kept where malware cannot copy them from the drive. Which of the following should each laptop have?",
+      "choices": [
+        { "id": "a", "text": "GUID Partition Table (GPT)" },
+        { "id": "b", "text": "Trusted Platform Module (TPM)" },
+        { "id": "c", "text": "Preboot execution environment (PXE)" },
+        { "id": "d", "text": "Unified Extensible Firmware Interface (UEFI)" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.3", "1.3.f"],
+      "units": ["16.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.5",
+        "title": "Windows Upgrade Paths and Feature Updates",
+        "quote": "",
+        "find": "securing cryptographic keys and authenticating the"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C32" }
+    },
+    {
+      "id": "c2-u16-q026",
+      "stem": "PC Health Check finds one problem on an old PC: it does not support Secure Boot. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The PC runs Windows 10 Home" },
+        { "id": "b", "text": "The PC has a 64-bit CPU" },
+        { "id": "c", "text": "The PC uses legacy BIOS" },
+        { "id": "d", "text": "The PC uses GPT partitioning" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.3", "1.3.f"],
+      "units": ["16.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.5",
+        "title": "Windows Upgrade Paths and Feature Updates",
+        "quote": "",
+        "find": "that replaces legacy BIOS and improves"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 16.0 Q28" }
+    },
+    {
+      "id": "c2-u16-q027",
+      "stem": "Malware replaced the program that starts Windows on a PC, so the malware was already running when Windows loaded. Which of the following is made to stop this?",
+      "choices": [
+        { "id": "a", "text": "Network boot (PXE)" },
+        { "id": "b", "text": "Multiboot" },
+        { "id": "c", "text": "Windows Boot Manager" },
+        { "id": "d", "text": "Secure Boot" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.3", "1.3.f"],
+      "units": ["16.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.1.5",
+        "title": "Windows Upgrade Paths and Feature Updates",
+        "quote": "",
+        "find": "boots only with trusted software, preventing"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 16.0 Q27" }
+    },
+    {
+      "id": "c2-u16-q028",
+      "stem": "A technician builds a PC from new parts, and its SSD is still empty. Which of the following types of installation will put Windows on it?",
+      "choices": [
+        { "id": "a", "text": "A reset with Keep my files" },
+        { "id": "b", "text": "A factory recovery" },
+        { "id": "c", "text": "An in-place upgrade" },
+        { "id": "d", "text": "A clean install" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["16.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.1",
+        "title": "Installation and Upgrade Considerations",
+        "quote": "",
+        "find": "installing the OS on a new"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 58" }
+    },
+    {
+      "id": "c2-u16-q029",
+      "stem": "During Windows setup on a server, the list of disks is empty, although the RAID controller and the disks are working. Which of the following should the technician do NEXT?",
+      "choices": [
+        { "id": "a", "text": "Restart setup from a recovery partition" },
+        { "id": "b", "text": "Load the driver from the hardware's maker" },
+        { "id": "c", "text": "Format the disks with the NTFS file system" },
+        { "id": "d", "text": "Change the disks to the MBR style" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["16.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.1",
+        "title": "Installation and Upgrade Considerations",
+        "quote": "",
+        "find": "Without the controller driver, the setup"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 16.0 Q15" }
+    },
+    {
+      "id": "c2-u16-q030",
+      "stem": "The Windows setup media has no drivers for a laptop's webcam, card reader, fingerprint reader, or Wi-Fi adapter, and the laptop has no port for a network cable. Which of these drivers is the MOST important one to have on a USB drive before a clean install?",
+      "choices": [
+        { "id": "a", "text": "The fingerprint reader's" },
+        { "id": "b", "text": "The Wi-Fi adapter's" },
+        { "id": "c", "text": "The card reader's" },
+        { "id": "d", "text": "The webcam's" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["16.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.1",
+        "title": "Installation and Upgrade Considerations",
+        "quote": "",
+        "find": "Ensure drivers for Ethernet or Wi-Fi"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 84" }
+    },
+    {
+      "id": "c2-u16-q031",
+      "stem": "Malware keeps coming back on a PC because part of it hides among the files of Windows. Which of the following BEST explains why a clean install would remove it?",
+      "choices": [
+        { "id": "a", "text": "It updates the drivers" },
+        { "id": "b", "text": "It turns on Secure Boot" },
+        { "id": "c", "text": "It reformats the disk" },
+        { "id": "d", "text": "It changes the edition of Windows" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["16.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.1",
+        "title": "Installation and Upgrade Considerations",
+        "quote": "",
+        "find": "old one by repartitioning and reformatting"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B26" }
+    },
+    {
+      "id": "c2-u16-q032",
+      "stem": "A PC holds nothing that its user wants to keep, so a technician could do a clean install or an in-place upgrade. Which of the following is the BEST reason to do the clean install?",
+      "choices": [
+        { "id": "a", "text": "It answers setup's prompts by itself" },
+        { "id": "b", "text": "It gives a more reliable result" },
+        { "id": "c", "text": "It keeps the settings of the old Windows" },
+        { "id": "d", "text": "It skips the hardware requirements" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["16.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.1",
+        "title": "Installation and Upgrade Considerations",
+        "quote": "",
+        "find": "generally considered more reliable than an"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 16.0 Q40" }
+    },
+    {
+      "id": "c2-u16-q033",
+      "stem": "A shop's PC must move to Windows 11, but its label program is no longer sold, and the only copy is the one on the PC. Which of the following is MOST likely to let the shop go on using the program?",
+      "choices": [
+        { "id": "a", "text": "An in-place upgrade" },
+        { "id": "b", "text": "Reset This PC, with Keep my files" },
+        { "id": "c", "text": "The PC maker's recovery partition" },
+        { "id": "d", "text": "A clean install" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["16.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.1",
+        "title": "Installation and Upgrade Considerations",
+        "quote": "",
+        "find": "applications, user settings, and data files"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C46" }
+    },
+    {
+      "id": "c2-u16-q034",
+      "stem": "A technician will move a PC from Windows 10 to Windows 11 and keep everything on it. Which of the following is the correct way to do this?",
+      "choices": [
+        { "id": "a", "text": "Start from the recovery partition, and restore Windows" },
+        { "id": "b", "text": "Start from a USB drive, and delete the old partition" },
+        { "id": "c", "text": "Start Windows 10, and run setup from there" },
+        { "id": "d", "text": "Start Windows 10, and reformat the disk" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["16.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.1",
+        "title": "Installation and Upgrade Considerations",
+        "quote": "",
+        "find": "running the setup from an existing"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 16.0 Harder Q39" }
+    },
+    {
+      "id": "c2-u16-q035",
+      "stem": "An in-place upgrade keeps the files on a PC, but a technician still backs them up first. Which of the following is the BEST reason?",
+      "choices": [
+        { "id": "a", "text": "The upgrade needs a backup to start" },
+        { "id": "b", "text": "The upgrade moves the files to a new partition" },
+        { "id": "c", "text": "The upgrade keeps programs but not user settings" },
+        { "id": "d", "text": "The upgrade could go wrong" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.e"],
+      "units": ["16.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.1",
+        "title": "Installation and Upgrade Considerations",
+        "quote": "",
+        "find": "in case of upgrade issues"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 59" }
+    },
+    {
+      "id": "c2-u16-q036",
+      "stem": "The owner of a laptop with Windows 10 asks a technician to upgrade it in place to Linux and keep every program and file. Which of the following should the technician answer?",
+      "choices": [
+        { "id": "a", "text": "Linux takes a clean install, so nothing is kept" },
+        { "id": "b", "text": "Linux keeps the files, but not the programs" },
+        { "id": "c", "text": "Linux keeps everything if Windows is Pro" },
+        { "id": "d", "text": "Linux keeps everything if the PC has UEFI" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.3", "1.3.e"],
+      "units": ["16.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.1",
+        "title": "Installation and Upgrade Considerations",
+        "quote": "",
+        "find": "only upgrade within the same type"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 16.0 Q41" }
+    },
+    {
+      "id": "c2-u16-q037",
+      "stem": "A school district will put Windows 11 and the same programs on 80 laptops, and nobody has time to answer setup's prompts at each one. Which of the following types of installation fit this job?",
+      "choices": [
+        { "id": "a", "text": "Multiboot installation" },
+        { "id": "b", "text": "Image deployment" },
+        { "id": "c", "text": "Remote network installation" },
+        { "id": "d", "text": "Repair installation" },
+        { "id": "e", "text": "Attended installation" }
+      ],
+      "answer": ["b", "c"],
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["16.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.2",
+        "title": "Unattended Installations",
+        "quote": "",
+        "find": "simultaneously without physical access, ensuring consistency"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 66" }
+    },
+    {
+      "id": "c2-u16-q038",
+      "stem": "A clinic wants each new laptop to get its settings and programs from a cloud service the first time it goes online, with no technician at the desk. Which of the following should the clinic use?",
+      "choices": [
+        { "id": "a", "text": "Zero-touch deployment" },
+        { "id": "b", "text": "An attended installation" },
+        { "id": "c", "text": "An in-place upgrade" },
+        { "id": "d", "text": "A network boot (PXE)" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["16.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.2",
+        "title": "Unattended Installations",
+        "quote": "",
+        "find": "as soon as the device connects"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 68" }
+    },
+    {
+      "id": "c2-u16-q039",
+      "stem": "A travel agency has PCs in 12 cities, and its only technician must put a new version of Windows on all of them without leaving the main office. Which of the following should the technician use?",
+      "choices": [
+        { "id": "a", "text": "Remote network installation" },
+        { "id": "b", "text": "Multiboot installation" },
+        { "id": "c", "text": "Attended installation" },
+        { "id": "d", "text": "Repair installation" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["16.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.2",
+        "title": "Unattended Installations",
+        "quote": "",
+        "find": "to install or update multiple machines"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A80" }
+    },
+    {
+      "id": "c2-u16-q040",
+      "stem": "A salesperson turns on a new laptop at home, but the company's zero-touch deployment does not put any programs on it. Which of the following should a technician ask FIRST?",
+      "choices": [
+        { "id": "a", "text": "Is the laptop in the same workgroup as the others?" },
+        { "id": "b", "text": "Is the laptop connected to the Internet?" },
+        { "id": "c", "text": "Is a USB drive with Windows setup plugged in?" },
+        { "id": "d", "text": "Is the network first in the boot order?" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["16.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.2",
+        "title": "Unattended Installations",
+        "quote": "",
+        "find": "configurations and applications as soon as"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B58" }
+    },
+    {
+      "id": "c2-u16-q041",
+      "stem": "On each of 50 PCs, Windows setup stops several times until a technician picks the language, the time zone, and other settings. Which of the following would let setup run on its own?",
+      "choices": [
+        { "id": "a", "text": "A recovery partition" },
+        { "id": "b", "text": "A compatibility list" },
+        { "id": "c", "text": "A boot loader" },
+        { "id": "d", "text": "An answer file" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["16.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.2",
+        "title": "Unattended Installations",
+        "quote": "",
+        "find": "known as an answer file in"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 16.0 Q48" }
+    },
+    {
+      "id": "c2-u16-q042",
+      "stem": "A technician plugs in a USB drive with Windows setup, but the PC still starts the old Windows from its SSD. Based on the firmware settings shown, which of the following should the technician do?",
+      "exhibit": { "type": "text", "text": "CD-ROM boot        Off\nUSB storage boot   Off\nNetwork (PXE) boot On\n\nBOOT ORDER\n1 USB storage\n2 Internal SSD\n3 Network (PXE)" },
+      "choices": [
+        { "id": "a", "text": "Move USB storage to the top of the order" },
+        { "id": "b", "text": "Turn on CD-ROM boot" },
+        { "id": "c", "text": "Turn on USB storage boot" },
+        { "id": "d", "text": "Move the SSD to the top of the order" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["16.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.3",
+        "title": "Boot Devices",
+        "quote": "",
+        "find": "correct boot device is enabled and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 48" }
+    },
+    {
+      "id": "c2-u16-q043",
+      "stem": "A technician wants 30 new PCs to start setup from a server in the same building, with no disc or USB drive at any PC. Which of the following must the PCs support?",
+      "choices": [
+        { "id": "a", "text": "Preboot execution environment (PXE)" },
+        { "id": "b", "text": "Remote Desktop Protocol (RDP)" },
+        { "id": "c", "text": "Secure Boot" },
+        { "id": "d", "text": "Hot-swappable drives" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["16.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.3",
+        "title": "Boot Devices",
+        "quote": "",
+        "find": "Most computers support this via preboot"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 16.0 Q11" }
+    },
+    {
+      "id": "c2-u16-q044",
+      "stem": "A PC supports PXE and is set to start from the network, but it never finds the server with the setup files. Which of the following should the technician check FIRST?",
+      "choices": [
+        { "id": "a", "text": "The Remote Desktop settings" },
+        { "id": "b", "text": "The DHCP settings" },
+        { "id": "c", "text": "The boot order" },
+        { "id": "d", "text": "The answer file" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["16.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.3",
+        "title": "Boot Devices",
+        "quote": "",
+        "find": "DHCP (Dynamic Host Configuration Protocol) server"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 67" }
+    },
+    {
+      "id": "c2-u16-q045",
+      "stem": "On a library's public PCs, a technician puts the internal drive first in the boot order, turns off the other boot devices, and sets a password for the firmware settings. Which of the following will this prevent?",
+      "choices": [
+        { "id": "a", "text": "A visitor seeing the last visitor's files" },
+        { "id": "b", "text": "A visitor saving files on the internal drive" },
+        { "id": "c", "text": "A visitor opening a blocked website" },
+        { "id": "d", "text": "A visitor installing another operating system" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["16.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.3",
+        "title": "Boot Devices",
+        "quote": "",
+        "find": "also secures the system against unauthorized"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 53" }
+    },
+    {
+      "id": "c2-u16-q046",
+      "stem": "The exhibit shows a technician's plan for a multiboot PC. Which of the following changes should the technician make?",
+      "exhibit": { "type": "text", "text": "1 Make two partitions\n2 Install Linux\n3 Install Windows 11\n4 Pick one at startup" },
+      "choices": [
+        { "id": "a", "text": "Skip step 1, and use one partition" },
+        { "id": "b", "text": "Make step 3 an in-place upgrade" },
+        { "id": "c", "text": "Do step 3 before step 2" },
+        { "id": "d", "text": "Do step 1 after step 3" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["16.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.3",
+        "title": "Boot Devices",
+        "quote": "",
+        "find": "install Windows first as it overwrites"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 56" }
+    },
+    {
+      "id": "c2-u16-q047",
+      "stem": "A technician needs a PC to start from a USB drive before its internal drive. Where should the technician make this change?",
+      "choices": [
+        { "id": "a", "text": "In Disk Management" },
+        { "id": "b", "text": "In the PC's firmware settings" },
+        { "id": "c", "text": "In Group Policy Editor (gpedit.msc)" },
+        { "id": "d", "text": "In the Media Creation Tool" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["16.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.3",
+        "title": "Boot Devices",
+        "quote": "",
+        "find": "Accessing the computer's firmware setup"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 16.0 Harder Q53" }
+    },
+    {
+      "id": "c2-u16-q048",
+      "stem": "A PC has a multiboot installation of Windows and Linux, and its user is working in Windows. Which of the following must the user do to run a program that is installed only in Linux?",
+      "choices": [
+        { "id": "a", "text": "Open the program from the Windows Start menu" },
+        { "id": "b", "text": "Copy the program to a partition that both can read" },
+        { "id": "c", "text": "Sign out of Windows, and sign in to Linux" },
+        { "id": "d", "text": "Restart the PC, and pick Linux from the menu" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["16.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.3",
+        "title": "Boot Devices",
+        "quote": "",
+        "find": "to select which OS to boot"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B43" }
+    },
+    {
+      "id": "c2-u16-q049",
+      "stem": "Disk Management shows seven primary partitions on one disk. Which of the following must be true of the disk?",
+      "choices": [
+        { "id": "a", "text": "It uses the MBR partition style" },
+        { "id": "b", "text": "It is larger than 2 TB" },
+        { "id": "c", "text": "It uses the GPT partition style" },
+        { "id": "d", "text": "It has NTFS on every partition" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["16.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.4",
+        "title": "Disk Configuration",
+        "quote": "",
+        "find": "supporting more than four primary partitions"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 79" }
+    },
+    {
+      "id": "c2-u16-q050",
+      "stem": "A technician moves a working system disk from a new PC to an old PC that has only legacy BIOS, and the old PC finds nothing to start from. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "The disk uses MBR partitioning" },
+        { "id": "b", "text": "The disk is formatted with NTFS" },
+        { "id": "c", "text": "The disk has a recovery partition" },
+        { "id": "d", "text": "The disk uses GPT partitioning" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["16.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.4",
+        "title": "Disk Configuration",
+        "quote": "",
+        "find": "GPT requires the UEFI boot method"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 16.0 Q13" }
+    },
+    {
+      "id": "c2-u16-q051",
+      "stem": "Each disk in the exhibit will have a single partition that fills it. Which of the disks could use master boot record (MBR) partitioning?",
+      "exhibit": { "type": "text", "text": "DISK   SIZE\nEast   4 TB\nNorth  3 TB\nSouth  1 TB\nWest   8 TB" },
+      "choices": [
+        { "id": "a", "text": "East" },
+        { "id": "b", "text": "North" },
+        { "id": "c", "text": "South" },
+        { "id": "d", "text": "West" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["16.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.4",
+        "title": "Disk Configuration",
+        "quote": "",
+        "find": "in Windows) and larger partitions (over"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 76" }
+    },
+    {
+      "id": "c2-u16-q052",
+      "stem": "A 4 TB disk uses MBR, and a technician wants all of it to be one large drive, E:, for video files. Which of the following must the technician change FIRST?",
+      "choices": [
+        { "id": "a", "text": "The Windows edition" },
+        { "id": "b", "text": "The partition style" },
+        { "id": "c", "text": "The file system" },
+        { "id": "d", "text": "The boot order" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["16.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.4",
+        "title": "Disk Configuration",
+        "quote": "",
+        "find": "in Windows) and larger partitions (over"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 78" }
+    },
+    {
+      "id": "c2-u16-q053",
+      "stem": "A PC with legacy BIOS must keep its MBR disk, and its user needs six separate storage areas on that disk. Which of the following should a technician create?",
+      "choices": [
+        { "id": "a", "text": "One partition in the GPT style" },
+        { "id": "b", "text": "Two active partitions" },
+        { "id": "c", "text": "Three primary partitions" },
+        { "id": "d", "text": "Six primary partitions" },
+        { "id": "e", "text": "One extended partition with three logical drives" }
+      ],
+      "answer": ["c", "e"],
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["16.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.4",
+        "title": "Disk Configuration",
+        "quote": "",
+        "find": "one partition can be extended into"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 75" }
+    },
+    {
+      "id": "c2-u16-q054",
+      "stem": "An MBR disk has three primary partitions, and a technician wants the PC to start from the second one. Which of the following should the technician do to that partition?",
+      "choices": [
+        { "id": "a", "text": "Extend it into logical drives" },
+        { "id": "b", "text": "Mark it as active" },
+        { "id": "c", "text": "Give it the letter C:" },
+        { "id": "d", "text": "Format it with FAT32" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["16.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.4",
+        "title": "Disk Configuration",
+        "quote": "",
+        "find": "can be marked as active and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 54" }
+    },
+    {
+      "id": "c2-u16-q055",
+      "stem": "The exhibit shows the partition style and the number of primary partitions on four disks, and every disk has free space. On which of them can a technician NOT create one more primary partition?",
+      "exhibit": { "type": "text", "text": "DISK   STYLE  PRIMARY\nData   GPT    6\nLab    MBR    3\nMain   MBR    4\nVideo  GPT    4" },
+      "choices": [
+        { "id": "a", "text": "Data" },
+        { "id": "b", "text": "Lab" },
+        { "id": "c", "text": "Main" },
+        { "id": "d", "text": "Video" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["16.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.4",
+        "title": "Disk Configuration",
+        "quote": "",
+        "find": "allowing up to four primary partitions"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A41" }
+    },
+    {
+      "id": "c2-u16-q056",
+      "stem": "A technician adds a second SSD to a PC, and Windows detects it, but nobody can save a file on it yet. Which of the following does the SSD still need?",
+      "choices": [
+        { "id": "a", "text": "A formatted partition" },
+        { "id": "b", "text": "A recovery partition" },
+        { "id": "c", "text": "A place in the boot order" },
+        { "id": "d", "text": "A boot loader" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.d"],
+      "units": ["16.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.4",
+        "title": "Disk Configuration",
+        "quote": "",
+        "find": "require partitioning and formatting before use"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 82" }
+    },
+    {
+      "id": "c2-u16-q057",
+      "stem": "Windows no longer starts on a laptop, and its owner has no setup media but wants the laptop as it was when it was new. Which of the following should a technician use?",
+      "choices": [
+        { "id": "a", "text": "The recovery partition from its maker" },
+        { "id": "b", "text": "A quality update from Microsoft" },
+        { "id": "c", "text": "An in-place upgrade from the old version" },
+        { "id": "d", "text": "An answer file for Windows setup" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["16.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.5",
+        "title": "Repair Installation",
+        "quote": "",
+        "find": "created by OEMs on the internal"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 72" }
+    },
+    {
+      "id": "c2-u16-q058",
+      "stem": "A used PC goes to a new employee, who should find Windows just as it would be on a new PC. Which of the following should a technician use?",
+      "choices": [
+        { "id": "a", "text": "Reset This PC, with Remove everything" },
+        { "id": "b", "text": "A quality update from Windows Update" },
+        { "id": "c", "text": "An in-place upgrade to a higher edition" },
+        { "id": "d", "text": "Reset This PC, with Keep my files" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["16.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "16.2.5",
+        "title": "Repair Installation",
+        "quote": "",
+        "find": "A full reset deletes the OS"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 16.0 Q71" }
+    }
+  ]
+}

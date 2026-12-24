@@ -366,8 +366,8 @@
       "id": "c2-u11-f046",
       "term": "NTFS (New Technology File System)",
       "definition": "The filesystem that Windows must be installed on, with file permissions, encryption (EFS), journaling, and snapshots.",
-      "objectives": ["1.1", "1.1.c"],
-      "units": ["11.3.4"],
+      "objectives": ["1.1", "1.1.c", "1.2", "1.2.d"],
+      "units": ["11.3.4", "16.2.4"],
       "reference": { "source": "certmaster", "section": "11.3.4", "title": "Windows File System Types" }
     },
     {
@@ -382,8 +382,8 @@
       "id": "c2-u11-f048",
       "term": "FAT32 (File Allocation Table 32)",
       "definition": "An older filesystem for removable drives and memory cards shared by many OSs. It cannot hold a file of 4 GB or more.",
-      "objectives": ["1.1", "1.1.c"],
-      "units": ["11.3.4"],
+      "objectives": ["1.1", "1.1.c", "1.2", "1.2.d"],
+      "units": ["11.3.4", "16.2.3"],
       "reference": { "source": "certmaster", "section": "11.3.4", "title": "Windows File System Types" }
     },
     {
@@ -398,8 +398,8 @@
       "id": "c2-u11-f050",
       "term": "ext4 (Fourth extended filesystem)",
       "definition": "The filesystem that most Linux distributions use to format their internal drives. It supports journaling.",
-      "objectives": ["1.1", "1.1.c"],
-      "units": ["11.3.5"],
+      "objectives": ["1.1", "1.1.c", "1.2", "1.2.d"],
+      "units": ["11.3.5", "16.2.4"],
       "reference": { "source": "certmaster", "section": "11.3.5", "title": "Linux and macOS File System Types" }
     },
     {
@@ -414,16 +414,16 @@
       "id": "c2-u11-f052",
       "term": "APFS (Apple File System)",
       "definition": "The proprietary filesystem that Mac desktops and laptops use, with snapshots, permissions, and encryption.",
-      "objectives": ["1.1", "1.1.c"],
-      "units": ["11.3.5"],
+      "objectives": ["1.1", "1.1.c", "1.2", "1.2.d"],
+      "units": ["11.3.5", "16.2.4"],
       "reference": { "source": "certmaster", "section": "11.3.5", "title": "Linux and macOS File System Types" }
     },
     {
       "id": "c2-u11-f053",
       "term": "Hardware compatibility",
       "definition": "Whether a computer's CPU, memory, and device drivers will work with an OS. Check it before you upgrade or replace the OS.",
-      "objectives": ["1.1", "1.1.e"],
-      "units": ["11.3.6"],
+      "objectives": ["1.1", "1.1.e", "1.2", "1.2.e"],
+      "units": ["11.3.6", "16.2.1"],
       "reference": { "source": "certmaster", "section": "11.3.6", "title": "OS Compatibility Issues" }
     },
     {
@@ -454,16 +454,16 @@
       "id": "c2-u11-f057",
       "term": "Vendor life cycle",
       "definition": "The phases of support a developer sets for a product: public beta, regular patches, critical patches only, and EOL.",
-      "objectives": ["1.1", "1.1.d"],
-      "units": ["11.3.7"],
+      "objectives": ["1.1", "1.1.d", "1.2", "1.2.f"],
+      "units": ["11.3.7", "16.2.1"],
       "reference": { "source": "certmaster", "section": "11.3.7", "title": "Vendor Life-cycle Limitations" }
     },
     {
       "id": "c2-u11-f058",
       "term": "EOL (end-of-life)",
       "definition": "The phase when a developer stops supporting a product. It gets no more security updates, so using it is a critical vulnerability.",
-      "objectives": ["1.1", "1.1.d"],
-      "units": ["11.3.7"],
+      "objectives": ["1.1", "1.1.d", "1.2", "1.2.f"],
+      "units": ["11.3.7", "16.1.5"],
       "reference": { "source": "certmaster", "section": "11.3.7", "title": "Vendor Life-cycle Limitations" }
     }
   ]
