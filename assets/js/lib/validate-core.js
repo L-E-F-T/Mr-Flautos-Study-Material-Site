@@ -24,6 +24,8 @@ const ITEM_STATUSES = ['draft', 'published'];
 const ORIGIN_KINDS = ['original', 'certmaster-variation', 'messer-variation', 'practice-exam-variation', 'teacher', 'other'];
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const PRIVATE_DIR = /(^|\/)private\//;
+// Where tools/encrypt-exact.mjs puts the plain exact-wording packs for a check (its STAND_IN).
+const EXACT_DIR = /(^|\/)private\/exact\//;
 const ID = /^[A-Za-z0-9][A-Za-z0-9._-]*$/;
 
 function wordCount(text) {
@@ -604,7 +606,8 @@ function checkCommandLine(env) {
     if (!sourceUsers.has(key)) sourceUsers.set(key, []);
     sourceUsers.get(key).push({ item, label });
   };
-  for (const q of questions) if (isPlainObject(q.origin)) useSource(q.origin.basedOn, q, q.id);
+  // A locked exact-wording question is CertMaster's own item, so it uses up no source.
+  for (const q of questions) if (isPlainObject(q.origin) && !EXACT_DIR.test(q._pack)) useSource(q.origin.basedOn, q, q.id);
   for (const command of commands) if (isPlainObject(command.origin)) useSource(command.origin.basedOn, command, command.id || '(no id)');
 
   // What the matcher knows about the whole exam (a command the tool asks elsewhere is Wrong command).
