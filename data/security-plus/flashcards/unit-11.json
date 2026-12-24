@@ -5,7 +5,7 @@
     {
       "id": "s-u11-f001",
       "term": "Implementation of secure protocols",
-      "definition": "Putting encrypted protocols in place through a formal process that assesses risks, reviews policies, and compares security features to decide each protocol, port, and transport method, documenting the results for audits.",
+      "definition": "Setting up encrypted communication through a formal process that assesses risks and picks each protocol, port, and transport method.",
       "objectives": ["4.5", "4.5.e"],
       "units": ["11.1.1"],
       "reference": { "source": "certmaster", "section": "11.1.1", "title": "Secure Protocols" }
@@ -13,7 +13,7 @@
     {
       "id": "s-u11-f002",
       "term": "Protocol selection",
-      "definition": "Choosing what carries each kind of data, such as HTTPS, SSH, or SFTP for sensitive data, by first weighing the data's type and sensitivity, then balancing security, maintainability, performance, and cost.",
+      "definition": "Choosing what carries each kind of data, such as HTTPS or SFTP for sensitive data, by first weighing the data's type and sensitivity.",
       "objectives": ["4.5", "4.5.e"],
       "units": ["11.1.1"],
       "reference": { "source": "certmaster", "section": "11.1.1", "title": "Secure Protocols" }
@@ -21,7 +21,7 @@
     {
       "id": "s-u11-f003",
       "term": "Port selection",
-      "definition": "Assigning the TCP number each service runs on, normally the standard one tied to its protocol, such as 443 for HTTPS; changing a default can obscure the service but may complicate configuration and cause accessibility issues.",
+      "definition": "Assigning the TCP or UDP number each service runs on, normally its standard one, such as 443 for HTTPS; changing it may cause access problems.",
       "objectives": ["4.5", "4.5.e"],
       "units": ["11.1.1"],
       "reference": { "source": "certmaster", "section": "11.1.1", "title": "Secure Protocols" }
@@ -29,7 +29,7 @@
     {
       "id": "s-u11-f004",
       "term": "Transport method",
-      "definition": "The choice between the two principal ways data travels: connection-oriented TCP for reliability, ordering, and error-checking, or connectionless UDP for speed in real-time applications like video streaming and gaming.",
+      "definition": "The choice between the two main ways data travels: connection-oriented TCP for reliability or connectionless UDP for real-time speed.",
       "objectives": ["4.5", "4.5.e"],
       "units": ["11.1.1"],
       "reference": { "source": "certmaster", "section": "11.1.1", "title": "Secure Protocols" }
@@ -37,7 +37,7 @@
     {
       "id": "s-u11-f005",
       "term": "TCP (Transmission Control Protocol)",
-      "definition": "The connection-oriented transport method, providing reliability, ordering, and error-checking, which suits applications that need high reliability.",
+      "definition": "The connection-oriented transport method, which provides reliability, ordering, and error-checking.",
       "objectives": ["4.5", "4.5.e"],
       "units": ["11.1.1"],
       "reference": { "source": "certmaster", "section": "11.1.1", "title": "Secure Protocols" }
@@ -45,7 +45,7 @@
     {
       "id": "s-u11-f006",
       "term": "UDP (User Datagram Protocol)",
-      "definition": "The connectionless transport method, faster than TCP, which suits real-time applications like video streaming, telephony, and gaming, where losing an occasional packet matters less.",
+      "definition": "The connectionless transport method, faster than TCP, which suits real-time uses like phone calls, video streaming, and gaming.",
       "objectives": ["4.5", "4.5.e"],
       "units": ["11.1.1"],
       "reference": { "source": "certmaster", "section": "11.1.1", "title": "Secure Protocols" }
@@ -53,7 +53,7 @@
     {
       "id": "s-u11-f007",
       "term": "Insecure protocols",
-      "definition": "Older network standards, such as HTTP and Telnet, that send data in clear text, so anyone who captures the packets can read it, login credentials included; they should be used only when specifically justified.",
+      "definition": "Older network standards, such as HTTP and Telnet, that send data in clear text, so anyone who captures the packets can read it.",
       "objectives": ["4.5", "4.5.e"],
       "units": ["11.1.1"],
       "reference": { "source": "certmaster", "section": "11.1.1", "title": "Secure Protocols" }
@@ -77,15 +77,15 @@
     {
       "id": "s-u11-f010",
       "term": "TLS (Transport Layer Security)",
-      "definition": "The standard adopted from SSL that secures HTTP and other application protocols, or serves as a VPN, using a server certificate signed by a trusted CA; only its versions, not SSL's, are safe to use.",
+      "definition": "The standard that replaced SSL: it encrypts HTTP, other protocols, and VPNs with the help of a server certificate; versions before 1.2 are deprecated.",
       "objectives": ["4.5", "4.5.e"],
-      "units": ["11.1.2"],
+      "units": ["11.1.2", "5.3.2"],
       "reference": { "source": "certmaster", "section": "11.1.2", "title": "Transport Layer Security" }
     },
     {
       "id": "s-u11-f011",
       "term": "SFTP (Secure File Transfer Protocol)",
-      "definition": "Moves files securely by sending the login, commands, and data through a link encrypted with SSH on TCP port 22, safe from eavesdropping and on-path attacks.",
+      "definition": "Moves files by sending the login, commands, and data through a link encrypted with SSH on TCP port 22.",
       "objectives": ["4.5", "4.5.e"],
       "units": ["11.1.5"],
       "reference": { "source": "certmaster", "section": "11.1.5", "title": "File Transfer Services" }
@@ -93,7 +93,7 @@
     {
       "id": "s-u11-f012",
       "term": "FTPS (File Transfer Protocol Secure)",
-      "definition": "Moves files securely by negotiating an SSL/TLS tunnel before any commands are exchanged, using secure port 990; since it is tricky to set up through firewalls, the explicit TLS mode (FTPES) is usually preferred.",
+      "definition": "Moves files through an SSL/TLS tunnel that is set up before any commands are exchanged, using port 990.",
       "objectives": ["4.5", "4.5.e"],
       "units": ["11.1.5"],
       "reference": { "source": "certmaster", "section": "11.1.5", "title": "File Transfer Services" }
@@ -101,7 +101,7 @@
     {
       "id": "s-u11-f013",
       "term": "LDAPS (Lightweight Directory Access Protocol Secure)",
-      "definition": "Protects directory logins, which the basic directory protocol sends in plaintext, by having the server use its digital certificate to set up a secure tunnel for the credential exchange; port 636.",
+      "definition": "Protects sign-ins to the server that lists a network's users and computers, using a digital certificate to set up a secure tunnel; port 636.",
       "objectives": ["4.5", "4.5.e"],
       "units": ["11.1.3"],
       "reference": { "source": "certmaster", "section": "11.1.3", "title": "Secure Directory Services" }
@@ -109,7 +109,7 @@
     {
       "id": "s-u11-f014",
       "term": "SNMP v3 (Simple Network Management Protocol version 3)",
-      "definition": "The version of the management and monitoring framework for network devices to use whenever possible, since it supports encryption and strong user-based authentication, giving agents usernames and permissions in place of plaintext community names.",
+      "definition": "The encrypted way to monitor switches, routers, and servers; it uses usernames and permissions instead of plaintext community names.",
       "objectives": ["4.5", "4.5.e"],
       "units": ["11.1.4"],
       "reference": { "source": "certmaster", "section": "11.1.4", "title": "Simple Network Management Protocol Security" }
@@ -117,7 +117,7 @@
     {
       "id": "s-u11-f015",
       "term": "SMTPS (Simple Mail Transfer Protocol Secure)",
-      "definition": "Secures mail sent between systems by setting up TLS before any mail commands are exchanged (implicit TLS), unlike the more widely used STARTTLS command, which upgrades an existing unsecure connection.",
+      "definition": "Sends email between systems with TLS set up before any commands are exchanged, unlike STARTTLS, which upgrades an open connection.",
       "objectives": ["4.5", "4.5.e"],
       "units": ["11.1.6"],
       "reference": { "source": "certmaster", "section": "11.1.6", "title": "Email Services" }
@@ -133,7 +133,7 @@
     {
       "id": "s-u11-f017",
       "term": "IMAPS (Internet Message Access Protocol Secure)",
-      "definition": "Lets email clients manage messages and folders on the server through an SSL/TLS tunnel, with several clients able to use one mailbox at once; TCP port 993 by default.",
+      "definition": "Lets several email clients manage one mailbox and its folders on the server at once through an SSL/TLS tunnel; TCP port 993 by default.",
       "objectives": ["4.5", "4.5.e"],
       "units": ["11.1.6"],
       "reference": { "source": "certmaster", "section": "11.1.6", "title": "Email Services" }
@@ -141,7 +141,7 @@
     {
       "id": "s-u11-f018",
       "term": "DNSSEC (DNS Security Extensions)",
-      "definition": "Protects name lookups against spoofing and poisoning by having a zone's authoritative server sign its records with a private key, so other servers can verify each response with its public key.",
+      "definition": "Protects name lookups against spoofing and poisoning: the zone's server signs its records so that other servers can verify each response.",
       "objectives": ["4.5", "4.5.e"],
       "units": ["11.1.9"],
       "reference": { "source": "certmaster", "section": "11.1.9", "title": "DNS Filtering" }
@@ -149,7 +149,7 @@
     {
       "id": "s-u11-f019",
       "term": "DNS (Domain Name System) filtering",
-      "definition": "Blocks or allows websites by controlling which names resolve into IP addresses, checking each lookup against a database of malicious or unapproved domains, so it protects every device on the network, IoT included.",
+      "definition": "Blocks malicious or unapproved websites for every device on the network by refusing to look up their IP addresses.",
       "objectives": ["4.5", "4.5.f"],
       "units": ["11.1.9"],
       "reference": { "source": "certmaster", "section": "11.1.9", "title": "DNS Filtering" }
@@ -157,7 +157,7 @@
     {
       "id": "s-u11-f020",
       "term": "Email security",
-      "definition": "Protecting messages with SPF, DKIM, and DMARC, which verify they are authentic and unaltered, and with a gateway that screens them, so attackers find it much harder to impersonate trusted domains in phishing and spam.",
+      "definition": "Protecting messages with SPF, DKIM, and DMARC, which verify that they are authentic, and with a gateway that screens out threats.",
       "objectives": ["4.5", "4.5.g"],
       "units": ["11.1.7"],
       "reference": { "source": "certmaster", "section": "11.1.7", "title": "Email Security" }
@@ -165,7 +165,7 @@
     {
       "id": "s-u11-f021",
       "term": "Sender Policy Framework (SPF)",
-      "definition": "Detects forged sender addresses: the receiving server checks that the sending IP address is on the list of authorized sending IP addresses published in DNS for the sender's domain.",
+      "definition": "Spots forged email addresses: the receiving server checks that the message came from an IP address on the domain's authorized list in DNS.",
       "objectives": ["4.5", "4.5.g"],
       "units": ["11.1.7"],
       "reference": { "source": "certmaster", "section": "11.1.7", "title": "Email Security" }
@@ -173,7 +173,7 @@
     {
       "id": "s-u11-f022",
       "term": "DomainKeys Identified Mail (DKIM)",
-      "definition": "Lets the sender sign messages with a digital signature, which the receiving server checks against a record in the sender's DNS to verify the signature and the message's integrity.",
+      "definition": "Adds a digital signature to each message, which the receiving server checks with the sender's DNS record to verify it was not altered.",
       "objectives": ["4.5", "4.5.g"],
       "units": ["11.1.7"],
       "reference": { "source": "certmaster", "section": "11.1.7", "title": "Email Security" }
@@ -181,7 +181,7 @@
     {
       "id": "s-u11-f023",
       "term": "Domain-based Message Authentication Reporting and Conformance (DMARC)",
-      "definition": "Uses the results of SPF and DKIM checks to set rules for handling messages, such as quarantining, moving to spam, rejecting, or tagging them, and reports to the domain owner which systems send email on its behalf.",
+      "definition": "Uses SPF and DKIM results to set rules for handling mail, such as quarantining it, and shows a company which systems send in its name.",
       "objectives": ["4.5", "4.5.g"],
       "units": ["11.1.7"],
       "reference": { "source": "certmaster", "section": "11.1.7", "title": "Email Security" }
@@ -189,7 +189,7 @@
     {
       "id": "s-u11-f024",
       "term": "Gateway (email gateway)",
-      "definition": "The control point for all incoming and outgoing messages, scanning each with anti-spam filters, antivirus, and threat detection to remove threats before they reach inboxes, and enforcing rules on content and attachments.",
+      "definition": "The control point that scans all incoming and outgoing messages to remove spam, phishing, and malware before they reach inboxes.",
       "objectives": ["4.5", "4.5.g"],
       "units": ["11.1.7"],
       "reference": { "source": "certmaster", "section": "11.1.7", "title": "Email Security" }
@@ -197,15 +197,15 @@
     {
       "id": "s-u11-f025",
       "term": "DLP (data loss prevention)",
-      "definition": "Technology that stops unauthorized sharing of sensitive information by scanning emails and attachments for data types its policies define, such as credit card numbers, then blocking the email, alerting the sender or administrator, or encrypting it.",
+      "definition": "Technology that scans email, chat, databases, and removable drives for sensitive data its policies define, then blocks it or sends an alert.",
       "objectives": ["4.5", "4.5.i"],
-      "units": ["11.1.8"],
+      "units": ["11.1.8", "16.1.9"],
       "reference": { "source": "certmaster", "section": "11.1.8", "title": "Email Data Loss Prevention" }
     },
     {
       "id": "s-u11-f026",
       "term": "Input validation",
-      "definition": "Checking the untrusted data an application receives, with allowlisting, blocklisting, data type and range checks, regular expressions, or encoding, so specially crafted data cannot carry injection attacks such as SQL injection or XSS.",
+      "definition": "Checking the untrusted data an application receives, such as with allowlists, blocklists, or range checks, to stop injection attacks.",
       "objectives": ["4.1", "4.1.f"],
       "units": ["11.2.1"],
       "reference": { "source": "certmaster", "section": "11.2.1", "title": "Secure Coding Techniques" }
@@ -213,7 +213,7 @@
     {
       "id": "s-u11-f027",
       "term": "Secure cookies",
-      "definition": "Protecting the small pieces of data a browser stores for a website with attributes that send them only over HTTPS, hide them from client-side scripts, and limit when they are sent, to stop session hijacking and cross-site attacks.",
+      "definition": "Protecting the data a browser stores for a site by sending it only over HTTPS and hiding it from scripts, to stop session hijacking.",
       "objectives": ["4.1", "4.1.f"],
       "units": ["11.2.1"],
       "reference": { "source": "certmaster", "section": "11.2.1", "title": "Secure Coding Techniques" }
@@ -221,7 +221,7 @@
     {
       "id": "s-u11-f028",
       "term": "Code signing",
-      "definition": "Adding a digital signature to software, made with the signer's private key and backed by a trusted CA's certificate, to prove who published it and that it is unaltered, though not that it is safe or bug-free.",
+      "definition": "Using a publisher's private key and CA certificate to prove who released software and that it is unaltered, not that it is safe.",
       "objectives": ["4.1", "4.1.f"],
       "units": ["11.2.1"],
       "reference": { "source": "certmaster", "section": "11.2.1", "title": "Secure Coding Techniques" }
@@ -229,7 +229,7 @@
     {
       "id": "s-u11-f029",
       "term": "Sandboxing",
-      "definition": "Isolating running programs from each other and from the system they run on, with highly restrictive access, so malicious or faulty software stays contained; analysts also use it to safely run, or detonate, suspected malware.",
+      "definition": "Isolating running programs from each other and the system so harm stays contained; it lets analysts safely run, or detonate, malware.",
       "objectives": ["4.1", "4.1.g"],
       "units": ["11.2.3"],
       "reference": { "source": "certmaster", "section": "11.2.3", "title": "Software Sandboxing" }
@@ -237,7 +237,7 @@
     {
       "id": "s-u11-f030",
       "term": "Cloud infrastructure (hardening targets)",
-      "definition": "The platform a service provider must secure under the shared responsibility model, hardened to shrink its attack surface with least privilege, encryption in transit and at rest, audits and continuous monitoring, and vulnerability assessments and penetration testing.",
+      "definition": "The platform a provider secures under the shared responsibility model, using least privilege, audits, and encryption in transit and at rest.",
       "objectives": ["4.1", "4.1.b"],
       "units": ["11.2.2"],
       "reference": { "source": "certmaster", "section": "11.2.2", "title": "Application Protections" }

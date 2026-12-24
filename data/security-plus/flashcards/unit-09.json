@@ -5,7 +5,7 @@
     {
       "id": "s-u09-f001",
       "term": "Secure baselines",
-      "definition": "A collection of standard configurations and settings for areas such as network devices, software, patching, access controls, logging, and encryption, with consistent, centralized rules that improve security, manageability, and efficiency.",
+      "definition": "A collection of standard settings for network devices, software, and more that creates consistent, central rules for protecting them.",
       "objectives": ["4.1", "4.1.a"],
       "units": ["9.1.1", "10.1.1"],
       "reference": { "source": "certmaster", "section": "9.1.1", "title": "Benchmarks and Secure Configuration Guides" }
@@ -21,7 +21,7 @@
     {
       "id": "s-u09-f003",
       "term": "Deploy (secure baselines)",
-      "definition": "The step of pushing the baseline's settings out to many diverse systems, automated with configuration management tools so every system gets the same configuration.",
+      "definition": "The step of pushing the baseline's settings out to many different systems, which configuration management tools can automate.",
       "objectives": ["4.1", "4.1.a"],
       "units": ["9.1.1"],
       "reference": { "source": "certmaster", "section": "9.1.1", "title": "Benchmarks and Secure Configuration Guides" }
@@ -37,7 +37,7 @@
     {
       "id": "s-u09-f005",
       "term": "Hardening",
-      "definition": "Improving a device's security by changing its default configuration, often by following a published secure baseline, because defaults with well-documented credentials, simple passwords, and insecure protocols attract attackers.",
+      "definition": "Making a device or system more secure by changing its default settings, often by following a published secure baseline.",
       "objectives": ["4.1", "4.1.b"],
       "units": ["9.1.1", "10.1.1"],
       "reference": { "source": "certmaster", "section": "9.1.1", "title": "Benchmarks and Secure Configuration Guides" }
@@ -45,7 +45,7 @@
     {
       "id": "s-u09-f006",
       "term": "Switches (hardening targets)",
-      "definition": "Network devices hardened from the list they share with routers (changing default credentials, SSH or HTTPS instead of Telnet or HTTP, ACLs), plus port security to limit which devices can connect to each of their ports.",
+      "definition": "Network devices hardened like routers, such as with SSH instead of Telnet, plus port security to limit which devices can connect.",
       "objectives": ["4.1", "4.1.b"],
       "units": ["9.1.1"],
       "reference": { "source": "certmaster", "section": "9.1.1", "title": "Benchmarks and Secure Configuration Guides" }
@@ -53,7 +53,7 @@
     {
       "id": "s-u09-f007",
       "term": "Routers (hardening targets)",
-      "definition": "Network devices hardened from the list they share with switches: change default credentials, turn off unneeded services like Telnet and HTTP, manage them over SSH or HTTPS, and limit who can reach them with ACLs.",
+      "definition": "Network devices hardened much like switches: change default credentials, disable unneeded services, and limit access with ACLs.",
       "objectives": ["4.1", "4.1.b"],
       "units": ["9.1.1"],
       "reference": { "source": "certmaster", "section": "9.1.1", "title": "Benchmarks and Secure Configuration Guides" }
@@ -61,7 +61,7 @@
     {
       "id": "s-u09-f008",
       "term": "Servers (hardening targets)",
-      "definition": "Systems kept in racks or datacenters whose hardening adds regular patches, least privilege, antivirus, and firewalls and an IDS to the steps they share with switches and routers.",
+      "definition": "Systems kept in racks or datacenters, hardened with regular patches, least privilege, antivirus, firewalls, and an IDS.",
       "objectives": ["4.1", "4.1.b"],
       "units": ["9.1.1"],
       "reference": { "source": "certmaster", "section": "9.1.1", "title": "Benchmarks and Secure Configuration Guides" }
@@ -69,7 +69,7 @@
     {
       "id": "s-u09-f009",
       "term": "Installation considerations (wireless network installation considerations)",
-      "definition": "The factors that keep authorized Wi-Fi access points available, such as where each one is placed and which channel it uses, because patchy coverage leaves the network open to rogue and evil twin attacks.",
+      "definition": "The factors that keep authorized Wi-Fi access points available, such as where each one is placed and which channel it uses.",
       "objectives": ["4.1", "4.1.c"],
       "units": ["9.1.2"],
       "reference": { "source": "certmaster", "section": "9.1.2", "title": "Wireless Network Installation Considerations" }
@@ -77,7 +77,7 @@
     {
       "id": "s-u09-f010",
       "term": "Site surveys",
-      "definition": "Measuring signal strength and channel usage across the area to cover, starting from a map with interference sources marked, as a laptop or mobile device running Wi-Fi analyzer software records readings at regular points.",
+      "definition": "Measuring Wi-Fi signal strength and channel usage at regular points across the area to cover, using analyzer software.",
       "objectives": ["4.1", "4.1.c"],
       "units": ["9.1.2"],
       "reference": { "source": "certmaster", "section": "9.1.2", "title": "Wireless Network Installation Considerations" }
@@ -85,7 +85,7 @@
     {
       "id": "s-u09-f011",
       "term": "Heat maps",
-      "definition": "A color-coded picture built from site survey readings that shows where the signal is strong or weak and how channels overlap, used to adjust power, change channels, or add or move access points.",
+      "definition": "A color-coded picture built from site survey readings that shows where the Wi-Fi signal is strong or weak and how channels overlap.",
       "objectives": ["4.1", "4.1.c"],
       "units": ["9.1.2"],
       "reference": { "source": "certmaster", "section": "9.1.2", "title": "Wireless Network Installation Considerations" }
@@ -93,7 +93,7 @@
     {
       "id": "s-u09-f012",
       "term": "Wireless security settings",
-      "definition": "What a Wi-Fi network is configured with to protect it: a standard such as WPA2 or WPA3, which determines the encryption, how the key is made, and how devices authenticate when they join.",
+      "definition": "What protects a Wi-Fi network: a standard such as WPA2 or WPA3, which decides the encryption, how keys are made, and how devices authenticate.",
       "objectives": ["4.1", "4.1.e"],
       "units": ["9.1.3"],
       "reference": { "source": "certmaster", "section": "9.1.3", "title": "Wireless Encryption" }
@@ -101,7 +101,7 @@
     {
       "id": "s-u09-f013",
       "term": "Wi-Fi Protected Access 3 (WPA3)",
-      "definition": "The wireless security standard that uses SAE in place of the pre-shared key exchange and the higher-performance AES GCM in place of AES CCMP.",
+      "definition": "The wireless security standard that replaces the pre-shared key exchange with SAE, and AES CCMP with the higher-performing AES GCM.",
       "objectives": ["4.1", "4.1.e"],
       "units": ["9.1.3"],
       "reference": { "source": "certmaster", "section": "9.1.3", "title": "Wireless Encryption" }
@@ -117,7 +117,7 @@
     {
       "id": "s-u09-f015",
       "term": "Cryptographic protocols (wireless encryption)",
-      "definition": "The ciphers a Wi-Fi security standard supports so that no one in range can read the traffic, from RC4 in WEP and WPA to AES with CCMP in WPA2 and AES with GCM in WPA3.",
+      "definition": "The ciphers that hide Wi-Fi traffic from anyone in range: RC4 in WEP and WPA, AES with CCMP in WPA2, and AES with GCM in WPA3.",
       "objectives": ["4.1", "4.1.e"],
       "units": ["9.1.3"],
       "reference": { "source": "certmaster", "section": "9.1.3", "title": "Wireless Encryption" }
@@ -125,7 +125,7 @@
     {
       "id": "s-u09-f016",
       "term": "Authentication protocols (Wi-Fi authentication methods)",
-      "definition": "The ways a Wi-Fi network confirms only valid users join, in three types: personal (a passphrase, with PSK or SAE), open, and enterprise (each user's own credentials, through 802.1X).",
+      "definition": "The ways a Wi-Fi network checks who joins: personal (one shared passphrase), open, or enterprise (each user's own credentials).",
       "objectives": ["4.1", "4.1.e"],
       "units": ["9.1.4"],
       "reference": { "source": "certmaster", "section": "9.1.4", "title": "Wi-Fi Authentication Methods" }
@@ -149,23 +149,23 @@
     {
       "id": "s-u09-f019",
       "term": "802.1X (port-based network access control)",
-      "definition": "The enterprise-mode framework that lets a device onto the network only after it authenticates, with each user's own credentials checked by a server such as RADIUS instead of a shared passphrase.",
+      "definition": "The standard that opens a wired or enterprise Wi-Fi connection only after a server such as RADIUS checks the user's or device's own credentials.",
       "objectives": ["4.1", "4.1.e"],
-      "units": ["9.1.4"],
+      "units": ["9.1.4", "5.1.7"],
       "reference": { "source": "certmaster", "section": "9.1.4", "title": "Wi-Fi Authentication Methods" }
     },
     {
       "id": "s-u09-f020",
       "term": "Extensible Authentication Protocol (EAP)",
-      "definition": "A protocol with many types, each defining a specific way to check credentials, used with 802.1X and RADIUS in enterprise Wi-Fi.",
+      "definition": "A framework with many methods, each a different way to check credentials, used with 802.1X and RADIUS on wired networks and enterprise Wi-Fi.",
       "objectives": ["4.1", "4.1.e"],
-      "units": ["9.1.4"],
+      "units": ["9.1.4", "5.1.7"],
       "reference": { "source": "certmaster", "section": "9.1.4", "title": "Wi-Fi Authentication Methods" }
     },
     {
       "id": "s-u09-f021",
       "term": "Extensible Authentication Protocol-Transport Layer Security (EAP-TLS)",
-      "definition": "The enterprise Wi-Fi method that uses certificates on both the client and the server, so each side proves its identity to the other (mutual authentication).",
+      "definition": "The enterprise Wi-Fi sign-in method with certificates on both the client and the server, so each side proves its identity to the other.",
       "objectives": ["4.1", "4.1.e"],
       "units": ["9.1.4"],
       "reference": { "source": "certmaster", "section": "9.1.4", "title": "Wi-Fi Authentication Methods" }
@@ -173,7 +173,7 @@
     {
       "id": "s-u09-f022",
       "term": "Monitoring",
-      "definition": "Turning on logging on switches, routers, and servers and keeping watch on it, to help spot issues such as repeated login failures and configuration changes.",
+      "definition": "Watching hardened devices and their logs to help spot issues such as repeated login failures and changes to approved settings.",
       "objectives": ["4.1", "4.1.h"],
       "units": ["9.1.1", "10.1.4"],
       "reference": { "source": "certmaster", "section": "9.1.1", "title": "Benchmarks and Secure Configuration Guides" }
@@ -181,7 +181,7 @@
     {
       "id": "s-u09-f023",
       "term": "Firewall",
-      "definition": "A security system designed to protect a network's perimeter by stopping unauthorized access to or from it. It typically gives both network-level and application-level control over inbound and outbound traffic.",
+      "definition": "A system that guards a network's perimeter, stopping unauthorized access in or out, typically at the network and application levels.",
       "objectives": ["4.5", "4.5.a"],
       "units": ["9.2.1"],
       "reference": { "source": "certmaster", "section": "9.2.1", "title": "Access Control Lists" }
@@ -189,7 +189,7 @@
     {
       "id": "s-u09-f024",
       "term": "Rules (firewall rules)",
-      "definition": "Entries telling a firewall to allow or block inbound or outbound traffic by address, port, protocol, or even an application's traffic pattern, read top to bottom and typically ending in an implicit deny.",
+      "definition": "Entries that tell a firewall which addresses, ports, or protocols to allow or block, read top to bottom and usually ending in an implicit deny.",
       "objectives": ["4.5", "4.5.a"],
       "units": ["9.2.1"],
       "reference": { "source": "certmaster", "section": "9.2.1", "title": "Access Control Lists" }
@@ -197,7 +197,7 @@
     {
       "id": "s-u09-f025",
       "term": "Access lists (access control lists, ACLs)",
-      "definition": "A list of rules that permit or deny access. On a router, switch, or firewall, it filters traffic at an interface by source and destination IP address, port number, and protocol; on a file system, each file and folder has its own ACL.",
+      "definition": "Entries that permit or deny traffic by address, port, and protocol on a router or switch, or users and groups on a file or folder.",
       "objectives": ["4.5", "4.5.a"],
       "units": ["9.2.1", "10.1.4"],
       "reference": { "source": "certmaster", "section": "9.2.1", "title": "Access Control Lists" }
@@ -205,7 +205,7 @@
     {
       "id": "s-u09-f026",
       "term": "Ports/protocols",
-      "definition": "Allowing or denying traffic by the TCP or UDP number a service runs on, such as letting only 80 and 443 (HTTP and HTTPS) reach a web server, or keeping FTP and SSH out when they are not needed.",
+      "definition": "Allowing or denying traffic by the TCP or UDP number of a service, such as letting only 80 and 443 (HTTP and HTTPS) reach a web server.",
       "objectives": ["4.5", "4.5.a"],
       "units": ["9.2.1", "10.1.5"],
       "reference": { "source": "certmaster", "section": "9.2.1", "title": "Access Control Lists" }
@@ -213,7 +213,7 @@
     {
       "id": "s-u09-f027",
       "term": "Screened subnets (perimeter networks)",
-      "definition": "A neutral zone that holds public-facing servers, such as web and email, apart from the internal network, to limit the damage if those servers are compromised.",
+      "definition": "A neutral zone that keeps public-facing servers, such as web and email, apart from the internal network to limit the damage of a breach.",
       "objectives": ["4.5", "4.5.a"],
       "units": ["9.2.1"],
       "reference": { "source": "certmaster", "section": "9.2.1", "title": "Access Control Lists" }
@@ -221,7 +221,7 @@
     {
       "id": "s-u09-f028",
       "term": "Intrusion detection system (IDS)",
-      "definition": "A passive system that inspects traffic for potential threats, using predefined rules or unusual behavior, and alerts administrators without blocking anything, so false positives do not disrupt legitimate traffic.",
+      "definition": "A passive system that inspects traffic for threats, using set rules or unusual behavior, and alerts administrators but blocks nothing.",
       "objectives": ["4.5", "4.5.b"],
       "units": ["9.2.2", "5.2.6"],
       "reference": { "source": "certmaster", "section": "9.2.2", "title": "Intrusion Detection and Prevention Systems" }
@@ -229,7 +229,7 @@
     {
       "id": "s-u09-f029",
       "term": "Intrusion prevention system (IPS)",
-      "definition": "A proactive system that spots threats in traffic and acts on them by blocking the offending source, dropping malicious packets, or resetting connections, which can stop damage at once but may block legitimate traffic on a false positive.",
+      "definition": "A proactive system that spots threats in traffic and acts on them by blocking the source, dropping packets, or resetting connections.",
       "objectives": ["4.5", "4.5.b"],
       "units": ["9.2.2", "5.2.6"],
       "reference": { "source": "certmaster", "section": "9.2.2", "title": "Intrusion Detection and Prevention Systems" }
@@ -237,7 +237,7 @@
     {
       "id": "s-u09-f030",
       "term": "Signatures (signature-based detection, pattern-matching)",
-      "definition": "An IDS method in which the engine is loaded with a database of known attacks and raises an incident when traffic fits one of them; the database needs regular updates for the latest threats.",
+      "definition": "An IDS method that raises an incident when traffic fits one of the known attacks in its database, which needs regular updates.",
       "objectives": ["4.5", "4.5.b"],
       "units": ["9.2.3"],
       "reference": { "source": "certmaster", "section": "9.2.3", "title": "IDS and IPS Detection Methods" }
@@ -245,7 +245,7 @@
     {
       "id": "s-u09-f031",
       "term": "Trends (trend analysis)",
-      "definition": "Tracking IDS and IPS events and alerts over time to spot patterns, such as a rise in alerts for one attack, and to find frequent false positives that can be tuned down so analysts can focus on more important alerts.",
+      "definition": "Tracking IDS and IPS events over time to spot patterns, such as a rise in alerts for one attack, and false positives to tune down.",
       "objectives": ["4.5", "4.5.b"],
       "units": ["9.2.3"],
       "reference": { "source": "certmaster", "section": "9.2.3", "title": "IDS and IPS Detection Methods" }
@@ -253,7 +253,7 @@
     {
       "id": "s-u09-f032",
       "term": "Web filter (content filtering)",
-      "definition": "A control that analyzes browsing traffic, often in real time, and stops users from reaching malicious or inappropriate sites by URL, IP address, category, or keyword. Set too strict, it overblocks useful sites; too loose, it underblocks harmful ones.",
+      "definition": "A control that keeps users from reaching malicious or inappropriate sites, checking traffic by URL, IP address, category, or keyword.",
       "objectives": ["4.5", "4.5.c"],
       "units": ["9.2.4"],
       "reference": { "source": "certmaster", "section": "9.2.4", "title": "Web Filtering" }
@@ -261,7 +261,7 @@
     {
       "id": "s-u09-f033",
       "term": "Agent-based (agent-based web filtering)",
-      "definition": "Software installed on each desktop, laptop, and mobile device that gets browsing policies from a management server and applies them on the device itself, so they still work off the corporate network, such as at home.",
+      "definition": "Software on each device that gets browsing policies from a management server and applies them locally, even off the corporate network.",
       "objectives": ["4.5", "4.5.c"],
       "units": ["9.2.4"],
       "reference": { "source": "certmaster", "section": "9.2.4", "title": "Web Filtering" }
@@ -269,7 +269,7 @@
     {
       "id": "s-u09-f034",
       "term": "Centralized proxy (centralized proxy server)",
-      "definition": "An intermediary server that an organization routes its Internet traffic through, so it can permit or deny each web request by policy, log activity, anonymize requests, and cache content.",
+      "definition": "An intermediary server that Internet traffic is routed through, so an organization can permit or deny web requests and log activity.",
       "objectives": ["4.5", "4.5.c"],
       "units": ["9.2.4"],
       "reference": { "source": "certmaster", "section": "9.2.4", "title": "Web Filtering" }
@@ -277,7 +277,7 @@
     {
       "id": "s-u09-f035",
       "term": "Universal Resource Locator (URL) scanning",
-      "definition": "A proxy technique that examines the web address each user requests and stops specific addresses known to host malicious content, be inappropriate, or break the usage policy.",
+      "definition": "A proxy technique that checks the web addresses users request and stops specific ones known to be malicious or against policy.",
       "objectives": ["4.5", "4.5.c"],
       "units": ["9.2.4"],
       "reference": { "source": "certmaster", "section": "9.2.4", "title": "Web Filtering" }
@@ -285,7 +285,7 @@
     {
       "id": "s-u09-f036",
       "term": "Content categorization",
-      "definition": "A proxy technique that classifies websites into groups, such as social networking, gambling, adult, and webmail, so rules can allow or deny a whole group at once.",
+      "definition": "A proxy technique that sorts websites into groups, such as gambling or webmail, so one rule can allow or deny a whole group.",
       "objectives": ["4.5", "4.5.c"],
       "units": ["9.2.4"],
       "reference": { "source": "certmaster", "section": "9.2.4", "title": "Web Filtering" }
@@ -293,7 +293,7 @@
     {
       "id": "s-u09-f037",
       "term": "Reputation (reputation-based filtering)",
-      "definition": "A proxy technique that uses continually updated databases scoring websites on their observed behavior and history, so sites known for malware, phishing, or spam get a poor score and can be stopped automatically.",
+      "definition": "A proxy technique that can stop sites known for malware or spam, using databases that score each site on its behavior and history.",
       "objectives": ["4.5", "4.5.c"],
       "units": ["9.2.4"],
       "reference": { "source": "certmaster", "section": "9.2.4", "title": "Web Filtering" }
@@ -301,7 +301,7 @@
     {
       "id": "s-u09-f038",
       "term": "Network access control (NAC)",
-      "definition": "A system that authenticates users and devices and also checks that each meets security policy, such as its operating system version, patch level, and antivirus status, before it may connect, and can quarantine one that does not.",
+      "definition": "A system that lets a device connect only if it meets security policy, such as current patches and antivirus, and can quarantine one that fails.",
       "objectives": ["4.5", "4.5.j"],
       "units": ["9.1.5"],
       "reference": { "source": "certmaster", "section": "9.1.5", "title": "Network Access Control" }
@@ -309,7 +309,7 @@
     {
       "id": "s-u09-f039",
       "term": "User behavior analytics (user and entity behavior analytics, UEBA)",
-      "definition": "Machine-learning products that learn a baseline of normal activity for each user and entity and flag anomalies, such as insider threats, using indicators from many intrusion detection and log sources, often integrated with a SIEM.",
+      "definition": "Machine-learning products that set a baseline of each person's normal activity and flag anomalies that may signal an insider threat.",
       "objectives": ["4.5", "4.5.l"],
       "units": ["9.2.3", "10.1.3"],
       "reference": { "source": "certmaster", "section": "9.2.3", "title": "IDS and IPS Detection Methods" }
