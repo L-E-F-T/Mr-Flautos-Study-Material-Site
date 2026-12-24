@@ -1,0 +1,2143 @@
+{
+  "$schema": "../../../schemas/question-pack.schema.json",
+  "pack": { "id": "unit-15", "title": "Unit 15.0 Securing Windows", "reviewed": false },
+  "questions": [
+    {
+      "id": "c2-u15-q001",
+      "stem": "A clinic has strong locks, a tall fence, and a yearly security class for its staff, but an inspector says that it has no logical controls. Which of the following would give the clinic one?",
+      "choices": [
+        { "id": "a", "text": "A firewall on the office network" },
+        { "id": "b", "text": "A plan for responding to incidents" },
+        { "id": "c", "text": "A steel door on the records room" },
+        { "id": "d", "text": "A manager who checks that rules are followed" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.1",
+        "title": "Logical Security Controls",
+        "quote": "",
+        "find": "antivirus software, and firewalls"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 15.0 Q4" }
+    },
+    {
+      "id": "c2-u15-q002",
+      "stem": "Nobody at a city's offices can say who has an account, which files each person may open, or when an account should be closed. Which of the following should the city set up to bring all of this under control?",
+      "choices": [
+        { "id": "a", "text": "User Account Control (UAC)" },
+        { "id": "b", "text": "Identity and access management (IAM)" },
+        { "id": "c", "text": "Single sign-on (SSO)" },
+        { "id": "d", "text": "Privileged access management (PAM)" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.1",
+        "title": "Logical Security Controls",
+        "quote": "",
+        "find": "framework ensures that only authorized users"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 816" }
+    },
+    {
+      "id": "c2-u15-q003",
+      "stem": "A cashier signs in to a store's app with the right password, but the app refuses to let the cashier change a price. Which of the following BEST describes what happened?",
+      "choices": [
+        { "id": "a", "text": "The cashier was neither authenticated nor authorized for the change" },
+        { "id": "b", "text": "The cashier is authorized for the change but was not authenticated" },
+        { "id": "c", "text": "The cashier was both authenticated and authorized for the change" },
+        { "id": "d", "text": "The cashier was authenticated but is not authorized for the change" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.1",
+        "title": "Logical Security Controls",
+        "quote": "",
+        "find": "determines what resources and actions a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 779" }
+    },
+    {
+      "id": "c2-u15-q004",
+      "stem": "A trainee must find a place where a company already uses an access control list (ACL). Which of the following is the BEST example?",
+      "choices": [
+        { "id": "a", "text": "A folder that managers can change and clerks can only read" },
+        { "id": "b", "text": "A sign-in page that asks for a password and then a code" },
+        { "id": "c", "text": "A PC that asks for approval before a program is installed" },
+        { "id": "d", "text": "An employee who signs in once and then opens six apps" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.1",
+        "title": "Logical Security Controls",
+        "quote": "",
+        "find": "usually implemented as an access control"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 15.0 Q3" }
+    },
+    {
+      "id": "c2-u15-q005",
+      "stem": "A clerk moves from a hotel's payroll office to its front desk. If the hotel follows the principle of least privilege, what should a technician do with the clerk's access?",
+      "choices": [
+        { "id": "a", "text": "Keep the payroll access and add the front desk access" },
+        { "id": "b", "text": "Remove the payroll access and add the front desk access" },
+        { "id": "c", "text": "Keep the payroll access and add nothing" },
+        { "id": "d", "text": "Remove the payroll access and add nothing" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.1",
+        "title": "Logical Security Controls",
+        "quote": "",
+        "find": "minimum possible access necessary to perform"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 784" }
+    },
+    {
+      "id": "c2-u15-q006",
+      "stem": "A company applies the principle of least privilege to every account, and the next day its help desk gets three times as many calls. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "Some users lost access that their jobs need" },
+        { "id": "b", "text": "Some users were put in the Administrators group" },
+        { "id": "c", "text": "All users now need two kinds of proof to sign in" },
+        { "id": "d", "text": "All users can now open every department's files" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.1",
+        "title": "Logical Security Controls",
+        "quote": "",
+        "find": "generating too many support requests from"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 782" }
+    },
+    {
+      "id": "c2-u15-q007",
+      "stem": "A track club's new timekeeper has to type the times of each race into the files of the Results folder on the club's server. If the club follows the principle of least privilege, which of the following should the timekeeper's account be able to do?",
+      "choices": [
+        { "id": "a", "text": "Open and change every file on the server" },
+        { "id": "b", "text": "Open the files in Results, but change none of them" },
+        { "id": "c", "text": "Open and change the files in Results only" },
+        { "id": "d", "text": "Open every file, but change only those in Results" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.1",
+        "title": "Logical Security Controls",
+        "quote": "",
+        "find": "should be granted the minimum possible"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C43" }
+    },
+    {
+      "id": "c2-u15-q008",
+      "stem": "A network firewall has an access control list (ACL) that lets only four PCs reach a pharmacy's ordering server. One of those PCs is replaced, and the new one is refused, so which of the following should a technician add to the list?",
+      "choices": [
+        { "id": "a", "text": "The new PC's user accounts" },
+        { "id": "b", "text": "The new PC's IP address" },
+        { "id": "c", "text": "The new PC's workgroup" },
+        { "id": "d", "text": "The new PC's shared folders" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.1",
+        "title": "Logical Security Controls",
+        "quote": "",
+        "find": "identified by MAC address, IP address"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 15.0 Harder Q50" }
+    },
+    {
+      "id": "c2-u15-q009",
+      "stem": "At an administrative command prompt, a technician types net user desk1 Kite42Lamp /add. Which of the following will this command do?",
+      "choices": [
+        { "id": "a", "text": "Put the desk1 account in the Administrators group" },
+        { "id": "b", "text": "Show the properties of the desk1 account" },
+        { "id": "c", "text": "Give the desk1 account a new password" },
+        { "id": "d", "text": "Create an account named desk1" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.e"],
+      "units": ["15.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.6",
+        "title": "User and Group Accounts",
+        "quote": "",
+        "find": "Add a new user account and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 288" }
+    },
+    {
+      "id": "c2-u15-q010",
+      "stem": "A user named Jo Lopez cannot sign in, and a technician wants to read the properties of the account, jlopez, before changing anything. Which of the following should the technician type at an administrative command prompt?",
+      "choices": [
+        { "id": "a", "text": "net localgroup Administrators jlopez /add" },
+        { "id": "b", "text": "net user jlopez" },
+        { "id": "c", "text": "net user jlopez /active:no" },
+        { "id": "d", "text": "net user jlopez /logonpasswordchg:yes" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.e"],
+      "units": ["15.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.6",
+        "title": "User and Group Accounts",
+        "quote": "",
+        "find": "Show the properties of the dmartin"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 15.0 Q8" }
+    },
+    {
+      "id": "c2-u15-q011",
+      "stem": "A company must keep the local account of a former manager, kday, on a PC for its records, but nobody may sign in with it anymore. Which of the following should a technician type after net user kday to make this change?",
+      "choices": [
+        { "id": "a", "text": "/add" },
+        { "id": "b", "text": "/fullname:Closed" },
+        { "id": "c", "text": "/logonpasswordchg:yes" },
+        { "id": "d", "text": "/active:no" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.e"],
+      "units": ["15.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.6",
+        "title": "User and Group Accounts",
+        "quote": "",
+        "find": "net user dmartin /active:no"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 15.0 Q31" }
+    },
+    {
+      "id": "c2-u15-q012",
+      "stem": "A nurse signs in to a clinic's front desk PC with a local account, but the same name and password are refused on the PC in the lab. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "The account is a standard account" },
+        { "id": "b", "text": "The account exists only on the front desk PC" },
+        { "id": "c", "text": "The account has no PIN on the lab PC" },
+        { "id": "d", "text": "The account is still signed in at the front desk" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.c"],
+      "units": ["15.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.6",
+        "title": "User and Group Accounts",
+        "quote": "",
+        "find": "cannot be used to log on"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 837" }
+    },
+    {
+      "id": "c2-u15-q013",
+      "stem": "A user of a shared PC keeps tax forms in a personal folder. Which of the PC's other users is MOST likely able to open the forms anyway?",
+      "choices": [
+        { "id": "a", "text": "One who has a standard account" },
+        { "id": "b", "text": "One who has a Microsoft account" },
+        { "id": "c", "text": "One who is in the Administrators group" },
+        { "id": "d", "text": "One who is in the Guests group" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.c"],
+      "units": ["15.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.6",
+        "title": "User and Group Accounts",
+        "quote": "",
+        "find": "very high access to all files"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 843" }
+    },
+    {
+      "id": "c2-u15-q014",
+      "stem": "A shop owner puts six cashiers in the Administrators group of the shop's PC so that they can print receipts and run the checkout program. Which of the following is the BEST advice for the owner?",
+      "choices": [
+        { "id": "a", "text": "Keep them there, because only that group can print" },
+        { "id": "b", "text": "Keep them there, because only that group can run desktop programs" },
+        { "id": "c", "text": "Move them to the Users group, and turn on the Guest account for printing" },
+        { "id": "d", "text": "Move them to the Users group, which can do both jobs" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.c"],
+      "units": ["15.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.6",
+        "title": "User and Group Accounts",
+        "quote": "",
+        "find": "store apps, and use printers"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 835" }
+    },
+    {
+      "id": "c2-u15-q015",
+      "stem": "While cleaning up the accounts on a Windows 11 PC, a technician finds a group named Power Users with nobody in it. Which of the following BEST explains why Windows has this group?",
+      "choices": [
+        { "id": "a", "text": "It holds the first account made during setup" },
+        { "id": "b", "text": "It is there to support legacy applications" },
+        { "id": "c", "text": "It lets people share files without passwords" },
+        { "id": "d", "text": "It gives each new standard account its rights" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.c"],
+      "units": ["15.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.6",
+        "title": "User and Group Accounts",
+        "quote": "",
+        "find": "present to support legacy applications"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 847" }
+    },
+    {
+      "id": "c2-u15-q016",
+      "stem": "The exhibit shows the week of a contractor who needs administrator rights to repair a company's server. If the company uses just-in-time (JIT) access, when should the contractor have these rights?",
+      "exhibit": { "type": "text", "text": "Mon 8 AM Hired\nTue 1 PM Repair starts\nTue 4 PM Repair ends\nFri 5 PM Contract ends" },
+      "choices": [
+        { "id": "a", "text": "Monday 8 AM to Tuesday 4 PM" },
+        { "id": "b", "text": "Monday 8 AM to Friday 5 PM" },
+        { "id": "c", "text": "Tuesday 1 PM to Tuesday 4 PM" },
+        { "id": "d", "text": "Tuesday 1 PM to Friday 5 PM" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.7",
+        "title": "User Account Control",
+        "quote": "",
+        "find": "users are granted access to resources"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A35" }
+    },
+    {
+      "id": "c2-u15-q017",
+      "stem": "A company's new privileged access management (PAM) system can take in only a few accounts this month. Which of the following accounts should come FIRST?",
+      "choices": [
+        { "id": "a", "text": "Those that can change every server's settings" },
+        { "id": "b", "text": "Those that the newest employees use" },
+        { "id": "c", "text": "Those that have the oldest passwords" },
+        { "id": "d", "text": "Those that people use on business trips" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.7",
+        "title": "User Account Control",
+        "quote": "",
+        "find": "securing, controlling, and monitoring access to"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 15.0 Q36" }
+    },
+    {
+      "id": "c2-u15-q018",
+      "stem": "A technician finds the built-in account named Administrator turned off on every new PC. Which of the following is the BEST reason to leave it off?",
+      "choices": [
+        { "id": "a", "text": "It can change only the settings of its own profile" },
+        { "id": "b", "text": "It is an old kind of account, kept only for legacy programs" },
+        { "id": "c", "text": "It syncs its settings to other PCs through an online portal" },
+        { "id": "d", "text": "It is not protected by User Account Control (UAC)" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.c"],
+      "units": ["15.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.7",
+        "title": "User Account Control",
+        "quote": "",
+        "find": "is not subject to UAC and"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 15.0 Q28" }
+    },
+    {
+      "id": "c2-u15-q019",
+      "stem": "A user whose account is in the Administrators group opens an email attachment, and a script in it tries to run with administrator rights. Which of the following will User Account Control (UAC) do?",
+      "choices": [
+        { "id": "a", "text": "Delete the script from the PC" },
+        { "id": "b", "text": "Let the script run and record it in a log" },
+        { "id": "c", "text": "Move the account to the Users group" },
+        { "id": "d", "text": "Ask the user to approve it" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.g"],
+      "units": ["15.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.7",
+        "title": "User Account Control",
+        "quote": "",
+        "find": "explicitly consent to performing a privileged"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 842" }
+    },
+    {
+      "id": "c2-u15-q020",
+      "stem": "A user with a standard account sees a small shield icon on one of the buttons in Control Panel. Which of the following does the icon say about the button's task?",
+      "choices": [
+        { "id": "a", "text": "It needs administrator rights" },
+        { "id": "b", "text": "It was scanned for malware" },
+        { "id": "c", "text": "It is turned off on this PC" },
+        { "id": "d", "text": "It changes only that user's settings" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.g"],
+      "units": ["15.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.7",
+        "title": "User Account Control",
+        "quote": "",
+        "find": "shown with a Security Shield icon"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 884" }
+    },
+    {
+      "id": "c2-u15-q021",
+      "stem": "On one PC, two people each run a program that needs administrator rights. User Account Control (UAC) asks Rae only to choose Yes or No, but it asks Kim for a user name and password, so which of the following BEST explains the difference?",
+      "choices": [
+        { "id": "a", "text": "Rae is in the Administrators group, and Kim is in the Users group" },
+        { "id": "b", "text": "Kim is in the Administrators group, and Rae is in the Users group" },
+        { "id": "c", "text": "Rae has a Microsoft account, and Kim has a local account" },
+        { "id": "d", "text": "Kim has a Microsoft account, and Rae has a local account" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.g"],
+      "units": ["15.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.7",
+        "title": "User Account Control",
+        "quote": "",
+        "find": "logged-in account has standard privileges"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 15.0 Q34" }
+    },
+    {
+      "id": "c2-u15-q022",
+      "stem": "A company is changing its security rules to follow the Zero Trust model. Which of its current rules will it have to drop?",
+      "choices": [
+        { "id": "a", "text": "Each user may open only the files that the job needs" },
+        { "id": "b", "text": "Every laptop is checked before it joins the network" },
+        { "id": "c", "text": "PCs inside the office may open the payroll app without a check" },
+        { "id": "d", "text": "Staff sign in with a smart card and a PIN" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.9",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "automatically trusted, regardless of their location"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 786" }
+    },
+    {
+      "id": "c2-u15-q023",
+      "stem": "To open a museum's vault records, a guard types a password and then looks into a camera that recognizes the guard's face. Which authentication factors does this sign-in use?",
+      "choices": [
+        { "id": "a", "text": "Something the guard knows and something the guard has" },
+        { "id": "b", "text": "Something the guard knows and something the guard is" },
+        { "id": "c", "text": "Something the guard has and something the guard is" },
+        { "id": "d", "text": "Only something that the guard knows" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.9",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "inherence (something you are, such as"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 854" }
+    },
+    {
+      "id": "c2-u15-q024",
+      "stem": "Employees at a call center share their passwords and lend each other their smart cards, so the records never show who really signed in. Which of the following would BEST stop this?",
+      "choices": [
+        { "id": "a", "text": "Signing in with a PIN" },
+        { "id": "b", "text": "Signing in with a hardware token" },
+        { "id": "c", "text": "Signing in with a passphrase" },
+        { "id": "d", "text": "Signing in with a fingerprint" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.9",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "you are, such as a fingerprint"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 15.0 Q9" }
+    },
+    {
+      "id": "c2-u15-q025",
+      "stem": "The exhibit shows the steps that four departments use to sign in. Which of the departments must change its steps to meet a new rule that requires multifactor authentication (MFA)?",
+      "exhibit": { "type": "text", "text": "SIGN-IN STEPS\nSales:   password,\n         app code\nDesign:  smart card,\n         fingerprint\nPayroll: password,\n         PIN\nSupport: USB token,\n         PIN" },
+      "choices": [
+        { "id": "a", "text": "Sales" },
+        { "id": "b", "text": "Design" },
+        { "id": "c", "text": "Payroll" },
+        { "id": "d", "text": "Support" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.9",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "(knowledge) and a PIN (knowledge)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 15.0 Q6" }
+    },
+    {
+      "id": "c2-u15-q026",
+      "stem": "An airline's crew app asks for a smart card, a code from an app on the user's phone, and a password at every sign-in, and the crew wants an easier sign-in. Which of the following changes would leave the app without multifactor authentication (MFA)?",
+      "choices": [
+        { "id": "a", "text": "Dropping the smart card" },
+        { "id": "b", "text": "Dropping the app's code" },
+        { "id": "c", "text": "Dropping the password" },
+        { "id": "d", "text": "Trading the password for a fingerprint" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.9",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "at least two different types of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 804" }
+    },
+    {
+      "id": "c2-u15-q027",
+      "stem": "When a customer signs in from a new device, a bank sends a code to a contact that the customer registered earlier. Which of the following could bring the code to the customer?",
+      "choices": [
+        { "id": "a", "text": "An email message" },
+        { "id": "b", "text": "A USB hardware token" },
+        { "id": "c", "text": "A text message" },
+        { "id": "d", "text": "An automated voice call" },
+        { "id": "e", "text": "A QR code on the sign-in page" }
+      ],
+      "answer": ["a", "c", "d"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.9",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "could be delivered by email, Short"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 793" }
+    },
+    {
+      "id": "c2-u15-q028",
+      "stem": "To sign in to a web app, a student types a password and then a code that arrives as a text message. The next day, the app refuses that same code, so which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "The code was tied to the PC used the first time" },
+        { "id": "b", "text": "The code must first be unlocked with a PIN" },
+        { "id": "c", "text": "The code could be used only once" },
+        { "id": "d", "text": "The phone must be registered again each day" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.9",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "new unique passcode is generated for"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 802" }
+    },
+    {
+      "id": "c2-u15-q029",
+      "stem": "After typing a password, an employee gets a request on a phone, unlocks the phone, and taps Approve without typing any code. Which of the following does the company MOST likely use as its second step?",
+      "choices": [
+        { "id": "a", "text": "An authenticator app" },
+        { "id": "b", "text": "An automated voice call" },
+        { "id": "c", "text": "An email message" },
+        { "id": "d", "text": "A text message (SMS)" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.9",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "generates a prompt on the authenticator"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 800" }
+    },
+    {
+      "id": "c2-u15-q030",
+      "stem": "At 9:00, a reporter signs in on a TV station's laptop and opens the video app, and at 9:20 the reporter tries to open the budget app from the same desk. If the station follows the Zero Trust model, which of the following will MOST likely happen?",
+      "choices": [
+        { "id": "a", "text": "The budget app will open, because the reporter signed in at 9:00" },
+        { "id": "b", "text": "The budget app will open, because the laptop is in the station" },
+        { "id": "c", "text": "The budget app will stay closed until an administrator enters a password" },
+        { "id": "d", "text": "The budget app will stay closed until the reporter is checked again" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.9",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "regardless of their location or previous"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B45" }
+    },
+    {
+      "id": "c2-u15-q031",
+      "stem": "Twice this year, a thief sold a list of a travel agency's current user names and passwords, and strangers used it to sign in to the booking app. Which of the following would BEST keep strangers out if a new list is sold?",
+      "choices": [
+        { "id": "a", "text": "Asking for a code from the user's phone as well" },
+        { "id": "b", "text": "Asking for a longer password with more symbols" },
+        { "id": "c", "text": "Asking for a new password at the start of each month" },
+        { "id": "d", "text": "Asking for one password that opens all of the apps" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.9",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "that second layer of authentication, it"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C37" }
+    },
+    {
+      "id": "c2-u15-q032",
+      "stem": "At a water plant, operators sign in with a password and a number from a small device on their key rings. The maker will stop selling the device, so which of the following could replace it and keep the same authentication factor?",
+      "choices": [
+        { "id": "a", "text": "A PIN that each operator picks" },
+        { "id": "b", "text": "A scan of each operator's face" },
+        { "id": "c", "text": "A smart card for each operator" },
+        { "id": "d", "text": "A second password for each operator" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.9",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "something you have, such as a"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A36" }
+    },
+    {
+      "id": "c2-u15-q033",
+      "stem": "A gas company wants its inspectors to type a code after the password at each sign-in. A code that somebody copies down should be useless a few minutes later, so which of the following should the company choose?",
+      "choices": [
+        { "id": "a", "text": "A personal identification number (PIN)" },
+        { "id": "b", "text": "A time-based one-time password (TOTP)" },
+        { "id": "c", "text": "A quick response (QR) code" },
+        { "id": "d", "text": "A second password that changes each month" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.1.9",
+        "title": "Authentication Methods",
+        "quote": "",
+        "find": "only valid for a set amount"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B62" }
+    },
+    {
+      "id": "c2-u15-q034",
+      "stem": "A manager says that the company has single sign-on (SSO), because the staff type the same password into all six of its apps. Which of the following is the BEST reply?",
+      "choices": [
+        { "id": "a", "text": "It is not SSO, because each app still needs its own sign-in" },
+        { "id": "b", "text": "It is SSO, because every app has a sign-in page" },
+        { "id": "c", "text": "It is SSO, because there is only one password to remember" },
+        { "id": "d", "text": "It is not SSO, because each app should have its own password" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.1",
+        "title": "Windows Login Options",
+        "quote": "",
+        "find": "a user authenticates once to a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 861" }
+    },
+    {
+      "id": "c2-u15-q035",
+      "stem": "A college wants its students to open a publisher's web app by signing in on the college's own login page. Which of the following should the college and the publisher set up?",
+      "choices": [
+        { "id": "a", "text": "Access control lists (ACLs)" },
+        { "id": "b", "text": "Multifactor authentication (MFA)" },
+        { "id": "c", "text": "Just-in-time access" },
+        { "id": "d", "text": "Security Assertions Markup Language (SAML)" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.1",
+        "title": "Windows Login Options",
+        "quote": "",
+        "find": "redirects the users to the identity"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 808" }
+    },
+    {
+      "id": "c2-u15-q036",
+      "stem": "Librarians complain that after they type a password to start Windows each morning, five library apps each ask for a password too. Which of the following would BEST answer the complaint?",
+      "choices": [
+        { "id": "a", "text": "Login scripts" },
+        { "id": "b", "text": "Multifactor authentication (MFA)" },
+        { "id": "c", "text": "Roaming profiles" },
+        { "id": "d", "text": "Single sign-on (SSO)" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.1",
+        "title": "Windows Login Options",
+        "quote": "",
+        "find": "a user authenticates once to a"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C29" }
+    },
+    {
+      "id": "c2-u15-q037",
+      "stem": "A company will replace the separate passwords of its ten apps with single sign-on (SSO). Which of the following becomes a bigger danger after this change?",
+      "choices": [
+        { "id": "a", "text": "An attacker who steals one employee's password" },
+        { "id": "b", "text": "An employee who forgets the password of one app" },
+        { "id": "c", "text": "An employee who writes ten passwords on a note" },
+        { "id": "d", "text": "An app that stops working for a whole day" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.1",
+        "title": "Windows Login Options",
+        "quote": "",
+        "find": "compromising the account also compromises multiple"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 15.0 Q68" }
+    },
+    {
+      "id": "c2-u15-q038",
+      "stem": "A trainee is sorting the ways that people sign in to Windows and to company networks. Which of the following are NOT local sign-ins?",
+      "choices": [
+        { "id": "a", "text": "A parent uses a Microsoft account on a home PC" },
+        { "id": "b", "text": "A clerk uses a domain account on an office PC" },
+        { "id": "c", "text": "A salesperson connects through a VPN from a hotel" },
+        { "id": "d", "text": "A cook uses an account that exists only on a restaurant's PC" },
+        { "id": "e", "text": "An engineer uses the company's web portal from home" }
+      ],
+      "answer": ["b", "c", "e"],
+      "objectives": ["2.2", "2.2.d"],
+      "units": ["15.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.1",
+        "title": "Windows Login Options",
+        "quote": "",
+        "find": "not connected to the local network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 15.0 Q21" }
+    },
+    {
+      "id": "c2-u15-q039",
+      "stem": "Four employees tell a technician how they would like to sign in to their laptops with Windows Hello. Which of the requests will the technician be unable to meet?",
+      "choices": [
+        { "id": "a", "text": "Speaking a phrase" },
+        { "id": "b", "text": "Touching a sensor" },
+        { "id": "c", "text": "Typing a short code" },
+        { "id": "d", "text": "Plugging in a USB token" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.d"],
+      "units": ["15.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.1",
+        "title": "Windows Login Options",
+        "quote": "",
+        "find": "the following options are available"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 15.0 Q20" }
+    },
+    {
+      "id": "c2-u15-q040",
+      "stem": "The webcam on a user's laptop has stopped working, and the user wants to sign in to Windows without typing or carrying anything. Which of the following sign-in options would suit the user BEST?",
+      "choices": [
+        { "id": "a", "text": "Facial recognition" },
+        { "id": "b", "text": "A fingerprint" },
+        { "id": "c", "text": "A PIN" },
+        { "id": "d", "text": "A security key" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.d"],
+      "units": ["15.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.1",
+        "title": "Windows Login Options",
+        "quote": "",
+        "find": "uses a sensor to scan the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 764" }
+    },
+    {
+      "id": "c2-u15-q041",
+      "stem": "A coworker holds a printed photo of a laptop's owner up to the webcam, but Windows Hello keeps the laptop locked. Which of the following BEST explains why?",
+      "choices": [
+        { "id": "a", "text": "The webcam records a 3-D image with an infrared sensor" },
+        { "id": "b", "text": "The webcam looks for the owner's security key as well" },
+        { "id": "c", "text": "The webcam compares the photo with the owner's Microsoft account" },
+        { "id": "d", "text": "The webcam stays off until the owner types the PIN" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.d"],
+      "units": ["15.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.1",
+        "title": "Windows Login Options",
+        "quote": "",
+        "find": "image using its infrared (IR) sensor"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 858" }
+    },
+    {
+      "id": "c2-u15-q042",
+      "stem": "An attacker copies everything that a company's server stores for Windows Hello for Business. Which of the following keeps the attacker from signing in as the company's users?",
+      "choices": [
+        { "id": "a", "text": "Each PC's private key is stored only in that PC" },
+        { "id": "b", "text": "Each PC's public key is stored only in that PC" },
+        { "id": "c", "text": "Each user's PIN is encrypted on the server" },
+        { "id": "d", "text": "Each user's password is hashed on the server" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.d"],
+      "units": ["15.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.1",
+        "title": "Windows Login Options",
+        "quote": "",
+        "find": "The private key is only stored"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 844" }
+    },
+    {
+      "id": "c2-u15-q043",
+      "stem": "On a train, a stranger watches a user type the Windows Hello PIN of a laptop. Which of the following does the PIN let the stranger do?",
+      "choices": [
+        { "id": "a", "text": "Sign in to that laptop only" },
+        { "id": "b", "text": "Sign in to any PC in the user's domain" },
+        { "id": "c", "text": "Sign in to the user's Microsoft account online" },
+        { "id": "d", "text": "Sign in to the user's email from another laptop" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.d"],
+      "units": ["15.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.1",
+        "title": "Windows Login Options",
+        "quote": "",
+        "find": "separately configured for each device"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 15.0 Q64" }
+    },
+    {
+      "id": "c2-u15-q044",
+      "stem": "On a new laptop, a user opens Sign-in options to add a fingerprint, but Windows will not allow it yet. The fingerprint reader works, so which of the following should the user do FIRST?",
+      "choices": [
+        { "id": "a", "text": "Set up facial recognition" },
+        { "id": "b", "text": "Set up a security key" },
+        { "id": "c", "text": "Set up a PIN" },
+        { "id": "d", "text": "Set up a Microsoft account" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.d"],
+      "units": ["15.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.1",
+        "title": "Windows Login Options",
+        "quote": "",
+        "find": "PIN must be configured to set"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 15.0 Q65" }
+    },
+    {
+      "id": "c2-u15-q045",
+      "stem": "The staff of a bank sign in to their laptops with their faces, but on their new tower PCs, Windows lets them set up only a PIN. Which of the following do the tower PCs MOST likely lack?",
+      "choices": [
+        { "id": "a", "text": "A trusted platform module (TPM)" },
+        { "id": "b", "text": "A Microsoft account for each user" },
+        { "id": "c", "text": "A webcam that supports Windows Hello" },
+        { "id": "d", "text": "A connection to the domain" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.d"],
+      "units": ["15.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.1",
+        "title": "Windows Login Options",
+        "quote": "",
+        "find": "This biometric login uses a webcam"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A9" }
+    },
+    {
+      "id": "c2-u15-q046",
+      "stem": "At a college, each new student's account has to be typed into 40 lab PCs, one PC at a time. Which of the following would let the college add each account once for all of the PCs?",
+      "choices": [
+        { "id": "a", "text": "A workgroup" },
+        { "id": "b", "text": "Active Directory" },
+        { "id": "c", "text": "Local Users and Groups" },
+        { "id": "d", "text": "Roaming profiles" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.2",
+        "title": "Windows Domains and Active Directory",
+        "quote": "",
+        "find": "Domain Controller, not on each PC"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 15.0 Q16" }
+    },
+    {
+      "id": "c2-u15-q047",
+      "stem": "This morning, the domain accounts of three new employees are refused at every PC in a clinic, but accounts that were made on the PCs themselves still work. Based on the list shown, which server is MOST likely down?",
+      "exhibit": { "type": "text", "text": "CLINIC SERVERS\nSV1  Shared folders\nSV2  Shared printers\nSV3  Active Directory\nSV4  Email" },
+      "choices": [
+        { "id": "a", "text": "SV1" },
+        { "id": "b", "text": "SV2" },
+        { "id": "c", "text": "SV3" },
+        { "id": "d", "text": "SV4" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["15.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.2",
+        "title": "Windows Domains and Active Directory",
+        "quote": "",
+        "find": "providing an authentication service to users"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 832" }
+    },
+    {
+      "id": "c2-u15-q048",
+      "stem": "To reset the password of an employee's domain account, a technician opens Local Users and Groups on the employee's PC, but the account is not in the list. Where should the technician reset the password?",
+      "choices": [
+        { "id": "a", "text": "In Local Users and Groups on a file server" },
+        { "id": "b", "text": "In User Accounts in the PC's Control Panel" },
+        { "id": "c", "text": "In Access work or school on the PC" },
+        { "id": "d", "text": "In Active Directory Users and Computers" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["15.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.2",
+        "title": "Windows Domains and Active Directory",
+        "quote": "",
+        "find": "to create and modify AD accounts"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 904" }
+    },
+    {
+      "id": "c2-u15-q049",
+      "stem": "A company hires a technician to manage its domain controllers, but the technician's domain account can sign in only at the desk PCs. To which of the following groups should an administrator add the account?",
+      "choices": [
+        { "id": "a", "text": "The Domain Users group" },
+        { "id": "b", "text": "The Administrators group of each desk PC" },
+        { "id": "c", "text": "The Domain Admins group" },
+        { "id": "d", "text": "The Power Users group of each desk PC" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["15.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.2",
+        "title": "Windows Domains and Active Directory",
+        "quote": "",
+        "find": "sign in on any computer in"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 15.0 Q25" }
+    },
+    {
+      "id": "c2-u15-q050",
+      "stem": "A grocery chain has all of its stores in one domain, and each store's manager should be able to add and delete accounts for that store only. Which of the following should an administrator create for each store?",
+      "choices": [
+        { "id": "a", "text": "A security group" },
+        { "id": "b", "text": "A workgroup" },
+        { "id": "c", "text": "An organizational unit" },
+        { "id": "d", "text": "A domain controller" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["15.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.2",
+        "title": "Windows Domains and Active Directory",
+        "quote": "",
+        "find": "delegate responsibility for administering company departments"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 911" }
+    },
+    {
+      "id": "c2-u15-q051",
+      "stem": "An administrator changes a group policy that covers all 80 PCs at a newspaper, and right after that a technician runs gpupdate on the editor's PC only. Which of the following will MOST likely happen?",
+      "choices": [
+        { "id": "a", "text": "All 80 PCs get the change now" },
+        { "id": "b", "text": "The editor's PC gets the change now, and the others get it only through gpupdate" },
+        { "id": "c", "text": "The editor's PC gets the change now, and the others get it later on their own" },
+        { "id": "d", "text": "The editor's PC lists the change but does not apply it" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.f"],
+      "units": ["15.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.4",
+        "title": "Group Policy and Login Scripts",
+        "quote": "",
+        "find": "applied at sign-in and refreshed periodically"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 297" }
+    },
+    {
+      "id": "c2-u15-q052",
+      "stem": "A store's PCs must have a new group policy by morning, and one of its settings works only after a restart. Which of the following should a technician run on each PC at closing time?",
+      "choices": [
+        { "id": "a", "text": "gpupdate" },
+        { "id": "b", "text": "gpupdate /force" },
+        { "id": "c", "text": "gpupdate /logoff" },
+        { "id": "d", "text": "gpupdate /boot" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.f"],
+      "units": ["15.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.4",
+        "title": "Group Policy and Login Scripts",
+        "quote": "",
+        "find": "reboot if the policy setting requires"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 15.0 Q24" }
+    },
+    {
+      "id": "c2-u15-q053",
+      "stem": "A technician follows the steps shown to check that a new group policy has reached a PC, but the policy is never in the list. Which of the following would fix the steps?",
+      "exhibit": { "type": "text", "text": "1 Link the new GPO\n2 Run gpresult /r\n3 Read the list\n4 Run gpupdate" },
+      "choices": [
+        { "id": "a", "text": "Doing step 4 right after step 1" },
+        { "id": "b", "text": "Doing step 3 right after step 4" },
+        { "id": "c", "text": "Doing step 2 twice before step 3" },
+        { "id": "d", "text": "Doing step 1 right after step 2" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.f"],
+      "units": ["15.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.4",
+        "title": "Group Policy and Login Scripts",
+        "quote": "",
+        "find": "command displays the RSoP for a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 2032" }
+    },
+    {
+      "id": "c2-u15-q054",
+      "stem": "From the help desk, a technician wants to see which group policies apply to a PC named LOBBY2 in another building. Which of the following should the technician type?",
+      "choices": [
+        { "id": "a", "text": "gpresult /r" },
+        { "id": "b", "text": "gpresult /s LOBBY2 /r" },
+        { "id": "c", "text": "gpresult /u LOBBY2 /r" },
+        { "id": "d", "text": "gpresult /p LOBBY2 /r" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.f"],
+      "units": ["15.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.4",
+        "title": "Group Policy and Login Scripts",
+        "quote": "",
+        "find": "specify a host (by name or"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 298" }
+    },
+    {
+      "id": "c2-u15-q055",
+      "stem": "A user with administrator rights has undone several settings that a company's older group policies had made on a PC. No policy is new or changed, so which of the following commands would BEST bring all of the settings back?",
+      "choices": [
+        { "id": "a", "text": "gpupdate" },
+        { "id": "b", "text": "gpupdate /force" },
+        { "id": "c", "text": "gpresult" },
+        { "id": "d", "text": "gpresult /r" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.f"],
+      "units": ["15.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.4",
+        "title": "Group Policy and Login Scripts",
+        "quote": "",
+        "find": "Using the /force switch causes all"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 15.0 Q84" }
+    },
+    {
+      "id": "c2-u15-q056",
+      "stem": "On an accountant's PC, the Settings app will not open, and a technician thinks that one of the company's group policies blocks it. Which of the following commands, run on the PC, would show the policies that apply there?",
+      "choices": [
+        { "id": "a", "text": "gpupdate /force" },
+        { "id": "b", "text": "net user" },
+        { "id": "c", "text": "whoami" },
+        { "id": "d", "text": "gpresult /r" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.f"],
+      "units": ["15.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.4",
+        "title": "Group Policy and Login Scripts",
+        "quote": "",
+        "find": "displays the RSoP for a computer"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C10" }
+    },
+    {
+      "id": "c2-u15-q057",
+      "stem": "Each department of a company has an organizational unit (OU) with its own group policy object (GPO) linked to it. A clerk who was transferred from Sales to Billing still gets the Sales rules, so what should an administrator do?",
+      "choices": [
+        { "id": "a", "text": "Add the clerk to the Billing security group" },
+        { "id": "b", "text": "Move the clerk's account to the Billing OU" },
+        { "id": "c", "text": "Link the Sales GPO to the Billing OU" },
+        { "id": "d", "text": "Run gpupdate /force on the clerk's PC" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["15.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.4",
+        "title": "Group Policy and Login Scripts",
+        "quote": "",
+        "find": "account placed in the Sales OU"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 15.0 Q18" }
+    },
+    {
+      "id": "c2-u15-q058",
+      "stem": "A library's public PCs and staff PCs are in one domain, and only the public PCs should lock after two minutes without use. To which of the following should an administrator link the group policy object (GPO) for this rule?",
+      "choices": [
+        { "id": "a", "text": "The library's whole domain" },
+        { "id": "b", "text": "The organizational unit that holds the staff PCs" },
+        { "id": "c", "text": "A security group that holds the public PCs" },
+        { "id": "d", "text": "The organizational unit that holds the public PCs" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["15.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.4",
+        "title": "Group Policy and Login Scripts",
+        "quote": "",
+        "find": "linking a GPO to a domain"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 2010" }
+    },
+    {
+      "id": "c2-u15-q059",
+      "stem": "A hotel chain links one group policy object (GPO) to the organizational unit (OU) of each of its hotels. One hotel wants a new desktop wallpaper, and an administrator changes the wallpaper in that GPO, so which of the following will happen?",
+      "choices": [
+        { "id": "a", "text": "Only the hotel that asked for it will get it" },
+        { "id": "b", "text": "All of the hotels will get it" },
+        { "id": "c", "text": "No hotel will get it until the GPO is linked again" },
+        { "id": "d", "text": "Only the PC that the administrator used will get it" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["15.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.4",
+        "title": "Group Policy and Login Scripts",
+        "quote": "",
+        "find": "be applied to multiple user accounts"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 2007" }
+    },
+    {
+      "id": "c2-u15-q060",
+      "stem": "At noon, the login script in each employee's user profile gets a new line that maps a shared folder to T:. An employee who has been at a PC since 8:00 sees no T:, so what should the employee do?",
+      "choices": [
+        { "id": "a", "text": "Run gpupdate at a command prompt" },
+        { "id": "b", "text": "Wait for the next policy refresh" },
+        { "id": "c", "text": "Sign out, and sign in again" },
+        { "id": "d", "text": "Look for T: under Network in File Explorer" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["15.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.4",
+        "title": "Group Policy and Login Scripts",
+        "quote": "",
+        "find": "activity when the user signs in"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 907" }
+    },
+    {
+      "id": "c2-u15-q061",
+      "stem": "A rule must block USB drives on all 140 PCs of a company, and a technician will set it in a group policy object (GPO) that is linked to the company's domain. Which of the following tools should the technician use?",
+      "choices": [
+        { "id": "a", "text": "Group Policy Editor" },
+        { "id": "b", "text": "Group Policy Management" },
+        { "id": "c", "text": "Local Security Policy" },
+        { "id": "d", "text": "Active Directory Users and Computers" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["15.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.2.4",
+        "title": "Group Policy and Login Scripts",
+        "quote": "",
+        "find": "Group Policy Management"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 115" }
+    },
+    {
+      "id": "c2-u15-q062",
+      "stem": "A technician must choose between a workgroup and a domain for a new office. Which of the following facts about the office would point to a workgroup?",
+      "choices": [
+        { "id": "a", "text": "Each worker will use one account on every PC" },
+        { "id": "b", "text": "Its four PCs will share files without a server" },
+        { "id": "c", "text": "Its new server will hold Active Directory" },
+        { "id": "d", "text": "It expects to have 200 PCs within a year" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.7", "1.7.a"],
+      "units": ["15.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.1",
+        "title": "Workgroup Setup",
+        "quote": "",
+        "find": "workgroup is a peer-to-peer network model"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B73" }
+    },
+    {
+      "id": "c2-u15-q063",
+      "stem": "A marina with 45 PCs is changing from a workgroup to a domain. Which of the following will its technicians be able to do only after the change?",
+      "choices": [
+        { "id": "a", "text": "Share a folder on one PC with the other PCs" },
+        { "id": "b", "text": "Manage every PC's security from one place" },
+        { "id": "c", "text": "Let other PCs print to one PC's printer" },
+        { "id": "d", "text": "Give each user account a password of its own" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.7", "1.7.a"],
+      "units": ["15.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.1",
+        "title": "Workgroup Setup",
+        "quote": "",
+        "find": "domain is based on a client/server"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 15.0 Q98" }
+    },
+    {
+      "id": "c2-u15-q064",
+      "stem": "A dentist's front desk PC shows up on the network, but nobody at the other PCs can open the folder that it shares, even with an account on that PC. Which of the following settings is MOST likely turned off on the front desk PC?",
+      "choices": [
+        { "id": "a", "text": "Network discovery" },
+        { "id": "b", "text": "Password-protected sharing" },
+        { "id": "c", "text": "File and printer sharing" },
+        { "id": "d", "text": "Public folder sharing" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.7", "1.7.a"],
+      "units": ["15.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.1",
+        "title": "Workgroup Setup",
+        "quote": "",
+        "find": "Turn on file and printer sharing"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 15.0 Q100" }
+    },
+    {
+      "id": "c2-u15-q065",
+      "stem": "In a workgroup, Nora's only account is on PC1, and PC2 shares a folder with password-protected sharing turned on. Which of the following should a technician do so that Nora can open the folder from PC1?",
+      "choices": [
+        { "id": "a", "text": "Make an account for Nora on PC2" },
+        { "id": "b", "text": "Make a second account for Nora on PC1" },
+        { "id": "c", "text": "Put Nora in the Administrators group on PC1" },
+        { "id": "d", "text": "Turn on password-protected sharing on PC1" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.7", "1.7.a"],
+      "units": ["15.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.1",
+        "title": "Workgroup Setup",
+        "quote": "",
+        "find": "must have an account configured on"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 15.0 Q139" }
+    },
+    {
+      "id": "c2-u15-q066",
+      "stem": "A technician turns on network discovery and file and printer sharing on an office PC. The other PCs can now find it but see nothing on it to open, so what should the technician do NEXT?",
+      "choices": [
+        { "id": "a", "text": "Give the other users access to a folder on the PC" },
+        { "id": "b", "text": "Map a drive letter on the PC for each of the other users" },
+        { "id": "c", "text": "Change the PC's network type from Private to Public" },
+        { "id": "d", "text": "Join the PC to the company's domain" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.7", "1.7.a"],
+      "units": ["15.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.2",
+        "title": "File Share Configuration",
+        "quote": "",
+        "find": "file sharing does not make any"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 15.0 Q40" }
+    },
+    {
+      "id": "c2-u15-q067",
+      "stem": "All 34 employees of a call center use one folder that is shared from the manager's own PC, and each morning some of them cannot open it until others sign out. Which of the following would BEST fix this?",
+      "choices": [
+        { "id": "a", "text": "Giving every employee Full control of the share" },
+        { "id": "b", "text": "Raising the connection limit on the folder's Sharing tab" },
+        { "id": "c", "text": "Keeping the folder on a Windows server" },
+        { "id": "d", "text": "Mapping the folder to a drive letter on every PC" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.7", "1.7.a"],
+      "units": ["15.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.2",
+        "title": "File Share Configuration",
+        "quote": "",
+        "find": "limited to 20 inbound connections"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 419" }
+    },
+    {
+      "id": "c2-u15-q068",
+      "stem": "A technician must put a new price list in C:\\Kiosk on 25 PCs without leaving the help desk, and nobody has shared that folder. The technician's domain account is in the Administrators group on every PC, so which of the following can the technician use?",
+      "choices": [
+        { "id": "a", "text": "The Public folder on each PC" },
+        { "id": "b", "text": "The ADMIN$ share on each PC" },
+        { "id": "c", "text": "The roaming profile on each PC" },
+        { "id": "d", "text": "The C$ share on each PC" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.7", "1.7.a"],
+      "units": ["15.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.2",
+        "title": "File Share Configuration",
+        "quote": "",
+        "find": "root folder of any local drives"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 15.0 Q32" }
+    },
+    {
+      "id": "c2-u15-q069",
+      "stem": "A law firm's partners have permission to use a share named Cases$, but they do not see it when they open the server FS1 in File Explorer. Which of the following will let them use it?",
+      "choices": [
+        { "id": "a", "text": "Mapping a drive to \\\\FS1\\Cases$ on their PCs" },
+        { "id": "b", "text": "Giving them Full control of the Cases$ share" },
+        { "id": "c", "text": "Turning on network discovery on their PCs" },
+        { "id": "d", "text": "Adding them to the Administrators group on FS1" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.7", "1.7.a"],
+      "units": ["15.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.2",
+        "title": "File Share Configuration",
+        "quote": "",
+        "find": "by mapping a drive to the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 877" }
+    },
+    {
+      "id": "c2-u15-q070",
+      "stem": "Users who open a company's file server in File Explorer should see all of its shared folders except Audit, which three managers still have to use. Which of the following should a technician do?",
+      "choices": [
+        { "id": "a", "text": "Rename the share $Audit" },
+        { "id": "b", "text": "Rename the share Audit$" },
+        { "id": "c", "text": "Turn off network discovery on the server" },
+        { "id": "d", "text": "Map a drive to Audit on the managers' PCs" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.7", "1.7.a"],
+      "units": ["15.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.2",
+        "title": "File Share Configuration",
+        "quote": "",
+        "find": "if you add a $ sign"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A67" }
+    },
+    {
+      "id": "c2-u15-q071",
+      "stem": "A user runs the command shown on an office PC, and the PC restarts overnight. Which of the following will the user find after signing in the next morning?",
+      "exhibit": { "type": "text", "text": "net use R: \\\\FS2\\ROADS\n  /persistent:yes" },
+      "choices": [
+        { "id": "a", "text": "R: is gone until the command is run again" },
+        { "id": "b", "text": "R: holds the PC's own copy of the ROADS folder" },
+        { "id": "c", "text": "ROADS is a new folder on the PC's C: drive" },
+        { "id": "d", "text": "R: still opens the ROADS folder on FS2" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["15.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.3",
+        "title": "Network Browsing and Mapping Drives",
+        "quote": "",
+        "find": "mapped even after a reboot"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 423" }
+    },
+    {
+      "id": "c2-u15-q072",
+      "stem": "A technician runs net use G: \\\\FS1\\GRANTS on a laptop, and the user later deletes 200 old files from G: to make room on the laptop. Which of the following is the MOST likely result?",
+      "choices": [
+        { "id": "a", "text": "The laptop has more free space" },
+        { "id": "b", "text": "G: is no longer connected to the server" },
+        { "id": "c", "text": "The files are gone from the server" },
+        { "id": "d", "text": "Only the laptop's copies of the files are gone" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["15.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.3",
+        "title": "Network Browsing and Mapping Drives",
+        "quote": "",
+        "find": "Maps the DATA folder on MYSERVER"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 2033" }
+    },
+    {
+      "id": "c2-u15-q073",
+      "stem": "A technician types the line shown to give a shared folder the letter K:, but K: never appears on the PC. Which of the following changes to the line would fix it?",
+      "exhibit": { "type": "text", "text": "net use \\\\FS1\\KEYS K:" },
+      "choices": [
+        { "id": "a", "text": "Putting K: right after net use" },
+        { "id": "b", "text": "Putting KEYS in front of FS1" },
+        { "id": "c", "text": "Adding /persistent:yes to the end" },
+        { "id": "d", "text": "Using one \\ before FS1 instead of two" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["15.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.3",
+        "title": "Network Browsing and Mapping Drives",
+        "quote": "",
+        "find": "net use M: \\\\MYSERVER\\DATA /persistent:yes"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 422" }
+    },
+    {
+      "id": "c2-u15-q074",
+      "stem": "Before replacing a user's PC, a technician wants a list of the shared folders that the old PC is connected to. Which of the following commands gives this list?",
+      "choices": [
+        { "id": "a", "text": "netstat" },
+        { "id": "b", "text": "net user" },
+        { "id": "c", "text": "gpresult /r" },
+        { "id": "d", "text": "net use" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["15.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.3",
+        "title": "Network Browsing and Mapping Drives",
+        "quote": "",
+        "find": "can use to view and configure"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 15.0 Q35" }
+    },
+    {
+      "id": "c2-u15-q075",
+      "stem": "At a command prompt on a user's PC, a technician wants to make the Blueprints share of a server open as drive P:. Which of the following commands does this job?",
+      "choices": [
+        { "id": "a", "text": "diskpart" },
+        { "id": "b", "text": "net use" },
+        { "id": "c", "text": "net user" },
+        { "id": "d", "text": "robocopy" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["15.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.3",
+        "title": "Network Browsing and Mapping Drives",
+        "quote": "",
+        "find": "Maps the DATA folder on MYSERVER"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B8" }
+    },
+    {
+      "id": "c2-u15-q076",
+      "stem": "A user types net use J: \\\\FS3\\Jobs and gets an error, but the same line works when a coworker signs in to that PC and types it. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The path to the share has a mistake in it" },
+        { "id": "b", "text": "The server that holds the share is turned off" },
+        { "id": "c", "text": "The PC has lost its network connection" },
+        { "id": "d", "text": "The user has no permission for the share" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["15.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.3",
+        "title": "Network Browsing and Mapping Drives",
+        "quote": "",
+        "find": "permissions are properly configured, and the"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 15.0 Q138" }
+    },
+    {
+      "id": "c2-u15-q077",
+      "stem": "An old payroll program opens only files whose path starts with a letter, such as D:\\Pay, but its files are now in a shared folder on a server. Which of the following will let the program open them?",
+      "choices": [
+        { "id": "a", "text": "A UNC path" },
+        { "id": "b", "text": "A mapped drive" },
+        { "id": "c", "text": "A hidden share" },
+        { "id": "d", "text": "A roaming profile" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.7", "1.7.a"],
+      "units": ["15.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.3",
+        "title": "Network Browsing and Mapping Drives",
+        "quote": "",
+        "find": "assigned to a drive letter on"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 420" }
+    },
+    {
+      "id": "c2-u15-q078",
+      "stem": "All day, eight clerks look up the newest orders in a server's shared folder, and each time they type its whole path into File Explorer. Which of the following would BEST save them the typing?",
+      "choices": [
+        { "id": "a", "text": "Copying the folder to each of their PCs" },
+        { "id": "b", "text": "Giving the folder a shorter share name" },
+        { "id": "c", "text": "Giving the folder a drive letter on their PCs" },
+        { "id": "d", "text": "Moving the folder into the server's Public folder" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.7", "1.7.a"],
+      "units": ["15.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.3",
+        "title": "Network Browsing and Mapping Drives",
+        "quote": "",
+        "find": "share that has been assigned to"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A24" }
+    },
+    {
+      "id": "c2-u15-q079",
+      "stem": "A PC with 64-bit Windows shares its printer, and the office's other 64-bit PCs can print to it, but three older PCs with 32-bit Windows cannot. Which of the following should a technician use on the PC that shares the printer?",
+      "choices": [
+        { "id": "a", "text": "The Share this printer check box" },
+        { "id": "b", "text": "The Reconnect at sign-in check box" },
+        { "id": "c", "text": "The Additional drivers button" },
+        { "id": "d", "text": "The Add Printer wizard" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.7", "1.7.a"],
+      "units": ["15.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.4",
+        "title": "Printer Sharing",
+        "quote": "",
+        "find": "available for different client operating systems"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 418" }
+    },
+    {
+      "id": "c2-u15-q080",
+      "stem": "Everyone in a small office can print to the printer that the bookkeeper's PC shares. On days when the bookkeeper is out, nobody can print, so which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "The bookkeeper's PC is turned off on those days" },
+        { "id": "b", "text": "The bookkeeper's account is signed out on those days" },
+        { "id": "c", "text": "The printer gets a new IP address on those days" },
+        { "id": "d", "text": "The other PCs have the wrong driver for the printer" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.7", "1.7.a"],
+      "units": ["15.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.4",
+        "title": "Printer Sharing",
+        "quote": "",
+        "find": "only be accessed when the Windows"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 15.0 Harder Q127" }
+    },
+    {
+      "id": "c2-u15-q081",
+      "stem": "A florist's label printer is plugged into the counter PC by USB. The other PCs can open files on the counter PC but see no printer there, so which of the following should a technician do on the counter PC?",
+      "choices": [
+        { "id": "a", "text": "Set the network profile of the PC to Private" },
+        { "id": "b", "text": "Give the printer an IP address of its own" },
+        { "id": "c", "text": "Select Share this printer on the printer's Sharing tab" },
+        { "id": "d", "text": "Use Additional drivers to add drivers for the other PCs" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.7", "1.7.a"],
+      "units": ["15.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.4",
+        "title": "Printer Sharing",
+        "quote": "",
+        "find": "Share this printer and enter a"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C64" }
+    },
+    {
+      "id": "c2-u15-q082",
+      "stem": "A folder on a front desk PC is shared with Read permission for everyone, yet an employee who signed in at that PC deleted several of its files. Which of the following BEST explains how this could happen?",
+      "choices": [
+        { "id": "a", "text": "Read permission lets a user delete files" },
+        { "id": "b", "text": "Share permissions count only over the network" },
+        { "id": "c", "text": "The files did not inherit the share permission" },
+        { "id": "d", "text": "The employee had mapped the folder as a drive" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.e"],
+      "units": ["15.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.5",
+        "title": "NTFS versus Share Permissions",
+        "quote": "",
+        "find": "apply when a folder is accessed"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 864" }
+    },
+    {
+      "id": "c2-u15-q083",
+      "stem": "The permissions shown are the only ones set on a folder that PC5 shares. Which of the following people can open the files in it?",
+      "exhibit": { "type": "text", "text": "FOLDER Bids, ON PC5\n\nSHARE PERMISSIONS\nOffice   Full control\n\nNTFS PERMISSIONS\nOffice   Read\nDrivers  Modify" },
+      "choices": [
+        { "id": "a", "text": "A member of the Office group who uses PC8" },
+        { "id": "b", "text": "A member of the Drivers group who uses PC8" },
+        { "id": "c", "text": "A member of the Drivers group who uses PC5" },
+        { "id": "d", "text": "A member of the Sales group who uses PC8" },
+        { "id": "e", "text": "A member of the Sales group who uses PC5" }
+      ],
+      "answer": ["a", "c"],
+      "objectives": ["2.2", "2.2.e"],
+      "units": ["15.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.5",
+        "title": "NTFS versus Share Permissions",
+        "quote": "",
+        "find": "applied for both network and local"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 15.0 Q37" }
+    },
+    {
+      "id": "c2-u15-q084",
+      "stem": "A team leader can add, change, and delete every file in the team's folder, but Windows refuses when the leader tries to give a new coworker access to it. Which of the following NTFS permissions does the team leader need?",
+      "choices": [
+        { "id": "a", "text": "Read" },
+        { "id": "b", "text": "Write" },
+        { "id": "c", "text": "Modify" },
+        { "id": "d", "text": "Full control" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.e"],
+      "units": ["15.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.5",
+        "title": "NTFS versus Share Permissions",
+        "quote": "",
+        "find": "plus the ability to change permissions"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 874" }
+    },
+    {
+      "id": "c2-u15-q085",
+      "stem": "To keep one nurse out of a file, a technician sets Deny Full control for the Nurses group and Allow Full control for the account of every other nurse, all directly on the file. Which of the following will happen?",
+      "choices": [
+        { "id": "a", "text": "Every nurse will be kept out" },
+        { "id": "b", "text": "Only the one nurse will be kept out" },
+        { "id": "c", "text": "No nurse will be kept out" },
+        { "id": "d", "text": "Every nurse will be able to open the file but not change it" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.e"],
+      "units": ["15.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.5",
+        "title": "NTFS versus Share Permissions",
+        "quote": "",
+        "find": "Windows will default to the most"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 15.0 Q29" }
+    },
+    {
+      "id": "c2-u15-q086",
+      "stem": "Lee is in both the Staff group and the Guards group and signs in at the PC that holds the folder shown. No deny is set, so which of the following BEST tells what happens when Lee tries to delete an old file in the folder?",
+      "exhibit": { "type": "text", "text": "FOLDER Shifts\n\nNTFS PERMISSIONS\nStaff     Read\nGuards    Modify\nManagers  Full control" },
+      "choices": [
+        { "id": "a", "text": "It is deleted, because Guards has Modify" },
+        { "id": "b", "text": "It is deleted, because Lee is at the PC itself" },
+        { "id": "c", "text": "It is not deleted, because Staff has only Read" },
+        { "id": "d", "text": "It is not deleted, because only Full control allows it" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.e"],
+      "units": ["15.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.5",
+        "title": "NTFS versus Share Permissions",
+        "quote": "",
+        "find": "the user obtains the most effective"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 15.0 Q38" }
+    },
+    {
+      "id": "c2-u15-q087",
+      "stem": "A restaurant's PC holds a folder with the NTFS permissions shown. Which of the following will bring up an Access Denied message?",
+      "exhibit": { "type": "text", "text": "FOLDER Recipes\n\nNTFS PERMISSIONS\nCooks    Modify\nWaiters  Read" },
+      "choices": [
+        { "id": "a", "text": "A cook saves a change to a recipe" },
+        { "id": "b", "text": "A waiter opens a recipe" },
+        { "id": "c", "text": "A cook deletes a recipe" },
+        { "id": "d", "text": "A waiter saves a change to a recipe" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.e"],
+      "units": ["15.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.5",
+        "title": "NTFS versus Share Permissions",
+        "quote": "",
+        "find": "with insufficient permissions to do so"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 15.0 Q31" }
+    },
+    {
+      "id": "c2-u15-q088",
+      "stem": "A vet's new assistant looks up doses in the files of the Medicines folder, but one file brings up an Access Denied message, because its NTFS permissions do not list the assistant. Which of the following is the BEST way for an administrator to fix this?",
+      "choices": [
+        { "id": "a", "text": "Put the assistant in the Administrators group" },
+        { "id": "b", "text": "Turn off User Account Control (UAC) on the PC" },
+        { "id": "c", "text": "Share the Medicines folder again under a new name" },
+        { "id": "d", "text": "Give the assistant's account Read on the file" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.e"],
+      "units": ["15.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.5",
+        "title": "NTFS versus Share Permissions",
+        "quote": "",
+        "find": "with insufficient permissions to do so"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 880" }
+    },
+    {
+      "id": "c2-u15-q089",
+      "stem": "Omar and Pia are both in the Editors group, but only Omar is refused when they try to open files in the folder shown. Both permissions are set directly on the folder, so which of the following is the MOST likely reason?",
+      "exhibit": { "type": "text", "text": "FOLDER Scripts\n\nNTFS PERMISSIONS\nEditors\n  Allow  Modify\nTrainees\n  Deny   Full control" },
+      "choices": [
+        { "id": "a", "text": "Omar is also in the Administrators group" },
+        { "id": "b", "text": "Omar is also in the Trainees group" },
+        { "id": "c", "text": "Pia is also in the Administrators group" },
+        { "id": "d", "text": "Pia is also in the Trainees group" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.e"],
+      "units": ["15.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.5",
+        "title": "NTFS versus Share Permissions",
+        "quote": "",
+        "find": "Windows will default to the most"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B37" }
+    },
+    {
+      "id": "c2-u15-q090",
+      "stem": "Until yesterday, Ines could open the shared folder in the exhibit, but today it brings up an Access Denied message. Based on the lists shown, which of the following changes is the MOST likely cause?",
+      "exhibit": { "type": "text", "text": "FOLDER Trails\n\nNTFS PERMISSIONS\nRangers  Modify\nChiefs   Full control\n\nGROUPS TODAY\nInes     Gift Shop\nPaul     Rangers" },
+      "choices": [
+        { "id": "a", "text": "Ines was taken out of the Rangers group" },
+        { "id": "b", "text": "Ines was put in the Gift Shop group" },
+        { "id": "c", "text": "Paul was put in the Rangers group" },
+        { "id": "d", "text": "The Chiefs group was given Full control" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.e"],
+      "units": ["15.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.5",
+        "title": "NTFS versus Share Permissions",
+        "quote": "",
+        "find": "insufficient permissions to do so, Windows"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C56" }
+    },
+    {
+      "id": "c2-u15-q091",
+      "stem": "A folder's NTFS permissions deny Write to Lena, but Lena can still save changes to one of the files in it. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "Lena is in a group that is allowed Write on the folder" },
+        { "id": "b", "text": "Lena opens the file at the PC that holds the folder" },
+        { "id": "c", "text": "Lena is allowed Write directly on the file" },
+        { "id": "d", "text": "Files do not inherit a deny from their folder" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.e"],
+      "units": ["15.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.7",
+        "title": "Permissions Inheritance",
+        "quote": "",
+        "find": "account is granted write permissions directly"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 867" }
+    },
+    {
+      "id": "c2-u15-q092",
+      "stem": "From other PCs, members of the Staff group can open the files in a shared folder but cannot change them. Based on the permissions shown, which of the following would fix this?",
+      "exhibit": { "type": "text", "text": "FOLDER Forms\n\nSHARE PERMISSIONS\nEveryone  Read\n\nNTFS PERMISSIONS\nStaff     Modify" },
+      "choices": [
+        { "id": "a", "text": "Giving Everyone Full control in the share permissions" },
+        { "id": "b", "text": "Giving Staff Full control in the NTFS permissions" },
+        { "id": "c", "text": "Giving Everyone Modify in the NTFS permissions" },
+        { "id": "d", "text": "Taking Everyone out of the share permissions" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.e"],
+      "units": ["15.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.7",
+        "title": "Permissions Inheritance",
+        "quote": "",
+        "find": "If both share and NTFS permissions"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 15.0 Q39" }
+    },
+    {
+      "id": "c2-u15-q093",
+      "stem": "A folder on a drive with the FAT32 file system is shared, and only the Billing group should be able to open it from other PCs. Which of the following should a technician set?",
+      "choices": [
+        { "id": "a", "text": "NTFS permissions on the folder" },
+        { "id": "b", "text": "Share permissions on the folder" },
+        { "id": "c", "text": "A $ at the end of its share name" },
+        { "id": "d", "text": "NTFS permissions on each file in it" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.e"],
+      "units": ["15.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.7",
+        "title": "Permissions Inheritance",
+        "quote": "",
+        "find": "can only be protected using share"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 15.0 Q36" }
+    },
+    {
+      "id": "c2-u15-q094",
+      "stem": "In the folder shown, a member of the Board group makes a subfolder and saves a new file in it, and nobody sets any permissions on either one. Which of the following can members of the Finance group do with the new file?",
+      "exhibit": { "type": "text", "text": "FOLDER Minutes\n\nNTFS PERMISSIONS\nBoard    Modify\nFinance  Read" },
+      "choices": [
+        { "id": "a", "text": "Nothing, until the subfolder is shared with them" },
+        { "id": "b", "text": "Nothing, until they get a permission on the file" },
+        { "id": "c", "text": "Open it, but save no changes to it" },
+        { "id": "d", "text": "Open it, change it, and delete it" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.e"],
+      "units": ["15.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.7",
+        "title": "Permissions Inheritance",
+        "quote": "",
+        "find": "to a folder are automatically inherited"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 15.0 Q120" }
+    },
+    {
+      "id": "c2-u15-q095",
+      "stem": "All teachers at a school can open and change the 60 lesson plans in a shared folder, but one of the files should open for the principal only. Which of the following should a technician change?",
+      "choices": [
+        { "id": "a", "text": "The NTFS permissions of the folder" },
+        { "id": "b", "text": "The share permissions of the folder" },
+        { "id": "c", "text": "The share permissions of that file" },
+        { "id": "d", "text": "The NTFS permissions of that file" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.e"],
+      "units": ["15.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.7",
+        "title": "Permissions Inheritance",
+        "quote": "",
+        "find": "permissions at lower levels in the"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 15.0 Harder Q112" }
+    },
+    {
+      "id": "c2-u15-q096",
+      "stem": "An administrator looks through Active Directory just before and just after a technician joins a laptop to the domain. Which of the following will the administrator find only the second time?",
+      "choices": [
+        { "id": "a", "text": "An account for each user of the laptop" },
+        { "id": "b", "text": "The NTFS permissions on the laptop's folders" },
+        { "id": "c", "text": "The files in the laptop's user profiles" },
+        { "id": "d", "text": "An account for the laptop itself" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["15.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.8",
+        "title": "Domain Setup",
+        "quote": "",
+        "find": "the computer must have its own"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 899" }
+    },
+    {
+      "id": "c2-u15-q097",
+      "stem": "A new laptop opens websites at a technician's home, but it cannot find the company's domain when the technician tries to join it. Which of the following should the technician do FIRST?",
+      "choices": [
+        { "id": "a", "text": "Change the name of the laptop's workgroup" },
+        { "id": "b", "text": "Make a domain account for the laptop's user" },
+        { "id": "c", "text": "Connect the laptop to the domain's network" },
+        { "id": "d", "text": "Set the laptop's network type to Public" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["15.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.8",
+        "title": "Domain Setup",
+        "quote": "",
+        "find": "must be on the domain"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 2012" }
+    },
+    {
+      "id": "c2-u15-q098",
+      "stem": "A technician is signed in to a new PC as a member of its Administrators group and is joining the PC to a domain. Windows asks for a user name and password and refuses the technician's own, so which of the following accounts should the technician enter instead?",
+      "choices": [
+        { "id": "a", "text": "The PC's built-in account named Administrator" },
+        { "id": "b", "text": "The new PC's own account in the domain" },
+        { "id": "c", "text": "The account of a domain administrator" },
+        { "id": "d", "text": "The technician's Microsoft account" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["15.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.8",
+        "title": "Domain Setup",
+        "quote": "",
+        "find": "privileges on the domain must be"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 2011" }
+    },
+    {
+      "id": "c2-u15-q099",
+      "stem": "At every PC on a school's domain, a teacher sees drive U: under This PC, and it opens the teacher's own private space on a file server. Which of the following did an administrator set up for the teacher?",
+      "choices": [
+        { "id": "a", "text": "A home folder" },
+        { "id": "b", "text": "A roaming profile" },
+        { "id": "c", "text": "An administrative share" },
+        { "id": "d", "text": "A redirected Documents folder" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["15.3.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.9",
+        "title": "Home Folders",
+        "quote": "",
+        "find": "home folder is a private drive"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 769" }
+    },
+    {
+      "id": "c2-u15-q100",
+      "stem": "A designer with a roaming profile saves new files to the desktop at one PC and then signs in at a second PC, but the new files are missing there. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "The second PC has not joined the domain" },
+        { "id": "b", "text": "The profile is too large to be copied" },
+        { "id": "c", "text": "The designer has no home folder" },
+        { "id": "d", "text": "The designer is still signed in at the first PC" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["15.3.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.10",
+        "title": "Roaming Profiles and Folder Redirection",
+        "quote": "",
+        "find": "at logon and copies the updated"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 912" }
+    },
+    {
+      "id": "c2-u15-q101",
+      "stem": "After losing files on a failed PC, a company sets up folder redirection for each employee's personal folders. Which of the following must an employee do from now on to keep a report on the file server?",
+      "choices": [
+        { "id": "a", "text": "Save it to a new drive letter" },
+        { "id": "b", "text": "Save it in Documents, as before" },
+        { "id": "c", "text": "Save it in Documents, and then sign out" },
+        { "id": "d", "text": "Save it by typing the server's path" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["15.3.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "15.3.10",
+        "title": "Roaming Profiles and Folder Redirection",
+        "quote": "",
+        "find": "changes the target of a personal"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 770" }
+    }
+  ]
+}

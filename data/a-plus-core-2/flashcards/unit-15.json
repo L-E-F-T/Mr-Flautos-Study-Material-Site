@@ -1,0 +1,406 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-15", "title": "Unit 15.0 Securing Windows", "reviewed": false },
+  "flashcards": [
+    {
+      "id": "c2-u15-f001",
+      "term": "net use",
+      "definition": "The command that gives a shared folder a drive letter, such as M:, on a PC.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["15.3.3"],
+      "reference": { "source": "certmaster", "section": "15.3.3", "title": "Network Browsing and Mapping Drives" }
+    },
+    {
+      "id": "c2-u15-f002",
+      "term": "gpupdate",
+      "definition": "The command that applies a new or changed policy to a PC and its user right away, instead of at the next refresh.",
+      "objectives": ["1.5", "1.5.f"],
+      "units": ["15.2.4"],
+      "reference": { "source": "certmaster", "section": "15.2.4", "title": "Group Policy and Login Scripts" }
+    },
+    {
+      "id": "c2-u15-f003",
+      "term": "gpresult",
+      "definition": "The command that shows which policies are in effect for a PC and a user, such as to check that a new one was applied.",
+      "objectives": ["1.5", "1.5.f"],
+      "units": ["15.2.4"],
+      "reference": { "source": "certmaster", "section": "15.2.4", "title": "Group Policy and Login Scripts" }
+    },
+    {
+      "id": "c2-u15-f004",
+      "term": "Domain (domain joined)",
+      "definition": "A network in which a server manages every PC and account from one place, so one account can be used on many PCs.",
+      "objectives": ["1.7", "1.7.a"],
+      "units": ["15.3.1", "15.2.2"],
+      "reference": { "source": "certmaster", "section": "15.3.1", "title": "Workgroup Setup" }
+    },
+    {
+      "id": "c2-u15-f005",
+      "term": "Workgroup",
+      "definition": "A small peer-to-peer network of Windows PCs that share files, with accounts and shares managed on each PC separately.",
+      "objectives": ["1.7", "1.7.a"],
+      "units": ["15.3.1"],
+      "reference": { "source": "certmaster", "section": "15.3.1", "title": "Workgroup Setup" }
+    },
+    {
+      "id": "c2-u15-f006",
+      "term": "Shared resources (shared folders)",
+      "definition": "Folders on one computer that other people can open over the network. One whose name there ends in $ is left off the list they see.",
+      "objectives": ["1.7", "1.7.a"],
+      "units": ["15.3.2"],
+      "reference": { "source": "certmaster", "section": "15.3.2", "title": "File Share Configuration" }
+    },
+    {
+      "id": "c2-u15-f007",
+      "term": "Printers (shared printers)",
+      "definition": "Devices for paper output that are set up on one PC and offered to others on the network. They work only while that PC is on.",
+      "objectives": ["1.7", "1.7.a"],
+      "units": ["15.3.4"],
+      "reference": { "source": "certmaster", "section": "15.3.4", "title": "Printer Sharing" }
+    },
+    {
+      "id": "c2-u15-f008",
+      "term": "File servers",
+      "definition": "Central computers that hold many users' documents on a network, so the data is easier to back up than on each person's PC.",
+      "objectives": ["1.7", "1.7.a"],
+      "units": ["15.3.9"],
+      "reference": { "source": "certmaster", "section": "15.3.9", "title": "Home Folders" }
+    },
+    {
+      "id": "c2-u15-f009",
+      "term": "Mapped drives",
+      "definition": "Network folders that show up on a PC under a letter, such as M:, and can come back at every sign-in.",
+      "objectives": ["1.7", "1.7.a"],
+      "units": ["15.3.3"],
+      "reference": { "source": "certmaster", "section": "15.3.3", "title": "Network Browsing and Mapping Drives" }
+    },
+    {
+      "id": "c2-u15-f010",
+      "term": "Logical security",
+      "definition": "Protection that software and systems apply, such as user sign-in, antivirus programs, and firewalls, instead of fences and locks.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.1"],
+      "reference": { "source": "certmaster", "section": "15.1.1", "title": "Logical Security Controls" }
+    },
+    {
+      "id": "c2-u15-f011",
+      "term": "Principle of least privilege",
+      "definition": "The rule that users get only the access they need to do their jobs, and nothing more.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.1"],
+      "reference": { "source": "certmaster", "section": "15.1.1", "title": "Logical Security Controls" }
+    },
+    {
+      "id": "c2-u15-f012",
+      "term": "Zero Trust model",
+      "definition": "The approach that counts no user or device as safe. Each one keeps being checked, even inside the company network or after an earlier sign-in.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.9"],
+      "reference": { "source": "certmaster", "section": "15.1.9", "title": "Authentication Methods" }
+    },
+    {
+      "id": "c2-u15-f013",
+      "term": "Access control lists (ACLs)",
+      "definition": "The set of entries attached to a resource, such as a folder. Each entry names a user or group and what it may do there.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.1", "15.3.5"],
+      "reference": { "source": "certmaster", "section": "15.1.1", "title": "Logical Security Controls" }
+    },
+    {
+      "id": "c2-u15-f014",
+      "term": "Multifactor authentication (MFA)",
+      "definition": "Signing in with at least two different kinds of proof: something you know, have, or are. A password plus a PIN is only one kind.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.9"],
+      "reference": { "source": "certmaster", "section": "15.1.9", "title": "Authentication Methods" }
+    },
+    {
+      "id": "c2-u15-f015",
+      "term": "Email (multifactor authentication)",
+      "definition": "A second sign-in step that sends a code to the user's registered inbox.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.9"],
+      "reference": { "source": "certmaster", "section": "15.1.9", "title": "Authentication Methods" }
+    },
+    {
+      "id": "c2-u15-f016",
+      "term": "Authenticator application (authenticator app)",
+      "definition": "Software on a trusted smartphone that shows a sign-in code or asks the user to approve the sign-in.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.9"],
+      "reference": { "source": "certmaster", "section": "15.1.9", "title": "Authentication Methods" }
+    },
+    {
+      "id": "c2-u15-f017",
+      "term": "Short Message Service (SMS)",
+      "definition": "Phone texting, which can be a second sign-in step by sending a code to the user's registered phone.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.9"],
+      "reference": { "source": "certmaster", "section": "15.1.9", "title": "Authentication Methods" }
+    },
+    {
+      "id": "c2-u15-f018",
+      "term": "Voice call (multifactor authentication)",
+      "definition": "A second sign-in step in which an automated system phones the user and reads out a code.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.9"],
+      "reference": { "source": "certmaster", "section": "15.1.9", "title": "Authentication Methods" }
+    },
+    {
+      "id": "c2-u15-f019",
+      "term": "Time-based one-time password (TOTP)",
+      "definition": "A single-use sign-in code that also stops working after a short period, even if nobody has typed it in.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.9"],
+      "reference": { "source": "certmaster", "section": "15.1.9", "title": "Authentication Methods" }
+    },
+    {
+      "id": "c2-u15-f020",
+      "term": "One-time password/passcode (OTP)",
+      "definition": "The general name for a sign-in code that is good for a single login. Each new login needs a different one, so an old code is no help to a thief.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.9"],
+      "reference": { "source": "certmaster", "section": "15.1.9", "title": "Authentication Methods" }
+    },
+    {
+      "id": "c2-u15-f021",
+      "term": "Security Assertions Markup Language (SAML)",
+      "definition": "The standard that lets a company's own sign-in page tell another company's web app who the user is.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.2.1"],
+      "reference": { "source": "certmaster", "section": "15.2.1", "title": "Windows Login Options" }
+    },
+    {
+      "id": "c2-u15-f022",
+      "term": "Single sign-on (SSO)",
+      "definition": "Logging in once to get into many applications and services, instead of having a separate password for each.",
+      "objectives": ["2.1", "2.1.c", "2.2", "2.2.d"],
+      "units": ["15.2.1"],
+      "reference": { "source": "certmaster", "section": "15.2.1", "title": "Windows Login Options" }
+    },
+    {
+      "id": "c2-u15-f023",
+      "term": "Just-in-time access (JIT)",
+      "definition": "Giving a user rights only when a task needs them, and only until the task is done.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.7"],
+      "reference": { "source": "certmaster", "section": "15.1.7", "title": "User Account Control" }
+    },
+    {
+      "id": "c2-u15-f024",
+      "term": "Privileged access management (PAM)",
+      "definition": "Securing, controlling, and monitoring the accounts that have powerful rights, because a stolen one could do the most damage.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.7"],
+      "reference": { "source": "certmaster", "section": "15.1.7", "title": "User Account Control" }
+    },
+    {
+      "id": "c2-u15-f025",
+      "term": "Identity access management (IAM)",
+      "definition": "The framework that makes sure only the right people reach the right resources at the right time, from setting up users to enforcing their rights.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.1.1"],
+      "reference": { "source": "certmaster", "section": "15.1.1", "title": "Logical Security Controls" }
+    },
+    {
+      "id": "c2-u15-f026",
+      "term": "Directory services",
+      "definition": "The general term for software that keeps a network's users, groups, and computers in one central database. Microsoft's is one of several.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["15.2.2"],
+      "reference": { "source": "certmaster", "section": "15.2.2", "title": "Windows Domains and Active Directory" }
+    },
+    {
+      "id": "c2-u15-f027",
+      "term": "Local account",
+      "definition": "An account that exists on one PC only, in that PC's own database, so it cannot be used to sign in to another computer.",
+      "objectives": ["2.2", "2.2.c"],
+      "units": ["15.1.6", "15.2.2"],
+      "reference": { "source": "certmaster", "section": "15.1.6", "title": "User and Group Accounts" }
+    },
+    {
+      "id": "c2-u15-f028",
+      "term": "Microsoft account",
+      "definition": "A sign-in for Windows that uses an email address and is managed online, so a person's settings can sync between devices.",
+      "objectives": ["2.2", "2.2.c"],
+      "units": ["15.1.6"],
+      "reference": { "source": "certmaster", "section": "15.1.6", "title": "User and Group Accounts" }
+    },
+    {
+      "id": "c2-u15-f029",
+      "term": "Standard account",
+      "definition": "The account type for everyday work. It can run apps and use printers but can change settings only for its own profile.",
+      "objectives": ["2.2", "2.2.c"],
+      "units": ["15.1.6"],
+      "reference": { "source": "certmaster", "section": "15.1.6", "title": "User and Group Accounts" }
+    },
+    {
+      "id": "c2-u15-f030",
+      "term": "Administrator (administrator account)",
+      "definition": "The account type that can do every management task on a PC and open nearly every file. As few people as possible should have one.",
+      "objectives": ["2.2", "2.2.c"],
+      "units": ["15.1.6"],
+      "reference": { "source": "certmaster", "section": "15.1.6", "title": "User and Group Accounts" }
+    },
+    {
+      "id": "c2-u15-f031",
+      "term": "Guest user (Guest account)",
+      "definition": "A built-in Windows account for people who have no account of their own. It is off by default, and now serves only to share files without passwords.",
+      "objectives": ["2.2", "2.2.c"],
+      "units": ["15.1.6"],
+      "reference": { "source": "certmaster", "section": "15.1.6", "title": "User and Group Accounts" }
+    },
+    {
+      "id": "c2-u15-f032",
+      "term": "Power user (Power Users group)",
+      "definition": "The Windows group once set between standard users and administrators. Windows 10 and 11 keep it only so that old programs still work.",
+      "objectives": ["2.2", "2.2.c"],
+      "units": ["15.1.6"],
+      "reference": { "source": "certmaster", "section": "15.1.6", "title": "User and Group Accounts" }
+    },
+    {
+      "id": "c2-u15-f033",
+      "term": "Username and password (log-in option)",
+      "definition": "The basic way to sign in to Windows: an account name and a secret that only its owner should know.",
+      "objectives": ["2.2", "2.2.d"],
+      "units": ["15.2.1"],
+      "reference": { "source": "certmaster", "section": "15.2.1", "title": "Windows Login Options" }
+    },
+    {
+      "id": "c2-u15-f034",
+      "term": "Personal identification number (PIN)",
+      "definition": "A short code for signing in. In Windows Hello it is set up on one device, works only there, and is the backup if a camera or token fails.",
+      "objectives": ["2.2", "2.2.d"],
+      "units": ["15.2.1"],
+      "reference": { "source": "certmaster", "section": "15.2.1", "title": "Windows Login Options" }
+    },
+    {
+      "id": "c2-u15-f035",
+      "term": "Fingerprint (log-in option)",
+      "definition": "A biometric way to sign in to Windows by touching a sensor that reads the skin's unique pattern.",
+      "objectives": ["2.2", "2.2.d"],
+      "units": ["15.2.1"],
+      "reference": { "source": "certmaster", "section": "15.2.1", "title": "Windows Login Options" }
+    },
+    {
+      "id": "c2-u15-f036",
+      "term": "Facial recognition (log-in option)",
+      "definition": "A biometric way to sign in to Windows with a webcam, which scans the user's features.",
+      "objectives": ["2.2", "2.2.d"],
+      "units": ["15.2.1"],
+      "reference": { "source": "certmaster", "section": "15.2.1", "title": "Windows Login Options" }
+    },
+    {
+      "id": "c2-u15-f037",
+      "term": "Passwordless/Windows Hello",
+      "definition": "The sign-in feature that lets a user get into a PC with a PIN, a fingerprint, their face, or a security key.",
+      "objectives": ["2.2", "2.2.d"],
+      "units": ["15.2.1"],
+      "reference": { "source": "certmaster", "section": "15.2.1", "title": "Windows Login Options" }
+    },
+    {
+      "id": "c2-u15-f038",
+      "term": "NTFS permissions",
+      "definition": "Access rules for a folder or a single file that count both at the PC itself and over the network.",
+      "objectives": ["2.2", "2.2.e"],
+      "units": ["15.3.5", "15.3.7"],
+      "reference": { "source": "certmaster", "section": "15.3.5", "title": "NTFS versus Share Permissions" }
+    },
+    {
+      "id": "c2-u15-f039",
+      "term": "Share permissions",
+      "definition": "Access rules that count only when a folder is opened over the network, not at the PC that holds it.",
+      "objectives": ["2.2", "2.2.e"],
+      "units": ["15.3.5", "15.3.7"],
+      "reference": { "source": "certmaster", "section": "15.3.5", "title": "NTFS versus Share Permissions" }
+    },
+    {
+      "id": "c2-u15-f040",
+      "term": "Inheritance (permissions)",
+      "definition": "How files and subfolders get the access rules of the folder they are in. A rule set directly on a file overrides them.",
+      "objectives": ["2.2", "2.2.e"],
+      "units": ["15.3.7"],
+      "reference": { "source": "certmaster", "section": "15.3.7", "title": "Permissions Inheritance" }
+    },
+    {
+      "id": "c2-u15-f041",
+      "term": "Run as administrator",
+      "definition": "Starting one program with full rights to the PC, instead of with a standard user's rights.",
+      "objectives": ["2.2", "2.2.f"],
+      "units": ["15.1.7"],
+      "reference": { "source": "certmaster", "section": "15.1.7", "title": "User Account Control" }
+    },
+    {
+      "id": "c2-u15-f042",
+      "term": "User Account Control (UAC)",
+      "definition": "The Windows feature that asks for consent, or for an administrator's credentials, before a task that needs full rights.",
+      "objectives": ["2.2", "2.2.g"],
+      "units": ["15.1.7"],
+      "reference": { "source": "certmaster", "section": "15.1.7", "title": "User Account Control" }
+    },
+    {
+      "id": "c2-u15-f043",
+      "term": "Active Directory",
+      "definition": "Microsoft's database of a domain's users, groups, and computers. It is stored on domain controllers, which check sign-ins.",
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["15.2.2"],
+      "reference": { "source": "certmaster", "section": "15.2.2", "title": "Windows Domains and Active Directory" }
+    },
+    {
+      "id": "c2-u15-f044",
+      "term": "Joining domain",
+      "definition": "Putting a PC under a company's central management. It needs DNS that can find the company's network, and the login of someone allowed to add PCs.",
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["15.3.8"],
+      "reference": { "source": "certmaster", "section": "15.3.8", "title": "Domain Setup" }
+    },
+    {
+      "id": "c2-u15-f045",
+      "term": "Log-in script (login script)",
+      "definition": "A file of commands that runs each time a user signs in, such as to connect network drives and printers.",
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["15.2.4"],
+      "reference": { "source": "certmaster", "section": "15.2.4", "title": "Group Policy and Login Scripts" }
+    },
+    {
+      "id": "c2-u15-f046",
+      "term": "Organizational units (OUs)",
+      "definition": "Parts of a domain, such as one for each department. Users and PCs placed in one get its policies, and one person can be put in charge of it.",
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["15.2.2", "15.2.4"],
+      "reference": { "source": "certmaster", "section": "15.2.2", "title": "Windows Domains and Active Directory" }
+    },
+    {
+      "id": "c2-u15-f047",
+      "term": "Home folders",
+      "definition": "Each user's private place on a server for personal files. It shows up as a drive letter when the user signs in.",
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["15.3.9"],
+      "reference": { "source": "certmaster", "section": "15.3.9", "title": "Home Folders" }
+    },
+    {
+      "id": "c2-u15-f048",
+      "term": "Group Policy (group policy objects, GPOs)",
+      "definition": "Settings linked to a domain or OU that apply to all the users and PCs in it, such as password rules for the whole domain.",
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["15.2.4"],
+      "reference": { "source": "certmaster", "section": "15.2.4", "title": "Group Policy and Login Scripts" }
+    },
+    {
+      "id": "c2-u15-f049",
+      "term": "Security groups",
+      "definition": "Collections of user accounts that are given permissions together, instead of one user at a time.",
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["15.1.6", "15.2.2"],
+      "reference": { "source": "certmaster", "section": "15.1.6", "title": "User and Group Accounts" }
+    },
+    {
+      "id": "c2-u15-f050",
+      "term": "Folder redirection",
+      "definition": "Keeping the files a user saves in Documents or Pictures on a file share instead of the PC. A GPO sets it up.",
+      "objectives": ["2.2", "2.2.k"],
+      "units": ["15.3.10"],
+      "reference": { "source": "certmaster", "section": "15.3.10", "title": "Roaming Profiles and Folder Redirection" }
+    }
+  ]
+}
