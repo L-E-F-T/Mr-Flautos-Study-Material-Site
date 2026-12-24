@@ -2,11 +2,11 @@
 
 A study site for Mr. Flauto's CompTIA classes: build-your-own **flashcard decks** and **practice tests** filtered by textbook unit/lesson or by exam objective, with instant feedback that points to the exact CertMaster reading section. Network+ also has **Command line**, a typed command drill: the student types the command a task asks for, and a right one prints its output.
 
-Live now: **A+ Core 1 (220-1201)**, **Network+ (N10-009)**, and **Security+ (SY0-701)**. Planned: A+ Core 2 (220-1202), then Security+ SY0-801.
+Live now: **A+ Core 1 (220-1201)**, **A+ Core 2 (220-1202)**, **Network+ (N10-009)**, and **Security+ (SY0-701)**. Planned: Security+ SY0-801.
 
 It works on phones and computers, in light or dark mode (the sun/moon button in the header).
 
-Content so far: all of A+ Core 1, Units 2.0 to 10.0 (679 questions, 429 flashcards); Unit 1.0 is not on the exam. Network+: Units 1.0 to 12.0 (1822 questions, 636 flashcards, and 58 Command line commands, 9 of them extra, with a command bank, 15 of them with help off); its other units say "Coming soon". Security+: Units 1.0 to 14.0 (999 questions, 640 flashcards), flagged for Mr. Flauto's revision; its other units say "Coming soon". Core 2 says "Coming soon" until its packs are written.
+Content so far: all of A+ Core 1, Units 2.0 to 10.0 (679 questions, 429 flashcards); Unit 1.0 is not on the exam. Network+: Units 1.0 to 12.0 (1822 questions, 636 flashcards, and 58 Command line commands, 9 of them extra, with a command bank, 15 of them with help off); its other units say "Coming soon". Security+: Units 1.0 to 14.0 (999 questions, 640 flashcards), flagged for Mr. Flauto's revision; its other units say "Coming soon". A+ Core 2: Unit 11.0 (118 questions, 58 flashcards); its other units say "Coming soon".
 
 ## Test it on this computer
 

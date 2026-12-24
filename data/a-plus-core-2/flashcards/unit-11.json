@@ -1,0 +1,470 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-11", "title": "Unit 11.0 Managing Support Procedures", "reviewed": false },
+  "flashcards": [
+    {
+      "id": "c2-u11-f001",
+      "term": "SOP (standard operating procedure)",
+      "definition": "A written list of the steps staff must take, in order, to do any given task the way company policy requires.",
+      "objectives": ["4.1", "4.1.c"],
+      "units": ["11.1.1"],
+      "reference": { "source": "certmaster", "section": "11.1.1", "title": "Standard Operating Procedure" }
+    },
+    {
+      "id": "c2-u11-f002",
+      "term": "Software package custom installation procedure",
+      "definition": "The organization's own steps for setting up an app, such as verifying system requirements, the download source, and the license.",
+      "objectives": ["4.1", "4.1.c"],
+      "units": ["11.1.1"],
+      "reference": { "source": "certmaster", "section": "11.1.1", "title": "Standard Operating Procedure" }
+    },
+    {
+      "id": "c2-u11-f003",
+      "term": "New user/onboarding setup checklist",
+      "definition": "The tasks IT completes when an employee is hired: issue secure credentials, hand out devices, and assign permissions.",
+      "objectives": ["4.1", "4.1.c"],
+      "units": ["11.1.1"],
+      "reference": { "source": "certmaster", "section": "11.1.1", "title": "Standard Operating Procedure" }
+    },
+    {
+      "id": "c2-u11-f004",
+      "term": "User off-boarding checklist (end-user termination checklist)",
+      "definition": "The tasks IT completes when an employee retires or is fired: take back and wipe devices, release licenses, and disable accounts.",
+      "objectives": ["4.1", "4.1.c"],
+      "units": ["11.1.1"],
+      "reference": { "source": "certmaster", "section": "11.1.1", "title": "Standard Operating Procedure" }
+    },
+    {
+      "id": "c2-u11-f005",
+      "term": "SLA (service-level agreement)",
+      "definition": "A document that states how well a provider, inside or outside the company, must do its job, with metrics such as the expected uptime.",
+      "objectives": ["4.1", "4.1.c"],
+      "units": ["11.1.2"],
+      "reference": { "source": "certmaster", "section": "11.1.2", "title": "Service Level Agreements" }
+    },
+    {
+      "id": "c2-u11-f006",
+      "term": "Internal SLA",
+      "definition": "An SLA between departments of the same company, such as how the maintenance department will support the others.",
+      "objectives": ["4.1", "4.1.c"],
+      "units": ["11.1.2"],
+      "reference": { "source": "certmaster", "section": "11.1.2", "title": "Service Level Agreements" }
+    },
+    {
+      "id": "c2-u11-f007",
+      "term": "External/third-party SLA",
+      "definition": "An SLA with an outside company, such as the ISP that provides the internet connection or a cloud service provider.",
+      "objectives": ["4.1", "4.1.c"],
+      "units": ["11.1.2"],
+      "reference": { "source": "certmaster", "section": "11.1.2", "title": "Service Level Agreements" }
+    },
+    {
+      "id": "c2-u11-f008",
+      "term": "Ticketing systems",
+      "definition": "Help desk software that manages requests, incidents, and problems, and tracks who is working on each one and its status.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["11.1.3", "11.1.5"],
+      "reference": { "source": "certmaster", "section": "11.1.3", "title": "Incident and Ticketing Systems" }
+    },
+    {
+      "id": "c2-u11-f009",
+      "term": "User information (ticketing systems)",
+      "definition": "The part of a ticket that says who needs help: the person's name, contact details, and department or job role.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["11.1.3"],
+      "reference": { "source": "certmaster", "section": "11.1.3", "title": "Incident and Ticketing Systems" }
+    },
+    {
+      "id": "c2-u11-f010",
+      "term": "Device information (ticketing systems)",
+      "definition": "The part of a ticket that says which computer, phone, or printer needs help. A service tag or asset ID can link it to the inventory record.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["11.1.3"],
+      "reference": { "source": "certmaster", "section": "11.1.3", "title": "Incident and Ticketing Systems" }
+    },
+    {
+      "id": "c2-u11-f011",
+      "term": "Categories (ticketing systems)",
+      "definition": "The groups that related tickets are sorted into, used to send each one to the right support staff and for reporting.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["11.1.4"],
+      "reference": { "source": "certmaster", "section": "11.1.4", "title": "Categories and Severity" }
+    },
+    {
+      "id": "c2-u11-f012",
+      "term": "Request (ticket category)",
+      "definition": "A ticket that asks IT for something it already has a procedure for, such as a new user account or new software.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["11.1.4"],
+      "reference": { "source": "certmaster", "section": "11.1.4", "title": "Categories and Severity" }
+    },
+    {
+      "id": "c2-u11-f013",
+      "term": "Incident (ticket category)",
+      "definition": "A ticket for any error or unexpected situation that an end user or customer faces, not for the cause behind it.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["11.1.4"],
+      "reference": { "source": "certmaster", "section": "11.1.4", "title": "Categories and Severity" }
+    },
+    {
+      "id": "c2-u11-f014",
+      "term": "Problem (ticket category)",
+      "definition": "A ticket for the underlying cause of incidents, usually opened by the help desk itself when many of the same type come in.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["11.1.4"],
+      "reference": { "source": "certmaster", "section": "11.1.4", "title": "Categories and Severity" }
+    },
+    {
+      "id": "c2-u11-f015",
+      "term": "Severity (ticketing systems)",
+      "definition": "A rating of a ticket's effect on customers, from minor to critical, used to decide which tickets to work on first.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["11.1.4"],
+      "reference": { "source": "certmaster", "section": "11.1.4", "title": "Categories and Severity" }
+    },
+    {
+      "id": "c2-u11-f016",
+      "term": "Critical (ticket severity)",
+      "definition": "The highest rating for an incident: it has a widespread effect on customers or involves a data breach.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["11.1.4"],
+      "reference": { "source": "certmaster", "section": "11.1.4", "title": "Categories and Severity" }
+    },
+    {
+      "id": "c2-u11-f017",
+      "term": "Major (ticket severity)",
+      "definition": "The middle rating for an incident: it affects a limited group of customers and is not widespread.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["11.1.4"],
+      "reference": { "source": "certmaster", "section": "11.1.4", "title": "Categories and Severity" }
+    },
+    {
+      "id": "c2-u11-f018",
+      "term": "Minor (ticket severity)",
+      "definition": "The lowest rating for an incident: it has no significant effect on groups of customers.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["11.1.4"],
+      "reference": { "source": "certmaster", "section": "11.1.4", "title": "Categories and Severity" }
+    },
+    {
+      "id": "c2-u11-f019",
+      "term": "Escalation levels",
+      "definition": "The tiers of a support team. A ticket that an agent cannot resolve moves up to someone with more skill or authority.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["11.1.5"],
+      "reference": { "source": "certmaster", "section": "11.1.5", "title": "Ticket Management" }
+    },
+    {
+      "id": "c2-u11-f020",
+      "term": "Tier 0 (escalation level)",
+      "definition": "The self-service step of support: the customer tries a knowledge base or help bot before reaching a person.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["11.1.5"],
+      "reference": { "source": "certmaster", "section": "11.1.5", "title": "Ticket Management" }
+    },
+    {
+      "id": "c2-u11-f021",
+      "term": "Tier 1 (escalation level)",
+      "definition": "The support step where the customer reaches an agent, who makes the initial diagnosis and may resolve the incident.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["11.1.5"],
+      "reference": { "source": "certmaster", "section": "11.1.5", "title": "Ticket Management" }
+    },
+    {
+      "id": "c2-u11-f022",
+      "term": "Tier 2 (escalation level)",
+      "definition": "The support step where senior technicians take over a ticket that the agent could not resolve.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["11.1.5"],
+      "reference": { "source": "certmaster", "section": "11.1.5", "title": "Ticket Management" }
+    },
+    {
+      "id": "c2-u11-f023",
+      "term": "Tier 3 (escalation level)",
+      "definition": "The support step where a ticket goes to a development or engineering team, or to senior managers who make decisions.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["11.1.5"],
+      "reference": { "source": "certmaster", "section": "11.1.5", "title": "Ticket Management" }
+    },
+    {
+      "id": "c2-u11-f024",
+      "term": "Knowledge base/articles",
+      "definition": "A central, self-serve collection of FAQs, troubleshooting guides, and fixes for past issues, for users and technicians.",
+      "objectives": ["4.1", "4.1.c"],
+      "units": ["11.1.10", "11.1.5", "11.1.7"],
+      "reference": { "source": "certmaster", "section": "11.1.10", "title": "Knowledge Base" }
+    },
+    {
+      "id": "c2-u11-f025",
+      "term": "Incident reports",
+      "definition": "Documents written after a critical or major event, to identify the underlying causes and recommend how to prevent a repeat.",
+      "objectives": ["4.1", "4.1.c"],
+      "units": ["11.1.8"],
+      "reference": { "source": "certmaster", "section": "11.1.8", "title": "Lessons Learned" }
+    },
+    {
+      "id": "c2-u11-f026",
+      "term": "Issue description (description of issues)",
+      "definition": "The first text field of a ticket: what the customer asked for or said was wrong, with any detail easily collected at the time.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["11.1.9", "11.1.3"],
+      "reference": { "source": "certmaster", "section": "11.1.9", "title": "Clear Written Communication" }
+    },
+    {
+      "id": "c2-u11-f027",
+      "term": "Progress notes",
+      "definition": "The middle text field of a ticket: what diagnostic tools and tests have found, and the probable cause that was confirmed.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["11.1.9"],
+      "reference": { "source": "certmaster", "section": "11.1.9", "title": "Clear Written Communication" }
+    },
+    {
+      "id": "c2-u11-f028",
+      "term": "Issue resolution (problem resolution)",
+      "definition": "The last text field of a ticket: the plan of action, the tested fix, and the customer's acceptance that the ticket can be closed.",
+      "objectives": ["4.1", "4.1.a"],
+      "units": ["11.1.9"],
+      "reference": { "source": "certmaster", "section": "11.1.9", "title": "Clear Written Communication" }
+    },
+    {
+      "id": "c2-u11-f029",
+      "term": "AUP (acceptable use policy)",
+      "definition": "The rules for what people may and may not do with an organization's equipment and services, such as its internet access.",
+      "objectives": ["4.6", "4.6.e"],
+      "units": ["11.1.12"],
+      "reference": { "source": "certmaster", "section": "11.1.12", "title": "Policy Documentation" }
+    },
+    {
+      "id": "c2-u11-f030",
+      "term": "Splash screens",
+      "definition": "Notices shown at login that remind users of data handling rules, to help meet regulatory and business compliance requirements.",
+      "objectives": ["4.6", "4.6.f"],
+      "units": ["11.1.12"],
+      "reference": { "source": "certmaster", "section": "11.1.12", "title": "Policy Documentation" }
+    },
+    {
+      "id": "c2-u11-f031",
+      "term": "Formal attire",
+      "definition": "A matching suit in plain colors, not bright ones, with few accessories. Usually needed only for a first meeting with a client.",
+      "objectives": ["4.7", "4.7.a"],
+      "units": ["11.2.3"],
+      "reference": { "source": "certmaster", "section": "11.2.3", "title": "Professional Appearance" }
+    },
+    {
+      "id": "c2-u11-f032",
+      "term": "Business casual",
+      "definition": "Neat, professional clothes, but no jeans, shorts, short skirts, or T-shirts. Usually enough for a troubleshooting visit to a customer.",
+      "objectives": ["4.7", "4.7.a"],
+      "units": ["11.2.3"],
+      "reference": { "source": "certmaster", "section": "11.2.3", "title": "Professional Appearance" }
+    },
+    {
+      "id": "c2-u11-f033",
+      "term": "Jargon",
+      "definition": "Technical words a customer might not understand, such as \"signed driver.\" Use plain language instead.",
+      "objectives": ["4.7", "4.7.b"],
+      "units": ["11.2.3"],
+      "reference": { "source": "certmaster", "section": "11.2.3", "title": "Professional Appearance" }
+    },
+    {
+      "id": "c2-u11-f034",
+      "term": "Cultural sensitivity",
+      "definition": "Being aware of other people's customs and habits, such as using a professional title like doctor for someone who expects it.",
+      "objectives": ["4.7", "4.7.e"],
+      "units": ["11.2.3"],
+      "reference": { "source": "certmaster", "section": "11.2.3", "title": "Professional Appearance" }
+    },
+    {
+      "id": "c2-u11-f035",
+      "term": "Active listening",
+      "definition": "Giving the customer your full attention without interrupting, then restating and summarizing what they said.",
+      "objectives": ["4.7", "4.7.d"],
+      "units": ["11.2.4"],
+      "reference": { "source": "certmaster", "section": "11.2.4", "title": "Professional Communications" }
+    },
+    {
+      "id": "c2-u11-f036",
+      "term": "Open-ended questions",
+      "definition": "Questions that let the customer answer in their own words, not just yes or no. Start with these to find out what the issue is.",
+      "objectives": ["4.7", "4.7.h"],
+      "units": ["11.2.5"],
+      "reference": { "source": "certmaster", "section": "11.2.5", "title": "Clarifying and Questioning Techniques" }
+    },
+    {
+      "id": "c2-u11-f037",
+      "term": "Follow-up",
+      "definition": "A call to the customer at a later date, to verify that the issue has not come back and that the customer is satisfied.",
+      "objectives": ["4.7", "4.7.i"],
+      "units": ["11.2.1"],
+      "reference": { "source": "certmaster", "section": "11.2.1", "title": "Professional Support Processes" }
+    },
+    {
+      "id": "c2-u11-f038",
+      "term": "Windows",
+      "definition": "Microsoft's OS, with editions for business workstations and home PCs, and touch support for tablets and laptops.",
+      "objectives": ["1.1", "1.1.a"],
+      "units": ["11.3.1"],
+      "reference": { "source": "certmaster", "section": "11.3.1", "title": "Windows and macOS" }
+    },
+    {
+      "id": "c2-u11-f039",
+      "term": "macOS",
+      "definition": "Apple's OS for its own desktops and laptops. It cannot be bought for, or installed on, PCs made by other companies.",
+      "objectives": ["1.1", "1.1.a"],
+      "units": ["11.3.1"],
+      "reference": { "source": "certmaster", "section": "11.3.1", "title": "Windows and macOS" }
+    },
+    {
+      "id": "c2-u11-f040",
+      "term": "Linux",
+      "definition": "An open-source OS kernel that comes in many distributions, each with its own packages. It runs most web servers and many IoT devices.",
+      "objectives": ["1.1", "1.1.a"],
+      "units": ["11.3.2"],
+      "reference": { "source": "certmaster", "section": "11.3.2", "title": "UNIX, Linux, and Chrome OS" }
+    },
+    {
+      "id": "c2-u11-f041",
+      "term": "Chrome OS",
+      "definition": "Google's OS for low-cost laptops that mostly run web apps in a browser, so the hardware does not need to be powerful.",
+      "objectives": ["1.1", "1.1.a"],
+      "units": ["11.3.2"],
+      "reference": { "source": "certmaster", "section": "11.3.2", "title": "UNIX, Linux, and Chrome OS" }
+    },
+    {
+      "id": "c2-u11-f042",
+      "term": "Mobile OSs (cell phone and tablet operating systems)",
+      "definition": "The type of OS made for handheld devices and designed for touch screens: iOS, iPadOS, and Android.",
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["11.3.3", "11.3.1"],
+      "reference": { "source": "certmaster", "section": "11.3.3", "title": "iOS and Android" }
+    },
+    {
+      "id": "c2-u11-f043",
+      "term": "iOS",
+      "definition": "The closed-source OS for the iPhone. Only Apple can change its code, and it runs only on Apple devices.",
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["11.3.3"],
+      "reference": { "source": "certmaster", "section": "11.3.3", "title": "iOS and Android" }
+    },
+    {
+      "id": "c2-u11-f044",
+      "term": "iPadOS",
+      "definition": "Apple's OS for its current tablets, developed from iOS. It is better than iOS at multitasking, which is using more than one app at once.",
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["11.3.3"],
+      "reference": { "source": "certmaster", "section": "11.3.3", "title": "iOS and Android" }
+    },
+    {
+      "id": "c2-u11-f045",
+      "term": "Android",
+      "definition": "The open-source OS for phones and tablets from many makers. Each maker customizes it and decides when its devices get updates.",
+      "objectives": ["1.1", "1.1.b"],
+      "units": ["11.3.3"],
+      "reference": { "source": "certmaster", "section": "11.3.3", "title": "iOS and Android" }
+    },
+    {
+      "id": "c2-u11-f046",
+      "term": "NTFS (New Technology File System)",
+      "definition": "The filesystem that Windows must be installed on, with file permissions, encryption (EFS), journaling, and snapshots.",
+      "objectives": ["1.1", "1.1.c"],
+      "units": ["11.3.4"],
+      "reference": { "source": "certmaster", "section": "11.3.4", "title": "Windows File System Types" }
+    },
+    {
+      "id": "c2-u11-f047",
+      "term": "ReFS (Resilient File System)",
+      "definition": "Microsoft's newest filesystem, made for very large data sets. It repairs corrupted files while they stay online and in use.",
+      "objectives": ["1.1", "1.1.c"],
+      "units": ["11.3.4"],
+      "reference": { "source": "certmaster", "section": "11.3.4", "title": "Windows File System Types" }
+    },
+    {
+      "id": "c2-u11-f048",
+      "term": "FAT32 (File Allocation Table 32)",
+      "definition": "An older filesystem for removable drives and memory cards shared by many OSs. It cannot hold a file of 4 GB or more.",
+      "objectives": ["1.1", "1.1.c"],
+      "units": ["11.3.4"],
+      "reference": { "source": "certmaster", "section": "11.3.4", "title": "Windows File System Types" }
+    },
+    {
+      "id": "c2-u11-f049",
+      "term": "exFAT (Extensible File Allocation Table)",
+      "definition": "A 64-bit filesystem designed for flash media and removable hard drives. It supports large volumes but not encryption.",
+      "objectives": ["1.1", "1.1.c"],
+      "units": ["11.3.4"],
+      "reference": { "source": "certmaster", "section": "11.3.4", "title": "Windows File System Types" }
+    },
+    {
+      "id": "c2-u11-f050",
+      "term": "ext4 (Fourth extended filesystem)",
+      "definition": "The filesystem that most Linux distributions use to format their internal drives. It supports journaling.",
+      "objectives": ["1.1", "1.1.c"],
+      "units": ["11.3.5"],
+      "reference": { "source": "certmaster", "section": "11.3.5", "title": "Linux and macOS File System Types" }
+    },
+    {
+      "id": "c2-u11-f051",
+      "term": "XFS (Extended filesystem)",
+      "definition": "The journaling filesystem that Red Hat Enterprise Linux uses by default. Other Linux distributions support it too.",
+      "objectives": ["1.1", "1.1.c"],
+      "units": ["11.3.5"],
+      "reference": { "source": "certmaster", "section": "11.3.5", "title": "Linux and macOS File System Types" }
+    },
+    {
+      "id": "c2-u11-f052",
+      "term": "APFS (Apple File System)",
+      "definition": "The proprietary filesystem that Mac desktops and laptops use, with snapshots, permissions, and encryption.",
+      "objectives": ["1.1", "1.1.c"],
+      "units": ["11.3.5"],
+      "reference": { "source": "certmaster", "section": "11.3.5", "title": "Linux and macOS File System Types" }
+    },
+    {
+      "id": "c2-u11-f053",
+      "term": "Hardware compatibility",
+      "definition": "Whether a computer's CPU, memory, and device drivers will work with an OS. Check it before you upgrade or replace the OS.",
+      "objectives": ["1.1", "1.1.e"],
+      "units": ["11.3.6"],
+      "reference": { "source": "certmaster", "section": "11.3.6", "title": "OS Compatibility Issues" }
+    },
+    {
+      "id": "c2-u11-f054",
+      "term": "Software compatibility",
+      "definition": "Whether an app will run on an OS. An app coded for iOS, for example, needs a different version to run on Android.",
+      "objectives": ["1.1", "1.1.e"],
+      "units": ["11.3.6"],
+      "reference": { "source": "certmaster", "section": "11.3.6", "title": "OS Compatibility Issues" }
+    },
+    {
+      "id": "c2-u11-f055",
+      "term": "Network compatibility",
+      "definition": "Whether devices with different OSs can exchange data. Both OSs must support common protocols that use a standard format.",
+      "objectives": ["1.1", "1.1.e"],
+      "units": ["11.3.6"],
+      "reference": { "source": "certmaster", "section": "11.3.6", "title": "OS Compatibility Issues" }
+    },
+    {
+      "id": "c2-u11-f056",
+      "term": "Update limitations",
+      "definition": "When a vendor's new OS version leaves older devices out: they get only some of its features, or cannot install it at all.",
+      "objectives": ["1.1", "1.1.d"],
+      "units": ["11.3.6", "11.3.1", "11.3.3"],
+      "reference": { "source": "certmaster", "section": "11.3.6", "title": "OS Compatibility Issues" }
+    },
+    {
+      "id": "c2-u11-f057",
+      "term": "Vendor life cycle",
+      "definition": "The phases of support a developer sets for a product: public beta, regular patches, critical patches only, and EOL.",
+      "objectives": ["1.1", "1.1.d"],
+      "units": ["11.3.7"],
+      "reference": { "source": "certmaster", "section": "11.3.7", "title": "Vendor Life-cycle Limitations" }
+    },
+    {
+      "id": "c2-u11-f058",
+      "term": "EOL (end-of-life)",
+      "definition": "The phase when a developer stops supporting a product. It gets no more security updates, so using it is a critical vulnerability.",
+      "objectives": ["1.1", "1.1.d"],
+      "units": ["11.3.7"],
+      "reference": { "source": "certmaster", "section": "11.3.7", "title": "Vendor Life-cycle Limitations" }
+    }
+  ]
+}

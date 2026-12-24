@@ -2,7 +2,7 @@
 
 Passed from one unit's content chat to the next. Each chat reads this before it maps its sources and updates it before it ends: it removes what it used (saying where it went) and adds what it found for later units. Source items keep their own names ("CertMaster 3.0 Q19" is still that name when Unit 2.0 uses it).
 
-Everything below is A+ Core 1 (220-1201) unless its heading says otherwise. Unit numbers, section numbers, and pool item names repeat across exams: Network+ also has a Unit 6.0, sections such as 6.3.2, and items such as "CertMaster 6.0 Q1", and no A+ note applies to them. Network+ notes are under "Network+ (N10-009)" near the end, and other exams' under "Other exams".
+Everything below is A+ Core 1 (220-1201) unless its heading says otherwise. Unit numbers, section numbers, and pool item names repeat across exams: Network+ also has a Unit 6.0, sections such as 6.3.2, and items such as "CertMaster 6.0 Q1", and no A+ note applies to them. Network+ notes are under "Network+ (N10-009)" near the end, Security+ notes under "Security+ (SY0-701)", A+ Core 2 notes under "A+ Core 2 (220-1202)", and other exams' under "Other exams".
 
 Older entries, finished work kept for the record, are in `docs/archive/CONTENT-NOTES-history.md`.
 
@@ -975,6 +975,80 @@ Unit 13.0 keyed nothing to these:
 - Unit 13.0 (2026-12-10 to 2026-12-17) carded the 2.4 terms its reading teaches: 57 cards, checked over three rounds. It added 13.3.1 to s-u08-f003 (Buffer overflow) after a fresh check of its back against 13.3.1. Its 57 questions passed a blind key check and an exam-style review, then a second round on the 33 the first round rewrote: every blind key matched, and the second round, the last (Mr. Flauto merged rounds 2 and 3 on 2026-12-17), dropped the 12 it still flagged, so Unit 13.0 has 45. Their items are free for a top-off, each with a rewrite the review proposed: CertMaster 13.0 Q3 (worm against virus and Trojan), Messer A85 (keylogger against on-path and rootkit), CertMaster 13.0 Q1 (remote access Trojan), Q8 (rootkit against Trojan), Q7 (crypto-ransomware against cryptojacking and logic bomb), Q9 (DoS from one host's resource signs, not a flood), CertMaster All Q327 (physical attack signs), Q341 (DDoS that exhausts a server's connection table), CertMaster 13.0 Q13 (a hosts file entry, on one line), Messer B75 (a rogue access point from the address range alone), Messer A52 (online brute force, keyed to 13.2.7's online-attack sentence), and CertMaster 13.0 Q23 (application against network attack). On 2026-12-17 the Unit 13.0 top-off restored 10 of these and looked at every item below (the Unit 13.0 line above, "dropped questions restored"). Usable items never written: CertMaster 13.0 Q2, Q4, Q5, Q15, and Q17, and CertMaster All Q314, Q315, Q317, Q318, Q319, Q321, Q323, Q329, Q330, Q331, Q332, Q342, and Q343 (mostly second or third items on facts at their cap). Messer A16 (on-path, from a certificate warning) was dropped in round 1: 13.2.4 never ties a certificate warning to an on-path attack. CertMaster 13.0 Q10 (TTPs) is cut: no 2.4 line names TTPs.
 - Card length: the site shows a back on a card face of fixed height, and the face does not grow. Unit 12.0's site look found eight backs of 256 to 313 characters spilling past the face on a 320-pixel phone, and one more at 360 pixels. They were cut to 172 to 236 characters, and fresh checks (backs to terms, fact) passed all nine. A back near 250 characters or more can spill, sooner when its reading citation takes two lines, so measure long backs at 320 pixels in the site look. Unit 10.0's s-u10-f018 (270 characters) still spills by 11 pixels at 320; a shorter back or a website fix (letting the face grow) would cure it.
 - Card length, the label (Unit 14.0's site look, 2026-12-03, every Security+ back measured as the site shows it): a back is centered on the face, so a long one grows up into the DEFINITION label well before its citation runs out below the face. Six Unit 14.0 backs of 194 to 229 characters ran over the label at 320 pixels. Five were cut to 147 to 171 characters, and fresh checks (backs to terms on all 77, fact) passed them; the sixth, s-u14-f044 (Allow lists, 229 characters), kept its checked back, because the fact check said its cut dropped 14.2.2's "if" (an allow list is built on file hashes only in some setups). 26 more Unit 14.0 backs touch the label, and none runs over it at 360 pixels. The published units have 52 of 218 backs over the label at 320 pixels and 66 more touching it; 8 still run over it at 360. So a back over about 180 characters can reach the label on a 320-pixel phone: measure long backs there. Cutting backs cures it one card at a time; the website fix above (letting the face grow to fit its back) would cure every unit.
+
+## A+ Core 2 (220-1202)
+
+Started 2026-12-24 by the chat that wrote Units 11.0 and 12.0, on Mr. Flauto's word that day. The exam's units are 11.0 to 22.0. Section numbers start at 11, because CertMaster's A+ reading is one course (1 to 10 are Core 1's). Item names follow the guide's numbering rule ("Messer B15", "CertMaster 11.0 Q5"). Most questions come from Mr. Flauto's keyed workbook: "XLS row N" is a row of the copy saved 2026-12-17, 1:44 PM, that has no name in an older pool file. Each entry gives the item's section, then the bullet it turns on.
+
+He has a deck for every lesson, a review deck, and two Blookets for every unit, so no pack here is WIP, and no question is written from the reading alone (rule 9 is for units without his materials): a fact that no row, Messer item, or item of his covers gets no question. The packs have `"reviewed": false` and no pack note.
+
+### What has been screened
+
+- Unit 11.0 (2026-12-24) took all 166 rows the workbook gives it and gave each one an answer: 99 are questions, 44 ask a fact that a question already asks, 12 belong to other units, 6 have a key that no section settles, 1 has no reading, and 4 are not on the objectives. 12 of the 166 were in the wrong unit (below).
+- For Units 11.0 and 12.0 together it sorted 88 Messer items: the ones tagged 1.1, 1.6, 1.10, 1.11, 4.1, 4.6, or 4.7 that are not performance-based, and 51 more that a script had placed by their words in Units 14.0, 19.0, and 20.0. The reading of Unit 11.0 settles 15, the reading of Unit 12.0 settles 7, 14 belong to later units (below), and one has no reading (B82). None of the 51 turns on a line of these two units. C4 is performance-based (match each filesystem to its use) and was counted as exam evidence only.
+
+### Source items that another unit's reading answers
+
+- **Unit 16.0:** Messer A19 and C75 (16.1.1, 1.3.d) ask one fact, the 4 GB of RAM that a 32-bit operating system can use.
+- **Unit 19.0:** XLS row 1628 (19.4.8), Microsoft's site about the threats that Defender finds. 19.4.8 calls it "Microsoft's Security Intelligence knowledge base," and the row "Microsoft Knowledge Base": settle the name first.
+- **Unit 21.0:** Messer A14, B75, and C73 (21.2.1, 4.6.d); A46, B83, and C57 (21.2.2, 4.6.b); B71 (21.2.3, 4.6.a); A65, B17, and C51 (21.2.4, 4.6.a). XLS rows 1783, 1785, 1786, 1787, 1790, and 1791 (21.2.2, 4.6.b; 1790 and 1791 are one fact turned around, and no section teaches 1785's reactivation prompt), 1774 (21.2.3, 4.6.a), and 1594 (21.2.5, 4.6.d).
+- **Unit 22.0:** Messer A70 and C85 (22.1.5, 4.1.b) and XLS rows 1595, 1600, and 1604 (22.1.5, 4.1.b).
+
+### Items no reading answers
+
+- Messer B82 (nearest 12.3.1): no section says that a program itself can be installed on a network share when the local drive is full.
+- CertMaster 11.0 Q27 (nearest 11.3.4): no section compares the overhead or the corruption risk of exFAT and NTFS.
+- Rows whose key no section settles: XLS row 3 (an operating system for phones that Windows also serves; 11.3.1 says both that it does and that Windows phones are discontinued), 7 (counts Linux as made from the UNIX kernel), 23 (dynamic disks as an NTFS feature), 1622 (minutes of downtime at 99.9%), 1811 (find an interpreter: 11.2.3 says to clarify with questions and restatements, and to use visual aids), and 1824 (take a call about another customer's parts; its key disagrees with 11.2.2 and with Messer C50).
+- Not on the objectives: XLS rows 2 (UNIX) and 1619 (the Rule of Nines), CertMaster 11.0 Q14 (what a policy is) and Q30 (Windows Server as a network operating system).
+
+### Known problems in the reading
+
+Unit 11.0 keyed nothing to these:
+
+- 11.1.1 puts an employee who changes job roles on both the new-user checklist and the termination checklist.
+- 11.1.2 rounds the Rule of Nines (52 minutes a year for 99.99%), and no objective line names the rule.
+- 11.1.4 bases severity on "impact and urgency" in one paragraph and on impact alone in the next. It puts a "potential" data breach under critical and a "suspected" security violation under major, so a suspected breach fits both.
+- "Problem" is the cause of many incidents in 11.1.4, the last field of any ticket in 11.1.9 ("Problem resolution"; the objective says "Issue resolution"), and whatever the customer has in 11.2.1. "Incident" is any error a user meets in 11.1.4 and a security incident in 21.2.3 and objective 4.6.a.
+- 11.1.5's support tiers come after "For example," and many companies put the vendor in Tier 3 or 4 (here a third party is Tier 2 - External): a stem describes the tier. "Escalate" there means both passing a ticket on and raising its severity.
+- 11.1.8 uses incident report, lessons learned, lessons learned report, and after-action report for one document.
+- 11.1.10 sends readers to learn.microsoft.com for Microsoft's articles; 13.2.6 and 14.4.12 send them to support.microsoft.com.
+- 11.1.12 shows a splash screen at login; 21.2.1 says it shows when a program starts or a user logs in. It uses "fair use policy" for a limit on Internet use.
+- 11.2.1's "proper documentation" is about the terms of support, while objective 4.7.i means a record of the services provided. It tells the customer to call back if nobody has called, and then says that customers should never have to call. It gives no rule for choosing repair or replacement, and prints RMA as "returned-merchandise authorization."
+- 11.2.2 allows "a genuinely critical incident" in one sentence and a colleague's "work-related and urgent" call in the next: no question asks about a colleague's call.
+- 11.2.3 finds business casual enough for most repair visits, and the objective says to match the place: a stem states the dress code or the first client meeting.
+- 11.2.5 says to "take charge of the conversation"; objective 4.7.d says to avoid interrupting. Objective 4.7.h uses open-ended questions "to narrow the scope"; 11.2.5 starts with open-ended ones and narrows with closed ones: no question asks which kind narrows.
+- 11.2.4 defines active listening as listening without commenting, and then counts restating and summarizing as part of it.
+- 11.2.7's step is named "Hang up," but its text says to caution the caller first, and then to end the call or pass it to a manager.
+- 11.3.1 says that Windows serves smartphones and that Windows smartphones are discontinued. Its lists of supported macOS versions, and 11.3.3's "latest" iOS and Android versions, are out of date: no question names a version number of any of them.
+- 11.3.1 says that macOS does not support touch screens. The card check found that out of date (a MacBook Pro with a touch screen came out in late 2026): nothing here turns on it.
+- 11.3.2 calls Linux "derived from UNIX" (it is UNIX-like and has no UNIX code). His review deck and Blooket say it too (below).
+- 11.3.3 puts iOS on "early iPad models," and a figure shows iOS 18 on an iPad: questions keep to the iPhone for iOS and to current iPads for iPadOS.
+- 11.3.3 gives better multitasking and Apple Pencil support as what sets iPadOS apart. Since September 2026, iOS on the iPhone Duo runs two apps side by side and works with the pencil, so c2-u11-q093 asks which devices an iOS update is for.
+- 11.3.4 gives four sizes for NTFS (16 exabytes, 137 GB, 256 TB, 8 PB), describes journaling as moving data off bad sectors, and lists indexing and dynamic disks as NTFS features. No question uses a size of NTFS or ReFS, or how journaling works inside.
+- 11.3.4 misprints the sentence that introduces FAT32, prints "Extended" for exFAT (the objective and Microsoft say Extensible), and gives exFAT access permissions, which Windows does not. It names NTFS, FAT32, and exFAT each as the choice for a removable drive: a stem gives the fact that decides.
+- 11.3.4 and 11.3.5 never say whether Windows reads APFS or ext4, or whether a Mac writes to exFAT. The names of the system and boot partitions look swapped (the system partition holds the boot loader): a stem says what is on the partition.
+- The objective prints "Extended filesystem (XFS)"; 11.3.5 calls it the High Performance Scalable File System. No question asks what XFS stands for.
+- 11.3.6 names only TPM 2.0 for Windows 11; 16.1.5 adds a supported CPU, UEFI with Secure Boot, and more.
+- 11.3.7 and 16.1.5 end Windows 10's support on October 14, 2025, but 16.1.1 still calls it "currently supported": Windows 10 is never a key as a supported choice.
+- 11.3.7 and 18.1.1 use end-of-life for the end of security updates, and "no longer commercially available" for the extended support phase; other vendors use end-of-life for the end of sale. A stem says "no longer gets security updates."
+
+### Disagreements between a source and the reading
+
+- Unit 11.0: Messer's key agrees with the reading on all 15 of its items. C54, C78, and C80 need one more fact in the stem before the reading settles them alone (C54 is unused).
+- Unit 11.0: his materials teach some points as the reading prints them where the reading disagrees with itself or is out of date (above), so no question or card uses them: his review deck's slides 71, 107, and 109, and his Blooket's Q7 (52 minutes a year), Q12 (a suspected violation is major), Q26 (a lessons learned report is an after-action report), Q41 (RMA), Q44 (a coworker's urgent call), Q71 (Windows serves all four markets), Q77 (Linux comes from UNIX), and Q91 (exFAT permissions). Slide 107 counts Linux with macOS as made from the UNIX kernel; slide 109 has an Android tablet in a match of filesystems, which 11.3 never covers.
+
+### Gaps
+
+- Unit 11.0: 11.1.11 is in CertMaster's outline, but it has no printout and no lab label. It is probably a video. No question or card cites it.
+- Unit 11.0: 4.7.e (Be culturally sensitive) has one question, on titles (c2-u11-q065). 11.2.3 also teaches customs, stereotypes, and what to do about a language barrier, and no row, Messer item, or item of his covers those (row 1811 is not settled). Three more detail lines have no question of their own: Software package custom installation procedure (4.1.c, 11.1.1; his review deck's slide 30 names it only as a wrong choice), External/third-party (4.1.c, 11.1.2; the service-level agreement questions all have an outside provider), and Personal interruptions (4.7.g, 11.2.2; c2-u11-q057 on a friend's call asks the same rule).
+- Unit 11.0: Messer items its reading settles and it left unused, each because a question already asks its fact with the same reasoning: A16 (splash screen), A25 (ReFS), A49 (the same fact as B12), B68 (a vague report), B69 (open source), C54 (papers on a desk), and C66 (exFAT).
+- Unit 11.0: what the reading teaches and no objective line names, so nothing asks it: what a policy and a guideline are (11.1.1), the Rule of Nines (11.1.2), an operating system for servers and UNIX itself (11.3.1), and standard against rolling releases of Linux (11.3.2).
+
+### For later units
+
+- Unit 11.0 carded the 1.1, 4.1, 4.6, and 4.7 terms its reading teaches: 58 cards, checked four ways (backs to terms, terms to backs, fact by fact, and on the exam or not), then the changed ones once more. No card for: Difficult situation, Confidential materials, Distractions, User training and support, and Clear, concise written communication (everyday words or loose phrases); workstation, SOP's policy and guideline, and the Rule of Nines (on no line).
+- Cards that later units share: Splash screens (Unit 21.0 adds 21.2.1); Vendor life cycle, which is 1.2.f's "Product life cycle" (Unit 16.0 adds its section, no second card); Hardware compatibility (16.2.1); End-of-life (18.1.1). Regulatory and business compliance is Unit 21.0's to card, and asset tags, inventory lists, and the CMDB are Unit 22.0's.
+- 4.1 is shared with Unit 22.0 (4.1.b, asset management) and 4.6 with Unit 21.0 (4.6.a to 4.6.d). Unit 11.0 asks 4.1.a, 4.1.c, 4.6.e, and the splash screens of 4.6.f.
 
 ## Other exams
 
