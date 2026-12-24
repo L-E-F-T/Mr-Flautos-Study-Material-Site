@@ -1,0 +1,334 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-05", "title": "Unit 5.0 Secure Enterprise Network Architecture", "reviewed": false, "notes": "Needs revision: written hands-off; Mr. Flauto has not checked it yet." },
+  "flashcards": [
+    {
+      "id": "s-u05-f001",
+      "term": "Network infrastructure",
+      "definition": "The media, appliances, and protocols that address and forward traffic: the basic connectivity that services such as email need.",
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["5.1.1"],
+      "reference": { "source": "certmaster", "section": "5.1.1", "title": "Architecture and Infrastructure Concepts" }
+    },
+    {
+      "id": "s-u05-f002",
+      "term": "Physical isolation (air-gapped)",
+      "definition": "Giving a critical host or group of hosts no cabled or wireless link to any other network.",
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["5.1.8"],
+      "reference": { "source": "certmaster", "section": "5.1.8", "title": "Physical Isolation" }
+    },
+    {
+      "id": "s-u05-f003",
+      "term": "Logical segmentation",
+      "definition": "Splitting a network through settings, not cabling: hosts in different subnets or VLANs need a router to talk, even on one switch.",
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["5.1.4"],
+      "reference": { "source": "certmaster", "section": "5.1.4", "title": "Routing Infrastructure Considerations" }
+    },
+    {
+      "id": "s-u05-f004",
+      "term": "On-premises",
+      "definition": "A network that one company runs itself at a single site, not in the cloud; it tends to cost a lot up front and be hard to scale.",
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["5.1.3", "5.1.9"],
+      "reference": { "source": "certmaster", "section": "5.1.3", "title": "Switching Infrastructure Considerations" }
+    },
+    {
+      "id": "s-u05-f005",
+      "term": "Availability (architecture consideration)",
+      "definition": "How much of the time a system is up and usable; even planned maintenance cuts into it.",
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["5.1.9"],
+      "reference": { "source": "certmaster", "section": "5.1.9", "title": "Architecture Considerations" }
+    },
+    {
+      "id": "s-u05-f006",
+      "term": "Resilience (architecture consideration)",
+      "definition": "How well a system gets over a failure by itself, such as by restarting without waiting for an administrator to step in.",
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["5.1.9"],
+      "reference": { "source": "certmaster", "section": "5.1.9", "title": "Architecture Considerations" }
+    },
+    {
+      "id": "s-u05-f007",
+      "term": "Cost (architecture consideration)",
+      "definition": "The money a network design takes: up front to buy equipment and software, then for ongoing maintenance and support.",
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["5.1.9"],
+      "reference": { "source": "certmaster", "section": "5.1.9", "title": "Architecture Considerations" }
+    },
+    {
+      "id": "s-u05-f008",
+      "term": "Responsiveness (architecture consideration)",
+      "definition": "How quickly a system handles a task, such as the time a web server takes to answer a client's request.",
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["5.1.9"],
+      "reference": { "source": "certmaster", "section": "5.1.9", "title": "Architecture Considerations" }
+    },
+    {
+      "id": "s-u05-f009",
+      "term": "Scalability (architecture consideration)",
+      "definition": "How well a system can add or drop resources as its workload rises and falls, quickly and without great expense.",
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["5.1.9"],
+      "reference": { "source": "certmaster", "section": "5.1.9", "title": "Architecture Considerations" }
+    },
+    {
+      "id": "s-u05-f010",
+      "term": "Ease of deployment",
+      "definition": "How little trouble it takes to set up new systems or upgrade the ones a network already has.",
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["5.1.9"],
+      "reference": { "source": "certmaster", "section": "5.1.9", "title": "Architecture Considerations" }
+    },
+    {
+      "id": "s-u05-f011",
+      "term": "Risk transference",
+      "definition": "Having a third party run the network by contract, which also shifts possible losses to it, such as through penalties for poor service.",
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["5.1.9"],
+      "reference": { "source": "certmaster", "section": "5.1.9", "title": "Architecture Considerations" }
+    },
+    {
+      "id": "s-u05-f012",
+      "term": "Ease of recovery",
+      "definition": "How little time and work it takes an administrator to get a system running again after a failure.",
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["5.1.9"],
+      "reference": { "source": "certmaster", "section": "5.1.9", "title": "Architecture Considerations" }
+    },
+    {
+      "id": "s-u05-f013",
+      "term": "Patch availability",
+      "definition": "Whether updates exist that fix the known flaws in a system's firmware and software, protecting it against exploits.",
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["5.1.9"],
+      "reference": { "source": "certmaster", "section": "5.1.9", "title": "Architecture Considerations" }
+    },
+    {
+      "id": "s-u05-f014",
+      "term": "Inability to patch",
+      "definition": "When a network's owner cannot fix a system's known flaws because a third party maintains it or its vendor no longer supports it.",
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["5.1.9"],
+      "reference": { "source": "certmaster", "section": "5.1.9", "title": "Architecture Considerations" }
+    },
+    {
+      "id": "s-u05-f015",
+      "term": "Power (architecture consideration)",
+      "definition": "Whether a building can supply enough energy for its devices and workloads, with few outages, so systems stay up.",
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["5.1.9"],
+      "reference": { "source": "certmaster", "section": "5.1.9", "title": "Architecture Considerations" }
+    },
+    {
+      "id": "s-u05-f016",
+      "term": "Compute (architecture consideration)",
+      "definition": "The resources a device uses to process its workload: CPU, memory, storage, and network bandwidth.",
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["5.1.9"],
+      "reference": { "source": "certmaster", "section": "5.1.9", "title": "Architecture Considerations" }
+    },
+    {
+      "id": "s-u05-f017",
+      "term": "Device placement",
+      "definition": "Deciding where in the network each security control goes, such as one that blocks at a zone's border and one that detects inside it.",
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.1"],
+      "reference": { "source": "certmaster", "section": "5.2.1", "title": "Device Placement" }
+    },
+    {
+      "id": "s-u05-f018",
+      "term": "Security zones",
+      "definition": "Parts of a network that group systems with similar access control needs, usually with a firewall between the parts to limit traffic.",
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.1.5"],
+      "reference": { "source": "certmaster", "section": "5.1.5", "title": "Security Zones" }
+    },
+    {
+      "id": "s-u05-f019",
+      "term": "Failure modes",
+      "definition": "What a security device is built or set to do with traffic when it stops working.",
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.2"],
+      "reference": { "source": "certmaster", "section": "5.2.2", "title": "Device Attributes" }
+    },
+    {
+      "id": "s-u05-f020",
+      "term": "Fail-open",
+      "definition": "If a security device stops working, access is still allowed. This favors availability, but an attacker could break the device to get in.",
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.2"],
+      "reference": { "source": "certmaster", "section": "5.2.2", "title": "Device Attributes" }
+    },
+    {
+      "id": "s-u05-f021",
+      "term": "Fail-closed",
+      "definition": "If a security device stops working, access is blocked. This favors confidentiality and integrity, but it can cause downtime.",
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.2"],
+      "reference": { "source": "certmaster", "section": "5.2.2", "title": "Device Attributes" }
+    },
+    {
+      "id": "s-u05-f022",
+      "term": "Device attributes",
+      "definition": "The traits of a security control that settle exactly how it can fit into a network's layout.",
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.2"],
+      "reference": { "source": "certmaster", "section": "5.2.2", "title": "Device Attributes" }
+    },
+    {
+      "id": "s-u05-f023",
+      "term": "Active (device attribute)",
+      "definition": "Describes a control that deals directly with hosts: it scans them with credentials, or they must be set up to use it, as with an agent.",
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.2"],
+      "reference": { "source": "certmaster", "section": "5.2.2", "title": "Device Attributes" }
+    },
+    {
+      "id": "s-u05-f024",
+      "term": "Passive (device attribute)",
+      "definition": "Describes a control that needs no setup on hosts and no exchange of data with them; they do not even know it is there.",
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.2"],
+      "reference": { "source": "certmaster", "section": "5.2.2", "title": "Device Attributes" }
+    },
+    {
+      "id": "s-u05-f025",
+      "term": "Inline (device attribute)",
+      "definition": "Describes a device that sits in the cable path, so all traffic must pass through it.",
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.2"],
+      "reference": { "source": "certmaster", "section": "5.2.2", "title": "Device Attributes" }
+    },
+    {
+      "id": "s-u05-f026",
+      "term": "Tap/monitor (device attribute)",
+      "definition": "Describes a sensor that sits outside the traffic's path and gets only a copy, split off the cable or sent by a switch's mirror port.",
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.2"],
+      "reference": { "source": "certmaster", "section": "5.2.2", "title": "Device Attributes" }
+    },
+    {
+      "id": "s-u05-f027",
+      "term": "Jump server",
+      "definition": "The one host in a secure zone that admins go through to manage the other hosts there, which refuse admin connections from anywhere else.",
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.3.7"],
+      "reference": { "source": "certmaster", "section": "5.3.7", "title": "Out-of-Band Management and Jump Servers" }
+    },
+    {
+      "id": "s-u05-f028",
+      "term": "Proxy server",
+      "definition": "A go-between for inbound or outbound traffic that takes each packet apart, checks it, then rebuilds it and sends it on.",
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.5"],
+      "reference": { "source": "certmaster", "section": "5.2.5", "title": "Proxy Servers" }
+    },
+    {
+      "id": "s-u05-f029",
+      "term": "Forward proxy",
+      "definition": "A go-between that sends inside clients' requests out to the Internet for them, not outside requests in to a server.",
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.5"],
+      "reference": { "source": "certmaster", "section": "5.2.5", "title": "Proxy Servers" }
+    },
+    {
+      "id": "s-u05-f030",
+      "term": "Sensors (network sensors)",
+      "definition": "Packet sniffers that capture traffic for an IDS to analyze.",
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.6"],
+      "reference": { "source": "certmaster", "section": "5.2.6", "title": "Intrusion Detection Systems" }
+    },
+    {
+      "id": "s-u05-f031",
+      "term": "Port security",
+      "definition": "Making a switch turn away unauthorized devices, such as by a list of allowed MAC addresses or a limit on how many can connect.",
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.1.7"],
+      "reference": { "source": "certmaster", "section": "5.1.7", "title": "Port Security" }
+    },
+    {
+      "id": "s-u05-f032",
+      "term": "Web application firewall (WAF)",
+      "definition": "A filter that checks HTTP requests to protect a server's software, and the databases behind it, from attacks such as code injection.",
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.9"],
+      "reference": { "source": "certmaster", "section": "5.2.9", "title": "Web Application Firewalls" }
+    },
+    {
+      "id": "s-u05-f033",
+      "term": "Unified threat management (UTM)",
+      "definition": "One box that combines a firewall, antimalware, spam filtering, and other security tools for small and medium businesses.",
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.7"],
+      "reference": { "source": "certmaster", "section": "5.2.7", "title": "Next-Generation Firewalls and Unified Threat Management" }
+    },
+    {
+      "id": "s-u05-f034",
+      "term": "Next-generation firewall (NGFW)",
+      "definition": "An enterprise firewall that inspects app traffic, even when TLS encrypts it, sets rules by user or role, and includes intrusion prevention.",
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.7"],
+      "reference": { "source": "certmaster", "section": "5.2.7", "title": "Next-Generation Firewalls and Unified Threat Management" }
+    },
+    {
+      "id": "s-u05-f035",
+      "term": "Layer 4 firewall",
+      "definition": "A firewall that filters by TCP or UDP port, not by content, and uses the TCP three-way handshake to tell new connections from old ones.",
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.4", "5.2.3"],
+      "reference": { "source": "certmaster", "section": "5.2.4", "title": "Layer 4 and Layer 7 Firewalls" }
+    },
+    {
+      "id": "s-u05-f036",
+      "term": "Layer 7 firewall",
+      "definition": "A firewall that reads the headers and contents of application traffic, and can catch a protocol that does not match its port.",
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.4"],
+      "reference": { "source": "certmaster", "section": "5.2.4", "title": "Layer 4 and Layer 7 Firewalls" }
+    },
+    {
+      "id": "s-u05-f037",
+      "term": "Virtual private network (VPN)",
+      "definition": "An encrypted link across the Internet that connects a remote user, or a whole branch site, to a company's internal systems.",
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["5.3.1"],
+      "reference": { "source": "certmaster", "section": "5.3.1", "title": "Remote Access Architecture" }
+    },
+    {
+      "id": "s-u05-f038",
+      "term": "Remote access",
+      "definition": "Using a network with no direct cable or wireless link to it, by connecting through another network in between, such as an ISP's.",
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["5.3.1"],
+      "reference": { "source": "certmaster", "section": "5.3.1", "title": "Remote Access Architecture" }
+    },
+    {
+      "id": "s-u05-f039",
+      "term": "Tunneling",
+      "definition": "Wrapping one packet, often encrypted, inside another with a new header, so private traffic can cross an untrusted network.",
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["5.3.1", "5.3.3"],
+      "reference": { "source": "certmaster", "section": "5.3.1", "title": "Remote Access Architecture" }
+    },
+    {
+      "id": "s-u05-f040",
+      "term": "IPSec (Internet Protocol Security)",
+      "definition": "Protection at the network layer that encrypts packets, proves they were not changed, or does both, such as for a VPN between sites.",
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["5.3.3"],
+      "reference": { "source": "certmaster", "section": "5.3.3", "title": "Internet Protocol Security Tunneling" }
+    },
+    {
+      "id": "s-u05-f041",
+      "term": "Selection of effective controls",
+      "definition": "Choosing which security appliances and software to use, and where, so different kinds of protection cover every OSI layer.",
+      "objectives": ["3.2", "3.2.c"],
+      "units": ["5.2.1"],
+      "reference": { "source": "certmaster", "section": "5.2.1", "title": "Device Placement" }
+    }
+  ]
+}

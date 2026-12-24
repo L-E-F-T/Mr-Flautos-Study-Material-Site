@@ -1,0 +1,1869 @@
+{
+  "$schema": "../../../schemas/question-pack.schema.json",
+  "pack": { "id": "unit-05", "title": "Unit 5.0 Secure Enterprise Network Architecture", "reviewed": false, "notes": "Needs revision: written hands-off; Mr. Flauto has not checked it yet." },
+  "questions": [
+    {
+      "id": "s-u05-q001",
+      "stem": "Inspectors at a yogurt factory will carry tablets that have no cable port, and the tablets must join the same network segment as the PCs on the factory's switch. Which of the following should a technician add?",
+      "choices": [
+        { "id": "a", "text": "Router" },
+        { "id": "b", "text": "Access point" },
+        { "id": "c", "text": "Patch panel" },
+        { "id": "d", "text": "VPN gateway" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["5.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.2",
+        "title": "Network Infrastructure",
+        "quote": "",
+        "find": "bridge between a cabled network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q5" }
+    },
+    {
+      "id": "s-u05-q002",
+      "stem": "At a car museum, the ticket PCs and the security cameras are in two VLANs on the same switch. On which of the following should an administrator set a rule that stops the cameras from reaching the PCs?",
+      "choices": [
+        { "id": "a", "text": "The Internet provider's router outside the museum" },
+        { "id": "b", "text": "The DNS server that both VLANs use" },
+        { "id": "c", "text": "The VPN server that lets staff in from the Internet" },
+        { "id": "d", "text": "The router that both VLANs use as a gateway" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["5.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.4",
+        "title": "Routing Infrastructure Considerations",
+        "quote": "",
+        "find": "router could prevent this type of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q424" }
+    },
+    {
+      "id": "s-u05-q003",
+      "stem": "A manager wants to save money by removing the routers that divide 600 devices into six blocks, leaving all 600 in one segment. Which of the following is the MOST likely result?",
+      "choices": [
+        { "id": "a", "text": "Broadcasts will reach every device and slow the network" },
+        { "id": "b", "text": "Broadcasts will stop at each switch and reach fewer devices" },
+        { "id": "c", "text": "Devices will reach only the others in their old block" },
+        { "id": "d", "text": "Devices will need a gateway to reach one another" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["5.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.3",
+        "title": "Switching Infrastructure Considerations",
+        "quote": "",
+        "find": "Broadcast domains with hundreds of hosts"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q2" }
+    },
+    {
+      "id": "s-u05-q004",
+      "stem": "Broadcasts from a ketchup factory's packing PCs must not reach its office PCs, but the two groups must still be able to send each other files. Which of the following designs meets both needs?",
+      "choices": [
+        { "id": "a", "text": "A VLAN for each group, joined by a router" },
+        { "id": "b", "text": "One VLAN for both groups, on two joined switches" },
+        { "id": "c", "text": "A switch for each group, joined by a cable" },
+        { "id": "d", "text": "One switch for both groups, behind a new router" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["5.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.4",
+        "title": "Routing Infrastructure Considerations",
+        "quote": "",
+        "find": "is a separate Layer 2 domain"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q7" }
+    },
+    {
+      "id": "s-u05-q005",
+      "stem": "The table shown lists five ports on one switch at a dinner theater. Which of the following computers can PC 1 reach without going through a router?",
+      "exhibit": { "type": "text", "text": "Port VLAN Room  Host\n1    20   Lobby PC 1\n2    30   Shop  PC 2\n3    40   Lobby PC 3\n4    20   Attic PC 4\n5    30   Stage PC 5" },
+      "choices": [
+        { "id": "a", "text": "PC 2" },
+        { "id": "b", "text": "PC 3" },
+        { "id": "c", "text": "PC 4" },
+        { "id": "d", "text": "PC 5" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["5.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.4",
+        "title": "Routing Infrastructure Considerations",
+        "quote": "",
+        "find": "but the VLAN configuration prevents"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q496" }
+    },
+    {
+      "id": "s-u05-q006",
+      "stem": "The lab team at a peanut butter maker works on two floors, each with its own switch, and the team's PCs must share a segment that no other PCs are on. Which of the following would BEST meet this need?",
+      "choices": [
+        { "id": "a", "text": "One VLAN ID for each floor, set on that floor's switch" },
+        { "id": "b", "text": "One VLAN ID for the team, set on both switches" },
+        { "id": "c", "text": "One router for each floor, linked to that floor's switch" },
+        { "id": "d", "text": "One router for the team, linked to both switches" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["5.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.4",
+        "title": "Routing Infrastructure Considerations",
+        "quote": "",
+        "find": "same VLAN IDs and subnets could"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B20" }
+    },
+    {
+      "id": "s-u05-q007",
+      "stem": "An air-gapped network connects the door locks at a coin mint. Which of the following new needs would call for logical segmentation instead?",
+      "choices": [
+        { "id": "a", "text": "The locks must be able to send signals to one another" },
+        { "id": "b", "text": "The locks must send the office PCs a report every hour" },
+        { "id": "c", "text": "The locks must get their updates from a USB drive" },
+        { "id": "d", "text": "The locks must be managed at a keyboard beside them" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["5.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.8",
+        "title": "Physical Isolation",
+        "quote": "",
+        "find": "no cabled or wireless connection to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q426" }
+    },
+    {
+      "id": "s-u05-q008",
+      "stem": "A rhino sanctuary keeps the animals' locations on a server that staff use only at its own keyboard, and the server must be as hard as possible to attack from any other computer. Which of the following would BEST protect it?",
+      "choices": [
+        { "id": "a", "text": "An air gap" },
+        { "id": "b", "text": "A jump server" },
+        { "id": "c", "text": "A screened subnet" },
+        { "id": "d", "text": "A fail-closed firewall" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["5.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.8",
+        "title": "Physical Isolation",
+        "quote": "",
+        "find": "not physically connected to any network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q425" }
+    },
+    {
+      "id": "s-u05-q009",
+      "stem": "The PCs that control the heating at a polar research station must be on an air-gapped network. Which of the following setups follows this rule?",
+      "choices": [
+        { "id": "a", "text": "The PCs have a VLAN of their own on the main switch" },
+        { "id": "b", "text": "The PCs join the office network once a week for updates" },
+        { "id": "c", "text": "The PCs share a switch that connects to nothing else" },
+        { "id": "d", "text": "The PCs have no cables and use only the staff Wi-Fi" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["5.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.8",
+        "title": "Physical Isolation",
+        "quote": "",
+        "find": "no cabled or wireless connection"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B59" }
+    },
+    {
+      "id": "s-u05-q010",
+      "stem": "A company could keep a test network apart from its office network with VLANs on the same switches or with an air gap. Which of the following risks would the air gap remove but the VLANs leave in place?",
+      "choices": [
+        { "id": "a", "text": "A USB drive that carries malware from one to the other" },
+        { "id": "b", "text": "Malware that spreads from one test PC to the next" },
+        { "id": "c", "text": "A visitor who plugs a laptop into the test network" },
+        { "id": "d", "text": "A wrong setting that lets one network reach the other" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["5.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.8",
+        "title": "Physical Isolation",
+        "quote": "",
+        "find": "wireless connection to any other network"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C88" }
+    },
+    {
+      "id": "s-u05-q011",
+      "stem": "An update has come out for the air-gapped controller of a tortilla factory's ovens. Which of the following should a technician do FIRST?",
+      "choices": [
+        { "id": "a", "text": "Link the controller to the vendor's site for a few minutes" },
+        { "id": "b", "text": "Copy the update to a USB drive, and scan the drive on a PC" },
+        { "id": "c", "text": "Move the controller to a VLAN that can reach the vendor" },
+        { "id": "d", "text": "Copy the update to a USB drive, and run it on the controller" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["5.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.8",
+        "title": "Physical Isolation",
+        "quote": "",
+        "find": "attack vector and must be scanned"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 5.0 Q71" }
+    },
+    {
+      "id": "s-u05-q012",
+      "stem": "A kayak tour company's booking system never fails, but the company takes it offline for five hours every Monday to install updates. Which of the following is true of these hours?",
+      "choices": [
+        { "id": "a", "text": "They do not lower availability, because they are planned" },
+        { "id": "b", "text": "They lower scalability, because no servers can be added" },
+        { "id": "c", "text": "They lower patch availability, because the system is off" },
+        { "id": "d", "text": "They lower availability, although they are planned" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["5.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.9",
+        "title": "Architecture Considerations",
+        "quote": "",
+        "find": "can be due to planned maintenance"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q445" }
+    },
+    {
+      "id": "s-u05-q013",
+      "stem": "The table shows how often each tsunami siren system failed last year and how many hours each failure lasted. Which of the following systems had the highest availability?",
+      "exhibit": { "type": "text", "text": "System Fails Hrs each\nA        1     40\nB        3      5\nC       12      2\nD        2     10" },
+      "choices": [
+        { "id": "a", "text": "System A" },
+        { "id": "b", "text": "System B" },
+        { "id": "c", "text": "System C" },
+        { "id": "d", "text": "System D" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["5.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.9",
+        "title": "Architecture Considerations",
+        "quote": "",
+        "find": "minimizes downtime or maximizes uptime"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A10" }
+    },
+    {
+      "id": "s-u05-q014",
+      "stem": "Four systems at a badminton center froze last year. Which of the following is the MOST resilient?",
+      "choices": [
+        { "id": "a", "text": "The door system, which froze three times but always restarted itself" },
+        { "id": "b", "text": "The payment system, which froze once and needed a technician" },
+        { "id": "c", "text": "The phone system, which froze twice and has a ten-year warranty" },
+        { "id": "d", "text": "The sign-up system, which froze four times and got a faster server" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["5.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.9",
+        "title": "Architecture Considerations",
+        "quote": "",
+        "find": "recovers from a failure without manual"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q446" }
+    },
+    {
+      "id": "s-u05-q015",
+      "stem": "A rodeo arena's scoring system seldom fails, but an auditor says that its ease of recovery is poor. Which of the following would improve it the MOST?",
+      "choices": [
+        { "id": "a", "text": "A battery that keeps it running in a power cut" },
+        { "id": "b", "text": "A newer model that fails only half as often" },
+        { "id": "c", "text": "A saved setup that one person can load in minutes" },
+        { "id": "d", "text": "A maker that sends out each new security fix fast" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["5.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.9",
+        "title": "Architecture Considerations",
+        "quote": "",
+        "find": "reduce the time to recover from"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q451" }
+    },
+    {
+      "id": "s-u05-q016",
+      "stem": "During one night of live wrestling, nobody on a streaming site's staff touched its servers. Which of the following does the log shown BEST demonstrate?",
+      "exhibit": { "type": "text", "text": "Hour Viewers Servers\n6 PM     800       2\n7 PM  41,000      19\n8 PM  52,000      24\n9 PM   1,100       2" },
+      "choices": [
+        { "id": "a", "text": "Resilience" },
+        { "id": "b", "text": "Power" },
+        { "id": "c", "text": "Responsiveness" },
+        { "id": "d", "text": "Scalability" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["5.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.9",
+        "title": "Architecture Considerations",
+        "quote": "",
+        "find": "automatically add or remove compute resources"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q447" }
+    },
+    {
+      "id": "s-u05-q017",
+      "stem": "With only one technician, a chain of batting cages will open 30 locations this year, and the maker of its network equipment handles all repairs. Which of the following should the chain look for MOST in that equipment?",
+      "choices": [
+        { "id": "a", "text": "Ease of deployment" },
+        { "id": "b", "text": "Ease of recovery" },
+        { "id": "c", "text": "Compute" },
+        { "id": "d", "text": "Risk transference" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["5.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.9",
+        "title": "Architecture Considerations",
+        "quote": "",
+        "find": "difficult to deploy new nodes or"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q448" }
+    },
+    {
+      "id": "s-u05-q018",
+      "stem": "A walnut grower wants risk transference for its network. Which of the following contracts with an outside firm would provide it?",
+      "choices": [
+        { "id": "a", "text": "The firm installs the network, and the grower's staff run it" },
+        { "id": "b", "text": "The firm runs the network and pays the grower for each outage" },
+        { "id": "c", "text": "The firm sells the grower new network equipment at a discount" },
+        { "id": "d", "text": "The firm trains the grower's staff to find and repair faults" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["5.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.9",
+        "title": "Architecture Considerations",
+        "quote": "",
+        "find": "contract that uses a third party"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q450" }
+    },
+    {
+      "id": "s-u05-q019",
+      "stem": "Two trail cameras are alike, except that one maker publishes new firmware within days of each reported flaw and the other has published none in six years. Which of the following is the first camera's advantage?",
+      "choices": [
+        { "id": "a", "text": "Power" },
+        { "id": "b", "text": "Responsiveness" },
+        { "id": "c", "text": "Patch availability" },
+        { "id": "d", "text": "Ease of recovery" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["5.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.9",
+        "title": "Architecture Considerations",
+        "quote": "",
+        "find": "firmware and software code is protected"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q452" }
+    },
+    {
+      "id": "s-u05-q020",
+      "stem": "A fix for a flaw in a company's Wi-Fi controllers came out last month, but the IT staff have no way to install it. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "The flaw is in the controllers' firmware" },
+        { "id": "b", "text": "The maker no longer supports the controllers" },
+        { "id": "c", "text": "The controllers are in a VLAN of their own" },
+        { "id": "d", "text": "Another company maintains the controllers" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["5.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.9",
+        "title": "Architecture Considerations",
+        "quote": "",
+        "find": "on a third party to maintain"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 5.1.5-5.1.9 slide 24" }
+    },
+    {
+      "id": "s-u05-q021",
+      "stem": "A sea turtle hospital has added up the price and the yearly support fees of new security appliances. Which of the following would BEST show whether they are worth this cost?",
+      "choices": [
+        { "id": "a", "text": "How much less it would lose to incidents" },
+        { "id": "b", "text": "How many attacks a month they would block" },
+        { "id": "c", "text": "How much the records they protect are worth" },
+        { "id": "d", "text": "How much similar hospitals spend on theirs" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["5.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.9",
+        "title": "Architecture Considerations",
+        "quote": "",
+        "find": "they reduce losses from incidents"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 5.1.5-5.1.9 slide 22" }
+    },
+    {
+      "id": "s-u05-q022",
+      "stem": "The check-in server at an indoor skydiving center has never gone down, but it takes a minute to answer each sign-in, even when only one guest is there. Which of the following did the center MOST likely misjudge?",
+      "choices": [
+        { "id": "a", "text": "Availability" },
+        { "id": "b", "text": "Compute" },
+        { "id": "c", "text": "Scalability" },
+        { "id": "d", "text": "Resilience" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["5.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.9",
+        "title": "Architecture Considerations",
+        "quote": "",
+        "find": "requires sufficient CPU, system memory"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 5.0 (Harder) Q32" }
+    },
+    {
+      "id": "s-u05-q023",
+      "stem": "Identical servers do the same work in a company's two buildings, but the servers in one building stop several times a month. Which of the following considerations MOST likely explains the difference?",
+      "choices": [
+        { "id": "a", "text": "Availability" },
+        { "id": "b", "text": "Compute" },
+        { "id": "c", "text": "Power" },
+        { "id": "d", "text": "Patch availability" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["5.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.9",
+        "title": "Architecture Considerations",
+        "quote": "",
+        "find": "building infrastructure minimizes power failures improves"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 5.1.5-5.1.9 slide 23" }
+    },
+    {
+      "id": "s-u05-q024",
+      "stem": "A company keeps its servers and network equipment in its own building instead of using the cloud. Which of the following does this choice make harder?",
+      "choices": [
+        { "id": "a", "text": "Choosing the day when its servers are patched" },
+        { "id": "b", "text": "Opening its files while its Internet line is down" },
+        { "id": "c", "text": "Deciding who may walk into its server room" },
+        { "id": "d", "text": "Doubling its server capacity for one busy week" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.a", "3.1.b"],
+      "units": ["5.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.9",
+        "title": "Architecture Considerations",
+        "quote": "",
+        "find": "high capital costs and low scalability"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 5.0 (Harder) Q49" }
+    },
+    {
+      "id": "s-u05-q025",
+      "stem": "A school district is sorting its systems into security zones. Which of the following pairs BEST fits in a single zone?",
+      "choices": [
+        { "id": "a", "text": "The directory server and the log server in two buildings" },
+        { "id": "b", "text": "The public web server and the database that it reads from" },
+        { "id": "c", "text": "A visitor's laptop and a teacher's laptop of the same model" },
+        { "id": "d", "text": "The office printer and the payroll server on one switch" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.5",
+        "title": "Security Zones",
+        "quote": "",
+        "find": "that support the network infrastructure"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q466" }
+    },
+    {
+      "id": "s-u05-q026",
+      "stem": "An analyst checks the new connections that a firewall let through between security zones. Based on the log shown, which connection should the firewall have blocked?",
+      "exhibit": { "type": "text", "text": "# From      To\n1 Staff PC  Printer\n2 Guest     Internet\n3 Printer   Staff PC\n4 Internet  Public web" },
+      "choices": [
+        { "id": "a", "text": "Connection 1" },
+        { "id": "b", "text": "Connection 2" },
+        { "id": "c", "text": "Connection 3" },
+        { "id": "d", "text": "Connection 4" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.5",
+        "title": "Security Zones",
+        "quote": "",
+        "find": "cannot initiate requests to any"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q4" }
+    },
+    {
+      "id": "s-u05-q027",
+      "stem": "The list shows the data in each of a trolley line's security zones. Which of the following changes would BEST limit the harm from a break-in to one zone?",
+      "exhibit": { "type": "text", "text": "Zone 1: route maps\n        trolley photos\nZone 2: pay records\n        card numbers" },
+      "choices": [
+        { "id": "a", "text": "Move the photos into a zone of their own" },
+        { "id": "b", "text": "Keep a second copy of the pay records in zone 1" },
+        { "id": "c", "text": "Move the card numbers into a zone of their own" },
+        { "id": "d", "text": "Keep all of the data in zone 2 behind one firewall" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.5",
+        "title": "Security Zones",
+        "quote": "",
+        "find": "Separating different kinds of information into"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q15" }
+    },
+    {
+      "id": "s-u05-q028",
+      "stem": "A town keeps its building plans on servers in a security zone that is reached only through one router. Which of the following requests should the administrator refuse?",
+      "choices": [
+        { "id": "a", "text": "Add a second switch inside the zone for more ports" },
+        { "id": "b", "text": "Add a router rule for a clerk who needs the plans" },
+        { "id": "c", "text": "Add a third server inside the zone for old plans" },
+        { "id": "d", "text": "Add a cable from the zone to the staff switch for speed" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.5",
+        "title": "Security Zones",
+        "quote": "",
+        "find": "must have a known entry"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 5.1.5-5.1.9 slide 6" }
+    },
+    {
+      "id": "s-u05-q029",
+      "stem": "The IT staff of a commuter rail line patch and scan its public timetable server and its office PCs, so a manager asks to put them all in one security zone. Which of the following is the BEST reply?",
+      "choices": [
+        { "id": "a", "text": "Yes, because the IT staff control all of them" },
+        { "id": "b", "text": "Yes, because the server should hold no private data" },
+        { "id": "c", "text": "No, because the server takes requests from the Internet" },
+        { "id": "d", "text": "No, because a zone may hold only one kind of device" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.5",
+        "title": "Security Zones",
+        "quote": "",
+        "find": "must not be considered fully trusted"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 5.0 (Harder) Q45" }
+    },
+    {
+      "id": "s-u05-q030",
+      "stem": "A security manager is listing the trusted hosts on a network. Which of the following devices belongs on the list?",
+      "choices": [
+        { "id": "a", "text": "A temp worker's PC that the IT staff patch and set user rights on" },
+        { "id": "b", "text": "A manager's PC that the IT staff paid for but never update or check" },
+        { "id": "c", "text": "The director's own laptop that the IT staff scanned one time only" },
+        { "id": "d", "text": "A repair firm's PC that the IT staff label and keep in a locked room" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.5",
+        "title": "Security Zones",
+        "quote": "",
+        "find": "they are under administrative control"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 5.0 (Harder) Q8" }
+    },
+    {
+      "id": "s-u05-q031",
+      "stem": "An intruder's laptop reached a server in another zone by the four steps shown. Which step belongs to layer 3 of the attack surface?",
+      "exhibit": { "type": "text", "text": "1 Joins staff Wi-Fi\n2 Uses a staff PC's IP\n3 Opens TCP port 443\n4 Requests a web page" },
+      "choices": [
+        { "id": "a", "text": "Step 1" },
+        { "id": "b", "text": "Step 2" },
+        { "id": "c", "text": "Step 3" },
+        { "id": "d", "text": "Step 4" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.6",
+        "title": "Attack Surface",
+        "quote": "",
+        "find": "obtain a valid network address"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q8" }
+    },
+    {
+      "id": "s-u05-q032",
+      "stem": "A mail sorting center's PCs and servers share one network segment behind a new Internet firewall. If malware takes over one PC, which of the following is MOST likely?",
+      "choices": [
+        { "id": "a", "text": "The firewall decides which servers the malware can reach" },
+        { "id": "b", "text": "The malware can reach the other PCs but not the servers" },
+        { "id": "c", "text": "The firewall logs each server that the malware tries" },
+        { "id": "d", "text": "The malware can reach all of the other PCs and servers" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.6",
+        "title": "Attack Surface",
+        "quote": "",
+        "find": "gives the attacker freedom of"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 5.0 (Harder) Q26" }
+    },
+    {
+      "id": "s-u05-q033",
+      "stem": "Three wall ports in the waiting room of a passport office are never used, and a laptop plugged into one should get no connection at all. Which of the following would make sure of that?",
+      "choices": [
+        { "id": "a", "text": "Disable the switch ports that they are wired to" },
+        { "id": "b", "text": "Disable the waiting room's subnet on the router" },
+        { "id": "c", "text": "Disable the unused TCP ports on the firewall" },
+        { "id": "d", "text": "Disable DHCP for devices in the waiting room" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.7",
+        "title": "Port Security",
+        "quote": "",
+        "find": "can be administratively disabled"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q480" }
+    },
+    {
+      "id": "s-u05-q034",
+      "stem": "A switch port at a ferry terminal has the setting and the traffic log shown. At which time did the switch first drop a device's traffic?",
+      "exhibit": { "type": "text", "text": "Port 12\nPort security max: 3\nTime   MAC ends in\n08:02  1A-4C\n08:15  7E-09\n08:40  1A-4C\n09:05  C3-D8\n09:30  52-B6\n10:10  1A-4C" },
+      "choices": [
+        { "id": "a", "text": "08:40" },
+        { "id": "b", "text": "09:05" },
+        { "id": "c", "text": "09:30" },
+        { "id": "d", "text": "10:10" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.7",
+        "title": "Port Security",
+        "quote": "",
+        "find": "The switch then drops any traffic"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 5.0 (Harder) Q50" }
+    },
+    {
+      "id": "s-u05-q035",
+      "stem": "Although the switches at a cheese shop accept only listed MAC addresses, an intruder gave a laptop the address of a clerk's PC and got onto the network from that PC's wall port. Which of the following would MOST likely have stopped this?",
+      "choices": [
+        { "id": "a", "text": "Disabling every switch port that is not in use" },
+        { "id": "b", "text": "Allowing only one MAC address on each port" },
+        { "id": "c", "text": "Requiring 802.1X on every switch port" },
+        { "id": "d", "text": "Keeping the switches in a locked cabinet" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.7",
+        "title": "Port Security",
+        "quote": "",
+        "find": "forcing computers and/or users to authenticate"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q482" }
+    },
+    {
+      "id": "s-u05-q036",
+      "stem": "A company turns on 802.1X for its Wi-Fi. Which of the following is the authenticator when a laptop joins?",
+      "choices": [
+        { "id": "a", "text": "The laptop" },
+        { "id": "b", "text": "The access point" },
+        { "id": "c", "text": "The RADIUS server" },
+        { "id": "d", "text": "The directory server" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.7",
+        "title": "Port Security",
+        "quote": "",
+        "find": "any type of network access appliance"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C80" }
+    },
+    {
+      "id": "s-u05-q037",
+      "stem": "A network architect is matching each need of a new 802.1X design to the part that meets it. Which of the following needs does EAP meet?",
+      "choices": [
+        { "id": "a", "text": "The switch must be told what the server decided" },
+        { "id": "b", "text": "Some users must sign in with a certificate, not a password" },
+        { "id": "c", "text": "Each user's sign-ins must be logged in one place" },
+        { "id": "d", "text": "Two user groups must sign in by different methods" },
+        { "id": "e", "text": "User accounts must be kept in a central directory" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.7",
+        "title": "Port Security",
+        "quote": "",
+        "find": "a framework for deploying multiple types"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q11" }
+    },
+    {
+      "id": "s-u05-q038",
+      "stem": "The computer equipment of a village office sits on an open counter, but strangers' devices must be kept off its network. Which of the following is MOST important to move into a locked cabinet?",
+      "choices": [
+        { "id": "a", "text": "The access point" },
+        { "id": "b", "text": "The access switch" },
+        { "id": "c", "text": "The backup drive" },
+        { "id": "d", "text": "The shared printer" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.7",
+        "title": "Port Security",
+        "quote": "",
+        "find": "place the switch appliances in secure"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q18" }
+    },
+    {
+      "id": "s-u05-q039",
+      "stem": "Overnight, every PC in a subway agency's eight offices began to fail its 802.1X sign-in, although no PC or switch was changed. Which of the following should a technician check FIRST?",
+      "choices": [
+        { "id": "a", "text": "The DNS server" },
+        { "id": "b", "text": "The access switches" },
+        { "id": "c", "text": "The DHCP server" },
+        { "id": "d", "text": "The RADIUS server" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.1.7",
+        "title": "Port Security",
+        "quote": "",
+        "find": "can access the directory of user"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 5.0 (Harder) Q16" }
+    },
+    {
+      "id": "s-u05-q040",
+      "stem": "A luggage maker's only firewall must be able to block any web page or email on its way into or out of the company. Which of the following is the BEST place for it?",
+      "choices": [
+        { "id": "a", "text": "On a switch port that gets a copy of all Internet traffic" },
+        { "id": "b", "text": "In the link from the main switch to the file server" },
+        { "id": "c", "text": "In the link from the main switch to the front desk PCs" },
+        { "id": "d", "text": "In the link from the main switch to the Internet router" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.1",
+        "title": "Device Placement",
+        "quote": "",
+        "find": "At the network border, a preventive"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q12" }
+    },
+    {
+      "id": "s-u05-q041",
+      "stem": "A security team wants its IDS sensor to raise alerts only for attacks that get past the border firewall. To which of the following should a technician connect the sensor?",
+      "choices": [
+        { "id": "a", "text": "An ordinary port on a switch behind the firewall" },
+        { "id": "b", "text": "A mirrored port on a switch behind the firewall" },
+        { "id": "c", "text": "An ordinary port on a switch in front of the firewall" },
+        { "id": "d", "text": "A mirrored port on a switch in front of the firewall" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.6",
+        "title": "Intrusion Detection Systems",
+        "quote": "",
+        "find": "packet capture sensor is placed"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 5.0 (Harder) Q95" }
+    },
+    {
+      "id": "s-u05-q042",
+      "stem": "A riverboat company plans to replace the firewall in its Internet link with an IPS that has no firewall built in. Which of the following would this change MOST likely take away?",
+      "choices": [
+        { "id": "a", "text": "The means to drop an attacker's packets" },
+        { "id": "b", "text": "The rules on which ports outsiders may use" },
+        { "id": "c", "text": "The alerts about suspicious traffic" },
+        { "id": "d", "text": "The detection of known attack patterns" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.2", "3.2.a", "3.2.c"],
+      "units": ["5.2.1", "5.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.1",
+        "title": "Device Placement",
+        "quote": "",
+        "find": "a firewall enforces access rules for"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q737" }
+    },
+    {
+      "id": "s-u05-q043",
+      "stem": "An audiobook publisher can pay for only three new security tools. Which of the following sets would give it the BEST defense in depth?",
+      "choices": [
+        { "id": "a", "text": "An edge firewall, an IDS behind it, and antivirus on each PC" },
+        { "id": "b", "text": "Three edge firewalls in a row, each made by another company" },
+        { "id": "c", "text": "A firewall, an IDS, and antivirus, all installed on each PC" },
+        { "id": "d", "text": "Three IDS sensors: at the edge, behind it, and by the servers" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.2", "3.2.c"],
+      "units": ["5.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.1",
+        "title": "Device Placement",
+        "quote": "",
+        "find": "protected by diverse preventive, detective, and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q468" }
+    },
+    {
+      "id": "s-u05-q044",
+      "stem": "When the IPS in front of a motel chain's booking site broke down, guests went on booking rooms, although the chain owns no second IPS. Which of the following settings on the IPS MOST likely explains this?",
+      "choices": [
+        { "id": "a", "text": "Persistence" },
+        { "id": "b", "text": "Fail-open" },
+        { "id": "c", "text": "Failover" },
+        { "id": "d", "text": "Fail-closed" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.2",
+        "title": "Device Attributes",
+        "quote": "",
+        "find": "network or host access is preserved"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B60" }
+    },
+    {
+      "id": "s-u05-q045",
+      "stem": "An electronics store could go an afternoon without changing any prices, but one price altered by an outsider could cost it a fortune. Which of the following should an administrator choose for the firewall in front of the price server?",
+      "choices": [
+        { "id": "a", "text": "Fail-open, to put integrity first" },
+        { "id": "b", "text": "Fail-closed, to put availability first" },
+        { "id": "c", "text": "Fail-closed, to put integrity first" },
+        { "id": "d", "text": "Fail-open, to put availability first" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.2",
+        "title": "Device Attributes",
+        "quote": "",
+        "find": "prioritizes confidentiality and integrity over"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q471" }
+    },
+    {
+      "id": "s-u05-q046",
+      "stem": "An auditor lists what each of a movie studio's firewalls guards and how it is set to fail. Which of the following firewalls MOST needs a different setting?",
+      "exhibit": { "type": "text", "text": "# Guards        Fails\n1 Movie scripts Closed\n2 Lobby music   Open\n3 Fire alarms   Closed\n4 Tax records   Closed" },
+      "choices": [
+        { "id": "a", "text": "Firewall 1" },
+        { "id": "b", "text": "Firewall 2" },
+        { "id": "c", "text": "Firewall 3" },
+        { "id": "d", "text": "Firewall 4" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.2",
+        "title": "Device Attributes",
+        "quote": "",
+        "find": "availability over confidentiality and integrity"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q472" }
+    },
+    {
+      "id": "s-u05-q047",
+      "stem": "An attacker learns that a pencil factory's firewall is set to fail-open and floods it with packets until it crashes. Which of the following does the attacker MOST likely want to do?",
+      "choices": [
+        { "id": "a", "text": "Send in traffic that the firewall would block" },
+        { "id": "b", "text": "Find out which ports the firewall leaves open" },
+        { "id": "c", "text": "Keep the factory's office staff off the Internet" },
+        { "id": "d", "text": "Copy the list of rules that the firewall uses" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.2",
+        "title": "Device Attributes",
+        "quote": "",
+        "find": "could engineer a failure state to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q13" }
+    },
+    {
+      "id": "s-u05-q048",
+      "stem": "An IPS used to be attached to a mirrored switch port, but it is now deployed inline. Which of the following is a new risk after this move?",
+      "choices": [
+        { "id": "a", "text": "It could bring all traffic to a halt if it breaks" },
+        { "id": "b", "text": "It could miss frames that the switch fails to copy" },
+        { "id": "c", "text": "It could notice an attack but be unable to stop it" },
+        { "id": "d", "text": "It could be skipped by PCs that are not set to use it" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.2",
+        "title": "Device Attributes",
+        "quote": "",
+        "find": "unless there is an alternative network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q475" }
+    },
+    {
+      "id": "s-u05-q049",
+      "stem": "A new firewall must be able to drop any packet that passes between a router and a switch, and no device's IP settings may change. Which of the following should a technician do?",
+      "choices": [
+        { "id": "a", "text": "Connect it to a mirrored switch port" },
+        { "id": "b", "text": "Connect it to the monitor port of a TAP" },
+        { "id": "c", "text": "Make it the default gateway for every PC" },
+        { "id": "d", "text": "Place it inline, as part of the cable path" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.2",
+        "title": "Device Attributes",
+        "quote": "",
+        "find": "becomes part of the cable path"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q492" }
+    },
+    {
+      "id": "s-u05-q050",
+      "stem": "A sensor gets its traffic from a mirrored switch port, and its recordings have gaps whenever the network is busy. Which of the following should a technician use instead of the mirrored port?",
+      "choices": [
+        { "id": "a", "text": "A load balancer" },
+        { "id": "b", "text": "A wireless access point" },
+        { "id": "c", "text": "A test access point" },
+        { "id": "d", "text": "A jump server" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.2",
+        "title": "Device Attributes",
+        "quote": "",
+        "find": "the copying is unaffected by load"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 5.0 (Harder) Q97" }
+    },
+    {
+      "id": "s-u05-q051",
+      "stem": "At a film archive, a technician sorts the security tools into active and passive controls. Which of the following belongs with the active ones?",
+      "choices": [
+        { "id": "a", "text": "A sniffer that records copied frames around the clock" },
+        { "id": "b", "text": "A sensor on a mirrored port that sends instant alerts" },
+        { "id": "c", "text": "A scanner that signs in to each server once a month" },
+        { "id": "d", "text": "An IDS that reads each frame from a TAP as it passes" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.2",
+        "title": "Device Attributes",
+        "quote": "",
+        "find": "must be configured with credentials and"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 5.0 (Harder) Q55" }
+    },
+    {
+      "id": "s-u05-q052",
+      "stem": "Viewers of a live quiz show send in their answers by app, and no security tool may add even a millisecond of delay. Which of the following would tell the show's analysts about attacks on its servers?",
+      "choices": [
+        { "id": "a", "text": "An inline IPS at the network border" },
+        { "id": "b", "text": "A layer 7 firewall at the network border" },
+        { "id": "c", "text": "A reverse proxy in a screened subnet" },
+        { "id": "d", "text": "An IDS sensor on a mirrored switch port" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.6",
+        "title": "Intrusion Detection Systems",
+        "quote": "",
+        "find": "This type of passive sensor does"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q476" }
+    },
+    {
+      "id": "s-u05-q053",
+      "stem": "Although an IPS is fed only by a mirrored switch port, it stopped an attack on a server within seconds. Which of the following MOST likely happened?",
+      "choices": [
+        { "id": "a", "text": "The IPS told the firewall to block the attacker's address" },
+        { "id": "b", "text": "The IPS dropped the attacker's packets as they passed through it" },
+        { "id": "c", "text": "The IPS deleted the copied packets before the server read them" },
+        { "id": "d", "text": "The switch stopped copying the attacker's packets to the IPS" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.6",
+        "title": "Intrusion Detection Systems",
+        "quote": "",
+        "find": "implement the response action by reconfiguring"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 5.2.5-5.2.9 slide 11" }
+    },
+    {
+      "id": "s-u05-q054",
+      "stem": "Attack code reaches a sunglasses store's website inside ordinary-looking requests, and the store's firewall reads only the address and port of each packet. Which of the following firewalls should replace it?",
+      "choices": [
+        { "id": "a", "text": "A layer 2 firewall" },
+        { "id": "b", "text": "A layer 3 firewall" },
+        { "id": "c", "text": "A layer 4 firewall" },
+        { "id": "d", "text": "A layer 7 firewall" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.4",
+        "title": "Layer 4 and Layer 7 Firewalls",
+        "quote": "",
+        "find": "inspect the headers and payload of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q19" }
+    },
+    {
+      "id": "s-u05-q055",
+      "stem": "A layer 7 firewall checks the packets shown, which all use open ports. Which of the following is it MOST likely to block?",
+      "exhibit": { "type": "text", "text": "Packet  Port  Carries\nA       443   HTTPS\nB       80    SSH\nC       25    SMTP\nD       53    DNS" },
+      "choices": [
+        { "id": "a", "text": "Packet A" },
+        { "id": "b", "text": "Packet B" },
+        { "id": "c", "text": "Packet C" },
+        { "id": "d", "text": "Packet D" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.4",
+        "title": "Layer 4 and Layer 7 Firewalls",
+        "quote": "",
+        "find": "verify the application protocol matches the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q454" }
+    },
+    {
+      "id": "s-u05-q056",
+      "stem": "In one minute, SYN packets from 40,000 different addresses reach a server, and not one of them is followed by an ACK. Which of the following firewall features would BEST recognize this attack?",
+      "choices": [
+        { "id": "a", "text": "Comparing each address with a block list" },
+        { "id": "b", "text": "Reading the code inside each web request" },
+        { "id": "c", "text": "Tracking the steps of each TCP handshake" },
+        { "id": "d", "text": "Checking the role of each signed-in user" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.4",
+        "title": "Layer 4 and Layer 7 Firewalls",
+        "quote": "",
+        "find": "A layer 4 firewall examines the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q488" }
+    },
+    {
+      "id": "s-u05-q057",
+      "stem": "A packet marked as a reply from a web server got through an old firewall, although no PC inside had ever contacted that server. Which of the following does the firewall MOST likely lack?",
+      "choices": [
+        { "id": "a", "text": "A state table" },
+        { "id": "b", "text": "A session cookie" },
+        { "id": "c", "text": "A mirrored port" },
+        { "id": "d", "text": "A signature feed" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.4",
+        "title": "Layer 4 and Layer 7 Firewalls",
+        "quote": "",
+        "find": "Session data is stored in a"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 5.0 Q103" }
+    },
+    {
+      "id": "s-u05-q058",
+      "stem": "A basic firewall and a proxy server have each let a harmless web request through. Which of the following did only the proxy server do?",
+      "choices": [
+        { "id": "a", "text": "It matched the request to a rule and let it through" },
+        { "id": "b", "text": "It sent the request to the least busy of two servers" },
+        { "id": "c", "text": "It copied the request and sent the copy to a sensor" },
+        { "id": "d", "text": "It took the request apart and sent on a rebuilt one" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.5",
+        "title": "Proxy Servers",
+        "quote": "",
+        "find": "then rebuilds the packet and forwards"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q490" }
+    },
+    {
+      "id": "s-u05-q059",
+      "stem": "Clerks at a chain of souvenir shops may open only approved websites, so one device must check each request that a store PC sends to the Internet. Which of the following is made for this job?",
+      "choices": [
+        { "id": "a", "text": "Reverse proxy" },
+        { "id": "b", "text": "Forward proxy" },
+        { "id": "c", "text": "Web application firewall" },
+        { "id": "d", "text": "Jump server" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.5",
+        "title": "Proxy Servers",
+        "quote": "",
+        "find": "A forward proxy provides for"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C74" }
+    },
+    {
+      "id": "s-u05-q060",
+      "stem": "Divers in forty countries book trips on a scuba tour site, but its application server's log shows every request coming from one address inside the network. Which of the following devices is MOST likely passing the requests on?",
+      "choices": [
+        { "id": "a", "text": "Forward proxy" },
+        { "id": "b", "text": "RADIUS server" },
+        { "id": "c", "text": "Reverse proxy" },
+        { "id": "d", "text": "Test access point" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.5",
+        "title": "Proxy Servers",
+        "quote": "",
+        "find": "it creates the appropriate request and"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 5.0 (Harder) Q104" }
+    },
+    {
+      "id": "s-u05-q061",
+      "stem": "When ten editors at a magazine open the same long article, only the first one waits, and the Internet line carries the article just once. Which of the following devices MOST likely makes this possible?",
+      "choices": [
+        { "id": "a", "text": "Proxy server" },
+        { "id": "b", "text": "Load balancer" },
+        { "id": "c", "text": "Stateful firewall" },
+        { "id": "d", "text": "VPN gateway" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.5",
+        "title": "Proxy Servers",
+        "quote": "",
+        "find": "frequently requested webpages are retained on"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 5.0 Q115" }
+    },
+    {
+      "id": "s-u05-q062",
+      "stem": "At a sewing machine maker, one device must take over the work of the border firewall and the IPS, and it must also read web traffic inside TLS. Which of the following should the company choose?",
+      "choices": [
+        { "id": "a", "text": "NAC" },
+        { "id": "b", "text": "SIEM" },
+        { "id": "c", "text": "WAF" },
+        { "id": "d", "text": "NGFW" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.7",
+        "title": "Next-Generation Firewalls and Unified Threat Management",
+        "quote": "",
+        "find": "including inspection of Transport Layer Security"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q494" }
+    },
+    {
+      "id": "s-u05-q063",
+      "stem": "An administrator at a picture framing shop plans some new rules, but the shop's firewall works only at layer 4. Which of the following rules will need a next-generation firewall?",
+      "choices": [
+        { "id": "a", "text": "Block all traffic that comes from one outside network" },
+        { "id": "b", "text": "Let managers, but not clerks, use web email on the same PC" },
+        { "id": "c", "text": "Let one PC, but not the one beside it, use TCP port 22" },
+        { "id": "d", "text": "Block all UDP traffic that goes to the payment server" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.7",
+        "title": "Next-Generation Firewalls and Unified Threat Management",
+        "quote": "",
+        "find": "Integration with network directories, facilitating"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q495" }
+    },
+    {
+      "id": "s-u05-q064",
+      "stem": "Which of the following organizations would gain the MOST from choosing a UTM as its main security device?",
+      "choices": [
+        { "id": "a", "text": "A small inn whose owner must run all of its security alone" },
+        { "id": "b", "text": "A large bank whose security team needs the fastest firewall" },
+        { "id": "c", "text": "A web store that needs only a filter for code injection" },
+        { "id": "d", "text": "A lab whose few PCs are all on an air-gapped network" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.7",
+        "title": "Next-Generation Firewalls and Unified Threat Management",
+        "quote": "",
+        "find": "a security product that centralizes many"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q491" }
+    },
+    {
+      "id": "s-u05-q065",
+      "stem": "A backpack maker trades its five separate security devices for one UTM. Which of the following would now do more harm than it would have before?",
+      "choices": [
+        { "id": "a", "text": "A harmful file gets past the malware scan" },
+        { "id": "b", "text": "A technician types a firewall rule wrong" },
+        { "id": "c", "text": "A security device stops working overnight" },
+        { "id": "d", "text": "A thief learns a worker's VPN password" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.7",
+        "title": "Next-Generation Firewalls and Unified Threat Management",
+        "quote": "",
+        "find": "potential for a single point of"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 5.0 (Harder) Q71" }
+    },
+    {
+      "id": "s-u05-q066",
+      "stem": "An online fabric store must choose between a UTM and a next-generation firewall. Which of the following needs points MOST clearly to the UTM?",
+      "choices": [
+        { "id": "a", "text": "To stop attacks automatically" },
+        { "id": "b", "text": "To handle the heaviest traffic" },
+        { "id": "c", "text": "To set web rules for each user" },
+        { "id": "d", "text": "To keep spam out of mailboxes" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.7",
+        "title": "Next-Generation Firewalls and Unified Threat Management",
+        "quote": "",
+        "find": "spam filtering, content filtering, data loss"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 5.0 (Harder) Q94" }
+    },
+    {
+      "id": "s-u05-q067",
+      "stem": "On a cooking channel's website, requests for videos must go to one group of servers and all others to a second group, although every request arrives at the same IP address and port. Which of the following can sort the requests this way?",
+      "choices": [
+        { "id": "a", "text": "Layer 4 load balancer" },
+        { "id": "b", "text": "Layer 7 load balancer" },
+        { "id": "c", "text": "Stateful firewall" },
+        { "id": "d", "text": "Forward proxy" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.8",
+        "title": "Load Balancers",
+        "quote": "",
+        "find": "make forwarding decisions based on"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 5.0 (Harder) Q74" }
+    },
+    {
+      "id": "s-u05-q068",
+      "stem": "Three healthy servers run a poster shop's website behind a load balancer, but customers are asked to sign in again at almost every click. Which of the following is MOST likely missing?",
+      "choices": [
+        { "id": "a", "text": "Persistence" },
+        { "id": "b", "text": "Caching" },
+        { "id": "c", "text": "Failover" },
+        { "id": "d", "text": "Health checks" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.8",
+        "title": "Load Balancers",
+        "quote": "",
+        "find": "uses persistence to keep a client"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 5.0 (Harder) Q108" }
+    },
+    {
+      "id": "s-u05-q069",
+      "stem": "An online antique shop's search box lets attackers run scripts in shoppers' browsers, but nobody may change the site's code during the holiday sale. Which of the following should the shop add to protect the shoppers?",
+      "choices": [
+        { "id": "a", "text": "Input validation in the search box" },
+        { "id": "b", "text": "A TLS certificate on the web server" },
+        { "id": "c", "text": "A WAF in front of the web server" },
+        { "id": "d", "text": "An IDS sensor behind the web server" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.9",
+        "title": "Web Application Firewalls",
+        "quote": "",
+        "find": "to block requests containing suspect code"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q277" }
+    },
+    {
+      "id": "s-u05-q070",
+      "stem": "A WAF will guard only one of a kite shop's four servers. Which of the following servers would it help the MOST?",
+      "choices": [
+        { "id": "a", "text": "The one that checks employees' passwords" },
+        { "id": "b", "text": "The one that takes in email from the Internet" },
+        { "id": "c", "text": "The one that holds a backup of every other server" },
+        { "id": "d", "text": "The one that lets customers place orders online" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.9",
+        "title": "Web Application Firewalls",
+        "quote": "",
+        "find": "protect software running on web servers"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q489" }
+    },
+    {
+      "id": "s-u05-q071",
+      "stem": "A security device wrote the log entry shown. Which of the following devices is it MOST likely to be?",
+      "exhibit": { "type": "text", "text": "09:41:07  BLOCKED\nFrom: 198.51.100.77\nPage: /login\nField: user name\nTyped: ' OR 1=1 --\nMatch: rule 4107" },
+      "choices": [
+        { "id": "a", "text": "A RADIUS server" },
+        { "id": "b", "text": "A WAF appliance" },
+        { "id": "c", "text": "A layer 4 firewall" },
+        { "id": "d", "text": "An IDS sensor" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.2.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.2.9",
+        "title": "Web Application Firewalls",
+        "quote": "",
+        "find": "output from a WAF will be"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B63" }
+    },
+    {
+      "id": "s-u05-q072",
+      "stem": "A biology lab is lending a microscope and its PC to a school, where the PC must reach the lab's file server, database, and staff website over the Internet. Which of the following should a technician set up on the PC?",
+      "choices": [
+        { "id": "a", "text": "An IP address from the lab's range" },
+        { "id": "b", "text": "A client-to-site VPN to the lab" },
+        { "id": "c", "text": "A site-to-site VPN to the lab" },
+        { "id": "d", "text": "802.1X sign-in with a lab account" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["5.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.3.1",
+        "title": "Remote Access Architecture",
+        "quote": "",
+        "find": "VPN topology is the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q504" }
+    },
+    {
+      "id": "s-u05-q073",
+      "stem": "A salesperson in a coffee shop connects to the company's VPN and opens a contract on the office file server. Which of the following would a capture of this traffic on the shop's Wi-Fi show?",
+      "choices": [
+        { "id": "a", "text": "Unencrypted packets addressed to the file server" },
+        { "id": "b", "text": "Encrypted packets addressed to the file server" },
+        { "id": "c", "text": "Unencrypted packets addressed to the VPN gateway" },
+        { "id": "d", "text": "Encrypted packets addressed to the VPN gateway" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["5.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.3.1",
+        "title": "Remote Access Architecture",
+        "quote": "",
+        "find": "contents private, even when the packets"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q505" }
+    },
+    {
+      "id": "s-u05-q074",
+      "stem": "X-ray machines and printers on a dental clinic's bus cannot run VPN software, but their traffic to the clinic's main building must be encrypted as it crosses the Internet. Which of the following would protect this traffic?",
+      "choices": [
+        { "id": "a", "text": "A host-to-host VPN" },
+        { "id": "b", "text": "A jump server" },
+        { "id": "c", "text": "A site-to-site VPN" },
+        { "id": "d", "text": "A remote access VPN" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["5.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.3.1",
+        "title": "Remote Access Architecture",
+        "quote": "",
+        "find": "Hosts at each site do not"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 5.0 (Harder) Q145" }
+    },
+    {
+      "id": "s-u05-q075",
+      "stem": "One device in a company's screened subnet checks each traveling worker's account, and the encrypted tunnel from the worker's laptop ends there. Which of the following is this device?",
+      "choices": [
+        { "id": "a", "text": "A RADIUS server" },
+        { "id": "b", "text": "A VPN gateway" },
+        { "id": "c", "text": "A VPN client" },
+        { "id": "d", "text": "A load balancer" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["5.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.3.1",
+        "title": "Remote Access Architecture",
+        "quote": "",
+        "find": "The VPN gateway authenticates the user"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 5.3 slide 4" }
+    },
+    {
+      "id": "s-u05-q076",
+      "stem": "An elevator repair company has the four VPNs shown and can change only one of them this year. Which of the following changes would remove the MOST risk?",
+      "exhibit": { "type": "text", "text": "VPN     Type   Set up\nOffice  IPsec  2012\nCrew    TLS    2019\nVendor  PPTP   2023\nBackup  IPsec  2024" },
+      "choices": [
+        { "id": "a", "text": "Move the office VPN to TLS" },
+        { "id": "b", "text": "Move the crew VPN to IPsec" },
+        { "id": "c", "text": "Move the vendor VPN to IPsec" },
+        { "id": "d", "text": "Move the backup VPN to PPTP" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["5.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.3.1",
+        "title": "Remote Access Architecture",
+        "quote": "",
+        "find": "deprecated because they do not offer"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 5.0 (Harder) Q146" }
+    },
+    {
+      "id": "s-u05-q077",
+      "stem": "A coat charity's warehouse and main office are giving up their private link and will share data over the Internet instead. Which of the following should the routers at both ends use so that outsiders cannot read any of it?",
+      "choices": [
+        { "id": "a", "text": "802.1X" },
+        { "id": "b", "text": "SNMP v3" },
+        { "id": "c", "text": "SSH" },
+        { "id": "d", "text": "IPsec" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["5.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.3.3",
+        "title": "Internet Protocol Security Tunneling",
+        "quote": "",
+        "find": "VPN sites across an unsecure network"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B41" }
+    },
+    {
+      "id": "s-u05-q078",
+      "stem": "A foot clinic's old billing program sends patient records in plain text to a server in another city, and nobody can change the program. Which of the following could protect the records all the way, and why?",
+      "choices": [
+        { "id": "a", "text": "IPsec, because it works at the network layer" },
+        { "id": "b", "text": "WPA3, because it works at the access point" },
+        { "id": "c", "text": "SFTP, because it works on whole files" },
+        { "id": "d", "text": "HTTPS, because it works in the web browser" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["5.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.3.3",
+        "title": "Internet Protocol Security Tunneling",
+        "quote": "",
+        "find": "network layer of the OSI model"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q26" }
+    },
+    {
+      "id": "s-u05-q079",
+      "stem": "An Internet provider that links a pool builder's two offices cannot read their IPsec traffic, but it can see the IP address of each PC that sends it. Which of the following would hide these addresses too?",
+      "choices": [
+        { "id": "a", "text": "AH in transport mode" },
+        { "id": "b", "text": "IKE with certificates" },
+        { "id": "c", "text": "ESP in tunnel mode" },
+        { "id": "d", "text": "ESP in transport mode" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["5.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.3.3",
+        "title": "Internet Protocol Security Tunneling",
+        "quote": "",
+        "find": "whole IP packet (header and payload)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q493" }
+    },
+    {
+      "id": "s-u05-q080",
+      "stem": "Under a soil testing lab's IPsec policy, a server notices every packet that was changed on the way, yet others on the network can read the test results in the packets. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The policy uses ESP without AH" },
+        { "id": "b", "text": "The policy uses AH without ESP" },
+        { "id": "c", "text": "The policy uses transport mode" },
+        { "id": "d", "text": "The policy uses a pre-shared key" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["5.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.3.3",
+        "title": "Internet Protocol Security Tunneling",
+        "quote": "",
+        "find": "The payload is not encrypted so"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 5.0 (Harder) Q148" }
+    },
+    {
+      "id": "s-u05-q081",
+      "stem": "Two new gateways are about to protect the data that passes between two offices. Which of the following must they do through IKE before any of that data is sent?",
+      "choices": [
+        { "id": "a", "text": "Check user passwords and agree on keys" },
+        { "id": "b", "text": "Check user passwords and swap private keys" },
+        { "id": "c", "text": "Prove their identity and swap private keys" },
+        { "id": "d", "text": "Prove their identity and agree on keys" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["5.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.3.4",
+        "title": "Internet Key Exchange",
+        "quote": "",
+        "find": "identity of the two peers and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q506" }
+    },
+    {
+      "id": "s-u05-q082",
+      "stem": "A new tunnel between two branch offices will not start. Based on the gateway settings shown, which of the following explains the problem?",
+      "exhibit": { "type": "text", "text": "Gateway A\n Peer: 203.0.113.9\n Auth: pre-shared key\n Key: winter-maple-4\n LAN: 10.1.0.0/16\n\nGateway B\n Peer: 198.51.100.4\n Auth: pre-shared key\n Key: winter-maple-9\n LAN: 10.2.0.0/16" },
+      "choices": [
+        { "id": "a", "text": "The gateways have different pre-shared keys" },
+        { "id": "b", "text": "The gateways list different peer addresses" },
+        { "id": "c", "text": "The gateways protect different LANs" },
+        { "id": "d", "text": "The gateways have no certificates" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["5.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.3.4",
+        "title": "Internet Key Exchange",
+        "quote": "",
+        "find": "same passphrase is configured on both"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q507" }
+    },
+    {
+      "id": "s-u05-q083",
+      "stem": "An employee at home uses a TLS VPN to open a price list that is kept at the office. On which part of its trip does the price list travel outside the tunnel?",
+      "choices": [
+        { "id": "a", "text": "From the file server to the VPN gateway" },
+        { "id": "b", "text": "From the VPN gateway to the Internet provider" },
+        { "id": "c", "text": "From the Internet provider to the home router" },
+        { "id": "d", "text": "From the home router to the employee's PC" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["5.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.3.1",
+        "title": "Remote Access Architecture",
+        "quote": "",
+        "find": "clients connect to a VPN gateway"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q508" }
+    },
+    {
+      "id": "s-u05-q084",
+      "stem": "A thief has a nurse's laptop, which holds the client certificate for a clinic's TLS VPN, but not the nurse's password. Which of the following will MOST likely happen when the thief starts the VPN?",
+      "choices": [
+        { "id": "a", "text": "The gateway will refuse the laptop's certificate" },
+        { "id": "b", "text": "The laptop will refuse the gateway's certificate" },
+        { "id": "c", "text": "The network will open, because the certificate is valid" },
+        { "id": "d", "text": "A tunnel will open, but the network will stay closed" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["5.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.3.2",
+        "title": "Transport Layer Security Tunneling",
+        "quote": "",
+        "find": "encrypted tunnel for the user to"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 5.0 (Harder) Q153" }
+    },
+    {
+      "id": "s-u05-q085",
+      "stem": "A program on a Windows PC at a cat hospital can be set up only with a mouse, and a technician must do it from another building over an encrypted connection. Which of the following should the technician use?",
+      "choices": [
+        { "id": "a", "text": "RDP" },
+        { "id": "b", "text": "SSH" },
+        { "id": "c", "text": "SNMP" },
+        { "id": "d", "text": "Telnet" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["5.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.3.5",
+        "title": "Remote Desktop",
+        "quote": "",
+        "find": "Remote Desktop Protocol (RDP) can be"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q22" }
+    },
+    {
+      "id": "s-u05-q086",
+      "stem": "Every night, someone tries thousands of passwords against the SSH service on a heart charity's donation server. Which of the following changes would keep the attacker out even if one of the guesses is right?",
+      "choices": [
+        { "id": "a", "text": "Require longer passwords from every user" },
+        { "id": "b", "text": "Check the passwords on a RADIUS server" },
+        { "id": "c", "text": "Accept only public key authentication" },
+        { "id": "d", "text": "Make a new host key for the server" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.2", "3.2.b"],
+      "units": ["5.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.3.6",
+        "title": "Secure Shell",
+        "quote": "",
+        "find": "remote user's public key is added"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q23" }
+    },
+    {
+      "id": "s-u05-q087",
+      "stem": "An administrator at a battery lab is updating its servers. Based on the SSH sessions shown, which of the following is MOST likely at 10.5.0.9?",
+      "exhibit": { "type": "text", "text": "From      To\nAdmin PC  10.5.0.9\n10.5.0.9  Web 1\n10.5.0.9  Web 2\n10.5.0.9  Mail 1\n10.5.0.9  DNS 1" },
+      "choices": [
+        { "id": "a", "text": "A load balancer" },
+        { "id": "b", "text": "A RADIUS server" },
+        { "id": "c", "text": "A reverse proxy" },
+        { "id": "d", "text": "A jump server" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.3.7",
+        "title": "Out-of-Band Management and Jump Servers",
+        "quote": "",
+        "find": "Administrators connect to the jump server"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B21" }
+    },
+    {
+      "id": "s-u05-q088",
+      "stem": "A company adds a jump server to the zone that holds its eight web servers, and each web server now has the admin port rules shown. Which of the following should be done to get the full benefit of the jump server?",
+      "exhibit": { "type": "text", "text": "Admin port rules\n1 Allow jump server\n2 Allow admin PCs\n3 Deny all others" },
+      "choices": [
+        { "id": "a", "text": "Remove rule 1" },
+        { "id": "b", "text": "Remove rule 2" },
+        { "id": "c", "text": "Remove rule 3" },
+        { "id": "d", "text": "Keep all three rules" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.2", "3.2.a"],
+      "units": ["5.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "5.3.7",
+        "title": "Out-of-Band Management and Jump Servers",
+        "quote": "",
+        "find": "a single entry in its ACL"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q473" }
+    }
+  ]
+}
