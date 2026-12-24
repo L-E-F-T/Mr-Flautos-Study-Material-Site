@@ -1,0 +1,3830 @@
+{
+  "$schema": "../../../schemas/question-pack.schema.json",
+  "pack": { "id": "unit-14", "title": "Unit 14.0 Summarizing Cloud Concepts", "reviewed": false },
+  "questions": [
+    {
+      "id": "n-u14-q001",
+      "stem": "A technician who has worked only on a large company's campus network is sent to a data center that was built 25 years ago. Which of the following is the technician MOST likely to recognize from the campus network?",
+      "choices": [
+        { "id": "a", "text": "Traffic that stays mainly between servers" },
+        { "id": "b", "text": "Core, distribution, and access layer switches" },
+        { "id": "c", "text": "Client PCs that connect to access layer switches" },
+        { "id": "d", "text": "Leaf switches that each link to every spine switch" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6", "1.6.f"],
+      "units": ["14.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.1",
+        "title": "Data Center Network Design",
+        "quote": "",
+        "find": "campus network, with core, distribution, and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q27" }
+    },
+    {
+      "id": "n-u14-q002",
+      "stem": "Most traffic in a company's data center used to pass between its servers and outside clients, but now most of it passes from one server to another. Which of the following changes MOST likely caused this?",
+      "choices": [
+        { "id": "a", "text": "The company let its staff reach the servers from home over a VPN" },
+        { "id": "b", "text": "The company added a second link to its Internet service provider" },
+        { "id": "c", "text": "The company rebuilt its applications as services on many servers" },
+        { "id": "d", "text": "The company moved each server's data to a drive inside that server" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.h"],
+      "units": ["14.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.1",
+        "title": "Data Center Network Design",
+        "quote": "",
+        "find": "The design of modern applications as"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q9" }
+    },
+    {
+      "id": "n-u14-q003",
+      "stem": "A monitor shows that north-south traffic at an airline's data center doubled this morning. Which of the following would BEST explain the increase?",
+      "choices": [
+        { "id": "a", "text": "The database servers are copying their records to a backup server in the next rack" },
+        { "id": "b", "text": "A search server is building an index of the files on the other servers" },
+        { "id": "c", "text": "Virtual servers are being moved from one rack to another" },
+        { "id": "d", "text": "Far more travelers than usual are checking their flights online" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6", "1.6.h"],
+      "units": ["14.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.1",
+        "title": "Data Center Network Design",
+        "quote": "",
+        "find": "outside the data center making requests"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q10" }
+    },
+    {
+      "id": "n-u14-q004",
+      "stem": "A digging crew cuts the only cable that joins a hospital's data center to the outside world, but everything inside the data center keeps running. Which of the following BEST describes the effect on the data center's traffic?",
+      "choices": [
+        { "id": "a", "text": "North-south traffic stops, but east-west traffic can continue" },
+        { "id": "b", "text": "East-west traffic stops, but north-south traffic can continue" },
+        { "id": "c", "text": "North-south traffic and east-west traffic both stop" },
+        { "id": "d", "text": "North-south traffic and east-west traffic can both continue" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6", "1.6.h"],
+      "units": ["14.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.1",
+        "title": "Data Center Network Design",
+        "quote": "",
+        "find": "goes to and from a data"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q256" }
+    },
+    {
+      "id": "n-u14-q005",
+      "stem": "The log shown lists every transfer that one purchase causes at an online store, where client is the buyer's phone and the other names are servers in one data center. How many of the transfers are east-west traffic?",
+      "exhibit": { "type": "text", "text": "FROM     TO\nclient   web01\nweb01    db01\ndb01     web01\nweb01    fraud01\nfraud01  web01\nweb01    client" },
+      "choices": [
+        { "id": "a", "text": "2" },
+        { "id": "b", "text": "4" },
+        { "id": "c", "text": "5" },
+        { "id": "d", "text": "6" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6", "1.6.h"],
+      "units": ["14.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.1",
+        "title": "Data Center Network Design",
+        "quote": "",
+        "find": "most traffic is actually between servers"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q251" }
+    },
+    {
+      "id": "n-u14-q006",
+      "stem": "A company's apps slowed down badly after its network team began sending all of the traffic between the data center's servers through one hardware firewall. Which of the following would let the team keep watching this traffic with the LEAST delay?",
+      "choices": [
+        { "id": "a", "text": "A second hardware firewall between the servers and the Internet" },
+        { "id": "b", "text": "A faster hardware firewall in place of the current one" },
+        { "id": "c", "text": "An access control list (ACL) on the data center's edge router" },
+        { "id": "d", "text": "Virtual security appliances placed among the servers" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6", "1.6.h"],
+      "units": ["14.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.1",
+        "title": "Data Center Network Design",
+        "quote": "",
+        "find": "virtualized security appliances that can monitor"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q8" }
+    },
+    {
+      "id": "n-u14-q007",
+      "stem": "In one data center, a web server's request to a database server passes through two switches and a router. Which of the following BEST describes this traffic?",
+      "choices": [
+        { "id": "a", "text": "North-south, because it passes through a router" },
+        { "id": "b", "text": "North-south, because one server asks another for data" },
+        { "id": "c", "text": "East-west, because it stays inside the data center" },
+        { "id": "d", "text": "East-west, because it crosses the data center's switches" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.h"],
+      "units": ["14.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.1",
+        "title": "Data Center Network Design",
+        "quote": "",
+        "find": "referred to as east-west traffic"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 7 Q99" }
+    },
+    {
+      "id": "n-u14-q008",
+      "stem": "To save money, a manager wants to connect the server racks in a new data center with spare workgroup switches from the office. Which of the following is the BEST reason to buy top-of-rack switches instead?",
+      "choices": [
+        { "id": "a", "text": "They are the only switches that fit in a server rack" },
+        { "id": "b", "text": "They let the servers share one set of drives" },
+        { "id": "c", "text": "They filter the traffic between the servers" },
+        { "id": "d", "text": "They give the servers more bandwidth" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["14.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.2",
+        "title": "Spine and Leaf Topology",
+        "quote": "",
+        "find": "support higher bandwidths than ordinary workgroup"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 5.0 Q296" }
+    },
+    {
+      "id": "n-u14-q009",
+      "stem": "A company is designing a data center for a cloud service whose servers will exchange far more data with each other than with customers. Which of the following topologies BEST suits this data center?",
+      "choices": [
+        { "id": "a", "text": "Hub and spoke" },
+        { "id": "b", "text": "Three-tier hierarchical" },
+        { "id": "c", "text": "Spine and leaf" },
+        { "id": "d", "text": "Collapsed core" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.d"],
+      "units": ["14.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.2",
+        "title": "Spine and Leaf Topology",
+        "quote": "",
+        "find": "better support for east-west traffic"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q37" }
+    },
+    {
+      "id": "n-u14-q010",
+      "stem": "The list shown gives every connection of the five switches in a spine and leaf data center, where SRV1 to SRV3 are servers. Which of the switches form the spine layer?",
+      "exhibit": { "type": "text", "text": "SWITCH: CABLED TO\nSW1: SW3 SW4 SW5\nSW2: SW3 SW4 SW5\nSW3: SW1 SW2 SRV1 SRV2\nSW4: SW1 SW2 SRV2 SRV3\nSW5: SW1 SW2 SRV1 SRV3" },
+      "choices": [
+        { "id": "a", "text": "SW1 and SW2" },
+        { "id": "b", "text": "SW1 and SW3" },
+        { "id": "c", "text": "SW3 and SW4" },
+        { "id": "d", "text": "SW3, SW4, and SW5" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6", "1.6.d"],
+      "units": ["14.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.2",
+        "title": "Spine and Leaf Topology",
+        "quote": "",
+        "find": "is connected to every spine"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q24" }
+    },
+    {
+      "id": "n-u14-q011",
+      "stem": "A data center with two spine switches is supposed to follow the standard spine and leaf design. Which of the following connections does NOT belong in it?",
+      "choices": [
+        { "id": "a", "text": "A cable from each leaf switch to each spine switch" },
+        { "id": "b", "text": "A cable from each server to a leaf switch" },
+        { "id": "c", "text": "A cable from one spine switch to the other" },
+        { "id": "d", "text": "A second cable from each server to another leaf switch" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.d"],
+      "units": ["14.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.2",
+        "title": "Spine and Leaf Topology",
+        "quote": "",
+        "find": "spine switches are not linked to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q1" }
+    },
+    {
+      "id": "n-u14-q012",
+      "stem": "Two servers in a standard spine and leaf data center connect to different leaf switches, and one sends the other a file. Which of the following shows the switches that the file passes through?",
+      "choices": [
+        { "id": "a", "text": "The sender's leaf switch, then the receiver's leaf switch" },
+        { "id": "b", "text": "The sender's leaf switch, then two spine switches, then the receiver's leaf switch" },
+        { "id": "c", "text": "A spine switch, then the receiver's leaf switch" },
+        { "id": "d", "text": "The sender's leaf switch, then a spine switch, then the receiver's leaf switch" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6", "1.6.d"],
+      "units": ["14.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.2",
+        "title": "Spine and Leaf Topology",
+        "quote": "",
+        "find": "The access switches never have direct"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q16" }
+    },
+    {
+      "id": "n-u14-q013",
+      "stem": "A technician is cabling a standard spine and leaf network with 3 spine switches and 8 leaf switches, using one cable for each link between two switches. How many cables will link the switches?",
+      "choices": [
+        { "id": "a", "text": "8" },
+        { "id": "b", "text": "11" },
+        { "id": "c", "text": "24" },
+        { "id": "d", "text": "48" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.d"],
+      "units": ["14.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.2",
+        "title": "Spine and Leaf Topology",
+        "quote": "",
+        "find": "is connected to every spine"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1122" }
+    },
+    {
+      "id": "n-u14-q014",
+      "stem": "A technician moves a server from the first rack in a spine and leaf data center to the last rack. How will this MOST likely affect the server's latency?",
+      "choices": [
+        { "id": "a", "text": "It will rise, because its traffic must cross every leaf switch in between" },
+        { "id": "b", "text": "It will barely change, because each rack's switch links directly to the backbone" },
+        { "id": "c", "text": "It will fall, because the last rack connects to the backbone without a leaf switch" },
+        { "id": "d", "text": "It will be hard to predict, because spanning tree must find a new path" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6", "1.6.d"],
+      "units": ["14.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.2",
+        "title": "Spine and Leaf Topology",
+        "quote": "",
+        "find": "is only ever a single hop"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q21" }
+    },
+    {
+      "id": "n-u14-q015",
+      "stem": "A company is replacing its data center's old network, which depends on the Spanning Tree Protocol (STP), with a standard spine and leaf network. Which of the following is the BEST plan for STP on the new switches?",
+      "choices": [
+        { "id": "a", "text": "Run it on every switch, because each leaf switch has several links to the spine" },
+        { "id": "b", "text": "Run it on the spine switches only, because they are linked to one another" },
+        { "id": "c", "text": "Leave it off, because the new network has no loops" },
+        { "id": "d", "text": "Leave it off, because the new network has no redundant links" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.d"],
+      "units": ["14.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.2",
+        "title": "Spine and Leaf Topology",
+        "quote": "",
+        "find": "does not need to run spanning"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q2" }
+    },
+    {
+      "id": "n-u14-q016",
+      "stem": "A leaf switch that uses Equal Cost Multipathing (ECMP) has one link to each of four spine switches. Which of the following BEST describes how the switch uses the links?",
+      "choices": [
+        { "id": "a", "text": "It spreads its traffic over all four links" },
+        { "id": "b", "text": "It sends a copy of each packet over all four links" },
+        { "id": "c", "text": "It uses one link and keeps the other three in reserve" },
+        { "id": "d", "text": "It blocks three of the links so that no loop can form" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.6", "1.6.d"],
+      "units": ["14.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.2",
+        "title": "Spine and Leaf Topology",
+        "quote": "",
+        "find": "(ECMP) to distribute traffic between"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q30" }
+    },
+    {
+      "id": "n-u14-q017",
+      "stem": "When one leaf switch in a spine and leaf data center failed, every server in its rack went offline. Which of the following changes would BEST prevent this in the future?",
+      "choices": [
+        { "id": "a", "text": "Linking the leaf switches directly to one another" },
+        { "id": "b", "text": "Linking each leaf switch to one more spine switch" },
+        { "id": "c", "text": "Linking each server directly to the others in its rack" },
+        { "id": "d", "text": "Linking each server to a second leaf switch" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.6", "1.6.d"],
+      "units": ["14.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.2",
+        "title": "Spine and Leaf Topology",
+        "quote": "",
+        "find": "connected to multiple leaf switches for"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q41" }
+    },
+    {
+      "id": "n-u14-q018",
+      "stem": "A company must add eight racks of storage servers to its spine and leaf data center. Which of the following should the network team expect?",
+      "choices": [
+        { "id": "a", "text": "The spine switches will have to be linked to one another" },
+        { "id": "b", "text": "The network will need a new layer of switches above the spine" },
+        { "id": "c", "text": "The topology will stay the same, with more leaf switches" },
+        { "id": "d", "text": "The leaf switches will have to start running spanning tree" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.6", "1.6.d"],
+      "units": ["14.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.2",
+        "title": "Spine and Leaf Topology",
+        "quote": "",
+        "find": "leaf nodes does not change the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q22" }
+    },
+    {
+      "id": "n-u14-q019",
+      "stem": "Each of a data center's 30 server racks has its own top-of-rack switch, and an engineer is changing the network to a spine and leaf design. Which of the following will happen to these 30 switches?",
+      "choices": [
+        { "id": "a", "text": "They will form the spine layer" },
+        { "id": "b", "text": "They will form the leaf layer" },
+        { "id": "c", "text": "They will form a third layer above the leaf switches" },
+        { "id": "d", "text": "They will be removed, so that servers can connect to the spine" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.6", "1.6.d"],
+      "units": ["14.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.2",
+        "title": "Spine and Leaf Topology",
+        "quote": "",
+        "find": "leaf layer access switches are implemented"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q46" }
+    },
+    {
+      "id": "n-u14-q020",
+      "stem": "One of the four spine switches in a standard spine and leaf network fails. Which of the following will still be true of the network?",
+      "choices": [
+        { "id": "a", "text": "Any server can reach any other server" },
+        { "id": "b", "text": "Each leaf switch has four paths to the other racks" },
+        { "id": "c", "text": "Delays between racks are easy to predict" },
+        { "id": "d", "text": "No links have to be blocked to prevent loops" },
+        { "id": "e", "text": "The spine switches pass traffic straight to each other" }
+      ],
+      "answer": ["a", "c", "d"],
+      "objectives": ["1.6", "1.6.d"],
+      "units": ["14.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.2",
+        "title": "Spine and Leaf Topology",
+        "quote": "",
+        "find": "multiple redundant paths between a leaf"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 6 Q98" }
+    },
+    {
+      "id": "n-u14-q021",
+      "stem": "A server that runs a payroll database fails, and a technician has a second server running the same database ten minutes later, without moving any drives or restoring any files. Which of the following BEST explains how this was possible?",
+      "choices": [
+        { "id": "a", "text": "The first server had copied the database to tape overnight" },
+        { "id": "b", "text": "The first server kept the database on a RAID array inside its case" },
+        { "id": "c", "text": "Both servers could reach the database on a storage area network (SAN)" },
+        { "id": "d", "text": "Both servers had the same operating system and software" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["14.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.3",
+        "title": "Storage Area Networks",
+        "quote": "",
+        "find": "servers running databases or applications that"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q14" }
+    },
+    {
+      "id": "n-u14-q022",
+      "stem": "The switches of a company's office LAN lose power, yet its database servers keep saving records to the storage that they share. Which of the following are the servers MOST likely using?",
+      "choices": [
+        { "id": "a", "text": "A storage area network (SAN)" },
+        { "id": "b", "text": "A network-attached storage (NAS) appliance" },
+        { "id": "c", "text": "A storage VLAN on the office switches" },
+        { "id": "d", "text": "A content delivery network (CDN)" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["14.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.3",
+        "title": "Storage Area Networks",
+        "quote": "",
+        "find": "is isolated from the main network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q28" }
+    },
+    {
+      "id": "n-u14-q023",
+      "stem": "A company stores its customer records on a storage area network (SAN). Which of the following BEST describes how an employee's laptop gets one of these records?",
+      "choices": [
+        { "id": "a", "text": "It reads the record straight from the SAN's drives over the office LAN" },
+        { "id": "b", "text": "It connects to a switch on the SAN and opens the drive that it needs" },
+        { "id": "c", "text": "It signs in to the SAN's storage array and downloads the record" },
+        { "id": "d", "text": "It asks a database server, which reads the record from the SAN" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["14.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.3",
+        "title": "Storage Area Networks",
+        "quote": "",
+        "find": "It is only accessed by servers"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q6" }
+    },
+    {
+      "id": "n-u14-q024",
+      "stem": "An administrator moves a server's data from a network-attached storage (NAS) appliance to a storage area network (SAN). Which of the following BEST describes how the server will get the data from the SAN?",
+      "choices": [
+        { "id": "a", "text": "It will ask the storage for each file by its name" },
+        { "id": "b", "text": "It will read blocks at exact locations on the drives" },
+        { "id": "c", "text": "It will open each file in a shared folder over SMB" },
+        { "id": "d", "text": "It will download a copy of each file over FTP" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["14.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.3",
+        "title": "Storage Area Networks",
+        "quote": "",
+        "find": "addresses the actual location of data"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q7" }
+    },
+    {
+      "id": "n-u14-q025",
+      "stem": "A database program cannot keep its data in a shared folder and needs storage that works just like a drive inside its server, but the server has no room for more drives. Which of the following would BEST meet this need?",
+      "choices": [
+        { "id": "a", "text": "A network-attached storage (NAS) appliance" },
+        { "id": "b", "text": "A file server on the office LAN" },
+        { "id": "c", "text": "A content delivery network (CDN)" },
+        { "id": "d", "text": "A storage area network (SAN)" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["14.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.3",
+        "title": "Storage Area Networks",
+        "quote": "",
+        "find": "just like direct-attached storage"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q17" }
+    },
+    {
+      "id": "n-u14-q026",
+      "stem": "A company is planning one storage area network (SAN) for a sales database that is busy all day and for old records that are opened about once a year. Which of the following would meet both needs at the LOWEST cost?",
+      "choices": [
+        { "id": "a", "text": "Fast SSDs for both the database and the records" },
+        { "id": "b", "text": "A low-cost tape library for both the database and the records" },
+        { "id": "c", "text": "Fast SSDs for the database and a low-cost tape library for the records" },
+        { "id": "d", "text": "A low-cost tape library for the database and fast SSDs for the records" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["14.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.3",
+        "title": "Storage Area Networks",
+        "quote": "",
+        "find": "a mixture of high-speed and low-cost"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q29" }
+    },
+    {
+      "id": "n-u14-q027",
+      "stem": "A company is replacing the hard disk drives in its storage area network (SAN) with solid-state drives (SSDs) that can handle many commands at once. Which of the following should its servers use to send commands to the new drives for the BEST performance?",
+      "choices": [
+        { "id": "a", "text": "NVMe" },
+        { "id": "b", "text": "SAS" },
+        { "id": "c", "text": "SATA" },
+        { "id": "d", "text": "SCSI" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["14.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.4",
+        "title": "Fibre Channel",
+        "quote": "",
+        "find": "the NVMe specification is typically"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q34" }
+    },
+    {
+      "id": "n-u14-q028",
+      "stem": "A newspaper's servers have only ordinary Ethernet adapters and no free slots for any other card. Which of the following would let these servers use a storage area network (SAN)?",
+      "choices": [
+        { "id": "a", "text": "iSCSI" },
+        { "id": "b", "text": "Fibre Channel" },
+        { "id": "c", "text": "Fibre Channel over Ethernet (FCoE)" },
+        { "id": "d", "text": "Server Message Block (SMB)" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["14.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.4",
+        "title": "Fibre Channel",
+        "quote": "",
+        "find": "works with ordinary Ethernet network adapters"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q23" }
+    },
+    {
+      "id": "n-u14-q029",
+      "stem": "A technician is setting up an iSCSI storage array that servers in another building will use over the company's network. Which of the following must the technician give the array so that the servers can reach it?",
+      "choices": [
+        { "id": "a", "text": "A WorldWide Name (WWN)" },
+        { "id": "b", "text": "A Fibre Channel transceiver" },
+        { "id": "c", "text": "An IP address" },
+        { "id": "d", "text": "A converged network adapter (CNA)" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["14.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.4",
+        "title": "Fibre Channel",
+        "quote": "",
+        "find": "SCSI data over an IP-based network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q33" }
+    },
+    {
+      "id": "n-u14-q030",
+      "stem": "A company is about to install an iSCSI storage area network (SAN), and a manager asks whether it can use the switches and cables of the office LAN. Which of the following is the BEST reply?",
+      "choices": [
+        { "id": "a", "text": "It can, and sharing them is the best practice" },
+        { "id": "b", "text": "It can, but a separate network is the best practice" },
+        { "id": "c", "text": "It cannot, because Ethernet switches do not carry storage traffic" },
+        { "id": "d", "text": "It cannot, because iSCSI needs Fibre Channel switches" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["14.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.4",
+        "title": "Fibre Channel",
+        "quote": "",
+        "find": "As a best practice, implement a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q3" }
+    },
+    {
+      "id": "n-u14-q031",
+      "stem": "A trainee's notes say that four technologies can carry the traffic of a storage area network (SAN), but one of them does not belong. Which of the following should the trainee cross off the list?",
+      "choices": [
+        { "id": "a", "text": "Fibre Channel over Ethernet (FCoE)" },
+        { "id": "b", "text": "File Transfer Protocol (FTP)" },
+        { "id": "c", "text": "iSCSI" },
+        { "id": "d", "text": "NVMe over TCP" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["14.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.4",
+        "title": "Fibre Channel",
+        "quote": "",
+        "find": "can be implemented using a variety"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q64" }
+    },
+    {
+      "id": "n-u14-q032",
+      "stem": "An engineer's plan for a storage area network (SAN) that uses Fibre Channel over Ethernet (FCoE) is shown. Which of the following lines of the plan is a mistake?",
+      "exhibit": { "type": "text", "text": "FCoE PLAN\n1 Used by: servers\n2 Adapter: converged\n3 Data: Fibre Channel\n4 Runs over: TCP/IP" },
+      "choices": [
+        { "id": "a", "text": "Line 1" },
+        { "id": "b", "text": "Line 2" },
+        { "id": "c", "text": "Line 3" },
+        { "id": "d", "text": "Line 4" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["14.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.4",
+        "title": "Fibre Channel",
+        "quote": "",
+        "find": "delivering Fibre Channel packets over lossless"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q76" }
+    },
+    {
+      "id": "n-u14-q033",
+      "stem": "A company has new switches that support lossless Ethernet, and it wants them to carry both its office traffic and its storage area network (SAN) traffic. Which of the following SAN technologies could it use?",
+      "choices": [
+        { "id": "a", "text": "Fibre Channel" },
+        { "id": "b", "text": "Fibre Channel over Ethernet (FCoE)" },
+        { "id": "c", "text": "iSCSI" },
+        { "id": "d", "text": "NVMe over Fibre Channel" },
+        { "id": "e", "text": "NVMe over TCP" }
+      ],
+      "answer": ["b", "c", "e"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["14.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.4",
+        "title": "Fibre Channel",
+        "quote": "",
+        "find": "as iSCSI and NVMe/TCP make that"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 7 Q7" }
+    },
+    {
+      "id": "n-u14-q034",
+      "stem": "A technician has a copper twinax cable to link a server to the Fibre Channel switch in the same rack, but a coworker says that Fibre Channel works only over fiber optic cable. Which of the following is true?",
+      "choices": [
+        { "id": "a", "text": "The coworker is right, because the name Fibre means fiber optic cable" },
+        { "id": "b", "text": "The coworker is right, because copper cannot carry storage traffic" },
+        { "id": "c", "text": "The coworker is wrong, because Fibre Channel uses copper and never fiber" },
+        { "id": "d", "text": "The coworker is wrong, because Fibre Channel can use copper or fiber" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["14.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.4",
+        "title": "Fibre Channel",
+        "quote": "",
+        "find": "on which it does not rely"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q45" }
+    },
+    {
+      "id": "n-u14-q035",
+      "stem": "A company's Fibre Channel storage area network (SAN) has free switch ports, and a technician must connect two more servers to it. Which of the following should the technician order for each server?",
+      "choices": [
+        { "id": "a", "text": "A Fibre Channel host bus adapter (HBA)" },
+        { "id": "b", "text": "A converged network adapter (CNA)" },
+        { "id": "c", "text": "A Fibre Channel transceiver for its Ethernet adapter" },
+        { "id": "d", "text": "A second Ethernet adapter for storage traffic" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["14.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.4",
+        "title": "Fibre Channel",
+        "quote": "",
+        "find": "channel host bus adapter (HBA)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q48" }
+    },
+    {
+      "id": "n-u14-q036",
+      "stem": "The list shown counts the devices on a company's Fibre Channel storage area network (SAN). How many initiators does the SAN have?",
+      "exhibit": { "type": "text", "text": "DEVICE          COUNT\nDatabase server     4\nFile server         2\nFC switch           2\nRAID array          3\nTape library        1" },
+      "choices": [
+        { "id": "a", "text": "4" },
+        { "id": "b", "text": "6" },
+        { "id": "c", "text": "8" },
+        { "id": "d", "text": "12" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["14.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.4",
+        "title": "Fibre Channel",
+        "quote": "",
+        "find": "is a client device of the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q12" }
+    },
+    {
+      "id": "n-u14-q037",
+      "stem": "On a Fibre Channel storage area network (SAN), a storage array accepts only the adapters on a list, and a server that just got a new host bus adapter (HBA) can no longer reach the array. Which of the following should an administrator add to the list?",
+      "choices": [
+        { "id": "a", "text": "The new adapter's WorldWide Name (WWN)" },
+        { "id": "b", "text": "The new adapter's MAC address" },
+        { "id": "c", "text": "The new adapter's IP address" },
+        { "id": "d", "text": "The new adapter's logical unit number (LUN)" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["14.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.4",
+        "title": "Fibre Channel",
+        "quote": "",
+        "find": "identified by 64-bit WorldWide Names (WWN)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q44" }
+    },
+    {
+      "id": "n-u14-q038",
+      "stem": "A company wants to send its Fibre Channel storage traffic over the standard Ethernet switches that it already owns. Which of the following BEST explains why standard Ethernet is NOT suitable for this traffic?",
+      "choices": [
+        { "id": "a", "text": "It cannot connect servers to storage devices" },
+        { "id": "b", "text": "It cannot run faster than 1 Gbps" },
+        { "id": "c", "text": "It works only over copper cable" },
+        { "id": "d", "text": "It does not guarantee that data is delivered" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["14.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.4",
+        "title": "Fibre Channel",
+        "quote": "",
+        "find": "flow control and guaranteed delivery"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q11" }
+    },
+    {
+      "id": "n-u14-q039",
+      "stem": "A technician must plug a server's new Fibre Channel over Ethernet (FCoE) adapter into a switch for its storage traffic. Which of the following types of switch should the technician use?",
+      "choices": [
+        { "id": "a", "text": "Any switch that has fiber optic ports" },
+        { "id": "b", "text": "A switch that supports lossless Ethernet" },
+        { "id": "c", "text": "A Fibre Channel switch" },
+        { "id": "d", "text": "An ordinary Ethernet switch" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["14.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.4",
+        "title": "Fibre Channel",
+        "quote": "",
+        "find": "means of delivering Fibre Channel packets"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 14.0 Q28" }
+    },
+    {
+      "id": "n-u14-q040",
+      "stem": "The table shown gives a year's growth in users and in monthly cost for four cloud apps, each of which kept the same level of service. Which app is the LEAST scalable?",
+      "exhibit": { "type": "text", "text": "APP   USERS    COST\nA     +100%    +100%\nB     +200%    +100%\nC     +100%    +300%\nD     +300%    +300%" },
+      "choices": [
+        { "id": "a", "text": "App A" },
+        { "id": "b", "text": "App B" },
+        { "id": "c", "text": "App C" },
+        { "id": "d", "text": "App D" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.3", "1.3.i"],
+      "units": ["14.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.1",
+        "title": "Cloud Scalability and Elasticity",
+        "quote": "",
+        "find": "the system is less scalable"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q57" }
+    },
+    {
+      "id": "n-u14-q041",
+      "stem": "Before moving an app to the cloud, a manager writes down four questions for the provider. Which of the following questions is about scalability?",
+      "choices": [
+        { "id": "a", "text": "If demand jumps at noon and drops at one, can you keep up?" },
+        { "id": "b", "text": "If one of your servers fails, how soon will our app be back?" },
+        { "id": "c", "text": "If other customers share your hardware, can they see our data?" },
+        { "id": "d", "text": "If our users double next year, how much will our costs rise?" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.3", "1.3.i"],
+      "units": ["14.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.1",
+        "title": "Cloud Scalability and Elasticity",
+        "quote": "",
+        "find": "Scalability means that the resources or"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q71" }
+    },
+    {
+      "id": "n-u14-q042",
+      "stem": "A company asks its cloud provider for more memory on one of its servers, and the server has it within seconds, though no one has touched any hardware. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "The server is reserved for the company, so its memory has no limit" },
+        { "id": "b", "text": "The server is on a storage network, so it uses the drives as memory" },
+        { "id": "c", "text": "The server is in the cloud, so it needs no memory of its own" },
+        { "id": "d", "text": "The server is virtual, so its memory is set by software" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.3", "1.3.i"],
+      "units": ["14.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.1",
+        "title": "Cloud Scalability and Elasticity",
+        "quote": "",
+        "find": "The layers of virtualization used in"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q65" }
+    },
+    {
+      "id": "n-u14-q043",
+      "stem": "An old billing program can run on only one server at a time, and the cloud server that it runs on can no longer keep up. Which of the following is the BEST way to give the program more capacity?",
+      "choices": [
+        { "id": "a", "text": "Scale out by adding servers" },
+        { "id": "b", "text": "Scale out by adding CPU and memory" },
+        { "id": "c", "text": "Scale up by adding servers" },
+        { "id": "d", "text": "Scale up by adding CPU and memory" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.3", "1.3.i"],
+      "units": ["14.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.1",
+        "title": "Cloud Scalability and Elasticity",
+        "quote": "",
+        "find": "by adding resources to each node"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 14.0 Q63" }
+    },
+    {
+      "id": "n-u14-q044",
+      "stem": "A sports news app is set to match its cloud servers to demand by itself, and the log shown covers the night of a big game. Which of the following is MOST likely wrong with the app's elasticity?",
+      "exhibit": { "type": "text", "text": "TIME   USERS  SERVERS\n5 PM     400        4\n7 PM   4,000       40\n9 PM   4,100       41\n11 PM    500       41\n1 AM     300       41" },
+      "choices": [
+        { "id": "a", "text": "It releases servers when demand falls but does not add them when it rises" },
+        { "id": "b", "text": "It adds servers when demand rises but does not release them when it falls" },
+        { "id": "c", "text": "It adds servers only after demand has already fallen" },
+        { "id": "d", "text": "It changes the number of servers while demand stays the same" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.3", "1.3.j"],
+      "units": ["14.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.1",
+        "title": "Cloud Scalability and Elasticity",
+        "quote": "",
+        "find": "deprovision resources when demand is low"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q56" }
+    },
+    {
+      "id": "n-u14-q045",
+      "stem": "Which of the following would gain the MOST from a cloud service with high elasticity?",
+      "choices": [
+        { "id": "a", "text": "A payroll system that the same 40 clerks use every workday" },
+        { "id": "b", "text": "A concert ticket site whose traffic jumps suddenly and then drops" },
+        { "id": "c", "text": "A weather sensor that sends one short reading every ten minutes" },
+        { "id": "d", "text": "A file archive that a few employees open about once a month" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.3", "1.3.j"],
+      "units": ["14.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.1",
+        "title": "Cloud Scalability and Elasticity",
+        "quote": "",
+        "find": "handle changes to demand in real"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q84" }
+    },
+    {
+      "id": "n-u14-q046",
+      "stem": "A technician recommends a public cloud for a local theater's website and photos. Which of the following facts about the theater BEST supports this choice?",
+      "choices": [
+        { "id": "a", "text": "It has a small budget, and its data is not sensitive" },
+        { "id": "b", "text": "It must keep strict control over who can see its data" },
+        { "id": "c", "text": "It wants no other customers on the servers that it uses" },
+        { "id": "d", "text": "It must keep half of its programs on its own systems" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.3", "1.3.g"],
+      "units": ["14.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.2",
+        "title": "Cloud Deployment Models",
+        "quote": "",
+        "find": "providing lower-tier services free of charge"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q77" }
+    },
+    {
+      "id": "n-u14-q047",
+      "stem": "A new employee worries that strangers can open any file that a company keeps in a public cloud. Which of the following BEST explains what the word \"public\" means here?",
+      "choices": [
+        { "id": "a", "text": "Anyone on the Internet can open the files" },
+        { "id": "b", "text": "The provider offers the service to any customer" },
+        { "id": "c", "text": "A government agency owns the servers" },
+        { "id": "d", "text": "The company must share its files with other tenants" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.3", "1.3.g"],
+      "units": ["14.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.2",
+        "title": "Cloud Deployment Models",
+        "quote": "",
+        "find": "often referred to as tenants"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q58" }
+    },
+    {
+      "id": "n-u14-q048",
+      "stem": "A company rents a server in a public cloud and gets the bills shown. Which of the following payment plans is the company using?",
+      "exhibit": { "type": "text", "text": "MONTH  HOURS  BILL\nMarch    600   $60\nApril    300   $30\nMay        0    $0\nJune     450   $45" },
+      "choices": [
+        { "id": "a", "text": "Flat monthly subscription" },
+        { "id": "b", "text": "One-time purchase" },
+        { "id": "c", "text": "Per-seat license" },
+        { "id": "d", "text": "Pay-as-you-go" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.3", "1.3.g"],
+      "units": ["14.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.2",
+        "title": "Cloud Deployment Models",
+        "quote": "",
+        "find": "or pay-as-you-go financing, while at"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q67" }
+    },
+    {
+      "id": "n-u14-q049",
+      "stem": "A radio station runs all of its systems in one provider's public cloud. Which of the following changes would give the station a multicloud setup?",
+      "choices": [
+        { "id": "a", "text": "Keeping its backups in a second provider's cloud" },
+        { "id": "b", "text": "Moving its payroll system to a private cloud of its own" },
+        { "id": "c", "text": "Adding a virtual private cloud (VPC) from the same provider" },
+        { "id": "d", "text": "Copying its data to another of the provider's regions" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.3", "1.3.g"],
+      "units": ["14.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.2",
+        "title": "Cloud Deployment Models",
+        "quote": "",
+        "find": "uses services from more than one"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q145" }
+    },
+    {
+      "id": "n-u14-q050",
+      "stem": "An insurance company is moving from a public cloud to a cloud that a third party will host for that company alone. Which of the following should the company expect?",
+      "choices": [
+        { "id": "a", "text": "A lower price, because no one else uses the hardware" },
+        { "id": "b", "text": "Weaker security, because a third party runs the hardware" },
+        { "id": "c", "text": "A higher price, because no one else uses the hardware" },
+        { "id": "d", "text": "Slower service, because one customer gets less hardware" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.3", "1.3.g"],
+      "units": ["14.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.2",
+        "title": "Cloud Deployment Models",
+        "quote": "",
+        "find": "guarantee a better level of performance"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q60" }
+    },
+    {
+      "id": "n-u14-q051",
+      "stem": "A university's IT department runs a cloud in the university's own data center, and 30 departments use it to set up servers when they need them. Which of the following BEST describes this cloud?",
+      "choices": [
+        { "id": "a", "text": "Public, because many departments share it" },
+        { "id": "b", "text": "Private, because one organization owns it and uses it" },
+        { "id": "c", "text": "Hybrid, because one department runs it for the others" },
+        { "id": "d", "text": "Multicloud, because each department sets up servers" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.3", "1.3.g"],
+      "units": ["14.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.2",
+        "title": "Cloud Deployment Models",
+        "quote": "",
+        "find": "completely private to and owned by"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q75" }
+    },
+    {
+      "id": "n-u14-q052",
+      "stem": "A credit union moves its systems from a public cloud to a private cloud that it owns. Which of the following jobs, once done by the cloud provider, will the credit union's own staff now have to do?",
+      "choices": [
+        { "id": "a", "text": "Choosing which employees may use the cloud's apps" },
+        { "id": "b", "text": "Deciding which of the credit union's data is sensitive" },
+        { "id": "c", "text": "Managing the servers that the cloud runs on" },
+        { "id": "d", "text": "Keeping the PCs in its branches working" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.3", "1.3.g"],
+      "units": ["14.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.2",
+        "title": "Cloud Deployment Models",
+        "quote": "",
+        "find": "one business unit dedicated to managing"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q88" }
+    },
+    {
+      "id": "n-u14-q053",
+      "stem": "A weather service wants to draw and publish its forecast maps with a hybrid cloud. Which of the following plans does this?",
+      "choices": [
+        { "id": "a", "text": "Draw the maps in one public cloud and publish them from another" },
+        { "id": "b", "text": "Draw the maps in its private cloud and publish them from a public cloud" },
+        { "id": "c", "text": "Draw the maps in its private cloud and publish them from the same cloud" },
+        { "id": "d", "text": "Draw the maps in a public cloud and publish them from the same cloud" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.3", "1.3.g"],
+      "units": ["14.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.2",
+        "title": "Cloud Deployment Models",
+        "quote": "",
+        "find": "implements a mixed public/private solution"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 465" }
+    },
+    {
+      "id": "n-u14-q054",
+      "stem": "A tax preparation firm's private cloud is overloaded every April, and many of its servers sit idle for the rest of the year. Which of the following would get April's work done on time at the LOWEST cost?",
+      "choices": [
+        { "id": "a", "text": "Buying enough servers for the busiest day in April" },
+        { "id": "b", "text": "Building a second private cloud to use each April" },
+        { "id": "c", "text": "Moving part of the load to a public cloud each April" },
+        { "id": "d", "text": "Letting fewer employees use the cloud in April" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.3", "1.3.g"],
+      "units": ["14.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.2",
+        "title": "Cloud Deployment Models",
+        "quote": "",
+        "find": "cloud at times when much higher"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q69" }
+    },
+    {
+      "id": "n-u14-q055",
+      "stem": "A hospital with a hybrid cloud must keep regulated data on its own systems. Which of the following is the BEST choice to run in the public part of the cloud?",
+      "choices": [
+        { "id": "a", "text": "The web page with a map and visiting hours" },
+        { "id": "b", "text": "The archive of patients' X-ray images" },
+        { "id": "c", "text": "The system that stores staff payroll records" },
+        { "id": "d", "text": "The database of doctors' visit notes" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.3", "1.3.g"],
+      "units": ["14.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.2",
+        "title": "Cloud Deployment Models",
+        "quote": "",
+        "find": "sensitive or regulated infrastructure, applications, and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q89" }
+    },
+    {
+      "id": "n-u14-q056",
+      "stem": "To save money, a law office plans to move its clients' files from its private cloud to public cloud storage. Which of the following should the office do FIRST?",
+      "choices": [
+        { "id": "a", "text": "Copy the files to the public cloud and test them" },
+        { "id": "b", "text": "Find out which new risks the files would face" },
+        { "id": "c", "text": "Sign up for the provider's lowest-priced storage plan" },
+        { "id": "d", "text": "Delete the files from the private cloud" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.3", "1.3.g"],
+      "units": ["14.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.2",
+        "title": "Cloud Deployment Models",
+        "quote": "",
+        "find": "implications for data risk must be"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q66" }
+    },
+    {
+      "id": "n-u14-q057",
+      "stem": "A soda maker owns a private cloud that its six factories use to plan each day's work. Which of the following would mean that it is no longer a private cloud?",
+      "choices": [
+        { "id": "a", "text": "The soda maker rents some of the servers to other companies" },
+        { "id": "b", "text": "The soda maker moves half of the servers to a second data center that it owns" },
+        { "id": "c", "text": "Factory managers start to reach the cloud from home over a VPN" },
+        { "id": "d", "text": "Each factory's own staff start to set up servers in the cloud" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.3", "1.3.g"],
+      "units": ["14.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.2",
+        "title": "Cloud Deployment Models",
+        "quote": "",
+        "find": "private to and owned by the"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 7 Q49" }
+    },
+    {
+      "id": "n-u14-q058",
+      "stem": "A cloud provider runs the programs of 3,000 customers on 400 physical servers, and no customer has a server of its own. Which of the following terms describes this arrangement?",
+      "choices": [
+        { "id": "a", "text": "Multicloud" },
+        { "id": "b", "text": "Multitenancy" },
+        { "id": "c", "text": "Hybrid cloud" },
+        { "id": "d", "text": "Network functions virtualization (NFV)" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.3", "1.3.k"],
+      "units": ["14.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.2",
+        "title": "Cloud Deployment Models",
+        "quote": "",
+        "find": "Public (or multitenant)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q68" }
+    },
+    {
+      "id": "n-u14-q059",
+      "stem": "The same report runs entirely on a company's public cloud server every night, but on some nights it takes twice as long to finish. Which of the following features of a public cloud BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "Customers pay only for what they use" },
+        { "id": "b", "text": "Some of its basic services are free" },
+        { "id": "c", "text": "Many customers share its hardware" },
+        { "id": "d", "text": "Customers reach it over the Internet" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.3", "1.3.k"],
+      "units": ["14.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.2",
+        "title": "Cloud Deployment Models",
+        "quote": "",
+        "find": "risks regarding performance and security"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 468" }
+    },
+    {
+      "id": "n-u14-q060",
+      "stem": "A bank's policy says that its data may never be on hardware that other companies also use. Which of the following would break this policy?",
+      "choices": [
+        { "id": "a", "text": "A private cloud that all of the bank's branches share" },
+        { "id": "b", "text": "A data center that the bank owns in another city" },
+        { "id": "c", "text": "A storage area network (SAN) for the bank's servers" },
+        { "id": "d", "text": "A public cloud that encrypts the bank's data" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.3", "1.3.k"],
+      "units": ["14.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.2",
+        "title": "Cloud Deployment Models",
+        "quote": "",
+        "find": "shared resource, there are risks"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 4689" }
+    },
+    {
+      "id": "n-u14-q061",
+      "stem": "An animation studio needs 60 more servers for three weeks to finish a film, and its own staff will install the studio's software on them. Which of the following should the studio use?",
+      "choices": [
+        { "id": "a", "text": "Infrastructure as a service (IaaS)" },
+        { "id": "b", "text": "Network functions virtualization (NFV)" },
+        { "id": "c", "text": "Platform as a service (PaaS)" },
+        { "id": "d", "text": "Software as a service (SaaS)" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.3", "1.3.h"],
+      "units": ["14.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.3",
+        "title": "Cloud Service Models",
+        "quote": "",
+        "find": "means of provisioning IT resources such"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q74" }
+    },
+    {
+      "id": "n-u14-q062",
+      "stem": "A robotics team rents virtual servers through infrastructure as a service (IaaS). Which of the following can the team also rent under this service model?",
+      "choices": [
+        { "id": "a", "text": "A finished design program" },
+        { "id": "b", "text": "Storage space" },
+        { "id": "c", "text": "A ready-made database platform" },
+        { "id": "d", "text": "A load balancer" },
+        { "id": "e", "text": "Laptops for its members" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["1.3", "1.3.h"],
+      "units": ["14.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.3",
+        "title": "Cloud Service Models",
+        "quote": "",
+        "find": "load balancers, and storage area network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q61" }
+    },
+    {
+      "id": "n-u14-q063",
+      "stem": "A film festival rented 20 servers through infrastructure as a service (IaaS) for its opening week, and a month later the provider still charges it the same amount each day. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "The festival bought the servers when it signed up" },
+        { "id": "b", "text": "The festival holds a license for each seat" },
+        { "id": "c", "text": "Other customers are now using the servers" },
+        { "id": "d", "text": "The festival has not canceled the servers" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.3", "1.3.h"],
+      "units": ["14.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.3",
+        "title": "Cloud Service Models",
+        "quote": "",
+        "find": "you rent them on an as-needed"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q63" }
+    },
+    {
+      "id": "n-u14-q064",
+      "stem": "An auditor is sorting the programs and services that a restaurant chain uses. Which of the following should the auditor label as software as a service (SaaS)?",
+      "choices": [
+        { "id": "a", "text": "Payroll software that the chain installed on a rented virtual server" },
+        { "id": "b", "text": "A database platform that the chain's developers build apps on" },
+        { "id": "c", "text": "An inventory program that staff open on its supplier's website" },
+        { "id": "d", "text": "A menu design program that the chain bought and put on its PCs" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.3", "1.3.h"],
+      "units": ["14.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.3",
+        "title": "Cloud Service Models",
+        "quote": "",
+        "find": "software hosted on a supplier's servers"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q78" }
+    },
+    {
+      "id": "n-u14-q065",
+      "stem": "A chain of 60 pharmacies replaces the scheduling program on its PCs with a software as a service (SaaS) program. Which of the following will its IT staff no longer have to do?",
+      "choices": [
+        { "id": "a", "text": "Install new versions of the program on each PC" },
+        { "id": "b", "text": "Repair the PCs that the pharmacies use" },
+        { "id": "c", "text": "Keep each pharmacy's Internet link working" },
+        { "id": "d", "text": "Show new employees how to use the program" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.3", "1.3.h"],
+      "units": ["14.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.3",
+        "title": "Cloud Service Models",
+        "quote": "",
+        "find": "access software hosted on a supplier"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q85" }
+    },
+    {
+      "id": "n-u14-q066",
+      "stem": "One morning, no one at a publisher's four offices can open its software as a service (SaaS) email program, although other websites work normally. Which of the following is MOST likely at fault?",
+      "choices": [
+        { "id": "a", "text": "The email server at the main office" },
+        { "id": "b", "text": "The servers of the program's supplier" },
+        { "id": "c", "text": "The copy of the program on each PC" },
+        { "id": "d", "text": "The Internet routers at the four offices" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.3", "1.3.h"],
+      "units": ["14.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.3",
+        "title": "Cloud Service Models",
+        "quote": "",
+        "find": "access software hosted on a supplier's"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 461" }
+    },
+    {
+      "id": "n-u14-q067",
+      "stem": "A design school used a drawing program as software as a service (SaaS) for three years and then ended its contract with the supplier. Which of the following is MOST likely true now?",
+      "choices": [
+        { "id": "a", "text": "The school can keep using the version that it has" },
+        { "id": "b", "text": "The school owns the program but gets no updates" },
+        { "id": "c", "text": "The school can run the program on servers that it rents" },
+        { "id": "d", "text": "The school can no longer use the program" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.3", "1.3.h"],
+      "units": ["14.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.3",
+        "title": "Cloud Service Models",
+        "quote": "",
+        "find": "access software hosted on a supplier"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q52" }
+    },
+    {
+      "id": "n-u14-q068",
+      "stem": "A city is comparing platform as a service (PaaS), software as a service (SaaS), and infrastructure as a service (IaaS) for a new permit system. Which of the following lists them from the LEAST to the MOST already set up by the provider?",
+      "choices": [
+        { "id": "a", "text": "PaaS, SaaS, IaaS" },
+        { "id": "b", "text": "SaaS, PaaS, IaaS" },
+        { "id": "c", "text": "IaaS, PaaS, SaaS" },
+        { "id": "d", "text": "IaaS, SaaS, PaaS" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.3", "1.3.h"],
+      "units": ["14.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.3",
+        "title": "Cloud Service Models",
+        "quote": "",
+        "find": "provides resources somewhere between SaaS and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q64" }
+    },
+    {
+      "id": "n-u14-q069",
+      "stem": "Two equally skilled teams write the same app, one on infrastructure as a service (IaaS) and one on platform as a service (PaaS), and the PaaS team finishes weeks sooner. Which of the following did the PaaS provider MOST likely do that saved this time?",
+      "choices": [
+        { "id": "a", "text": "Wrote the main part of the app's code" },
+        { "id": "b", "text": "Took over the security of the finished app" },
+        { "id": "c", "text": "Rented out the servers that the app runs on" },
+        { "id": "d", "text": "Set up the database software for the app" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.3", "1.3.h"],
+      "units": ["14.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.3",
+        "title": "Cloud Service Models",
+        "quote": "",
+        "find": "would deploy servers and storage network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q70" }
+    },
+    {
+      "id": "n-u14-q070",
+      "stem": "A pet supply store with no programmers signs up for platform as a service (PaaS), and a month later it still cannot sell anything online. Which of the following BEST explains why?",
+      "choices": [
+        { "id": "a", "text": "The store must first buy servers and storage for the platform" },
+        { "id": "b", "text": "The store must first have software written for the platform" },
+        { "id": "c", "text": "The store must first build a private cloud for the platform" },
+        { "id": "d", "text": "The store must first install a database under the platform" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.3", "1.3.h"],
+      "units": ["14.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.3",
+        "title": "Cloud Service Models",
+        "quote": "",
+        "find": "not be configured to actually do"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q62" }
+    },
+    {
+      "id": "n-u14-q071",
+      "stem": "Attackers steal customer records through a flaw in the code of a booking app that a travel agency built on platform as a service (PaaS). Which of the following must fix the flaw?",
+      "choices": [
+        { "id": "a", "text": "The provider, because the app runs on its platform" },
+        { "id": "b", "text": "The provider, because it keeps the platform available" },
+        { "id": "c", "text": "The agency, because it is responsible for its own app" },
+        { "id": "d", "text": "The agency, because it is responsible for the servers" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.3", "1.3.h"],
+      "units": ["14.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.3",
+        "title": "Cloud Service Models",
+        "quote": "",
+        "find": "be responsible for the security of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 4690" }
+    },
+    {
+      "id": "n-u14-q072",
+      "stem": "A dance school's programmers are writing an app for its class schedule, and a parent suggests software as a service (SaaS) so that no one has to set up servers or databases. Which of the following is the BEST reply?",
+      "choices": [
+        { "id": "a", "text": "SaaS fits, because the provider runs the servers and the databases" },
+        { "id": "b", "text": "Infrastructure as a service (IaaS) fits better, because its servers come with a database" },
+        { "id": "c", "text": "Platform as a service (PaaS) fits better, because its customers supply the app" },
+        { "id": "d", "text": "Infrastructure as code (IaC) fits better, because the app is made of code" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.3", "1.3.h"],
+      "units": ["14.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.3",
+        "title": "Cloud Service Models",
+        "quote": "",
+        "find": "provide a multi-tier web application/database platform"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q96" }
+    },
+    {
+      "id": "n-u14-q073",
+      "stem": "A game company keeps its updates on one server in Toronto, and players in Australia wait much longer for them than players in Canada do, although the server and its Internet link are never busy. Which of the following would BEST shorten the wait in Australia?",
+      "choices": [
+        { "id": "a", "text": "A content delivery network (CDN) for the updates" },
+        { "id": "b", "text": "A faster Internet link for the server in Toronto" },
+        { "id": "c", "text": "A load balancer and a second server in Toronto" },
+        { "id": "d", "text": "A storage area network (SAN) for the updates" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["14.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.4",
+        "title": "Content Delivery Networks",
+        "quote": "",
+        "find": "CDNs improve web performance by placing"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 8.0 Q363" }
+    },
+    {
+      "id": "n-u14-q074",
+      "stem": "A museum moves its website from a server in its own building to a content delivery network (CDN). Which of the following visitors will see the LEAST improvement in how fast the pages load?",
+      "choices": [
+        { "id": "a", "text": "A teacher 20 miles from the museum" },
+        { "id": "b", "text": "A student 900 miles from the museum" },
+        { "id": "c", "text": "A researcher 4,000 miles from the museum" },
+        { "id": "d", "text": "A reporter 9,000 miles from the museum" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["14.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.4",
+        "title": "Content Delivery Networks",
+        "quote": "",
+        "find": "might be very far from the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q86" }
+    },
+    {
+      "id": "n-u14-q075",
+      "stem": "A damaged cable takes a major Internet backbone offline, but a news site's pages, which are on a content delivery network (CDN), still open for readers everywhere. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "The pages are delivered through many service providers" },
+        { "id": "b", "text": "The pages are stored in one central location" },
+        { "id": "c", "text": "The pages are encrypted before they are sent" },
+        { "id": "d", "text": "The pages are kept on each reader's own device" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["14.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.4",
+        "title": "Content Delivery Networks",
+        "quote": "",
+        "find": "CDN content is delivered via multiple"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q90" }
+    },
+    {
+      "id": "n-u14-q076",
+      "stem": "A vendor's load balancer for the cloud runs a full operating system, and technicians manage it over SSH as they would any computer. Which of the following BEST describes this load balancer?",
+      "choices": [
+        { "id": "a", "text": "A network security group" },
+        { "id": "b", "text": "A container" },
+        { "id": "c", "text": "A virtual machine (VM)" },
+        { "id": "d", "text": "A virtual private cloud (VPC)" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["14.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.1",
+        "title": "Cloud Instances",
+        "quote": "",
+        "find": "instance of a computer or network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q106" }
+    },
+    {
+      "id": "n-u14-q077",
+      "stem": "An Internet provider's new equipment room holds 12 ordinary servers but no routers or firewalls, yet its network relies on dozens of both. Which of the following is the provider MOST likely using?",
+      "choices": [
+        { "id": "a", "text": "Infrastructure as code (IaC)" },
+        { "id": "b", "text": "Software-defined WAN (SD-WAN)" },
+        { "id": "c", "text": "Network functions virtualization (NFV)" },
+        { "id": "d", "text": "Virtual private clouds (VPCs)" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.3", "1.3.a"],
+      "units": ["14.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.1",
+        "title": "Cloud Instances",
+        "quote": "",
+        "find": "be developed against a standard architecture,"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q119" }
+    },
+    {
+      "id": "n-u14-q078",
+      "stem": "A stadium uses network functions virtualization (NFV), and late one night the server that runs its virtual router fails. Which of the following is the FASTEST way to get the router working again?",
+      "choices": [
+        { "id": "a", "text": "Repair the failed server and start the router on it again" },
+        { "id": "b", "text": "Order a new router appliance from the vendor" },
+        { "id": "c", "text": "Start the same router software on another server" },
+        { "id": "d", "text": "Give the virtual router more CPU power and memory" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.3", "1.3.a"],
+      "units": ["14.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.1",
+        "title": "Cloud Instances",
+        "quote": "",
+        "find": "run as VMs on standard CPU"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q107" }
+    },
+    {
+      "id": "n-u14-q079",
+      "stem": "In a network functions virtualization (NFV) design, web traffic must pass through a virtual firewall and then a virtual load balancer. Which of the following arranges these functions into that workflow?",
+      "choices": [
+        { "id": "a", "text": "Hypervisor" },
+        { "id": "b", "text": "Virtual network function (VNF)" },
+        { "id": "c", "text": "NFV infrastructure" },
+        { "id": "d", "text": "Management and orchestration (MANO)" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.3", "1.3.a"],
+      "units": ["14.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.1",
+        "title": "Cloud Instances",
+        "quote": "",
+        "find": "Positions VNFs within workflows to perform"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q131" }
+    },
+    {
+      "id": "n-u14-q080",
+      "stem": "A railway will run 90 virtual firewalls and wants scripts to set them up and change them. Which of the following would help MOST?",
+      "choices": [
+        { "id": "a", "text": "Firewalls that have more CPU power and memory than they need" },
+        { "id": "b", "text": "Firewalls built to the network functions virtualization (NFV) standard" },
+        { "id": "c", "text": "Firewalls with a web page where a technician enters the settings" },
+        { "id": "d", "text": "Firewalls that come from a different vendor at each station" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.3", "1.3.a"],
+      "units": ["14.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.1",
+        "title": "Cloud Instances",
+        "quote": "",
+        "find": "more open to automation and orchestration"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q143" }
+    },
+    {
+      "id": "n-u14-q081",
+      "stem": "For its network functions virtualization (NFV) system, an Internet provider has bought virtual routers and firewalls, plus management and orchestration (MANO) software. Which of the following does the system still need?",
+      "choices": [
+        { "id": "a", "text": "Hardware appliances that the virtual devices are built into" },
+        { "id": "b", "text": "Infrastructure that gives the virtual devices CPU, memory, and storage" },
+        { "id": "c", "text": "Transit gateways that link the virtual devices to the Internet" },
+        { "id": "d", "text": "Security groups that filter the virtual devices' traffic" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.3", "1.3.a"],
+      "units": ["14.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.1",
+        "title": "Cloud Instances",
+        "quote": "",
+        "find": "the allocation of compute (CPU and"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q99" }
+    },
+    {
+      "id": "n-u14-q082",
+      "stem": "A museum rents servers in a public provider's cloud and wants them on a network that is cut off from the provider's other customers. Which of the following should the museum create?",
+      "choices": [
+        { "id": "a", "text": "A content delivery network (CDN)" },
+        { "id": "b", "text": "A private cloud" },
+        { "id": "c", "text": "A virtual private network (VPN)" },
+        { "id": "d", "text": "A virtual private cloud (VPC)" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.3", "1.3.b"],
+      "units": ["14.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.2",
+        "title": "Virtual Private Clouds",
+        "quote": "",
+        "find": "virtual private clouds (VPCs) attached to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q110" }
+    },
+    {
+      "id": "n-u14-q083",
+      "stem": "A zoo runs its website and its ticket sales in the cloud, and it is planning the virtual networks that it will set up in its cloud account. Which of the following is a job for one of these networks?",
+      "choices": [
+        { "id": "a", "text": "Linking the provider's data centers to each other" },
+        { "id": "b", "text": "Connecting the web servers to the database servers" },
+        { "id": "c", "text": "Carrying the traffic of the provider's other customers" },
+        { "id": "d", "text": "Connecting the ticket booths to their printers" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.3", "1.3.b"],
+      "units": ["14.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.2",
+        "title": "Virtual Private Clouds",
+        "quote": "",
+        "find": "to connect VM and container instances"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q133" }
+    },
+    {
+      "id": "n-u14-q084",
+      "stem": "A technician creates a second virtual private cloud (VPC) in a company's cloud account, but its servers cannot reach the servers in the first VPC. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "No routing is set up between the two VPCs" },
+        { "id": "b", "text": "An account can have only one working VPC" },
+        { "id": "c", "text": "The second VPC has no IPv6 address block" },
+        { "id": "d", "text": "The two VPCs belong to the same account" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.3", "1.3.b"],
+      "units": ["14.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.2",
+        "title": "Virtual Private Clouds",
+        "quote": "",
+        "find": "must be created by configuring routing"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q91" }
+    },
+    {
+      "id": "n-u14-q085",
+      "stem": "An administrator creates a virtual private cloud (VPC) whose only IPv4 CIDR block is 10.60.0.0/16. Which of the following can the administrator also set up in this VPC?",
+      "choices": [
+        { "id": "a", "text": "The subnet 10.0.0.0/8" },
+        { "id": "b", "text": "The subnet 10.60.4.0/24" },
+        { "id": "c", "text": "The subnet 10.61.4.0/24" },
+        { "id": "d", "text": "A subnet that another VPC shares" },
+        { "id": "e", "text": "An IPv6 address block" }
+      ],
+      "answer": ["b", "e"],
+      "objectives": ["1.3", "1.3.b"],
+      "units": ["14.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.2",
+        "title": "Virtual Private Clouds",
+        "quote": "",
+        "find": "one or more subnets within that"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q92" }
+    },
+    {
+      "id": "n-u14-q086",
+      "stem": "An architect is matching each task on a list with the part of a virtual private cloud (VPC) that does it. Which of the following is a job for a cloud gateway?",
+      "choices": [
+        { "id": "a", "text": "Choosing which ports each instance accepts traffic on" },
+        { "id": "b", "text": "Keeping copies of web pages close to a site's users" },
+        { "id": "c", "text": "Carrying traffic from one subnet's instances to another VPC" },
+        { "id": "d", "text": "Starting more instances when a site gets busy" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.3", "1.3.e"],
+      "units": ["14.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.3",
+        "title": "Cloud Gateways",
+        "quote": "",
+        "find": "the route that instances within a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q108" }
+    },
+    {
+      "id": "n-u14-q087",
+      "stem": "A technician attaches an Internet gateway to a virtual private cloud (VPC) and adds a public IP address to each web server's cloud profile, but no one on the Internet can reach the servers. Which of the following did the technician MOST likely forget to do?",
+      "choices": [
+        { "id": "a", "text": "Make the gateway the default route for the servers' subnet" },
+        { "id": "b", "text": "Put a NAT gateway in front of the Internet gateway" },
+        { "id": "c", "text": "Set the public addresses on the servers' network interfaces" },
+        { "id": "d", "text": "Connect the subnet to the Internet gateway with a VPN" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.3", "1.3.e"],
+      "units": ["14.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.3",
+        "title": "Cloud Gateways",
+        "quote": "",
+        "find": "be configured as the default route"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q104" }
+    },
+    {
+      "id": "n-u14-q088",
+      "stem": "Shoppers reach a kayak maker's cloud web server at 203.0.113.40, but the server's own network interface shows only the address 10.0.2.15. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "A technician forgot to set the public address on the interface" },
+        { "id": "b", "text": "The Internet gateway translates one address to the other" },
+        { "id": "c", "text": "The subnet has no default route, so the public address is hidden" },
+        { "id": "d", "text": "A NAT gateway passes the shoppers' connections in to the server" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.3", "1.3.e"],
+      "units": ["14.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.3",
+        "title": "Cloud Gateways",
+        "quote": "",
+        "find": "Internet gateway performs 1:1 network address"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q97" }
+    },
+    {
+      "id": "n-u14-q089",
+      "stem": "To protect a ticket database, an administrator moves its server from the public subnet of a virtual private cloud (VPC) to a private subnet in the same VPC. Which of the following connections to the server will this change MOST likely cut off?",
+      "choices": [
+        { "id": "a", "text": "From the web servers in the public subnet" },
+        { "id": "b", "text": "From the head office through a site-to-site VPN" },
+        { "id": "c", "text": "From a backup server in another private subnet" },
+        { "id": "d", "text": "From a contractor's laptop directly over the Internet" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.3", "1.3.e"],
+      "units": ["14.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.3",
+        "title": "Cloud Gateways",
+        "quote": "",
+        "find": "provision external connectivity for a subnet"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q137" }
+    },
+    {
+      "id": "n-u14-q090",
+      "stem": "An architect's plan for a virtual private cloud (VPC) is shown, with the job of each subnet and the gateway that it uses to reach the Internet. Which of the following changes does the plan need?",
+      "exhibit": { "type": "text", "text": "Subnet A\n Job: online store\n Via: NAT gateway\nSubnet B\n Job: pulls updates\n Via: NAT gateway\nSubnet C\n Job: public blog\n Via: Internet gateway\nSubnet D\n Job: local backups\n Via: no gateway" },
+      "choices": [
+        { "id": "a", "text": "Route subnet A through an Internet gateway" },
+        { "id": "b", "text": "Route subnet B through an Internet gateway" },
+        { "id": "c", "text": "Route subnet C through a NAT gateway" },
+        { "id": "d", "text": "Route subnet D through a NAT gateway" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.3", "1.3.e"],
+      "units": ["14.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.3",
+        "title": "Cloud Gateways",
+        "quote": "",
+        "find": "is a two-way gateway and requires"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q96" }
+    },
+    {
+      "id": "n-u14-q091",
+      "stem": "A database subnet in a company's virtual private cloud (VPC) must stay private, but its servers still have to reach systems outside the VPC. Which of the following could the company use?",
+      "choices": [
+        { "id": "a", "text": "An Internet gateway set as the default route" },
+        { "id": "b", "text": "A NAT gateway" },
+        { "id": "c", "text": "A public IP address for each server" },
+        { "id": "d", "text": "A VPN" },
+        { "id": "e", "text": "A network security group" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["1.3", "1.3.e"],
+      "units": ["14.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.3",
+        "title": "Cloud Gateways",
+        "quote": "",
+        "find": "other ways to provision external connectivity"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q103" }
+    },
+    {
+      "id": "n-u14-q092",
+      "stem": "A game company must keep its test servers apart from the servers that players use, but both groups have to stay in one cloud account. Which of the following plans for virtual private clouds (VPCs) gives the MOST separation?",
+      "choices": [
+        { "id": "a", "text": "One VPC with a subnet for each group of servers" },
+        { "id": "b", "text": "Two VPCs with no routing between them" },
+        { "id": "c", "text": "Two VPCs with a peering link between them" },
+        { "id": "d", "text": "One VPC with a security group for each group of servers" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.3", "1.3.b"],
+      "units": ["14.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.4",
+        "title": "Cloud Connectivity Options",
+        "quote": "",
+        "find": "a greater degree of segmentation between"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 14.3 slide 8" }
+    },
+    {
+      "id": "n-u14-q093",
+      "stem": "A company has a peering link for each pair of its 12 virtual private clouds (VPCs) and a VPN gateway for each office, and every new VPC makes the network harder to manage. Which of the following would BEST simplify the network?",
+      "choices": [
+        { "id": "a", "text": "Attach every VPC and VPN gateway to one NAT gateway" },
+        { "id": "b", "text": "Attach every VPC and VPN gateway to one transit gateway" },
+        { "id": "c", "text": "Add a second peering link between each pair of VPCs" },
+        { "id": "d", "text": "Make an Internet gateway the default route in every VPC" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.3", "1.3.e"],
+      "units": ["14.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.4",
+        "title": "Cloud Connectivity Options",
+        "quote": "",
+        "find": "simpler means of managing these interconnections"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q101" }
+    },
+    {
+      "id": "n-u14-q094",
+      "stem": "A furniture company's servers now run in a public cloud, and its IT manager still has four decisions to make. Which of the following is a decision about cloud connectivity?",
+      "choices": [
+        { "id": "a", "text": "Which ports each server will accept traffic on" },
+        { "id": "b", "text": "How many servers to add when demand rises" },
+        { "id": "c", "text": "Who may start new servers in the company's account" },
+        { "id": "d", "text": "How the head office's network will reach the servers" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.3", "1.3.f"],
+      "units": ["14.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.4",
+        "title": "Cloud Connectivity Options",
+        "quote": "",
+        "find": "mechanism by which clients connect to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q116" }
+    },
+    {
+      "id": "n-u14-q095",
+      "stem": "A consultant recommends a Direct Connect link for reaching a small translation agency's cloud servers, but the agency chooses a VPN instead. Which of the following is the MOST likely reason for its choice?",
+      "choices": [
+        { "id": "a", "text": "A VPN costs less and is easier to set up" },
+        { "id": "b", "text": "A VPN keeps the agency's traffic off the Internet" },
+        { "id": "c", "text": "A VPN gives large transfers more bandwidth" },
+        { "id": "d", "text": "A VPN works without an Internet connection" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.3", "1.3.f"],
+      "units": ["14.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.4",
+        "title": "Cloud Connectivity Options",
+        "quote": "",
+        "find": "cost-effective and straightforward to set up"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q123" }
+    },
+    {
+      "id": "n-u14-q096",
+      "stem": "A company that makes training videos replaces the VPN to its cloud servers with a Direct Connect link. Which of the following results should the company expect?",
+      "choices": [
+        { "id": "a", "text": "It will pay less each month for the connection" },
+        { "id": "b", "text": "Large files will reach the servers in less time" },
+        { "id": "c", "text": "Editors will be able to reach the servers from any hotel's Wi-Fi" },
+        { "id": "d", "text": "Each reply from the servers will arrive with less delay" },
+        { "id": "e", "text": "New offices can be linked to the servers with less work" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["1.3", "1.3.f"],
+      "units": ["14.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.4",
+        "title": "Cloud Connectivity Options",
+        "quote": "",
+        "find": "establishing a low-latency, high-bandwidth secure"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q152" }
+    },
+    {
+      "id": "n-u14-q097",
+      "stem": "An eyeglass chain's 25 stores already reach its headquarters over the chain's own private network. Which of the following is the BEST way to add Direct Connect so that every store can use the chain's cloud servers?",
+      "choices": [
+        { "id": "a", "text": "Run a link from each store to the cloud provider" },
+        { "id": "b", "text": "Run a second link from each store to headquarters" },
+        { "id": "c", "text": "Run one link from headquarters to the cloud provider" },
+        { "id": "d", "text": "Run one link from the busiest store to the cloud provider" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.3", "1.3.f"],
+      "units": ["14.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.4",
+        "title": "Cloud Connectivity Options",
+        "quote": "",
+        "find": "can be from the main HQ"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q146" }
+    },
+    {
+      "id": "n-u14-q098",
+      "stem": "A drone maker puts its own routers and servers in a data center that its cloud provider supports. Which of the following does this arrangement give the drone maker?",
+      "choices": [
+        { "id": "a", "text": "A private link from its equipment to the provider's network" },
+        { "id": "b", "text": "A provider that updates and repairs its servers for it" },
+        { "id": "c", "text": "Copies of its website stored close to users everywhere" },
+        { "id": "d", "text": "A VPN that costs less than one from its own office" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.3", "1.3.f"],
+      "units": ["14.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.4",
+        "title": "Cloud Connectivity Options",
+        "quote": "",
+        "find": "providing a direct connect or private"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q103" }
+    },
+    {
+      "id": "n-u14-q099",
+      "stem": "A resort's front desk reaches its cloud servers over a Direct Connect link. How will a failure of the resort's Internet line affect the front desk's work on these servers?",
+      "choices": [
+        { "id": "a", "text": "It will go on, because the link does not cross the Internet" },
+        { "id": "b", "text": "It will slow down, because the link will switch to a VPN" },
+        { "id": "c", "text": "It will stop, because every cloud service needs the Internet" },
+        { "id": "d", "text": "It will stop, because the NAT gateway will lose its connection" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.3", "1.3.f"],
+      "units": ["14.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.4",
+        "title": "Cloud Connectivity Options",
+        "quote": "",
+        "find": "providing a direct connect or private"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q98" }
+    },
+    {
+      "id": "n-u14-q100",
+      "stem": "A small virtual firewall checks only the IP addresses in each packet, and its CPU is already close to its limit. Which of the following changes would add the MOST to its workload?",
+      "choices": [
+        { "id": "a", "text": "Blocking one more range of IP addresses" },
+        { "id": "b", "text": "Checking each packet's TCP or UDP port" },
+        { "id": "c", "text": "Keeping a table of the open connections" },
+        { "id": "d", "text": "Reading the contents of each HTTP message" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["14.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.5",
+        "title": "Cloud Firewall Security",
+        "quote": "",
+        "find": "greater processing capacity (or load"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q114" }
+    },
+    {
+      "id": "n-u14-q101",
+      "stem": "A new regulation says that card data must be processed on an isolated network segment, but a parking company's payment servers share a cloud subnet with its website. Which of the following should the company do?",
+      "choices": [
+        { "id": "a", "text": "Encrypt all of the card data on the payment servers' disks" },
+        { "id": "b", "text": "Install firewall software on each server in the shared subnet" },
+        { "id": "c", "text": "Add a web application firewall for the company's website" },
+        { "id": "d", "text": "Move the payment servers to their own subnet behind a firewall" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["14.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.5",
+        "title": "Cloud Firewall Security",
+        "quote": "",
+        "find": "keeping data processing within an isolated"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q150" }
+    },
+    {
+      "id": "n-u14-q102",
+      "stem": "When a start-up had 5 cloud servers, the firewall software on each one worked well. Which of the following will MOST likely become a problem as the start-up grows to 400 servers?",
+      "choices": [
+        { "id": "a", "text": "Keeping the firewall rules correct on every server" },
+        { "id": "b", "text": "Finding firewall software that runs on virtual machines" },
+        { "id": "c", "text": "Paying the cloud provider for each firewall rule" },
+        { "id": "d", "text": "Filtering the traffic between servers in one subnet" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["14.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.5",
+        "title": "Cloud Firewall Security",
+        "quote": "",
+        "find": "managing the rulesets across many instances"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q135" }
+    },
+    {
+      "id": "n-u14-q103",
+      "stem": "Attackers keep sending harmful requests to a craft supplier's online store through the same port that its customers use. Which of the following types of firewall has rules made to stop attacks like these?",
+      "choices": [
+        { "id": "a", "text": "A packet filtering firewall" },
+        { "id": "b", "text": "A stateful firewall" },
+        { "id": "c", "text": "A transparent firewall" },
+        { "id": "d", "text": "A web application firewall" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["14.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.5",
+        "title": "Cloud Firewall Security",
+        "quote": "",
+        "find": "web application firewall (WAF) with a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q115" }
+    },
+    {
+      "id": "n-u14-q104",
+      "stem": "In a newspaper's old data center, one network firewall filtered the traffic between the server subnets. After the servers move to a virtual private cloud (VPC), which of the following is the BEST match for that firewall?",
+      "choices": [
+        { "id": "a", "text": "Firewall software installed on each server" },
+        { "id": "b", "text": "The provider's own firewall service" },
+        { "id": "c", "text": "A NAT gateway for each subnet" },
+        { "id": "d", "text": "A transit gateway for the VPC" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["14.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.5",
+        "title": "Cloud Firewall Security",
+        "quote": "",
+        "find": "to filter traffic between VPC subnets"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q153" }
+    },
+    {
+      "id": "n-u14-q105",
+      "stem": "A scan shows that a cloud database server accepts connections from any address on the Internet, but only the company's web servers should reach it. Which of the following settings should be changed?",
+      "choices": [
+        { "id": "a", "text": "The CIDR block of its virtual private cloud (VPC)" },
+        { "id": "b", "text": "The outbound rules of its network security group" },
+        { "id": "c", "text": "The inbound rules of its network security group" },
+        { "id": "d", "text": "The size of its virtual machine (VM)" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.3", "1.3.c"],
+      "units": ["14.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.6",
+        "title": "Security Groups and Security Lists",
+        "quote": "",
+        "find": "sets the ports and endpoints"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q117" }
+    },
+    {
+      "id": "n-u14-q106",
+      "stem": "In AWS, a web server's custom security group has only one rule, which lets in HTTPS from any address. Which of the following BEST explains why shoppers can use the site but the server cannot download its own updates?",
+      "choices": [
+        { "id": "a", "text": "The group drops every reply that the server sends" },
+        { "id": "b", "text": "No rule allows connections that the server starts" },
+        { "id": "c", "text": "The group has no deny rule for other traffic" },
+        { "id": "d", "text": "The server shares its subnet with other servers" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.3", "1.3.c"],
+      "units": ["14.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.6",
+        "title": "Security Groups and Security Lists",
+        "quote": "",
+        "find": "does not match an allow rule"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q93" }
+    },
+    {
+      "id": "n-u14-q107",
+      "stem": "In AWS, a store's web server must accept HTTPS from everyone except one address that keeps attacking it. Which of the following BEST explains why a security group cannot do this?",
+      "choices": [
+        { "id": "a", "text": "A security group's rules can only allow traffic" },
+        { "id": "b", "text": "A security group can hold only one rule" },
+        { "id": "c", "text": "A security group filters only outbound traffic" },
+        { "id": "d", "text": "A security group covers a whole subnet at once" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.3", "1.3.c"],
+      "units": ["14.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.6",
+        "title": "Security Groups and Security Lists",
+        "quote": "",
+        "find": "There are no deny rules for"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q141" }
+    },
+    {
+      "id": "n-u14-q108",
+      "stem": "The settings shown are the only traffic rules for a company's six servers in Oracle Cloud Infrastructure (OCI). Which of the servers will accept RDP connections?",
+      "exhibit": { "type": "text", "text": "Subnet A\n servers 1, 2, and 3\nSubnet B\n servers 4, 5, and 6\nSecurity list on A\n allow RDP in\nSecurity group\n servers 4 and 5\n allow RDP in\nOther traffic: dropped" },
+      "choices": [
+        { "id": "a", "text": "Servers 1, 2, and 3" },
+        { "id": "b", "text": "Servers 4 and 5" },
+        { "id": "c", "text": "Servers 1 through 5" },
+        { "id": "d", "text": "Servers 1 through 6" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.3", "1.3.d"],
+      "units": ["14.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.6",
+        "title": "Security Groups and Security Lists",
+        "quote": "",
+        "find": "applies to an entire subnet"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q134" }
+    },
+    {
+      "id": "n-u14-q109",
+      "stem": "Each technician at a radio network writes quick scripts of their own to set up cloud servers, and a manager calls this infrastructure as code (IaC). Which of the following BEST explains why the manager is wrong?",
+      "choices": [
+        { "id": "a", "text": "IaC uses scripts to check servers that were set up by hand" },
+        { "id": "b", "text": "IaC is meant for servers in a company's own data center" },
+        { "id": "c", "text": "IaC scripts come from the cloud provider, ready to use" },
+        { "id": "d", "text": "IaC depends on scripts that are carefully planned and tested" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.1",
+        "title": "Infrastructure as Code",
+        "quote": "",
+        "find": "carefully developed and tested scripts and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q175" }
+    },
+    {
+      "id": "n-u14-q110",
+      "stem": "A team that uses infrastructure as code (IaC) wants no snowflake systems among its cloud servers. Based on the list of builds shown, which of the following servers should the team rebuild?",
+      "exhibit": { "type": "text", "text": "Server  Build\nMars    web 4.1\nVenus   web 4.1\nSaturn  data 2.0\nPluto   web 4.0 + fix\nTitan   data 2.0" },
+      "choices": [
+        { "id": "a", "text": "Mars" },
+        { "id": "b", "text": "Pluto" },
+        { "id": "c", "text": "Saturn" },
+        { "id": "d", "text": "Titan" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.1",
+        "title": "Infrastructure as Code",
+        "quote": "",
+        "find": "A snowflake is a configuration or"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q250" }
+    },
+    {
+      "id": "n-u14-q111",
+      "stem": "Over two years, hand-made changes have caused configuration drift among a puzzle maker's 40 cloud servers. Which of the following problems is the drift MOST likely to cause?",
+      "choices": [
+        { "id": "a", "text": "Scripts that work on some servers and fail on others" },
+        { "id": "b", "text": "Scripts that can run on only one provider's cloud" },
+        { "id": "c", "text": "Servers that no one has recorded or looks after" },
+        { "id": "d", "text": "Two changes to one script that clash when they are merged" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.1",
+        "title": "Infrastructure as Code",
+        "quote": "",
+        "find": "such as scripts that fail to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q177" }
+    },
+    {
+      "id": "n-u14-q112",
+      "stem": "By mistake, a technician runs the same setup script on a cloud network twice, with the same parameters both times. Which of the following is the result if the script is idempotent?",
+      "choices": [
+        { "id": "a", "text": "The network is set up just as it was after the first run" },
+        { "id": "b", "text": "The network has two copies of everything the script builds" },
+        { "id": "c", "text": "The second run removes what the first run built" },
+        { "id": "d", "text": "The second run stops and asks for new parameters" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.1",
+        "title": "Infrastructure as Code",
+        "quote": "",
+        "find": "will always produce the same result"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q240" }
+    },
+    {
+      "id": "n-u14-q113",
+      "stem": "Technicians follow a written checklist to set up cloud servers, yet audits keep finding new servers that break the security policy. Which of the following would BEST fix this?",
+      "choices": [
+        { "id": "a", "text": "Add the full security policy to the checklist" },
+        { "id": "b", "text": "Have a second technician check each setting" },
+        { "id": "c", "text": "Have tested scripts apply the policy to each server" },
+        { "id": "d", "text": "Run the audits twice as often as they are run now" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.1",
+        "title": "Infrastructure as Code",
+        "quote": "",
+        "find": "ensures that systems are in compliance"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q167" }
+    },
+    {
+      "id": "n-u14-q114",
+      "stem": "A vaccine lab wants code to carry out its 15-step written procedure for patching servers, with a pause after step 9 so that a technician can check the results. Which of the following should the lab create?",
+      "choices": [
+        { "id": "a", "text": "A master image" },
+        { "id": "b", "text": "An automation playbook" },
+        { "id": "c", "text": "A dynamic inventory" },
+        { "id": "d", "text": "A build template" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.1",
+        "title": "Infrastructure as Code",
+        "quote": "",
+        "find": "playbook is to script as many"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q166" }
+    },
+    {
+      "id": "n-u14-q115",
+      "stem": "A technician gives an automation tool only the file shown, and the tool builds a group of cloud servers from it. Which of the following types of tool is the technician using?",
+      "exhibit": { "type": "text", "text": "count: 3 web servers\nsystem: Linux\nopen port: 443\nsubnet: 10.4.1.0/24" },
+      "choices": [
+        { "id": "a", "text": "An imperative tool" },
+        { "id": "b", "text": "A version control tool" },
+        { "id": "c", "text": "A dynamic inventory tool" },
+        { "id": "d", "text": "A declarative tool" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.1",
+        "title": "Infrastructure as Code",
+        "quote": "",
+        "find": "Declarative tools take the desired configuration"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q197" }
+    },
+    {
+      "id": "n-u14-q116",
+      "stem": "A parks department already has a tested script for each of the four steps in adding a cloud server. Which of the following would orchestration add?",
+      "choices": [
+        { "id": "a", "text": "One process that runs the scripts in the right order" },
+        { "id": "b", "text": "One ID number for each new version of a script" },
+        { "id": "c", "text": "One server that stores the scripts and their older versions" },
+        { "id": "d", "text": "One separate copy of each script for testing changes" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.1",
+        "title": "Infrastructure as Code",
+        "quote": "",
+        "find": "a single, discrete task easily repeatable"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q234" }
+    },
+    {
+      "id": "n-u14-q117",
+      "stem": "A mapping company may move its servers to a different cloud provider in two years. Which of the following would BEST let it keep using the automated workflows that it builds now?",
+      "choices": [
+        { "id": "a", "text": "Building them with the current provider's own tools" },
+        { "id": "b", "text": "Building them on a third-party orchestration platform" },
+        { "id": "c", "text": "Saving them inside a master image of each server" },
+        { "id": "d", "text": "Running them over a Direct Connect link to the provider" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.1",
+        "title": "Infrastructure as Code",
+        "quote": "",
+        "find": "platform is protection from vendor lock"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q191" }
+    },
+    {
+      "id": "n-u14-q118",
+      "stem": "An attacker deletes all 60 of a library's cloud servers, which were built with infrastructure as code (IaC). Which of the following can the staff recreate by running the same scripts again?",
+      "choices": [
+        { "id": "a", "text": "The files that members had uploaded" },
+        { "id": "b", "text": "The passwords that members had chosen" },
+        { "id": "c", "text": "The log of each server's past activity" },
+        { "id": "d", "text": "The programs and settings of each server" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.1",
+        "title": "Infrastructure as Code",
+        "quote": "",
+        "find": "playbooks to generate consistent builds"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q266" }
+    },
+    {
+      "id": "n-u14-q119",
+      "stem": "A seed company wants to be able to swap any of its cloud servers for a fresh copy at any time. Which of the following should it do with the data that the servers use?",
+      "choices": [
+        { "id": "a", "text": "Store it in the master image with the OS and apps" },
+        { "id": "b", "text": "Store it in the template that builds each server" },
+        { "id": "c", "text": "Store it on each server, and copy it over by hand" },
+        { "id": "d", "text": "Store it apart from each server's OS and apps" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.2",
+        "title": "Uses for Infrastructure as Code",
+        "quote": "",
+        "find": "Data is kept separate from the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q227" }
+    },
+    {
+      "id": "n-u14-q120",
+      "stem": "A sneaker shop must add 30 web servers as fast as it can whenever a new shoe goes on sale. Which of the following would take the LEAST time?",
+      "choices": [
+        { "id": "a", "text": "Building each server from a template" },
+        { "id": "b", "text": "Running a playbook that installs each app" },
+        { "id": "c", "text": "Deploying copies of a master image" },
+        { "id": "d", "text": "Following the written setup procedure for each server" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.2",
+        "title": "Uses for Infrastructure as Code",
+        "quote": "",
+        "find": "This is faster than using a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q183" }
+    },
+    {
+      "id": "n-u14-q121",
+      "stem": "A tent maker's automation builds every cloud server from one template. Which of the following is the BEST way to make sure that all future servers include a new logging program?",
+      "choices": [
+        { "id": "a", "text": "Keep the template, and install the program on each server by hand" },
+        { "id": "b", "text": "Add the program to the template's instructions" },
+        { "id": "c", "text": "Write a separate template for each new server" },
+        { "id": "d", "text": "Replace the template with an image of a current server" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.2",
+        "title": "Uses for Infrastructure as Code",
+        "quote": "",
+        "find": "according to the template instructions"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q180" }
+    },
+    {
+      "id": "n-u14-q122",
+      "stem": "A shipping port will use automation to move its 80 cloud servers to a new OS version. Which of the following should the automation do FIRST?",
+      "choices": [
+        { "id": "a", "text": "Deploy the new version to half of the live servers" },
+        { "id": "b", "text": "Run scripted tests on the live servers" },
+        { "id": "c", "text": "Deploy the new version to a test network" },
+        { "id": "d", "text": "Delete every image of the old version" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.2",
+        "title": "Uses for Infrastructure as Code",
+        "quote": "",
+        "find": "deployment of systems into a test"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q249" }
+    },
+    {
+      "id": "n-u14-q123",
+      "stem": "Scripted tests of an OS upgrade find no problems, so a manager at a law school wants to skip the rollback plan. Which of the following is the BEST reason to write the plan anyway?",
+      "choices": [
+        { "id": "a", "text": "The upgrade may have effects that the tests did not look for" },
+        { "id": "b", "text": "The upgrade will finish sooner if there is a rollback plan" },
+        { "id": "c", "text": "The rollback plan can take the place of the test network" },
+        { "id": "d", "text": "The rollback plan tells the team which tests to run next" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.2",
+        "title": "Uses for Infrastructure as Code",
+        "quote": "",
+        "find": "upgrade can have unforeseen impacts"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q168" }
+    },
+    {
+      "id": "n-u14-q124",
+      "stem": "A city puts a numbered label on every server in its data center and now wants to track its cloud instances as well. Which of the following is the BEST way to identify the instances?",
+      "choices": [
+        { "id": "a", "text": "Give each one the next number on the label list" },
+        { "id": "b", "text": "Give each one a tag with its owner and role" },
+        { "id": "c", "text": "Use the number of the host server that runs it" },
+        { "id": "d", "text": "Use the IP address that it received at launch" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.2",
+        "title": "Uses for Infrastructure as Code",
+        "quote": "",
+        "find": "need to be identified by tags"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q178" }
+    },
+    {
+      "id": "n-u14-q125",
+      "stem": "Each month, a guitar maker's IT staff find cloud servers running that no one recorded or looks after. Which of the following would BEST keep this from happening?",
+      "choices": [
+        { "id": "a", "text": "Limiting who has the right to launch servers" },
+        { "id": "b", "text": "Building all of the servers from one template" },
+        { "id": "c", "text": "Moving the servers to a private subnet" },
+        { "id": "d", "text": "Using larger servers so that fewer are needed" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.2",
+        "title": "Uses for Infrastructure as Code",
+        "quote": "",
+        "find": "As well as restricting rights to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q173" }
+    },
+    {
+      "id": "n-u14-q126",
+      "stem": "A technician's spreadsheet of a travel site's cloud instances is out of date by the end of each day. Which of the following BEST explains how a dynamic inventory would stay up to date?",
+      "choices": [
+        { "id": "a", "text": "It pings every address in each of the site's subnets" },
+        { "id": "b", "text": "It blocks new instances until a technician records them" },
+        { "id": "c", "text": "It queries the cloud's API for a list of instances" },
+        { "id": "d", "text": "It reads the asset label on each of the cloud's servers" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.2",
+        "title": "Uses for Infrastructure as Code",
+        "quote": "",
+        "find": "queries the cloud API to return"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q217" }
+    },
+    {
+      "id": "n-u14-q127",
+      "stem": "A sports league has 12 scripts that each launch a server, and they differ only in the server's name and disk size, so every fix must be made 12 times. Which of the following would BEST solve this problem?",
+      "choices": [
+        { "id": "a", "text": "One version number shared by all 12 scripts" },
+        { "id": "b", "text": "One central repository that holds every script" },
+        { "id": "c", "text": "One branch for the fixes to each script" },
+        { "id": "d", "text": "One reusable task that is given different inputs" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.2",
+        "title": "Uses for Infrastructure as Code",
+        "quote": "",
+        "find": "given different inputs, the same block"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q171" }
+    },
+    {
+      "id": "n-u14-q128",
+      "stem": "A furniture store's IT team is reviewing four problems from last month. Which of the following would source control MOST likely have prevented?",
+      "choices": [
+        { "id": "a", "text": "A technician set up a server with an outdated script" },
+        { "id": "b", "text": "A server ran out of memory while a script was running" },
+        { "id": "c", "text": "A script stopped because its server lost power" },
+        { "id": "d", "text": "A script could not reach a server in another subnet" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.3",
+        "title": "Source Control",
+        "quote": "",
+        "find": "use the correct version of a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q206" }
+    },
+    {
+      "id": "n-u14-q129",
+      "stem": "A setup script changes several times a week, and technicians must be able to name the exact iteration that built each server. Which of the following gives them an ID for each iteration?",
+      "choices": [
+        { "id": "a", "text": "Branching" },
+        { "id": "b", "text": "Version control" },
+        { "id": "c", "text": "Conflict identification" },
+        { "id": "d", "text": "Orchestration" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.3",
+        "title": "Source Control",
+        "quote": "",
+        "find": "version control is an ID system"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q184" }
+    },
+    {
+      "id": "n-u14-q130",
+      "stem": "A bus line's newest setup script and all of its older versions were on one technician's laptop when the laptop's drive failed. Which of the following would BEST prevent a loss like this?",
+      "choices": [
+        { "id": "a", "text": "Keeping a branch of each script on the laptop" },
+        { "id": "b", "text": "Giving each script a new version number" },
+        { "id": "c", "text": "Keeping the scripts in a central repository" },
+        { "id": "d", "text": "Listing the scripts in a dynamic inventory" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.3",
+        "title": "Source Control",
+        "quote": "",
+        "find": "use a repository server to maintain"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q156" }
+    },
+    {
+      "id": "n-u14-q131",
+      "stem": "A developer wants to try a risky new feature in the script that builds a hotel's live servers. Which of the following would let the developer test it while others keep using the current script?",
+      "choices": [
+        { "id": "a", "text": "A pull request for the feature" },
+        { "id": "b", "text": "A new version number for the script" },
+        { "id": "c", "text": "A branch of the script" },
+        { "id": "d", "text": "A rollback of the script" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.3",
+        "title": "Source Control",
+        "quote": "",
+        "find": "made in a branch copy of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q208" }
+    },
+    {
+      "id": "n-u14-q132",
+      "stem": "A developer has finished and checked a new feature in a branch of a team's script. Which of the following should the developer do NEXT to get the feature into the main version?",
+      "choices": [
+        { "id": "a", "text": "Copy the branch over the main version" },
+        { "id": "b", "text": "Make a second branch of the script" },
+        { "id": "c", "text": "Roll back the main version" },
+        { "id": "d", "text": "Issue a pull request" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.3",
+        "title": "Source Control",
+        "quote": "",
+        "find": "a pull request, and it is"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q157" }
+    },
+    {
+      "id": "n-u14-q133",
+      "stem": "Four developers each change one line of the same script in a branch of their own, as shown. Which of the following will conflict identification highlight when the branches are merged?",
+      "exhibit": { "type": "text", "text": "Branch A\n line 4: size = 2\nBranch B\n line 9: port = 443\nBranch C\n line 9: port = 8443\nBranch D\n line 12: disk = 50" },
+      "choices": [
+        { "id": "a", "text": "Branches A and B" },
+        { "id": "b", "text": "Branches B and C" },
+        { "id": "c", "text": "Branches B and D" },
+        { "id": "d", "text": "Branches C and D" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.3",
+        "title": "Source Control",
+        "quote": "",
+        "find": "Conflict identification highlights these clashes and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q251" }
+    },
+    {
+      "id": "n-u14-q134",
+      "stem": "A game studio needs dozens of small test segments built across its switches every morning and removed every night, by scripts instead of by hand. Which of the following would BEST meet this need?",
+      "choices": [
+        { "id": "a", "text": "Spine and leaf topology" },
+        { "id": "b", "text": "Software-defined networking (SDN)" },
+        { "id": "c", "text": "Secure Access Service Edge (SASE)" },
+        { "id": "d", "text": "Zero trust architecture (ZTA)" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["14.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.4",
+        "title": "Software-Defined Networking",
+        "quote": "",
+        "find": "used to provision and deprovision"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1470" }
+    },
+    {
+      "id": "n-u14-q135",
+      "stem": "A company is moving its network to software-defined networking (SDN). Which of the following will the company still need after the move?",
+      "choices": [
+        { "id": "a", "text": "Technicians to set up each new device by hand" },
+        { "id": "b", "text": "Separate rules written for each device" },
+        { "id": "c", "text": "Switches and routers to forward the traffic" },
+        { "id": "d", "text": "Separate screens to monitor each device" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["14.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.4",
+        "title": "Software-Defined Networking",
+        "quote": "",
+        "find": "the devices (physical or virtual) that"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q196" }
+    },
+    {
+      "id": "n-u14-q136",
+      "stem": "An administrator adds one rule to the central policy of a hospital's software-defined network (SDN) to keep guest devices away from the printers. When a guest tries to print, which of the following blocks the traffic?",
+      "choices": [
+        { "id": "a", "text": "The controller, which every packet passes through" },
+        { "id": "b", "text": "The switches, which each received a matching setting" },
+        { "id": "c", "text": "The printers, which each check the sender's address" },
+        { "id": "d", "text": "The edge firewall, which sees all of the guest traffic" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["14.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.4",
+        "title": "Software-Defined Networking",
+        "quote": "",
+        "find": "automatically converted into device"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q213" }
+    },
+    {
+      "id": "n-u14-q137",
+      "stem": "A mining company's software-defined network (SDN) joins its offices by leased line, its drill sites by 5G, and a remote camp by satellite, all as one logical network. Which of the following SDN properties makes this possible?",
+      "choices": [
+        { "id": "a", "text": "Transport agnostic" },
+        { "id": "b", "text": "Application aware" },
+        { "id": "c", "text": "Central policy management" },
+        { "id": "d", "text": "Zero-touch provisioning" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["14.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.4",
+        "title": "Software-Defined Networking",
+        "quote": "",
+        "find": "use of any available forwarding fabric"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q160" }
+    },
+    {
+      "id": "n-u14-q138",
+      "stem": "A store chain's software-defined network (SDN) uses zero-touch provisioning, and a new switch is shipped to a shop that has no IT staff. Which of the following will someone at the shop MOST likely have to do?",
+      "choices": [
+        { "id": "a", "text": "Type the shop's VLAN settings at the console port" },
+        { "id": "b", "text": "Copy the old switch's settings to the new switch" },
+        { "id": "c", "text": "Keep the switch boxed until a technician arrives" },
+        { "id": "d", "text": "Connect the switch to power and to the network" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["14.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.4",
+        "title": "Software-Defined Networking",
+        "quote": "",
+        "find": "rather than needing to be manually"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q169" }
+    },
+    {
+      "id": "n-u14-q139",
+      "stem": "A radio station's software-defined network (SDN) is application aware. Which of the following does this property let the network do?",
+      "choices": [
+        { "id": "a", "text": "Set up a new switch as soon as it is plugged in" },
+        { "id": "b", "text": "Send traffic over satellite where there is no fiber" },
+        { "id": "c", "text": "Turn one security rule into settings for every switch" },
+        { "id": "d", "text": "Spot live audio streams and set aside bandwidth for them" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["14.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.4",
+        "title": "Software-Defined Networking",
+        "quote": "",
+        "find": "reserve capacity for these applications"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q200" }
+    },
+    {
+      "id": "n-u14-q140",
+      "stem": "In a data center that uses software-defined networking (SDN), a virtual switch running on a server crashes, and the server's virtual machines lose their network connection. At which of the following layers of the SDN model did the failure happen?",
+      "choices": [
+        { "id": "a", "text": "Application" },
+        { "id": "b", "text": "Control" },
+        { "id": "c", "text": "Distribution" },
+        { "id": "d", "text": "Infrastructure" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["14.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.4",
+        "title": "Software-Defined Networking",
+        "quote": "",
+        "find": "handle the actual forwarding"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q225" }
+    },
+    {
+      "id": "n-u14-q141",
+      "stem": "An engineer sketches how a company's network apps pass their traffic rules down to its devices. Based on the sketch shown, which of the following belongs at the question mark?",
+      "exhibit": { "type": "text", "text": "Network apps\n     |\n     ?\n     |\nSwitches and routers" },
+      "choices": [
+        { "id": "a", "text": "Policy enforcement point" },
+        { "id": "b", "text": "SDN controller" },
+        { "id": "c", "text": "Secure web gateway" },
+        { "id": "d", "text": "VXLAN Tunnel Endpoint" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["14.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.4",
+        "title": "Software-Defined Networking",
+        "quote": "",
+        "find": "insert a control layer between the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q193" }
+    },
+    {
+      "id": "n-u14-q142",
+      "stem": "An SDN controller has a northbound API and a southbound API. Which of the following happens through the northbound API?",
+      "choices": [
+        { "id": "a", "text": "A backup app asks the controller for more bandwidth" },
+        { "id": "b", "text": "A switch tells the controller that its CPU is busy" },
+        { "id": "c", "text": "The controller sends a new access list to a router" },
+        { "id": "d", "text": "A router forwards a user's packet to the Internet" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["14.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.4",
+        "title": "Software-Defined Networking",
+        "quote": "",
+        "find": "between SDN applications and the SDN"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q161" }
+    },
+    {
+      "id": "n-u14-q143",
+      "stem": "On one switch in a software-defined network (SDN), the data plane works, but the operational plane has failed. Which of the following is MOST likely true of the switch?",
+      "choices": [
+        { "id": "a", "text": "It forwards no traffic, but its CPU and memory use can be read" },
+        { "id": "b", "text": "It forwards traffic, but the controller can send it no new rules" },
+        { "id": "c", "text": "It forwards no traffic, and the controller can send it no new rules" },
+        { "id": "d", "text": "It forwards traffic, but its CPU and memory use cannot be read" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["14.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.4",
+        "title": "Software-Defined Networking",
+        "quote": "",
+        "find": "separate forwarding (data) and operational planes"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q261" }
+    },
+    {
+      "id": "n-u14-q144",
+      "stem": "Each branch of a bank has its own Internet link, yet every branch loses the bank's cloud apps whenever the head office loses power. Which of the following changes would BEST fix this?",
+      "choices": [
+        { "id": "a", "text": "Give each branch a faster link to the head office" },
+        { "id": "b", "text": "Move the cloud apps to servers at the head office" },
+        { "id": "c", "text": "Replace the hub-and-spoke WAN with an SD-WAN" },
+        { "id": "d", "text": "Add a second Internet link at each of the branches" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["14.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.5",
+        "title": "Software-Defined WAN",
+        "quote": "",
+        "find": "SD-WAN replaces hub-and-spoke-type designs"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q182" }
+    },
+    {
+      "id": "n-u14-q145",
+      "stem": "A consultant plans to recommend a software-defined WAN (SD-WAN) to one of four clients. Which of the following clients would gain the MOST from it?",
+      "choices": [
+        { "id": "a", "text": "A shoe company with 40 stores that use cloud apps" },
+        { "id": "b", "text": "A data center with 40 racks that hold its servers" },
+        { "id": "c", "text": "A film studio with 40 drives that store its video" },
+        { "id": "d", "text": "A school with 40 classrooms that share one building" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["14.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.5",
+        "title": "Software-Defined WAN",
+        "quote": "",
+        "find": "corporate WAN across multiple locations"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q201" }
+    },
+    {
+      "id": "n-u14-q146",
+      "stem": "A shipping company adds a second cloud provider to the SD-WAN that joins its 25 offices. Which of the following BEST describes how the offices get their links to the new provider?",
+      "choices": [
+        { "id": "a", "text": "A technician builds a link on each office's router" },
+        { "id": "b", "text": "Each office's ISP orders a link from the provider" },
+        { "id": "c", "text": "The main office passes all traffic to the provider" },
+        { "id": "d", "text": "The controller sets up each link automatically" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["14.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.5",
+        "title": "Software-Defined WAN",
+        "quote": "",
+        "find": "controller orchestrates connections to networks"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q233" }
+    },
+    {
+      "id": "n-u14-q147",
+      "stem": "A bank's branches send payment data through an SD-WAN that runs over ordinary broadband links. Which of the following keeps this data secure as it crosses the ISPs' networks?",
+      "choices": [
+        { "id": "a", "text": "802.1Q tags" },
+        { "id": "b", "text": "MPLS labels" },
+        { "id": "c", "text": "IPSec tunnels" },
+        { "id": "d", "text": "WPA3 encryption" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["14.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.5",
+        "title": "Software-Defined WAN",
+        "quote": "",
+        "find": "network congestion, using IPSec to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q226" }
+    },
+    {
+      "id": "n-u14-q148",
+      "stem": "Any device that joins a company's SD-WAN can open a session with any server, and no request is ever checked. Which of the following should the company apply to the SD-WAN?",
+      "choices": [
+        { "id": "a", "text": "Zero-touch provisioning" },
+        { "id": "b", "text": "Microsegmentation" },
+        { "id": "c", "text": "Application-aware routing" },
+        { "id": "d", "text": "Zero trust policies" },
+        { "id": "e", "text": "Cellular backup links" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["14.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.5",
+        "title": "Software-Defined WAN",
+        "quote": "",
+        "find": "should also apply microsegmentation and zero"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q176" }
+    },
+    {
+      "id": "n-u14-q149",
+      "stem": "A technician must update the software that controls and manages a company's whole SD-WAN. On which of the following could the technician expect to find it?",
+      "choices": [
+        { "id": "a", "text": "A server in the company's data center" },
+        { "id": "b", "text": "A gateway at one of the branch offices" },
+        { "id": "c", "text": "A virtual server in a public cloud" },
+        { "id": "d", "text": "A VPN app on a remote worker's laptop" },
+        { "id": "e", "text": "A modem that links a branch to its ISP" }
+      ],
+      "answer": ["a", "c"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["14.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.5",
+        "title": "Software-Defined WAN",
+        "quote": "",
+        "find": "datacenter or public cloud"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q221" }
+    },
+    {
+      "id": "n-u14-q150",
+      "stem": "A new branch has fast broadband and a ten-year-old router, but it cannot join the company's SD-WAN. Which of the following does the branch MOST likely need?",
+      "choices": [
+        { "id": "a", "text": "A backup 5G link" },
+        { "id": "b", "text": "A gateway that supports SD-WAN" },
+        { "id": "c", "text": "An SD-WAN controller of its own" },
+        { "id": "d", "text": "A leased line to the main office" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["14.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.5",
+        "title": "Software-Defined WAN",
+        "quote": "",
+        "find": "Each site has a SD-WAN capable"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q162" }
+    },
+    {
+      "id": "n-u14-q151",
+      "stem": "A branch office's SD-WAN can use any of the four links shown. Which of the following links will the SD-WAN MOST likely choose for a video call?",
+      "exhibit": { "type": "text", "text": "Link       Delay  Loss\nSatellite  610ms    2%\nMPLS VPN    48ms    1%\n5G          21ms    0%\nBroadband   95ms    6%" },
+      "choices": [
+        { "id": "a", "text": "The satellite link" },
+        { "id": "b", "text": "The MPLS VPN link" },
+        { "id": "c", "text": "The 5G link" },
+        { "id": "d", "text": "The broadband link" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["14.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.5",
+        "title": "Software-Defined WAN",
+        "quote": "",
+        "find": "fastest or most reliable available"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q216" }
+    },
+    {
+      "id": "n-u14-q152",
+      "stem": "At one branch, a PC's video calls and its file backups go to the same cloud server, but the branch's software-defined WAN (SD-WAN) sends them over two different links. Which of the following did the SD-WAN MOST likely use to choose each link?",
+      "choices": [
+        { "id": "a", "text": "The needs of each application" },
+        { "id": "b", "text": "The IP address of the PC" },
+        { "id": "c", "text": "The IP address of the server" },
+        { "id": "d", "text": "The switch port that the PC uses" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["14.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.5",
+        "title": "Software-Defined WAN",
+        "quote": "",
+        "find": "based on application requirements and network"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q267" }
+    },
+    {
+      "id": "n-u14-q153",
+      "stem": "A trainee asks to see an example of an overlay network at a small museum. Which of the following should a technician show the trainee?",
+      "choices": [
+        { "id": "a", "text": "The fiber between the museum's two buildings" },
+        { "id": "b", "text": "The leased line between the museum and its ISP" },
+        { "id": "c", "text": "The Wi-Fi between the tour tablets and an access point" },
+        { "id": "d", "text": "The VPN between the museum and a curator's home" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.2", "1.2.c"],
+      "units": ["14.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.6",
+        "title": "Overlay Networks",
+        "quote": "",
+        "find": "is an example of an overlay"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q218" }
+    },
+    {
+      "id": "n-u14-q154",
+      "stem": "An overlay network joins a hospital to its clinic across an ISP's routers, and one night the ISP moves this traffic to a path with different routers. Which of the following will MOST likely happen to the overlay's link?",
+      "choices": [
+        { "id": "a", "text": "It gains a logical hop for each of the new routers" },
+        { "id": "b", "text": "It stays one logical link between the same two ends" },
+        { "id": "c", "text": "It turns into a physical link between the two sites" },
+        { "id": "d", "text": "It stops until the new routers join the overlay" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.b"],
+      "units": ["14.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.6",
+        "title": "Overlay Networks",
+        "quote": "",
+        "find": "abstracts the complexity of the underlying"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q245" }
+    },
+    {
+      "id": "n-u14-q155",
+      "stem": "An airport's nine airlines share one physical network, and each airline's traffic must be kept apart without adding switches or cables. Which of the following should the airport give each airline?",
+      "choices": [
+        { "id": "a", "text": "An overlay network of its own" },
+        { "id": "b", "text": "An underlay network of its own" },
+        { "id": "c", "text": "A NAT gateway of its own" },
+        { "id": "d", "text": "A proxy server of its own" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.b"],
+      "units": ["14.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.6",
+        "title": "Overlay Networks",
+        "quote": "",
+        "find": "for the segmentation of the same"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q229" }
+    },
+    {
+      "id": "n-u14-q156",
+      "stem": "An architect plans three overlay networks: one for staff at home, one for 20 branch offices, and one for the server racks inside a data center. Which of the following would the architect MOST likely use for the server racks?",
+      "choices": [
+        { "id": "a", "text": "An SD-WAN" },
+        { "id": "b", "text": "A site-to-site VPN" },
+        { "id": "c", "text": "A VXLAN" },
+        { "id": "d", "text": "A client-to-site VPN" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.b"],
+      "units": ["14.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.6",
+        "title": "Overlay Networks",
+        "quote": "",
+        "find": "networks are typically implemented using virtual"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q164" }
+    },
+    {
+      "id": "n-u14-q157",
+      "stem": "Two groups of servers must stay on one layer 2 network, even though their racks are joined only by routers. Which of the following BEST explains why a VXLAN can do this?",
+      "choices": [
+        { "id": "a", "text": "It turns the routers between the racks into switches" },
+        { "id": "b", "text": "It puts the frames inside packets that routers can forward" },
+        { "id": "c", "text": "It gives all of the servers the same MAC address" },
+        { "id": "d", "text": "It sends the frames over a cable that skips the routers" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.b"],
+      "units": ["14.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.6",
+        "title": "Overlay Networks",
+        "quote": "",
+        "find": "runs on a layer 3 IP"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q188" }
+    },
+    {
+      "id": "n-u14-q158",
+      "stem": "A firewall sits between two VXLAN Tunnel Endpoints (VTEPs) that exchange frames for one VXLAN. Which of the following must the firewall allow so that the frames get through?",
+      "choices": [
+        { "id": "a", "text": "TCP" },
+        { "id": "b", "text": "ICMP" },
+        { "id": "c", "text": "GRE" },
+        { "id": "d", "text": "UDP" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.b"],
+      "units": ["14.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.6",
+        "title": "Overlay Networks",
+        "quote": "",
+        "find": "tagged with the VNI in UDP"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q235" }
+    },
+    {
+      "id": "n-u14-q159",
+      "stem": "A cloud provider will give every customer a network ID of its own. Which of the following is the smallest number of customers that would call for VXLANs instead of VLANs?",
+      "choices": [
+        { "id": "a", "text": "300" },
+        { "id": "b", "text": "3,000" },
+        { "id": "c", "text": "30,000" },
+        { "id": "d", "text": "3,000,000" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.b"],
+      "units": ["14.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.6",
+        "title": "Overlay Networks",
+        "quote": "",
+        "find": "field that allows for 4096 values"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q170" }
+    },
+    {
+      "id": "n-u14-q160",
+      "stem": "After Ethernet VPN (EVPN) is added to a data center's VXLANs, a technician sees BGP running between the switches. Which of the following BEST describes what BGP is doing?",
+      "choices": [
+        { "id": "a", "text": "It is wrapping frames from the VXLANs in UDP packets" },
+        { "id": "b", "text": "It is encrypting the frames between the switches" },
+        { "id": "c", "text": "It is telling the switches which VXLANs exist" },
+        { "id": "d", "text": "It is linking the data center's VXLANs to an ISP" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.b"],
+      "units": ["14.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.6",
+        "title": "Overlay Networks",
+        "quote": "",
+        "find": "to advertise VXLAN networks and nodes"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q239" }
+    },
+    {
+      "id": "n-u14-q161",
+      "stem": "An airline's servers fill two buildings in different states, and an engineer is planning the link that will let hosts in one building reach hosts in the other. Which of the following terms BEST describes this link?",
+      "choices": [
+        { "id": "a", "text": "Data center interconnect (DCI)" },
+        { "id": "b", "text": "Storage area network (SAN)" },
+        { "id": "c", "text": "Content delivery network (CDN)" },
+        { "id": "d", "text": "Direct Connect" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.b"],
+      "units": ["14.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.6",
+        "title": "Overlay Networks",
+        "quote": "",
+        "find": "ways of creating links between datacenters"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q230" }
+    },
+    {
+      "id": "n-u14-q162",
+      "stem": "A VXLAN links two data centers, but a cluster with one server at each site, set up as shown, keeps failing. Which of the following is the MOST likely cause?",
+      "exhibit": { "type": "text", "text": "Server A (Dallas)\n IP 10.30.4.11\n Mask 255.255.255.0\nServer B (Tampa)\n IP 10.30.5.12\n Mask 255.255.255.0" },
+      "choices": [
+        { "id": "a", "text": "The servers have private IP addresses" },
+        { "id": "b", "text": "The servers are in two different cities" },
+        { "id": "c", "text": "The servers have the same subnet mask" },
+        { "id": "d", "text": "The servers are on two different subnets" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.b"],
+      "units": ["14.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.6",
+        "title": "Overlay Networks",
+        "quote": "",
+        "find": "broadcast domain and subnet, even if"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q186" }
+    },
+    {
+      "id": "n-u14-q163",
+      "stem": "Since a bank stretched one VLAN over fiber to its second data center, broadcasts and spanning tree changes at each site have disrupted the other. Which of the following would BEST reduce these problems?",
+      "choices": [
+        { "id": "a", "text": "Turning off spanning tree at both of the sites" },
+        { "id": "b", "text": "Linking the sites with VXLAN and EVPN instead" },
+        { "id": "c", "text": "Running a second fiber link for the same VLAN" },
+        { "id": "d", "text": "Giving the servers at both sites static addresses" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.b"],
+      "units": ["14.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.6",
+        "title": "Overlay Networks",
+        "quote": "",
+        "find": "This problem can be mitigated using"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q238" }
+    },
+    {
+      "id": "n-u14-q164",
+      "stem": "A server sends a frame over a virtual extensible LAN (VXLAN) to a server in another building, and four routers lie between the two. Where is the frame taken out of its UDP packet?",
+      "choices": [
+        { "id": "a", "text": "At the VXLAN Tunnel Endpoint (VTEP) on the sending side" },
+        { "id": "b", "text": "At the first router on the path" },
+        { "id": "c", "text": "At every router on the path" },
+        { "id": "d", "text": "At the VXLAN Tunnel Endpoint (VTEP) on the receiving side" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.b"],
+      "units": ["14.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.6",
+        "title": "Overlay Networks",
+        "quote": "",
+        "find": "The receiving VTEP decapsulates the packets"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 14.0 Q169" }
+    },
+    {
+      "id": "n-u14-q165",
+      "stem": "Two customers of a cloud provider use the same private IP addresses over the same switches, but each customer has its own virtual extensible LAN (VXLAN). Which of the following does the provider's equipment use to tell their frames apart?",
+      "choices": [
+        { "id": "a", "text": "The VXLAN network identifier (VNI)" },
+        { "id": "b", "text": "The VXLAN Tunnel Endpoint (VTEP)" },
+        { "id": "c", "text": "The UDP port number" },
+        { "id": "d", "text": "The VLAN ID" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.b"],
+      "units": ["14.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.6",
+        "title": "Overlay Networks",
+        "quote": "",
+        "find": "frames tagged with the VNI in"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 14.0 Q168" }
+    },
+    {
+      "id": "n-u14-q166",
+      "stem": "In a data center that follows zero trust, a web server asks a database server in the same rack for a customer's record. Which of the following must happen before the record is sent?",
+      "choices": [
+        { "id": "a", "text": "The request must be authenticated and authorized" },
+        { "id": "b", "text": "The request must pass through the edge firewall" },
+        { "id": "c", "text": "The servers must prove that they share a subnet" },
+        { "id": "d", "text": "The servers must be moved to separate racks" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.c"],
+      "units": ["14.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.7",
+        "title": "Zero Trust Architecture",
+        "quote": "",
+        "find": "and authorized before accessing network resources"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q42" }
+    },
+    {
+      "id": "n-u14-q167",
+      "stem": "An engineer opens a design server with only a password at the office, but must give a second proof of identity to open it from an airport. Which of the following BEST explains the difference?",
+      "choices": [
+        { "id": "a", "text": "Least privilege access" },
+        { "id": "b", "text": "Policy-based authentication" },
+        { "id": "c", "text": "Single sign-on" },
+        { "id": "d", "text": "Threat scope reduction" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.c"],
+      "units": ["14.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.7",
+        "title": "Zero Trust Architecture",
+        "quote": "",
+        "find": "based on a user's current context"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q220" }
+    },
+    {
+      "id": "n-u14-q168",
+      "stem": "A contractor who looks after all 80 of a company's servers signs in to fix one of them, but the company's zero trust system refuses the contractor's request to open a second server. Which of the following BEST explains why?",
+      "choices": [
+        { "id": "a", "text": "The contractor is not one of the company's employees" },
+        { "id": "b", "text": "The second server accepts requests only from other servers" },
+        { "id": "c", "text": "The repair does not need the second server" },
+        { "id": "d", "text": "A user can open only one server a day" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.c"],
+      "units": ["14.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.7",
+        "title": "Zero Trust Architecture",
+        "quote": "",
+        "find": "limited to only those resources required"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q210" }
+    },
+    {
+      "id": "n-u14-q169",
+      "stem": "The logs of a zero trust network show that users' requests are being approved, but no access tokens are being issued. Which of the following should the security team check FIRST?",
+      "choices": [
+        { "id": "a", "text": "The policy engine" },
+        { "id": "b", "text": "The policy administrator" },
+        { "id": "c", "text": "The policy enforcement point" },
+        { "id": "d", "text": "The implicit trust zone" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.c"],
+      "units": ["14.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.7",
+        "title": "Zero Trust Architecture",
+        "quote": "",
+        "find": "managing the process of issuing access"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q154" }
+    },
+    {
+      "id": "n-u14-q170",
+      "stem": "An engineer is adding a policy enforcement point to a zero trust design that protects a payroll app. Where should the enforcement point go?",
+      "choices": [
+        { "id": "a", "text": "Between the company's network and its ISP" },
+        { "id": "b", "text": "Between the payroll app and its backup server" },
+        { "id": "c", "text": "Between the policy engine and the policy administrator" },
+        { "id": "d", "text": "Between the users' devices and the payroll app" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.c"],
+      "units": ["14.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.7",
+        "title": "Zero Trust Architecture",
+        "quote": "",
+        "find": "mediated by a policy enforcement point"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q204" }
+    },
+    {
+      "id": "n-u14-q171",
+      "stem": "In a zero trust design, an agent on each laptop opens or closes the path to a company's apps, and the security team fears that malware could change how the agent works. Which of the following BEST addresses this risk?",
+      "choices": [
+        { "id": "a", "text": "A root of trust for the enforcement process" },
+        { "id": "b", "text": "A smaller implicit trust zone for each app" },
+        { "id": "c", "text": "A new identity check for each request" },
+        { "id": "d", "text": "A shorter list of apps for each user" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.c"],
+      "units": ["14.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.7",
+        "title": "Zero Trust Architecture",
+        "quote": "",
+        "find": "root of trust for these processes"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q222" }
+    },
+    {
+      "id": "n-u14-q172",
+      "stem": "After a zero trust system approves a buyer's request, it opens a path to the ordering app, called an implicit trust zone. Which of the following is the BEST setting for this zone?",
+      "choices": [
+        { "id": "a", "text": "Reach the whole server subnet, and close after the order" },
+        { "id": "b", "text": "Reach the whole server subnet, and close at the end of the year" },
+        { "id": "c", "text": "Reach only the ordering app, and close after the order" },
+        { "id": "d", "text": "Reach only the ordering app, and close at the end of the year" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.c"],
+      "units": ["14.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.7",
+        "title": "Zero Trust Architecture",
+        "quote": "",
+        "find": "implicit trust zone as small as"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q203" }
+    },
+    {
+      "id": "n-u14-q173",
+      "stem": "An hour after a zero trust system approved a clerk's session with a records app, the clerk's account starts to act in ways that it never has before. Which of the following is the system MOST likely to do?",
+      "choices": [
+        { "id": "a", "text": "Refuse the clerk's next session, but not end this one" },
+        { "id": "b", "text": "Take no action, because the clerk's identity was verified" },
+        { "id": "c", "text": "Let the session go on, but with less bandwidth" },
+        { "id": "d", "text": "End the session at once" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.c"],
+      "units": ["14.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.7",
+        "title": "Zero Trust Architecture",
+        "quote": "",
+        "find": "behavioral analytics might cause a request"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q246" }
+    },
+    {
+      "id": "n-u14-q174",
+      "stem": "On a zero trust network, nurses should be able to edit patient charts on a patched hospital laptop but only read them on any other device. Which of the following should the security team set up?",
+      "choices": [
+        { "id": "a", "text": "A sign-in rule that asks for two proofs of identity" },
+        { "id": "b", "text": "A firewall rule that blocks every other device" },
+        { "id": "c", "text": "An authorization policy that checks the state of the device" },
+        { "id": "d", "text": "An IPSec tunnel that encrypts the charts on the way" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.c"],
+      "units": ["14.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.7",
+        "title": "Zero Trust Architecture",
+        "quote": "",
+        "find": "restrictions based on user identity, device"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Domain 1.0 Blooket Q340" }
+    },
+    {
+      "id": "n-u14-q175",
+      "stem": "A company's offices and remote staff already share an SD-WAN, and the company wants to turn it into a Secure Access Service Edge (SASE). Which of the following should it add?",
+      "choices": [
+        { "id": "a", "text": "A security service that controls access to the cloud" },
+        { "id": "b", "text": "An access switch with port security in each office" },
+        { "id": "c", "text": "A private link service with secure access to one cloud" },
+        { "id": "d", "text": "A secure console port for remote access to its routers" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.d"],
+      "units": ["14.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.8",
+        "title": "Secure Access Service Edge",
+        "quote": "",
+        "find": "SASE combines the SD-WAN technologies used"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q211" }
+    },
+    {
+      "id": "n-u14-q176",
+      "stem": "A company joins its SD-WAN with a Security Service Edge (SSE), and a remote worker opens a cloud app. Which of the following BEST describes the path of the worker's request?",
+      "choices": [
+        { "id": "a", "text": "From the worker to the app, and then to the SSE" },
+        { "id": "b", "text": "From the worker to the SSE, and then to the app" },
+        { "id": "c", "text": "From the worker to the main office, and then to the app" },
+        { "id": "d", "text": "From the worker to the app, with no stop on the way" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.8", "1.8.d"],
+      "units": ["14.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.8",
+        "title": "Secure Access Service Edge",
+        "quote": "",
+        "find": "but to a mediating SSE service"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q174" }
+    },
+    {
+      "id": "n-u14-q177",
+      "stem": "On company laptops, staff keep copying client files to cloud storage accounts that the company never approved. Which of the following would BEST stop this?",
+      "choices": [
+        { "id": "a", "text": "IPSec tunnels to each cloud provider" },
+        { "id": "b", "text": "Single sign-on for the company's cloud apps" },
+        { "id": "c", "text": "A cloud access security broker (CASB)" },
+        { "id": "d", "text": "A security list on the company's cloud subnet" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.d"],
+      "units": ["14.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.8",
+        "title": "Secure Access Service Edge",
+        "quote": "",
+        "find": "preventing access to unauthorized cloud services"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q214" }
+    },
+    {
+      "id": "n-u14-q178",
+      "stem": "A company wants its cloud access security broker (CASB) to stay out of the path of user traffic, and to tell cloud services whenever a user account is disabled on the company's own network. Which of the following is the BEST way to set up the CASB?",
+      "choices": [
+        { "id": "a", "text": "As a forward proxy" },
+        { "id": "b", "text": "As a reverse proxy" },
+        { "id": "c", "text": "As an agent on each device" },
+        { "id": "d", "text": "As an API connection" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.8", "1.8.d"],
+      "units": ["14.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.8",
+        "title": "Secure Access Service Edge",
+        "quote": "",
+        "find": "use its API to disable access"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q158" }
+    },
+    {
+      "id": "n-u14-q179",
+      "stem": "A company plans to place a cloud access security broker (CASB) in front of its cloud apps as a reverse proxy. Which of the following should the company confirm FIRST?",
+      "choices": [
+        { "id": "a", "text": "That each cloud app works with a proxy" },
+        { "id": "b", "text": "That each user's device can run an agent app" },
+        { "id": "c", "text": "That each user's browser points to the proxy" },
+        { "id": "d", "text": "That each office has a fast link to the cloud" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.d"],
+      "units": ["14.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.8",
+        "title": "Secure Access Service Edge",
+        "quote": "",
+        "find": "if the cloud application has proxy"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q187" }
+    },
+    {
+      "id": "n-u14-q180",
+      "stem": "A company uses both a cloud access security broker (CASB) and a secure web gateway (SWG). Which of the following should the gateway control instead of the CASB?",
+      "choices": [
+        { "id": "a", "text": "Staff visits to online gambling sites" },
+        { "id": "b", "text": "Client files saved to a personal online drive" },
+        { "id": "c", "text": "Staff sign-ins to a hosted payroll app" },
+        { "id": "d", "text": "Folders shared from the company's online storage" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.8", "1.8.d"],
+      "units": ["14.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.8",
+        "title": "Secure Access Service Edge",
+        "quote": "",
+        "find": "mediates user access to Internet sites"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q219" }
+    },
+    {
+      "id": "n-u14-q181",
+      "stem": "A company adds a Security Service Edge (SSE) for its staff. Which of the following problems will the SSE NOT help with?",
+      "choices": [
+        { "id": "a", "text": "Staff must sign in to each cloud app one at a time" },
+        { "id": "b", "text": "Files from a cloud app bring malware onto laptops" },
+        { "id": "c", "text": "Files sent between two offices are unencrypted" },
+        { "id": "d", "text": "Staff visit harmful websites at work" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.8", "1.8.d"],
+      "units": ["14.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.8",
+        "title": "Secure Access Service Edge",
+        "quote": "",
+        "find": "technologies that mediate access to cloud"
+      },
+      "origin": { "kind": "practice-exam-variation", "basedOn": "Practice Tests 1 Q268" }
+    }
+  ]
+}

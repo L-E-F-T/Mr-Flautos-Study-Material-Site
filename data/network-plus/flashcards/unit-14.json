@@ -1,0 +1,422 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-14", "title": "Unit 14.0 Summarizing Cloud Concepts", "reviewed": false },
+  "flashcards": [
+    {
+      "id": "n-u14-f001",
+      "term": "North-south traffic",
+      "definition": "Traffic that enters or leaves a data center, such as a request from an outside client and the response to it.",
+      "objectives": ["1.6", "1.6.h"],
+      "units": ["14.1.1"],
+      "reference": { "source": "certmaster", "section": "14.1.1", "title": "Data Center Network Design" }
+    },
+    {
+      "id": "n-u14-f002",
+      "term": "East-west traffic",
+      "definition": "Traffic between servers inside a data center; where cloud services are hosted, it makes up most of the traffic.",
+      "objectives": ["1.6", "1.6.h"],
+      "units": ["14.1.1"],
+      "reference": { "source": "certmaster", "section": "14.1.1", "title": "Data Center Network Design" }
+    },
+    {
+      "id": "n-u14-f003",
+      "term": "Spine and leaf topology",
+      "definition": "A two-layer data center design: each switch with servers attached is linked to every backbone switch, so latency between servers is predictable.",
+      "objectives": ["1.6", "1.6.d"],
+      "units": ["14.1.2"],
+      "reference": { "source": "certmaster", "section": "14.1.2", "title": "Spine and Leaf Topology" }
+    },
+    {
+      "id": "n-u14-f004",
+      "term": "Top-of-rack switch (ToR)",
+      "definition": "A switch that gives one cabinet of servers high-speed connections; in a spine and leaf network, these switches form the leaf layer.",
+      "objectives": ["1.6", "1.6.d"],
+      "units": ["14.1.2"],
+      "reference": { "source": "certmaster", "section": "14.1.2", "title": "Spine and Leaf Topology" }
+    },
+    {
+      "id": "n-u14-f005",
+      "term": "SAN (storage area network)",
+      "definition": "A fast network used only to give servers shared, block-level access to devices such as RAID arrays and tape libraries; client PCs do not use it.",
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["14.1.3", "14.1.4"],
+      "reference": { "source": "certmaster", "section": "14.1.3", "title": "Storage Area Networks" }
+    },
+    {
+      "id": "n-u14-f006",
+      "term": "Initiator (SAN)",
+      "definition": "A client on a SAN, such as a database server, that sends commands to a target, the port on a storage device.",
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["14.1.4"],
+      "reference": { "source": "certmaster", "section": "14.1.4", "title": "Fibre Channel" }
+    },
+    {
+      "id": "n-u14-f007",
+      "term": "FCoE (Fibre Channel over Ethernet)",
+      "definition": "Carries SAN traffic on lossless Ethernet; each server needs a converged network adapter (CNA), not an ordinary NIC.",
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["14.1.4"],
+      "reference": { "source": "certmaster", "section": "14.1.4", "title": "Fibre Channel" }
+    },
+    {
+      "id": "n-u14-f008",
+      "term": "iSCSI (Internet Small Computer Systems Interface)",
+      "definition": "Sends a SAN's storage commands over an ordinary IP network, with regular Ethernet adapters and switches instead of Fibre Channel ones.",
+      "objectives": ["1.2", "1.2.a"],
+      "units": ["14.1.4"],
+      "reference": { "source": "certmaster", "section": "14.1.4", "title": "Fibre Channel" }
+    },
+    {
+      "id": "n-u14-f009",
+      "term": "Scalability",
+      "definition": "The ability to serve more users at a cost that grows in line with them, by adding nodes (horizontal) or resources to each node (vertical).",
+      "objectives": ["1.3", "1.3.i"],
+      "units": ["14.2.1"],
+      "reference": { "source": "certmaster", "section": "14.2.1", "title": "Cloud Scalability and Elasticity" }
+    },
+    {
+      "id": "n-u14-f010",
+      "term": "Elasticity",
+      "definition": "The ability to handle changes in demand in real time: no loss of service in a sudden jump, and resources released when demand is low.",
+      "objectives": ["1.3", "1.3.j"],
+      "units": ["14.2.1"],
+      "reference": { "source": "certmaster", "section": "14.2.1", "title": "Cloud Scalability and Elasticity" }
+    },
+    {
+      "id": "n-u14-f011",
+      "term": "Public cloud",
+      "definition": "A cloud that a cloud service provider (CSP) offers over the Internet to many customers (tenants), by subscription or pay-as-you-go.",
+      "objectives": ["1.3", "1.3.g"],
+      "units": ["14.2.2"],
+      "reference": { "source": "certmaster", "section": "14.2.2", "title": "Cloud Deployment Models" }
+    },
+    {
+      "id": "n-u14-f012",
+      "term": "Private cloud",
+      "definition": "A cloud whose infrastructure only one organization uses, for greater control over security; it suits banking and government.",
+      "objectives": ["1.3", "1.3.g"],
+      "units": ["14.2.2"],
+      "reference": { "source": "certmaster", "section": "14.2.2", "title": "Cloud Deployment Models" }
+    },
+    {
+      "id": "n-u14-f013",
+      "term": "Hybrid cloud",
+      "definition": "A mix of public and private clouds, such as running some functions in a public one while sensitive data stays on-premises.",
+      "objectives": ["1.3", "1.3.g"],
+      "units": ["14.2.2"],
+      "reference": { "source": "certmaster", "section": "14.2.2", "title": "Cloud Deployment Models" }
+    },
+    {
+      "id": "n-u14-f014",
+      "term": "Multitenancy",
+      "definition": "Many customers sharing one cloud provider's pooled hardware, each kept apart from the others, but with some risk to security and performance.",
+      "objectives": ["1.3", "1.3.k"],
+      "units": ["14.2.2", "14.2.1", "14.3.2"],
+      "reference": { "source": "certmaster", "section": "14.2.2", "title": "Cloud Deployment Models" }
+    },
+    {
+      "id": "n-u14-f015",
+      "term": "IaaS (infrastructure as a service)",
+      "definition": "The cloud service model for renting servers, storage, and load balancers from a provider as needed, instead of buying your own.",
+      "objectives": ["1.3", "1.3.h"],
+      "units": ["14.2.3"],
+      "reference": { "source": "certmaster", "section": "14.2.3", "title": "Cloud Service Models" }
+    },
+    {
+      "id": "n-u14-f016",
+      "term": "SaaS (software as a service)",
+      "definition": "The cloud service model for using finished applications, such as email, that run on the supplier's servers.",
+      "objectives": ["1.3", "1.3.h"],
+      "units": ["14.2.3"],
+      "reference": { "source": "certmaster", "section": "14.2.3", "title": "Cloud Service Models" }
+    },
+    {
+      "id": "n-u14-f017",
+      "term": "PaaS (platform as a service)",
+      "definition": "The cloud service model with servers plus a ready-made web and database environment, where your own developers create the applications.",
+      "objectives": ["1.3", "1.3.h"],
+      "units": ["14.2.3"],
+      "reference": { "source": "certmaster", "section": "14.2.3", "title": "Cloud Service Models" }
+    },
+    {
+      "id": "n-u14-f018",
+      "term": "CDN (content delivery network)",
+      "definition": "Keeps copies of a busy website's files in data centers in many places, so each user gets them quickly from one nearby.",
+      "objectives": ["1.2", "1.2.b"],
+      "units": ["14.2.4"],
+      "reference": { "source": "certmaster", "section": "14.2.4", "title": "Content Delivery Networks" }
+    },
+    {
+      "id": "n-u14-f019",
+      "term": "NFV (network functions virtualization)",
+      "definition": "A standard architecture for running routers, firewalls, and load balancers as software on ordinary servers, so scripts can manage them.",
+      "objectives": ["1.3", "1.3.a"],
+      "units": ["14.3.1"],
+      "reference": { "source": "certmaster", "section": "14.3.1", "title": "Cloud Instances" }
+    },
+    {
+      "id": "n-u14-f020",
+      "term": "VPC (virtual private cloud)",
+      "definition": "One customer's isolated network inside a provider's public cloud, with an IPv4 address block and subnets for its instances.",
+      "objectives": ["1.3", "1.3.b"],
+      "units": ["14.3.2"],
+      "reference": { "source": "certmaster", "section": "14.3.2", "title": "Virtual Private Clouds" }
+    },
+    {
+      "id": "n-u14-f021",
+      "term": "Internet gateway",
+      "definition": "The virtual router that makes a cloud subnet public: it is the default route, traffic goes in and out, and each instance needs a public IP.",
+      "objectives": ["1.3", "1.3.e"],
+      "units": ["14.3.3"],
+      "reference": { "source": "certmaster", "section": "14.3.3", "title": "Cloud Gateways" }
+    },
+    {
+      "id": "n-u14-f022",
+      "term": "NAT gateway (network address translation gateway)",
+      "definition": "Lets cloud instances with no public IP address connect out to the Internet, but allows no connections started from the Internet.",
+      "objectives": ["1.3", "1.3.e"],
+      "units": ["14.3.3"],
+      "reference": { "source": "certmaster", "section": "14.3.3", "title": "Cloud Gateways" }
+    },
+    {
+      "id": "n-u14-f023",
+      "term": "Direct Connect",
+      "definition": "A private link between a company and its cloud provider, not over the Internet, with high bandwidth and low latency for critical work.",
+      "objectives": ["1.3", "1.3.f"],
+      "units": ["14.3.4"],
+      "reference": { "source": "certmaster", "section": "14.3.4", "title": "Cloud Connectivity Options" }
+    },
+    {
+      "id": "n-u14-f024",
+      "term": "Network security group (security group)",
+      "definition": "A set of inbound and outbound traffic rules for chosen cloud instances, so two instances in the same subnet can have different rules.",
+      "objectives": ["1.3", "1.3.c"],
+      "units": ["14.3.6"],
+      "reference": { "source": "certmaster", "section": "14.3.6", "title": "Security Groups and Security Lists" }
+    },
+    {
+      "id": "n-u14-f025",
+      "term": "Network security list (security list)",
+      "definition": "A set of traffic rules that applies to an entire cloud subnet, not just to instances you choose.",
+      "objectives": ["1.3", "1.3.d"],
+      "units": ["14.3.6"],
+      "reference": { "source": "certmaster", "section": "14.3.6", "title": "Security Groups and Security Lists" }
+    },
+    {
+      "id": "n-u14-f026",
+      "term": "IaC (infrastructure as code)",
+      "definition": "An approach to managing servers and networks where automation and orchestration, with tested scripts, replace manual setup, so every build is consistent.",
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.1", "14.4.2"],
+      "reference": { "source": "certmaster", "section": "14.4.1", "title": "Infrastructure as Code" }
+    },
+    {
+      "id": "n-u14-f027",
+      "term": "Automation",
+      "definition": "Having a script do one task, such as a configuration step, instead of a person; orchestration runs a whole sequence of such tasks.",
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.1"],
+      "reference": { "source": "certmaster", "section": "14.4.1", "title": "Infrastructure as Code" }
+    },
+    {
+      "id": "n-u14-f028",
+      "term": "Playbook",
+      "definition": "A script that does as many steps of a standard operating procedure (SOP) as possible, with set points for a person to step in or check.",
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.1"],
+      "reference": { "source": "certmaster", "section": "14.4.1", "title": "Infrastructure as Code" }
+    },
+    {
+      "id": "n-u14-f029",
+      "term": "Configuration drift",
+      "definition": "When systems no longer match their approved setup, which can mean missed patches, scripts that fail, and noncompliance with policy.",
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.1"],
+      "reference": { "source": "certmaster", "section": "14.4.1", "title": "Infrastructure as Code" }
+    },
+    {
+      "id": "n-u14-f030",
+      "term": "Template",
+      "definition": "Build instructions, or a desired configuration, that software follows to create a cloud instance instead of copying a master image.",
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.2"],
+      "reference": { "source": "certmaster", "section": "14.4.2", "title": "Uses for Infrastructure as Code" }
+    },
+    {
+      "id": "n-u14-f031",
+      "term": "Reusable task (module)",
+      "definition": "One block of code that does its job in many different settings by taking different inputs, instead of a separate script for each.",
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.2"],
+      "reference": { "source": "certmaster", "section": "14.4.2", "title": "Uses for Infrastructure as Code" }
+    },
+    {
+      "id": "n-u14-f032",
+      "term": "Upgrade",
+      "definition": "A move from an old OS or software version to a newer one; it needs test and rollback plans, and scripts can help test and deploy it.",
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.2"],
+      "reference": { "source": "certmaster", "section": "14.4.2", "title": "Uses for Infrastructure as Code" }
+    },
+    {
+      "id": "n-u14-f033",
+      "term": "Dynamic inventory",
+      "definition": "An automation feature that queries the cloud API for a current list of instances, identified by owner and role tags, not fixed asset IDs.",
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.2"],
+      "reference": { "source": "certmaster", "section": "14.4.2", "title": "Uses for Infrastructure as Code" }
+    },
+    {
+      "id": "n-u14-f034",
+      "term": "Source control",
+      "definition": "The overall process of managing a project's code among several developers: version numbers, a central repository, branches, and spotting conflicts.",
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.3"],
+      "reference": { "source": "certmaster", "section": "14.4.3", "title": "Source Control" }
+    },
+    {
+      "id": "n-u14-f035",
+      "term": "Version control",
+      "definition": "The ID system that numbers each iteration of a program or script, with a number that customers see plus internal build numbers.",
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.3"],
+      "reference": { "source": "certmaster", "section": "14.4.3", "title": "Source Control" }
+    },
+    {
+      "id": "n-u14-f036",
+      "term": "Central repository",
+      "definition": "The server that stores a project's source code; when new code is committed, it archives the old, so a change can be rolled back.",
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.3"],
+      "reference": { "source": "certmaster", "section": "14.4.3", "title": "Source Control" }
+    },
+    {
+      "id": "n-u14-f037",
+      "term": "Conflict identification",
+      "definition": "Highlighting competing code changes that both need to be merged, and giving developers tools to resolve the clash.",
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.3"],
+      "reference": { "source": "certmaster", "section": "14.4.3", "title": "Source Control" }
+    },
+    {
+      "id": "n-u14-f038",
+      "term": "Branching",
+      "definition": "Working on new code in a copy stored apart from the main version, then testing it and merging it back when it is ready.",
+      "objectives": ["1.8", "1.8.e"],
+      "units": ["14.4.3"],
+      "reference": { "source": "certmaster", "section": "14.4.3", "title": "Source Control" }
+    },
+    {
+      "id": "n-u14-f039",
+      "term": "SDN (software-defined network)",
+      "definition": "A networking model in which a controller sits between applications and the devices that forward traffic, so scripts can set up networks.",
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["14.4.4"],
+      "reference": { "source": "certmaster", "section": "14.4.4", "title": "Software-Defined Networking" }
+    },
+    {
+      "id": "n-u14-f040",
+      "term": "Infrastructure layer (SDN)",
+      "definition": "The bottom SDN layer, where the data plane is: the physical or virtual switches and routers that forward traffic and enforce ACLs.",
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["14.4.4"],
+      "reference": { "source": "certmaster", "section": "14.4.4", "title": "Software-Defined Networking" }
+    },
+    {
+      "id": "n-u14-f041",
+      "term": "Central policy management",
+      "definition": "The SDN feature that keeps the whole network's rules in one place, a single source of truth, while every device enforces them.",
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["14.4.4"],
+      "reference": { "source": "certmaster", "section": "14.4.4", "title": "Software-Defined Networking" }
+    },
+    {
+      "id": "n-u14-f042",
+      "term": "Transport agnostic",
+      "definition": "The SDN feature that lets a network run over any available link, such as Ethernet, Wi-Fi, cellular, or satellite.",
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["14.4.4"],
+      "reference": { "source": "certmaster", "section": "14.4.4", "title": "Software-Defined Networking" }
+    },
+    {
+      "id": "n-u14-f043",
+      "term": "Zero-touch provisioning",
+      "definition": "The SDN feature that lets a new device set itself up when it joins the network, with no technician configuring it by hand.",
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["14.4.4"],
+      "reference": { "source": "certmaster", "section": "14.4.4", "title": "Software-Defined Networking" }
+    },
+    {
+      "id": "n-u14-f044",
+      "term": "Application aware",
+      "definition": "The SDN feature that lets devices recognize types of traffic, such as voice and video, and reserve the capacity each one needs.",
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["14.4.4"],
+      "reference": { "source": "certmaster", "section": "14.4.4", "title": "Software-Defined Networking" }
+    },
+    {
+      "id": "n-u14-f045",
+      "term": "SD-WAN (software-defined wide area network)",
+      "definition": "Joins a company's sites and gives branches a secure path straight to the cloud, over whichever available link suits each application.",
+      "objectives": ["1.8", "1.8.a"],
+      "units": ["14.4.5"],
+      "reference": { "source": "certmaster", "section": "14.4.5", "title": "Software-Defined WAN" }
+    },
+    {
+      "id": "n-u14-f046",
+      "term": "VXLAN (Virtual Extensible Local Area Network)",
+      "definition": "A layer 2 network carried in UDP packets over a layer 3 IP network; its 24-bit ID (VNI) allows millions of networks, far more than VLANs.",
+      "objectives": ["1.8", "1.8.b"],
+      "units": ["14.4.6"],
+      "reference": { "source": "certmaster", "section": "14.4.6", "title": "Overlay Networks" }
+    },
+    {
+      "id": "n-u14-f047",
+      "term": "DCI (data center interconnect)",
+      "definition": "Links between server facilities in different places, such as over VXLAN, that let clustered servers in two of them be on one subnet.",
+      "objectives": ["1.8", "1.8.b"],
+      "units": ["14.4.6"],
+      "reference": { "source": "certmaster", "section": "14.4.6", "title": "Overlay Networks" }
+    },
+    {
+      "id": "n-u14-f048",
+      "term": "Layer 2 encapsulation",
+      "definition": "How VXLAN sends frames across an IP network: one end of the tunnel wraps each frame in a UDP packet, and the other end unwraps it.",
+      "objectives": ["1.8", "1.8.b"],
+      "units": ["14.4.6"],
+      "reference": { "source": "certmaster", "section": "14.4.6", "title": "Overlay Networks" }
+    },
+    {
+      "id": "n-u14-f049",
+      "term": "ZTA (zero trust architecture)",
+      "definition": "The security model that treats no user, device, or service as safe, even inside the network: each is authenticated, authorized, and given least privilege access.",
+      "objectives": ["1.8", "1.8.c"],
+      "units": ["14.4.7"],
+      "reference": { "source": "certmaster", "section": "14.4.7", "title": "Zero Trust Architecture" }
+    },
+    {
+      "id": "n-u14-f050",
+      "term": "Policy-based authentication",
+      "definition": "In zero trust, checking a user's identity continuously, not just at sign-in, based on current context and what they want to reach.",
+      "objectives": ["1.8", "1.8.c"],
+      "units": ["14.4.7"],
+      "reference": { "source": "certmaster", "section": "14.4.7", "title": "Zero Trust Architecture" }
+    },
+    {
+      "id": "n-u14-f051",
+      "term": "SASE (Secure Access Service Edge)",
+      "definition": "SD-WAN and cloud security services (SSE) combined: a user's connection goes through a security service before it reaches the cloud service.",
+      "objectives": ["1.8", "1.8.d"],
+      "units": ["14.4.8"],
+      "reference": { "source": "certmaster", "section": "14.4.8", "title": "Secure Access Service Edge" }
+    },
+    {
+      "id": "n-u14-f052",
+      "term": "SSE (Security Service Edge)",
+      "definition": "Tools that control access to cloud services and web apps, such as a cloud access security broker (CASB) and a secure web gateway; SASE adds SD-WAN.",
+      "objectives": ["1.8", "1.8.d"],
+      "units": ["14.4.8"],
+      "reference": { "source": "certmaster", "section": "14.4.8", "title": "Secure Access Service Edge" }
+    }
+  ]
+}
