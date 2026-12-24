@@ -32,9 +32,9 @@
       "additionalProperties": false,
       "properties": {
         "system": { "enum": ["windows", "linux", "router", "switch"], "description": "A student sees only the entries of the task's system." },
-        "command": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]*$", "maxLength": 20, "description": "The tool, as a stored line of this system starts with it: ipconfig, ip, dig. On a router or switch, show. One entry for each tool and system." },
+        "command": { "type": "string", "pattern": "^([a-z0-9][a-z0-9._-]*|net use|net user)$", "maxLength": 20, "description": "The tool, as a stored line of this system starts with it: ipconfig, ip, dig, net use. On a router or switch, show. One entry for each tool and system." },
         "does": { "type": "string", "minLength": 1, "description": "What the command does, in 3 to 6 words." },
-        "syntax": { "type": "string", "minLength": 1, "maxLength": 36, "description": "Only for a command that takes an address or a name: one line that starts with the command and shows each value in angle brackets, e.g. arp -s <IP> <MAC>. Never a task's address or name." },
+        "syntax": { "type": "string", "minLength": 1, "maxLength": 36, "description": "Only for a command that takes an address, a name, or a path: one line that starts with the command and shows each value in angle brackets, e.g. arp -s <IP> <MAC>. Never a task's address or name." },
         "section": { "$ref": "#/definitions/section" },
         "switches": {
           "type": "array",

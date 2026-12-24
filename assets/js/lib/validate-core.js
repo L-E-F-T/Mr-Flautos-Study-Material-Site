@@ -486,10 +486,12 @@ const SYSTEM_WORDS = { windows: 'Windows', linux: 'Linux', router: 'router', swi
 const LOOPBACK = ['127.0.0.1', 'localhost'];
 // Results that read a typed line as one of the command's own lines, with at most a given value typed differently.
 const LOGIN = /\s([^\s@]+)@[^\s@]+(\s|$)/;
-const SAME_SHAPE = ['accepted', 'wrong-address', 'wrong-name', 'wrong-user'];
+const SAME_SHAPE = ['accepted', 'wrong-address', 'wrong-name', 'wrong-user', 'wrong-path', 'wrong-drive'];
 // The same, and a line with every given value left off: the right choice of a question that asks only for
 // the tool (bare ping) reads as the command's own line.
-const RIGHT_SHAPE = ['accepted', 'wrong-address', 'wrong-name', 'wrong-user', 'address-missing', 'name-missing'];
+const RIGHT_SHAPE = [...SAME_SHAPE, 'address-missing', 'name-missing', 'user-missing', 'path-missing', 'drive-missing'];
+// The kinds of values matcher 6 reads (command-match.js).
+const PATH_KINDS = ['path', 'drive', 'share', 'user', 'url', 'host'];
 
 /** A text's words in lower case, without the punctuation at either end of each. */
 function taskWords(text) {
@@ -535,7 +537,9 @@ function checkOutputText(where, what, text, { system, lines, givenLow, error, wa
   const shown = text.toLowerCase();
   const targets = [];
   for (const line of lines) for (const target of lineTargets(line)) if (!targets.includes(target.toLowerCase())) targets.push(target.toLowerCase());
-  for (const target of targets) if (givenLow.includes(target) && !shown.includes(target)) warn(where, `${what} never shows ${target}, which the task gives.`);
+  // A file name reads as a host name there, and a file's own text never prints its name.
+  const files = lines.flatMap((line) => readLine(cleanLine(line, system), system).toks).filter((tok) => tok.kind === 'path').map((tok) => tok.v.toLowerCase());
+  for (const target of targets) if (givenLow.includes(target) && !files.includes(target) && !shown.includes(target)) warn(where, `${what} never shows ${target}, which the task gives.`);
 }
 
 /**
@@ -690,7 +694,7 @@ function checkCommandLine(env) {
 
     // C5, C6, C7: each stored line is plain, accepted as it is in its own group, and not the same
     // line to the matcher as another. A line with a fault of its own is not tried as well.
-    const keyOf = (line) => readLine(cleanLine(line, system), system).key;
+    const keyOf = (line) => readLine(cleanLine(line, system), system, true).key;
     const seen = new Map();
     if (system) {
       groups.forEach((list, g) => {
@@ -726,6 +730,10 @@ function checkCommandLine(env) {
         }
       }
       for (const target of missing) error(where, `The task does not print ${target}, which a stored line holds.`);
+      // A path, drive, share, or user name may be the answer itself, so it only warns: typed wrong it uses a try.
+      const unprinted = new Set(stored.flatMap((line) => readLine(cleanLine(line, system), system).toks)
+        .filter((tok) => tok.k === 't' && PATH_KINDS.includes(tok.kind) && !givenLow.includes(tok.v.toLowerCase())).map((tok) => tok.v));
+      for (const target of unprinted) warn(where, `The task does not print ${target}, which a stored line holds, so a wrong one uses a try.`);
       for (const target of printed) error(where, `The task prints ${target}, which is the answer.`);
     }
 
@@ -736,7 +744,8 @@ function checkCommandLine(env) {
       const joined = ` ${words.join(' ')} `;
       const held = stored.find((line) => line && joined.includes(` ${line.toLowerCase()} `));
       if (held) error(where, `The task holds the stored line "${held}".`);
-      const switchWord = words.find((w) => /^[\/-]+[a-z?]/.test(w));
+      // On Linux a word that starts with a slash is a path.
+      const switchWord = words.find((w) => (system === 'linux' ? /^-+[a-z?]/ : /^[\/-]+[a-z?]/).test(w));
       if (switchWord) error(where, `The task holds a switch (${switchWord}).`);
       if (!held) {
         const partners = partnerQuestions(command, questionById);
@@ -1097,7 +1106,8 @@ function checkCommandBank({ bank, bankError, path, hasPacks, stored, unitIds, er
 
   // What no text in the bank may hold: a stored line of two or more words of its system and, in a
   // syntax line, a value a task gives.
-  const answerLines = stored.filter((row) => row.line.trim().split(/\s+/).length >= 2);
+  // (net use alone is a tool, not a line of two words, and cd .. has one word a text can hold.)
+  const answerLines = stored.filter((row) => taskWords(row.line).length >= 2 && row.line !== toolOf(row.line, row.system));
   const givenBySystem = new Map();
   for (const row of stored) {
     if (!givenBySystem.has(row.system)) givenBySystem.set(row.system, new Set());
@@ -1144,7 +1154,7 @@ function checkCommandBank({ bank, bankError, path, hasPacks, stored, unitIds, er
       error(where, 'command is required: the tool, such as ipconfig.');
       return;
     }
-    if (/\s/.test(command)) {
+    if (/\s/.test(command) && command !== toolOf(command, system)) {   // net use and net user are tools
       error(where, `command "${command}" must be one word, the tool. What follows it is a switch.`);
       return;
     }
@@ -1265,7 +1275,7 @@ const EVIDENCE = ['run', 'doc', 'rule', 'gk', 'notrun'];
 const CASE_TABLE_FIELDS = ['note', 'matcher', 'sets', 'cases', 'given', 'commandLines'];
 const CASE_SET_FIELDS = ['system', 'groups', 'given', 'alsoWorks'];
 const CASE_ROW_FIELDS = ['s', 't', 'x', 'g', 'line', 'exact', 'on', 'label', 'tag', 'keep', 'why', 'ev'];
-const GIVEN_ROW_FIELDS = ['task', 'lines', 'want', 'why', 'ev'];
+const GIVEN_ROW_FIELDS = ['system', 'task', 'lines', 'want', 'why', 'ev'];
 const COMMAND_LINE_ROW_FIELDS = ['t', 'want', 'why', 'ev'];
 const RESULT_FIELDS = ['verdict', 'code', 'counts', 'keepLine', 'typed', 'group', 'line', 'exact', 'word', 'runsOn'];
 
@@ -1368,7 +1378,7 @@ function caseSetProblems(set) {
 function checkCaseSet(where, set, ctx, error) {
   const seen = new Map();
   const twinOf = (line) => {
-    const key = readLine(cleanLine(line, set.system), set.system).key;
+    const key = readLine(cleanLine(line, set.system), set.system, true).key;
     if (seen.has(key)) return seen.get(key);
     seen.set(key, line);
     return null;
@@ -1460,7 +1470,7 @@ function givenRowProblems(row) {
   if (!isStringList(row.lines)) problems.push('"lines" must be a list of lines');
   if (!isStringList(row.want)) problems.push('"want" must be a list of targets');
   if (typeof row.task === 'string' && isStringList(row.lines) && isStringList(row.want)) {
-    const got = givenTargets(row.task, row.lines);
+    const got = givenTargets(row.task, row.lines, row.system);
     const same = got.length === row.want.length && [...got].sort().join('\n') === [...row.want].sort().join('\n');
     if (!same) problems.push(`expected [${row.want.join(', ')}] but got [${got.join(', ')}]`);
   }

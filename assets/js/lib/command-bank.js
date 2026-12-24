@@ -89,7 +89,8 @@ const DEVICE = { router: true, 'switch': true };
 /**
  * How a switch is compared. On Windows any case, with / and - the same mark; on Linux as written;
  * on a router or switch any case, spaces folded. Only the switch's first word counts (-n <count>
- * is -n), and a value after = is dropped, so -type=mx, -type=<type>, and -type are one switch. On a
+ * is -n), and a value after = is dropped, so -type=mx, -type=<type>, and -type are one switch. On
+ * Windows a value after a colon is dropped too (/o:s is /o). On a
  * router or switch the whole text is the switch (ip route), without any <placeholder>.
  */
 export function switchKey(text, system) {
@@ -98,7 +99,7 @@ export function switchKey(text, system) {
   let s = words.length ? words[0] : '';
   const eq = s.indexOf('=');
   if (eq > 0) s = s.substring(0, eq);
-  if (system === 'windows') s = s.toLowerCase().replace(/^-/, '/');
+  if (system === 'windows') s = s.toLowerCase().replace(/^-/, '/').replace(/:.*$/, '');
   return s;
 }
 
@@ -107,12 +108,13 @@ export function switchKey(text, system) {
  * command that starts with / or -, on Linux each word that starts with -, and on a router or switch
  * the words after show as one switch (show ip route uses ip route). A value the task gives (an
  * address or a name, the @ of a dig server dropped) is never a switch. given: the targets the
- * task prints, as givenTargets in command-match.js gives them.
+ * task prints, as givenTargets in command-match.js gives them. /? is no switch either: a line that
+ * ends in it (whoami /?) asks for the command's own help.
  */
 export function usedSwitches(line, system, given) {
   const givenLow = (Array.isArray(given) ? given : []).map(function (target) { return String(target).toLowerCase(); });
   const words = cleanLine(String(line), system).split(' ').filter(Boolean).slice(1).filter(function (w) {
-    return givenLow.indexOf(w.replace(/^@/, '').toLowerCase()) < 0;
+    return w !== '/?' && givenLow.indexOf(w.replace(/^@/, '').toLowerCase()) < 0;
   });
   if (DEVICE[system]) return words.length ? [{ word: words.join(' '), key: switchKey(words.join(' '), system) }] : [];
   const mark = system === 'windows' ? /^[\/-]./ : /^-./;
