@@ -1,0 +1,342 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-14", "title": "Unit 14.0 Supporting Windows", "reviewed": false },
+  "flashcards": [
+    {
+      "id": "c2-u14-f001",
+      "term": "ipconfig",
+      "definition": "The Windows command that shows each adapter's address, subnet mask, and default gateway. Its switches can renew a DHCP lease or clear stored DNS records.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.1"],
+      "reference": { "source": "certmaster", "section": "14.1.1", "title": "Troubleshoot IP Configuration" }
+    },
+    {
+      "id": "c2-u14-f002",
+      "term": "hostname",
+      "definition": "The command that shows what a PC is called on the network, and nothing else.",
+      "objectives": ["1.5", "1.5.e"],
+      "units": ["14.1.1"],
+      "reference": { "source": "certmaster", "section": "14.1.1", "title": "Troubleshoot IP Configuration" }
+    },
+    {
+      "id": "c2-u14-f003",
+      "term": "ping",
+      "definition": "The command that tests whether one host can reach another. It sends a few packets and times each reply.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.3"],
+      "reference": { "source": "certmaster", "section": "14.1.3", "title": "Troubleshoot Local Network Connectivity" }
+    },
+    {
+      "id": "c2-u14-f004",
+      "term": "tracert",
+      "definition": "The Windows command that lists each hop a packet passes through to another host, and how long each one takes to answer. It does not measure packet loss.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.5"],
+      "reference": { "source": "certmaster", "section": "14.1.5", "title": "Troubleshoot Remote Network Connectivity" }
+    },
+    {
+      "id": "c2-u14-f005",
+      "term": "pathping",
+      "definition": "The Windows command that finds every hop to a host, then tests each one many times to show its delay and its packet loss.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.5"],
+      "reference": { "source": "certmaster", "section": "14.1.5", "title": "Troubleshoot Remote Network Connectivity" }
+    },
+    {
+      "id": "c2-u14-f006",
+      "term": "nslookup",
+      "definition": "The Windows command that asks a DNS server for a host's address or other records, to check whether the server answers correctly.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.6"],
+      "reference": { "source": "certmaster", "section": "14.1.6", "title": "Troubleshoot Name Resolution" }
+    },
+    {
+      "id": "c2-u14-f007",
+      "term": "netstat",
+      "definition": "The command that lists a computer's open ports and its connections to other hosts. Its switches can show which program opened each port.",
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.7"],
+      "reference": { "source": "certmaster", "section": "14.1.7", "title": "Troubleshoot Network Ports" }
+    },
+    {
+      "id": "c2-u14-f008",
+      "term": "RDP (Remote Desktop Protocol)",
+      "definition": "Microsoft's way to sign in to another Windows PC over the network and use it as if you were sitting there. The session is always encrypted.",
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.1"],
+      "reference": { "source": "certmaster", "section": "14.2.1", "title": "Remote Desktop Tools" }
+    },
+    {
+      "id": "c2-u14-f009",
+      "term": "Virtual network computer (VNC, Virtual Network Computing)",
+      "definition": "The protocol behind macOS Screen Sharing and other programs that show and control a distant screen. Not every version encrypts the session.",
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.1"],
+      "reference": { "source": "certmaster", "section": "14.2.1", "title": "Remote Desktop Tools" }
+    },
+    {
+      "id": "c2-u14-f010",
+      "term": "Windows Remote Management (WinRM)",
+      "definition": "Microsoft's built-in way to run commands on other PCs and servers from far away. It uses HTTP or HTTPS and can also forward logs.",
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.5"],
+      "reference": { "source": "certmaster", "section": "14.2.5", "title": "WinRM" }
+    },
+    {
+      "id": "c2-u14-f011",
+      "term": "Secure Shell (SSH)",
+      "definition": "The encrypted way to type commands on a distant computer, such as a server, instead of seeing its desktop.",
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.6"],
+      "reference": { "source": "certmaster", "section": "14.2.6", "title": "Secure Shell" }
+    },
+    {
+      "id": "c2-u14-f012",
+      "term": "Remote monitoring and management (RMM)",
+      "definition": "The software that an outside IT company uses to watch and support all its clients' computers, and to record the work it bills them for.",
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.7"],
+      "reference": { "source": "certmaster", "section": "14.2.7", "title": "Desktop Management and Remote Monitoring Tools" }
+    },
+    {
+      "id": "c2-u14-f013",
+      "term": "Desktop management software",
+      "definition": "A suite that one organization runs on all its own PCs to push updates, keep an inventory, and control which devices may connect.",
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.7"],
+      "reference": { "source": "certmaster", "section": "14.2.7", "title": "Desktop Management and Remote Monitoring Tools" }
+    },
+    {
+      "id": "c2-u14-f014",
+      "term": "Simple Protocol for Independent Computing Environments (SPICE)",
+      "definition": "A remote display system for seeing and using virtual machines from far away. Its TLS mode encrypts the traffic.",
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.8"],
+      "reference": { "source": "certmaster", "section": "14.2.8", "title": "Simple Protocol for Independent Computing Environments (SPICE)" }
+    },
+    {
+      "id": "c2-u14-f015",
+      "term": "Screen-sharing software",
+      "definition": "A third-party tool that lets a technician see and control a user's PC over HTTPS after the user gives a code.",
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.9"],
+      "reference": { "source": "certmaster", "section": "14.2.9", "title": "Other Remote Access Tools" }
+    },
+    {
+      "id": "c2-u14-f016",
+      "term": "File transfer software",
+      "definition": "Tools that send photos or documents straight to a device close by, with no shared folder to set up.",
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.9"],
+      "reference": { "source": "certmaster", "section": "14.2.9", "title": "Other Remote Access Tools" }
+    },
+    {
+      "id": "c2-u14-f017",
+      "term": "System Information (msinfo32.exe)",
+      "definition": "The Windows tool that puts a PC's hardware, driver locations, and firmware and OS versions in one full report.",
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["14.3.1"],
+      "reference": { "source": "certmaster", "section": "14.3.1", "title": "System Information" }
+    },
+    {
+      "id": "c2-u14-f018",
+      "term": "Event Viewer (eventvwr.msc)",
+      "definition": "The console for reading Windows logs, such as System, Application, and Security, and the errors and warnings in them.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["14.3.2"],
+      "reference": { "source": "certmaster", "section": "14.3.2", "title": "Event Viewer" }
+    },
+    {
+      "id": "c2-u14-f019",
+      "term": "Task Manager",
+      "definition": "The Windows tool with tabs for running programs, how busy the PC is, who is signed in, startup programs, and services. It can end a frozen program.",
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["14.3.3"],
+      "reference": { "source": "certmaster", "section": "14.3.3", "title": "Task Manager Process Monitoring" }
+    },
+    {
+      "id": "c2-u14-f020",
+      "term": "Processes (Task Manager)",
+      "definition": "The tab that lists running apps and background programs with the CPU, memory, disk, and network each one uses, and can end one.",
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["14.3.3"],
+      "reference": { "source": "certmaster", "section": "14.3.3", "title": "Task Manager Process Monitoring" }
+    },
+    {
+      "id": "c2-u14-f021",
+      "term": "Performance (Task Manager)",
+      "definition": "The tab with live graphs of how busy a PC's CPU, memory, disks, network, and GPU are.",
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["14.3.4"],
+      "reference": { "source": "certmaster", "section": "14.3.4", "title": "Task Manager Performance Monitoring" }
+    },
+    {
+      "id": "c2-u14-f022",
+      "term": "Users (Task Manager)",
+      "definition": "The tab that lists everyone signed in to the PC and what each person is running. It can send a message or sign someone out.",
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["14.3.8"],
+      "reference": { "source": "certmaster", "section": "14.3.8", "title": "Task Manager User Monitoring" }
+    },
+    {
+      "id": "c2-u14-f023",
+      "term": "Startup (Task Manager)",
+      "definition": "The tab that lists the programs that open by themselves when Windows loads and how much each one slows it. It can turn them off.",
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["14.3.9"],
+      "reference": { "source": "certmaster", "section": "14.3.9", "title": "Startup Processes and Services Console" }
+    },
+    {
+      "id": "c2-u14-f024",
+      "term": "Services (Task Manager)",
+      "definition": "The tab that lists background programs, such as those for sign-in and file indexing, and shows which are running or stopped.",
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["14.3.9"],
+      "reference": { "source": "certmaster", "section": "14.3.9", "title": "Startup Processes and Services Console" }
+    },
+    {
+      "id": "c2-u14-f025",
+      "term": "Resource Monitor (resmon.exe)",
+      "definition": "The tool that shows more live detail than Task Manager, such as how often each program has to read memory from the disk (hard page faults).",
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["14.3.11"],
+      "reference": { "source": "certmaster", "section": "14.3.11", "title": "Resource Monitor and Performance Monitor" }
+    },
+    {
+      "id": "c2-u14-f026",
+      "term": "Performance Monitor (perfmon.msc)",
+      "definition": "The console that charts CPU, memory, disk, and network use live and logs it over days or weeks, to set a baseline and find a bottleneck.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["14.3.11"],
+      "reference": { "source": "certmaster", "section": "14.3.11", "title": "Resource Monitor and Performance Monitor" }
+    },
+    {
+      "id": "c2-u14-f027",
+      "term": "System Configuration (msconfig.exe)",
+      "definition": "The tool for testing how Windows starts: it can load only basic drivers and services, turn on Safe Mode, or change the default OS.",
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["14.3.13"],
+      "reference": { "source": "certmaster", "section": "14.3.13", "title": "System Configuration Utility" }
+    },
+    {
+      "id": "c2-u14-f028",
+      "term": "Blue screen of death (BSOD)",
+      "definition": "A STOP error that halts Windows and shows a code. The usual cause is faulty hardware or a bad driver, which you can roll back.",
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["14.4.12"],
+      "reference": { "source": "certmaster", "section": "14.4.12", "title": "Troubleshoot System Fault Issues" }
+    },
+    {
+      "id": "c2-u14-f029",
+      "term": "Degraded performance",
+      "definition": "A PC that has become slow. Check Task Manager for a CPU, memory, or disk near 100 percent, and for the program that is using it.",
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["14.4.11"],
+      "reference": { "source": "certmaster", "section": "14.4.11", "title": "Troubleshoot Performance Issues" }
+    },
+    {
+      "id": "c2-u14-f030",
+      "term": "Boot issues",
+      "definition": "Problems that keep a PC from starting Windows: no startup disk is found, the drives are tried in the wrong order, or the display stays black.",
+      "objectives": ["3.1", "3.1.c"],
+      "units": ["14.4.8"],
+      "reference": { "source": "certmaster", "section": "14.4.8", "title": "Troubleshoot Boot Issues" }
+    },
+    {
+      "id": "c2-u14-f031",
+      "term": "Frequent shutdowns",
+      "definition": "A PC that keeps turning itself off with no error message, often because it is too hot or has a power problem.",
+      "objectives": ["3.1", "3.1.d"],
+      "units": ["14.4.12"],
+      "reference": { "source": "certmaster", "section": "14.4.12", "title": "Troubleshoot System Fault Issues" }
+    },
+    {
+      "id": "c2-u14-f032",
+      "term": "Services not starting",
+      "definition": "While Windows loads, a message says that background programs failed. Event Viewer names them; check the account each one runs under and what it depends on.",
+      "objectives": ["3.1", "3.1.e"],
+      "units": ["14.4.13"],
+      "reference": { "source": "certmaster", "section": "14.4.13", "title": "Troubleshoot Application and Service Fault Issues" }
+    },
+    {
+      "id": "c2-u14-f033",
+      "term": "Applications crashing",
+      "definition": "A program that keeps closing or freezing. Save what you can, end it in Task Manager, and then try an update or a reinstall.",
+      "objectives": ["3.1", "3.1.f"],
+      "units": ["14.4.13"],
+      "reference": { "source": "certmaster", "section": "14.4.13", "title": "Troubleshoot Application and Service Fault Issues" }
+    },
+    {
+      "id": "c2-u14-f034",
+      "term": "Low memory warnings",
+      "definition": "The message that Windows is running out of RAM. Close programs, look for one that keeps taking more and more (a leak), or add RAM.",
+      "objectives": ["3.1", "3.1.g"],
+      "units": ["14.4.11"],
+      "reference": { "source": "certmaster", "section": "14.4.11", "title": "Troubleshoot Performance Issues" }
+    },
+    {
+      "id": "c2-u14-f035",
+      "term": "USB controller resource warnings",
+      "definition": "The message that too many devices share the one chip that runs their ports, often through a hub. Unplug some, or move the hub to a slower port.",
+      "objectives": ["3.1", "3.1.h"],
+      "units": ["14.4.12"],
+      "reference": { "source": "certmaster", "section": "14.4.12", "title": "Troubleshoot System Fault Issues" }
+    },
+    {
+      "id": "c2-u14-f036",
+      "term": "System instability",
+      "definition": "A PC that freezes or restarts at random with no error message. A hardware test can show whether bad RAM is the cause.",
+      "objectives": ["3.1", "3.1.i"],
+      "units": ["14.4.12"],
+      "reference": { "source": "certmaster", "section": "14.4.12", "title": "Troubleshoot System Fault Issues" }
+    },
+    {
+      "id": "c2-u14-f037",
+      "term": "No OS found",
+      "definition": "The message when a PC has a drive to start from but cannot tell where Windows is on it. The drive may be failing, or its boot records may be damaged.",
+      "objectives": ["3.1", "3.1.j"],
+      "units": ["14.4.8"],
+      "reference": { "source": "certmaster", "section": "14.4.8", "title": "Troubleshoot Boot Issues" }
+    },
+    {
+      "id": "c2-u14-f038",
+      "term": "Slow profile load",
+      "definition": "The desktop takes far too long to appear after sign-in. One account's settings file may be corrupt: copy the other files to a new account.",
+      "objectives": ["3.1", "3.1.k"],
+      "units": ["14.4.10"],
+      "reference": { "source": "certmaster", "section": "14.4.10", "title": "Troubleshoot Profile Issues" }
+    },
+    {
+      "id": "c2-u14-f039",
+      "term": "Time drift",
+      "definition": "A PC's clock no longer matches the server's, so sign-in and backups can fail. Have every PC set its clock from the servers.",
+      "objectives": ["3.1", "3.1.l"],
+      "units": ["14.4.13"],
+      "reference": { "source": "certmaster", "section": "14.4.13", "title": "Troubleshoot Application and Service Fault Issues" }
+    },
+    {
+      "id": "c2-u14-f040",
+      "term": "Safe Mode",
+      "definition": "The way to start Windows with only basic drivers and services, to find an added driver or program that causes trouble or to scan for malware.",
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["14.4.2"],
+      "reference": { "source": "certmaster", "section": "14.4.2", "title": "Boot Recovery Tools" }
+    },
+    {
+      "id": "c2-u14-f041",
+      "term": "Startup Repair",
+      "definition": "The recovery option that tries to fix damaged boot files by itself when Windows will not load.",
+      "objectives": ["3.1", "3.1.c"],
+      "units": ["14.4.2"],
+      "reference": { "source": "certmaster", "section": "14.4.2", "title": "Boot Recovery Tools" }
+    },
+    {
+      "id": "c2-u14-f042",
+      "term": "System Restore",
+      "definition": "The tool that takes Windows settings, drivers, and programs back to a saved earlier point. It does not change personal files.",
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["14.4.4"],
+      "reference": { "source": "certmaster", "section": "14.4.4", "title": "System Restore" }
+    }
+  ]
+}

@@ -1,0 +1,3090 @@
+{
+  "$schema": "../../../schemas/question-pack.schema.json",
+  "pack": { "id": "unit-14", "title": "Unit 14.0 Supporting Windows", "reviewed": false },
+  "questions": [
+    {
+      "id": "c2-u14-q001",
+      "stem": "A technician wants to find out whether an office PC can reach its router but does not know the router's IP address. Which of the following commands, run on the PC, will show that address?",
+      "choices": [
+        { "id": "a", "text": "hostname" },
+        { "id": "b", "text": "ipconfig" },
+        { "id": "c", "text": "netstat" },
+        { "id": "d", "text": "whoami" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.1",
+        "title": "Troubleshoot IP Configuration",
+        "quote": "",
+        "find": "mask, and default gateway (router)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 232" }
+    },
+    {
+      "id": "c2-u14-q002",
+      "stem": "A technician needs a PC's MAC address for the network team but gets only the output shown. Which of the following should the technician have typed?",
+      "exhibit": { "type": "text", "text": "C:\\> ipconfig\nIPv4:    10.8.0.41\nMask:    255.255.255.0\nGateway: 10.8.0.1" },
+      "choices": [
+        { "id": "a", "text": "ipconfig /all" },
+        { "id": "b", "text": "ipconfig /renew" },
+        { "id": "c", "text": "ipconfig /release" },
+        { "id": "d", "text": "ipconfig /displaydns" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.1",
+        "title": "Troubleshoot IP Configuration",
+        "quote": "",
+        "find": "DHCP and DNS servers, MAC address"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 236" }
+    },
+    {
+      "id": "c2-u14-q003",
+      "stem": "Windows reports no Internet access on a PC, although the PC has a valid IP address and opens files on the office's server. Which of the following can a technician rule out as the cause?",
+      "choices": [
+        { "id": "a", "text": "A problem with the office's router" },
+        { "id": "b", "text": "A problem with the DNS server" },
+        { "id": "c", "text": "A problem with the PC's network cable" },
+        { "id": "d", "text": "A problem with the Internet provider" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.1",
+        "title": "Troubleshoot IP Configuration",
+        "quote": "",
+        "find": "problem with the router, with DNS"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 235" }
+    },
+    {
+      "id": "c2-u14-q004",
+      "stem": "After a power outage, every PC in a library is back on but has an IP address that starts with 169.254. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The DNS server is still off" },
+        { "id": "b", "text": "The file server is still off" },
+        { "id": "c", "text": "The print server is still off" },
+        { "id": "d", "text": "The DHCP server is still off" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.1",
+        "title": "Troubleshoot IP Configuration",
+        "quote": "",
+        "find": "address automatically, but no DHCP server"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q1" }
+    },
+    {
+      "id": "c2-u14-q005",
+      "stem": "A technician runs ipconfig /release on a laptop that got its IP address from a DHCP server. Which of the following describes the laptop right after that?",
+      "choices": [
+        { "id": "a", "text": "It has a different IP address" },
+        { "id": "b", "text": "It has no IP address" },
+        { "id": "c", "text": "It has an empty DNS cache" },
+        { "id": "d", "text": "It has a longer lease on its IP address" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.1",
+        "title": "Troubleshoot IP Configuration",
+        "quote": "",
+        "find": "Release the IP address obtained from"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q2" }
+    },
+    {
+      "id": "c2-u14-q006",
+      "stem": "A DHCP server was giving PCs the wrong default gateway, and a technician corrected the server this morning. Which of the following commands should be run on a PC that still has the wrong gateway?",
+      "choices": [
+        { "id": "a", "text": "ipconfig /all" },
+        { "id": "b", "text": "ipconfig /flushdns" },
+        { "id": "c", "text": "ipconfig /renew" },
+        { "id": "d", "text": "ipconfig /displaydns" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.1",
+        "title": "Troubleshoot IP Configuration",
+        "quote": "",
+        "find": "force a DHCP client to renew"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 238" }
+    },
+    {
+      "id": "c2-u14-q007",
+      "stem": "On a user's PC, a technician runs ipconfig /displaydns, which prints names and addresses like the ones shown. Which of the following is the technician looking at?",
+      "exhibit": { "type": "text", "text": "news.example\n  203.0.113.9\nmaps.example\n  198.51.100.4\ngames.example\n  203.0.113.77" },
+      "choices": [
+        { "id": "a", "text": "Sites that the PC has looked up recently" },
+        { "id": "b", "text": "Sites that the PC is connected to now" },
+        { "id": "c", "text": "Servers that give the PC its settings" },
+        { "id": "d", "text": "Routers between the PC and the Internet" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.1",
+        "title": "Troubleshoot IP Configuration",
+        "quote": "",
+        "find": "host and domain names that have"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q7" }
+    },
+    {
+      "id": "c2-u14-q008",
+      "stem": "A store moved its order page to a new server last night, but one PC still opens the page on the old server. Which of the following commands would BEST fix this?",
+      "choices": [
+        { "id": "a", "text": "ipconfig /displaydns" },
+        { "id": "b", "text": "ipconfig /release" },
+        { "id": "c", "text": "ipconfig /renew" },
+        { "id": "d", "text": "ipconfig /flushdns" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.1",
+        "title": "Troubleshoot IP Configuration",
+        "quote": "",
+        "find": "To clear the DNS resolver cache"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 241" }
+    },
+    {
+      "id": "c2-u14-q009",
+      "stem": "A technician shares a folder on a PC, and the other PCs must use the first PC's name to open it. Which of the following commands shows that name and nothing else?",
+      "choices": [
+        { "id": "a", "text": "whoami" },
+        { "id": "b", "text": "ipconfig /all" },
+        { "id": "c", "text": "hostname" },
+        { "id": "d", "text": "netstat -a" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.e"],
+      "units": ["14.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.1",
+        "title": "Troubleshoot IP Configuration",
+        "quote": "",
+        "find": "command returns the name configured on"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 287" }
+    },
+    {
+      "id": "c2-u14-q010",
+      "stem": "A drawing program cannot send jobs to a network printer, and a technician wants to know whether the program or the network is at fault. Which of the following would BEST show this?",
+      "choices": [
+        { "id": "a", "text": "Pinging the printer's IP address" },
+        { "id": "b", "text": "Pinging the PC's loopback address" },
+        { "id": "c", "text": "Sending the same job to the printer again" },
+        { "id": "d", "text": "Looking up the printer's name with nslookup" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.3",
+        "title": "Troubleshoot Local Network Connectivity",
+        "quote": "",
+        "find": "command-line diagnostic tool used to test"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q11" }
+    },
+    {
+      "id": "c2-u14-q011",
+      "stem": "A PC cannot reach anything on its network, and a technician starts to test it with ping. Which of the following results would show that the fault is in the PC's own TCP/IP software?",
+      "choices": [
+        { "id": "a", "text": "No reply from the default gateway" },
+        { "id": "b", "text": "No reply from 127.0.0.1" },
+        { "id": "c", "text": "No reply from the office's server" },
+        { "id": "d", "text": "No reply from a public website" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.3",
+        "title": "Troubleshoot Local Network Connectivity",
+        "quote": "",
+        "find": "verify TCP/IP is installed and loaded"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 247" }
+    },
+    {
+      "id": "c2-u14-q012",
+      "stem": "A PC cannot open a website, but it gets replies when it pings 127.0.0.1 and its own IP address. Which of the following should a technician ping NEXT?",
+      "choices": [
+        { "id": "a", "text": "The website's server" },
+        { "id": "b", "text": "The Internet provider's DNS server" },
+        { "id": "c", "text": "A server at another company" },
+        { "id": "d", "text": "The PC's default gateway" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.3",
+        "title": "Troubleshoot Local Network Connectivity",
+        "quote": "",
+        "find": "default gateway to verify it is"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 249" }
+    },
+    {
+      "id": "c2-u14-q013",
+      "stem": "A student's online game is slow to react to every move, so a technician pings the student's router and then the game's server. Based on the results shown, which of the following is the problem?",
+      "exhibit": { "type": "text", "text": "Router (192.168.0.1)\n  time=1ms\n  time=1ms\n  time=2ms\n  time=1ms\n  Lost = 0\nServer (203.0.113.50)\n  time=412ms\n  time=398ms\n  time=405ms\n  time=421ms\n  Lost = 0" },
+      "choices": [
+        { "id": "a", "text": "High latency between the PC and the router" },
+        { "id": "b", "text": "Packet loss between the PC and the router" },
+        { "id": "c", "text": "High latency on the path past the router" },
+        { "id": "d", "text": "Packet loss on the path past the router" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.3",
+        "title": "Troubleshoot Local Network Connectivity",
+        "quote": "",
+        "find": "(ms) measures of round-trip time (RTT)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q3" }
+    },
+    {
+      "id": "c2-u14-q014",
+      "stem": "A PC's connection drops for a moment whenever its network cable is bumped. Which of the following commands lets a technician watch the replies for several minutes while moving the cable?",
+      "choices": [
+        { "id": "a", "text": "ping -t 10.4.0.1" },
+        { "id": "b", "text": "ping -4 10.4.0.1" },
+        { "id": "c", "text": "ping 10.4.0.1" },
+        { "id": "d", "text": "tracert 10.4.0.1" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.3",
+        "title": "Troubleshoot Local Network Connectivity",
+        "quote": "",
+        "find": "with an unlimited number of packets"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q14" }
+    },
+    {
+      "id": "c2-u14-q015",
+      "stem": "A technician pings a customer's web server and gets the result shown. Which of the following would BEST show whether the server is really down?",
+      "exhibit": { "type": "text", "text": "ping 203.0.113.25\nRequest timed out.\nRequest timed out.\nRequest timed out.\nRequest timed out." },
+      "choices": [
+        { "id": "a", "text": "Pinging the server again with the -t switch" },
+        { "id": "b", "text": "Opening the server's website in a browser" },
+        { "id": "c", "text": "Pinging the default gateway from the same PC" },
+        { "id": "d", "text": "Looking up the server's name with nslookup" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.3",
+        "title": "Troubleshoot Local Network Connectivity",
+        "quote": "",
+        "find": "host is down or configured not"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q12" }
+    },
+    {
+      "id": "c2-u14-q016",
+      "stem": "A PC cannot reach a server in another building, and a technician pings the server with the result shown. Which of the following is the MOST likely cause?",
+      "exhibit": { "type": "text", "text": "PC      10.2.0.55\nRouter  10.2.0.1\nServer  10.9.0.4\n\nping 10.9.0.4\nReply from 10.2.0.1:\nDestination net\nunreachable." },
+      "choices": [
+        { "id": "a", "text": "The server is turned off" },
+        { "id": "b", "text": "The server is set to ignore pings" },
+        { "id": "c", "text": "The PC is using the wrong default gateway" },
+        { "id": "d", "text": "The router has no path to the server" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.3",
+        "title": "Troubleshoot Local Network Connectivity",
+        "quote": "",
+        "find": "forwarding information for that IP address"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q4" }
+    },
+    {
+      "id": "c2-u14-q017",
+      "stem": "A bakery's website opens for customers in town but not for its owner, who is traveling overseas. Which of the following commands, run on the owner's laptop, would BEST show where on the way the connection stops?",
+      "choices": [
+        { "id": "a", "text": "ping" },
+        { "id": "b", "text": "tracert" },
+        { "id": "c", "text": "ipconfig" },
+        { "id": "d", "text": "netstat" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.5",
+        "title": "Troubleshoot Remote Network Connectivity",
+        "quote": "",
+        "find": "but it will return every router"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 270" }
+    },
+    {
+      "id": "c2-u14-q018",
+      "stem": "A shop's cash register has lost contact with the bank, so a technician runs tracert to the bank's server, as shown. Where does the connection MOST likely stop?",
+      "exhibit": { "type": "text", "text": "1  1 ms  10.6.0.1\n2  * Request timed out\n3  14 ms 198.51.100.9\n4  19 ms 198.51.100.7\n5  * Request timed out\n6  * Request timed out\n7  * Request timed out" },
+      "choices": [
+        { "id": "a", "text": "Between hops 1 and 2" },
+        { "id": "b", "text": "Between hops 2 and 3" },
+        { "id": "c", "text": "Between hops 4 and 5" },
+        { "id": "d", "text": "Between hops 6 and 7" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.5",
+        "title": "Troubleshoot Remote Network Connectivity",
+        "quote": "",
+        "find": "asterisk is shown against the probe"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q10" }
+    },
+    {
+      "id": "c2-u14-q019",
+      "stem": "Video calls between two offices keep breaking up, and a technician wants to compare the packet loss at each router on the way. Which of the following commands should the technician use?",
+      "choices": [
+        { "id": "a", "text": "nslookup" },
+        { "id": "b", "text": "ping" },
+        { "id": "c", "text": "tracert" },
+        { "id": "d", "text": "pathping" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.5",
+        "title": "Troubleshoot Remote Network Connectivity",
+        "quote": "",
+        "find": "also shows packet loss at each"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 271" }
+    },
+    {
+      "id": "c2-u14-q020",
+      "stem": "A company adds its new photo server to its DNS server as photos.shop.example. Before anyone uses the name, which of the following commands would show whether the DNS server gives out the right IP address for it?",
+      "choices": [
+        { "id": "a", "text": "nslookup" },
+        { "id": "b", "text": "netstat" },
+        { "id": "c", "text": "hostname" },
+        { "id": "d", "text": "ipconfig /displaydns" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.6",
+        "title": "Troubleshoot Name Resolution",
+        "quote": "",
+        "find": "you can troubleshoot DNS with the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q5" }
+    },
+    {
+      "id": "c2-u14-q021",
+      "stem": "Nobody at a company can open a new ticket website, and a technician uses nslookup to ask two DNS servers for its address, as shown. Which of the following is the MOST likely cause?",
+      "exhibit": { "type": "text", "text": "nslookup tix.example\n\nAsked 10.3.0.5 (ours)\n  Non-existent domain\n\nAsked 8.8.8.8 (public)\n  203.0.113.40" },
+      "choices": [
+        { "id": "a", "text": "The website's server is turned off" },
+        { "id": "b", "text": "The public DNS server has the wrong address" },
+        { "id": "c", "text": "The company's DNS server is set up wrong" },
+        { "id": "d", "text": "The company's Internet connection is down" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.6",
+        "title": "Troubleshoot Name Resolution",
+        "quote": "",
+        "find": "you can compare the results to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 264" }
+    },
+    {
+      "id": "c2-u14-q022",
+      "stem": "Email sent to a company from outside keeps coming back, and a technician wants to see which mail server DNS lists for the company's domain, corner.example. Which of the following commands should the technician run?",
+      "choices": [
+        { "id": "a", "text": "nslookup corner.example" },
+        { "id": "b", "text": "nslookup -type=mx corner.example" },
+        { "id": "c", "text": "nslookup corner.example 8.8.8.8" },
+        { "id": "d", "text": "tracert corner.example" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.6",
+        "title": "Troubleshoot Name Resolution",
+        "quote": "",
+        "find": "nslookup -type=mx comptia.org 8.8.8.8"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 261" }
+    },
+    {
+      "id": "c2-u14-q023",
+      "stem": "Customers in many towns cannot open a salon's online booking page, so a technician runs tracert to the page's server, as shown. Which of the following is MOST likely at fault?",
+      "exhibit": { "type": "text", "text": "tracert book.example\n1   1 ms 10.4.0.1\n2   9 ms 198.51.100.3\n3  12 ms 198.51.100.9\n4  16 ms 203.0.113.1\n5  17 ms book.example\nTrace complete." },
+      "choices": [
+        { "id": "a", "text": "The technician's router" },
+        { "id": "b", "text": "The Internet provider's network" },
+        { "id": "c", "text": "The server's network connection" },
+        { "id": "d", "text": "The website software on the server" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.6",
+        "title": "Troubleshoot Name Resolution",
+        "quote": "",
+        "find": "contacted, but not a specific service"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C28" }
+    },
+    {
+      "id": "c2-u14-q024",
+      "stem": "Before turning off an old file server, a technician runs netstat on it. Which of the following will the technician see in the output?",
+      "choices": [
+        { "id": "a", "text": "The PCs that are connected to it now" },
+        { "id": "b", "text": "The PCs that used it last month" },
+        { "id": "c", "text": "The files that people have open on it" },
+        { "id": "d", "text": "The routers on the path that leads to it" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.7",
+        "title": "Troubleshoot Network Ports",
+        "quote": "",
+        "find": "whether other clients are connecting to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 254" }
+    },
+    {
+      "id": "c2-u14-q025",
+      "stem": "PCs can open a server's shared folders but cannot connect to its label-printing program, which uses port 5200. Based on the server's output shown, which of the following is the MOST likely cause?",
+      "exhibit": { "type": "text", "text": "netstat -a\n\nPORT   STATE\n80     LISTENING\n445    LISTENING\n3389   LISTENING" },
+      "choices": [
+        { "id": "a", "text": "The program is blocked by a firewall" },
+        { "id": "b", "text": "The program has too many users" },
+        { "id": "c", "text": "The program is not running" },
+        { "id": "d", "text": "The program has the wrong DNS server" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.7",
+        "title": "Troubleshoot Network Ports",
+        "quote": "",
+        "find": "a listening port is waiting for"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 257" }
+    },
+    {
+      "id": "c2-u14-q026",
+      "stem": "The output of netstat shows that a front desk PC is connected to an address that nobody knows. Which of the following commands would name the program that opened the connection?",
+      "choices": [
+        { "id": "a", "text": "netstat -a" },
+        { "id": "b", "text": "netstat -n" },
+        { "id": "c", "text": "netstat -e" },
+        { "id": "d", "text": "netstat -b" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.7",
+        "title": "Troubleshoot Network Ports",
+        "quote": "",
+        "find": "shows the process that has opened"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q8" }
+    },
+    {
+      "id": "c2-u14-q027",
+      "stem": "A technician must list the port numbers that a PC's connections use, but netstat prints only names, as shown. Which of the following switches should the technician add?",
+      "exhibit": { "type": "text", "text": "FOREIGN ADDRESS\nmail.example:imap\nnews.example:https\nfiles.example:http" },
+      "choices": [
+        { "id": "a", "text": "-n" },
+        { "id": "b", "text": "-a" },
+        { "id": "c", "text": "-o" },
+        { "id": "d", "text": "-s" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.b"],
+      "units": ["14.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.1.7",
+        "title": "Troubleshoot Network Ports",
+        "quote": "",
+        "find": "ports and addresses in numerical format"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 259" }
+    },
+    {
+      "id": "c2-u14-q028",
+      "stem": "An engineer's design program is installed only on a Windows PC at the office. Which of the following would let the engineer see and use the program on that PC from home?",
+      "choices": [
+        { "id": "a", "text": "Secure Shell (SSH)" },
+        { "id": "b", "text": "File transfer software" },
+        { "id": "c", "text": "Remote Desktop Protocol (RDP)" },
+        { "id": "d", "text": "Virtual private network (VPN)" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.1",
+        "title": "Remote Desktop Tools",
+        "quote": "",
+        "find": "user to work at the desktop"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q24" }
+    },
+    {
+      "id": "c2-u14-q029",
+      "stem": "A technician looks after the PCs of a chain of gyms and does most of the work through Remote Desktop. Which of the following calls will MOST likely need a visit?",
+      "choices": [
+        { "id": "a", "text": "A PC uses the wrong default printer" },
+        { "id": "b", "text": "A PC stops before Windows loads" },
+        { "id": "c", "text": "A PC has a program that must be removed" },
+        { "id": "d", "text": "A PC shows the wrong time zone" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.1",
+        "title": "Remote Desktop Tools",
+        "quote": "",
+        "find": "runs a graphical terminal server to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1919" }
+    },
+    {
+      "id": "c2-u14-q030",
+      "stem": "To fix a PC in a warehouse, a technician at the help desk opens Remote Desktop Connection (mstsc.exe). Which of the following must the technician enter to reach the PC?",
+      "choices": [
+        { "id": "a", "text": "The PIN code shown on the PC" },
+        { "id": "b", "text": "The passcode of an invitation file" },
+        { "id": "c", "text": "The name or IP address of the PC" },
+        { "id": "d", "text": "The fingerprint of the PC's host key" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.1",
+        "title": "Remote Desktop Tools",
+        "quote": "",
+        "find": "Enter the server's IP address or"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1917" }
+    },
+    {
+      "id": "c2-u14-q031",
+      "stem": "To teach a user how to sort a list in a spreadsheet, a technician connects to the user's Windows PC with Remote Desktop. Which of the following will the user MOST likely see on the PC during the lesson?",
+      "choices": [
+        { "id": "a", "text": "The spreadsheet as the technician sorts it" },
+        { "id": "b", "text": "A PIN code to read to the technician" },
+        { "id": "c", "text": "A chat window next to the spreadsheet" },
+        { "id": "d", "text": "A locked screen until the session ends" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.1",
+        "title": "Remote Desktop Tools",
+        "quote": "",
+        "find": "an RDP session will lock the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q25" }
+    },
+    {
+      "id": "c2-u14-q032",
+      "stem": "A technician has Remote Desktop Connection (mstsc.exe), a Secure Shell (SSH) client, and a VNC client. For which of the following jobs is the VNC client the BEST choice?",
+      "choices": [
+        { "id": "a", "text": "Restarting a Linux server that has no desktop" },
+        { "id": "b", "text": "Adding a printer on a Windows PC in the lobby" },
+        { "id": "c", "text": "Typing commands on a network switch" },
+        { "id": "d", "text": "Changing a photo program's settings on a Mac" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.1",
+        "title": "Remote Desktop Tools",
+        "quote": "",
+        "find": "You can use any VNC client"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q22" }
+    },
+    {
+      "id": "c2-u14-q033",
+      "stem": "From a Mac at home, a technician can reach a Mac at the office with Screen Sharing, which comes with macOS, or with a free VNC program. Which of the following is the BEST reason to choose Screen Sharing?",
+      "choices": [
+        { "id": "a", "text": "It works over TCP port 5900" },
+        { "id": "b", "text": "It shows the whole desktop" },
+        { "id": "c", "text": "It encrypts every session" },
+        { "id": "d", "text": "It works across the Internet" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.9", "4.9.b"],
+      "units": ["14.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.1",
+        "title": "Remote Desktop Tools",
+        "quote": "",
+        "find": "macOS Screen Sharing is encrypted"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q19" }
+    },
+    {
+      "id": "c2-u14-q034",
+      "stem": "A writer plans to use Remote Desktop on a home laptop to control an office PC, and both computers still have their default settings. Where must Remote Desktop be turned on before this will work?",
+      "choices": [
+        { "id": "a", "text": "On the home laptop only" },
+        { "id": "b", "text": "On the office PC only" },
+        { "id": "c", "text": "On both computers" },
+        { "id": "d", "text": "On neither computer" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.2",
+        "title": "RDP Server and Security Settings",
+        "quote": "",
+        "find": "Remote Desktop server is not enabled"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1908" }
+    },
+    {
+      "id": "c2-u14-q035",
+      "stem": "A scan from the Internet finds that TCP port 3389 is open on a company's firewall. Which of the following does the open port let people on the Internet try to do?",
+      "choices": [
+        { "id": "a", "text": "Open a command line on a network switch" },
+        { "id": "b", "text": "View the desktop of a Mac" },
+        { "id": "c", "text": "Open the company's secure website" },
+        { "id": "d", "text": "Sign in to the desktop of a Windows PC" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.2",
+        "title": "RDP Server and Security Settings",
+        "quote": "",
+        "find": "server runs on TCP port 3389"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q21" }
+    },
+    {
+      "id": "c2-u14-q036",
+      "stem": "A technician turns on Remote Desktop on a PC and adds one account to its Select users list, as shown. Which of the accounts can now connect to the PC with Remote Desktop?",
+      "exhibit": { "type": "text", "text": "ACCOUNTS ON THE PC\nAna   Users\nBen   Guests\nCho   Administrators\nDev   Users\nEve   Users\n\nSELECT USERS LIST\nDev" },
+      "choices": [
+        { "id": "a", "text": "Ana" },
+        { "id": "b", "text": "Ben" },
+        { "id": "c", "text": "Cho" },
+        { "id": "d", "text": "Dev" },
+        { "id": "e", "text": "Eve" }
+      ],
+      "answer": ["c", "d"],
+      "objectives": ["4.9", "4.9.b"],
+      "units": ["14.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.2",
+        "title": "RDP Server and Security Settings",
+        "quote": "",
+        "find": "administrators' group are allowed to connect"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1914" }
+    },
+    {
+      "id": "c2-u14-q037",
+      "stem": "An attacker opens hundreds of Remote Desktop connections to a Windows server but never signs in, and the server becomes too slow to use. Which of the following would BEST protect the server?",
+      "choices": [
+        { "id": "a", "text": "Requiring Network Level Authentication (NLA)" },
+        { "id": "b", "text": "Turning on Remote Credential Guard" },
+        { "id": "c", "text": "Removing accounts from the Select users list" },
+        { "id": "d", "text": "Giving the server a digital certificate" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.9", "4.9.b"],
+      "units": ["14.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.2",
+        "title": "RDP Server and Security Settings",
+        "quote": "",
+        "find": "authenticates the user before committing any"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q20" }
+    },
+    {
+      "id": "c2-u14-q038",
+      "stem": "A technician used Remote Desktop to look into an infected server, and the next day an attacker signed in to other servers with the technician's account. Which of the following could have prevented this?",
+      "choices": [
+        { "id": "a", "text": "Remote Credential Guard" },
+        { "id": "b", "text": "Network Level Authentication (NLA)" },
+        { "id": "c", "text": "A different port for Remote Desktop" },
+        { "id": "d", "text": "RDP Restricted Admin (RDPRA) Mode" },
+        { "id": "e", "text": "A VPN connection to the network" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["4.9", "4.9.b"],
+      "units": ["14.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.2",
+        "title": "RDP Server and Security Settings",
+        "quote": "",
+        "find": "Mode and Remote Credential Guard are"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1912" }
+    },
+    {
+      "id": "c2-u14-q039",
+      "stem": "To type one command on each of 40 Windows servers, an administrator opens 40 Remote Desktop sessions, one after another. Which of the following would let the administrator send the command to all of the servers from one place?",
+      "choices": [
+        { "id": "a", "text": "Virtual Network Computing (VNC)" },
+        { "id": "b", "text": "Windows Remote Assistance (msra.exe)" },
+        { "id": "c", "text": "Network Level Authentication (NLA)" },
+        { "id": "d", "text": "Windows Remote Management (WinRM)" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.5",
+        "title": "WinRM",
+        "quote": "",
+        "find": "WinRM console to execute management commands"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1952" }
+    },
+    {
+      "id": "c2-u14-q040",
+      "stem": "A server hosts no websites, yet a trainee sees HTTP connections to it from an administrator's PC. Which of the following is the MOST likely reason for the connections?",
+      "choices": [
+        { "id": "a", "text": "The administrator is using its desktop through RDP" },
+        { "id": "b", "text": "The administrator is sending it commands with WinRM" },
+        { "id": "c", "text": "The administrator is typing commands to it over SSH" },
+        { "id": "d", "text": "The administrator is turning it on with wake on LAN" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.5",
+        "title": "WinRM",
+        "quote": "",
+        "find": "it relies on HTTP/HTTPS connections"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1950" }
+    },
+    {
+      "id": "c2-u14-q041",
+      "stem": "A company fixes its PCs only in person, but Windows Remote Management (WinRM) is running on all of them. Which of the following is the MOST likely security risk?",
+      "choices": [
+        { "id": "a", "text": "An attacker could use it to run commands on a PC" },
+        { "id": "b", "text": "A stranger nearby could use it to send files to a PC" },
+        { "id": "c", "text": "A coworker could use it to watch what a user does" },
+        { "id": "d", "text": "A user could be locked out of a PC while it runs" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.9", "4.9.b"],
+      "units": ["14.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.5",
+        "title": "WinRM",
+        "quote": "",
+        "find": "ability for remote attackers to execute"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q30" }
+    },
+    {
+      "id": "c2-u14-q042",
+      "stem": "A trainee connects to a server with Secure Shell (SSH) and signs in, but the server's desktop never appears. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "SSH locks the desktop until the session ends" },
+        { "id": "b", "text": "SSH shows the desktop only through a VPN" },
+        { "id": "c", "text": "SSH works with typed commands, not with a desktop" },
+        { "id": "d", "text": "SSH needs TCP port 3389 open to show the desktop" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.6",
+        "title": "Secure Shell",
+        "quote": "",
+        "find": "it connects to a command interpreter"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1934" }
+    },
+    {
+      "id": "c2-u14-q043",
+      "stem": "A trainee adds the firewall rules shown, so that four kinds of connections can come in on their default ports. Which of the rules has the wrong port?",
+      "exhibit": { "type": "text", "text": "NEW FIREWALL RULES\n1 HTTPS  TCP 443\n2 SSH    TCP 23\n3 RDP    TCP 3389\n4 VNC    TCP 5900" },
+      "choices": [
+        { "id": "a", "text": "Rule 1" },
+        { "id": "b", "text": "Rule 2" },
+        { "id": "c", "text": "Rule 3" },
+        { "id": "d", "text": "Rule 4" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.6",
+        "title": "Secure Shell",
+        "quote": "",
+        "find": "SSH uses TCP port 22"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1930" }
+    },
+    {
+      "id": "c2-u14-q044",
+      "stem": "A technician must set up a network switch in another building by typing at its command line. The connection will cross a network that visitors also use, so which of the following is the BEST choice for this work?",
+      "choices": [
+        { "id": "a", "text": "Remote Desktop Protocol (RDP)" },
+        { "id": "b", "text": "Secure Shell (SSH)" },
+        { "id": "c", "text": "Virtual Network Computing (VNC)" },
+        { "id": "d", "text": "Telnet" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.6",
+        "title": "Secure Shell",
+        "quote": "",
+        "find": "it connects to a command interpreter"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A59" }
+    },
+    {
+      "id": "c2-u14-q045",
+      "stem": "A technician uses SSH to reach a server for the first time and gets the message shown. Which of the following is the BEST way to respond?",
+      "exhibit": { "type": "text", "text": "UNKNOWN HOST KEY\nServer: files7\nFingerprint:\n4f:21:c0:7b:e6:35\n\nConnect?  Yes  No" },
+      "choices": [
+        { "id": "a", "text": "Choose Yes, because SSH encrypts the session" },
+        { "id": "b", "text": "Choose Yes, and change the password afterward" },
+        { "id": "c", "text": "Ask the server's owner for its private key" },
+        { "id": "d", "text": "Check the fingerprint with the server's owner" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.9", "4.9.b"],
+      "units": ["14.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.6",
+        "title": "Secure Shell",
+        "quote": "",
+        "find": "fingerprint to verify that they are"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1932" }
+    },
+    {
+      "id": "c2-u14-q046",
+      "stem": "An administrator signs in to a company's servers through SSH with a private key instead of a password, and the laptop that holds the key is stolen. Which of the following would BEST keep the thief out of the servers?",
+      "choices": [
+        { "id": "a", "text": "Resetting the administrator's password on the servers" },
+        { "id": "b", "text": "Removing the administrator's public key from the servers" },
+        { "id": "c", "text": "Making a new host key for each of the servers" },
+        { "id": "d", "text": "Moving SSH on the servers to a port other than 22" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.9", "4.9.b"],
+      "units": ["14.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.6",
+        "title": "Secure Shell",
+        "quote": "",
+        "find": "removing compromised client public keys is"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q28" }
+    },
+    {
+      "id": "c2-u14-q047",
+      "stem": "A vendor sells both a remote monitoring and management (RMM) tool and a desktop management suite. To which of the following customers should the vendor offer the RMM tool?",
+      "choices": [
+        { "id": "a", "text": "An airline with 2,000 PCs of its own" },
+        { "id": "b", "text": "A school district with PCs in nine towns" },
+        { "id": "c", "text": "A bank that wants to control who uses its PCs" },
+        { "id": "d", "text": "An IT firm that looks after 30 dental offices" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.7",
+        "title": "Desktop Management and Remote Monitoring Tools",
+        "quote": "",
+        "find": "(RMM) tools are principally designed for"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1937" }
+    },
+    {
+      "id": "c2-u14-q048",
+      "stem": "Two technicians look after the PCs in 60 shops and hear about a failing drive only when a shop calls. Which of the following would BEST let them find such problems before anyone calls?",
+      "choices": [
+        { "id": "a", "text": "Remote Desktop on each PC" },
+        { "id": "b", "text": "A VPN connection on each PC" },
+        { "id": "c", "text": "Screen-sharing software on each PC" },
+        { "id": "d", "text": "RMM software on each PC" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.7",
+        "title": "Desktop Management and Remote Monitoring Tools",
+        "quote": "",
+        "find": "agent to report status, log, and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q23" }
+    },
+    {
+      "id": "c2-u14-q049",
+      "stem": "An accountant works on an office PC from home through Remote Desktop, but on some evenings the PC has been shut down and nobody is there to press its power button. Which of the following would BEST solve this problem?",
+      "choices": [
+        { "id": "a", "text": "Screen-sharing software" },
+        { "id": "b", "text": "Windows Remote Management (WinRM)" },
+        { "id": "c", "text": "Wake on LAN (WOL)" },
+        { "id": "d", "text": "Virtual private network (VPN)" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.7",
+        "title": "Desktop Management and Remote Monitoring Tools",
+        "quote": "",
+        "find": "often referred to as wake on"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q18" }
+    },
+    {
+      "id": "c2-u14-q050",
+      "stem": "From one office, a hospital's IT staff want to control who may use each of its 900 PCs and what each person may open there. Which of the following kinds of software is made for this job?",
+      "choices": [
+        { "id": "a", "text": "Desktop management software" },
+        { "id": "b", "text": "File transfer software" },
+        { "id": "c", "text": "Screen-sharing software" },
+        { "id": "d", "text": "Videoconferencing software" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.7",
+        "title": "Desktop Management and Remote Monitoring Tools",
+        "quote": "",
+        "find": "for deployment by a single organization"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Review 14.0 slide 34" }
+    },
+    {
+      "id": "c2-u14-q051",
+      "stem": "A job posting asks for experience with the Simple Protocol for Independent Computing Environments (SPICE). Which of the following will the new technician MOST likely support?",
+      "choices": [
+        { "id": "a", "text": "Virtual machines that users reach over the Internet" },
+        { "id": "b", "text": "Phones and tablets that send files to each other" },
+        { "id": "c", "text": "Network switches that are set up with typed commands" },
+        { "id": "d", "text": "Online meetings in which users share their screens" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.8",
+        "title": "Simple Protocol for Independent Computing Environments (SPICE)",
+        "quote": "",
+        "find": "interact with virtual machine environments from"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q29" }
+    },
+    {
+      "id": "c2-u14-q052",
+      "stem": "An employee's laptop is on a hotel network that allows secure websites (HTTPS) and blocks everything else. Which of the following could a technician MOST likely use to fix a setting on the laptop?",
+      "choices": [
+        { "id": "a", "text": "Screen-sharing software (TeamViewer)" },
+        { "id": "b", "text": "Remote Desktop Connection (mstsc.exe)" },
+        { "id": "c", "text": "Virtual Network Computing (VNC)" },
+        { "id": "d", "text": "Secure Shell (SSH)" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.9",
+        "title": "Other Remote Access Tools",
+        "quote": "",
+        "find": "designed to work over HTTPS (TCP/443)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1953" }
+    },
+    {
+      "id": "c2-u14-q053",
+      "stem": "A customer opens TeamViewer, a screen-sharing program, so that a technician can remove a faulty app from the customer's laptop. Which of the following must the customer do to let the technician in?",
+      "choices": [
+        { "id": "a", "text": "Open TCP port 3389 on the home router" },
+        { "id": "b", "text": "Email the technician an invitation file" },
+        { "id": "c", "text": "Tell the technician the PIN code that appears" },
+        { "id": "d", "text": "Connect the laptop to the technician's VPN" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.9",
+        "title": "Other Remote Access Tools",
+        "quote": "",
+        "find": "by giving them a PIN code"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1957" }
+    },
+    {
+      "id": "c2-u14-q054",
+      "stem": "A film crew wants to pass files around with AirDrop. Which of the following transfers can the crew start?",
+      "choices": [
+        { "id": "a", "text": "A photo from an iPad to a Windows laptop beside it" },
+        { "id": "b", "text": "A video from an iPhone to a MacBook beside it" },
+        { "id": "c", "text": "A song from a Linux laptop to an iPad beside it" },
+        { "id": "d", "text": "A script from a MacBook to an iPhone in another city" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.9", "4.9.a"],
+      "units": ["14.2.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.9",
+        "title": "Other Remote Access Tools",
+        "quote": "",
+        "find": "by Apple iOS and macOS"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1955" }
+    },
+    {
+      "id": "c2-u14-q055",
+      "stem": "To let a contractor look after one server, a company sets up the contractor's laptop with its VPN. Which of the following is the MOST likely security concern?",
+      "choices": [
+        { "id": "a", "text": "The VPN joins the laptop to the whole network" },
+        { "id": "b", "text": "The VPN sends the laptop's data unencrypted" },
+        { "id": "c", "text": "The VPN locks the server's desktop during a session" },
+        { "id": "d", "text": "The VPN opens the remote desktop port to the Internet" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.9", "4.9.b"],
+      "units": ["14.2.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.9",
+        "title": "Other Remote Access Tools",
+        "quote": "",
+        "find": "SSH establishes a connection to a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1924" }
+    },
+    {
+      "id": "c2-u14-q056",
+      "stem": "A company's firewall accepts VPN connections but blocks TCP port 3389 from the Internet. Which of the following should an employee at home do to use Remote Desktop on an office PC?",
+      "choices": [
+        { "id": "a", "text": "Connect to the VPN, and then start Remote Desktop" },
+        { "id": "b", "text": "Start Remote Desktop, and then connect to the VPN" },
+        { "id": "c", "text": "Turn on Remote Desktop on the home PC" },
+        { "id": "d", "text": "Enter the firewall's address in Remote Desktop" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.9", "4.9.b"],
+      "units": ["14.2.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.9",
+        "title": "Other Remote Access Tools",
+        "quote": "",
+        "find": "a VPN link and then use"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1925" }
+    },
+    {
+      "id": "c2-u14-q057",
+      "stem": "A caller who claims to be from the help desk asks an employee to open a screen-sharing program and read out its code. Which of the following is the BEST way for the employee to check that the caller is real?",
+      "choices": [
+        { "id": "a", "text": "Ask the caller who runs the help desk" },
+        { "id": "b", "text": "Look at the phone number of the caller" },
+        { "id": "c", "text": "Call the help desk back at its usual number" },
+        { "id": "d", "text": "Read out the code, and watch what the caller does" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.9", "4.9.b"],
+      "units": ["14.2.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.2.9",
+        "title": "Other Remote Access Tools",
+        "quote": "",
+        "find": "verification method for users to confirm"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 14.0 Harder Q59" }
+    },
+    {
+      "id": "c2-u14-q058",
+      "stem": "Two PCs of the same model were set up a year apart, and a 3D program crashes on only one of them. Which of the following tools would BEST let a technician compare the hardware, firmware, and drivers of the two?",
+      "choices": [
+        { "id": "a", "text": "Event Viewer (eventvwr.msc)" },
+        { "id": "b", "text": "System Information (msinfo32.exe)" },
+        { "id": "c", "text": "Performance Monitor (perfmon.msc)" },
+        { "id": "d", "text": "System Configuration (msconfig.exe)" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["14.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.1",
+        "title": "System Information",
+        "quote": "",
+        "find": "firmware and OS versions, driver file"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 201" }
+    },
+    {
+      "id": "c2-u14-q059",
+      "stem": "A trainee opens System Information (msinfo32.exe) to learn why a PC has been slow all morning and finds nothing that helps. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "It lists the PC's software but leaves out its hardware" },
+        { "id": "b", "text": "It lists what is in the PC but leaves out how busy it is" },
+        { "id": "c", "text": "It lists the PC's past errors but leaves out today's" },
+        { "id": "d", "text": "It lists the PC's services but leaves out its programs" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["14.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.1",
+        "title": "System Information",
+        "quote": "",
+        "find": "It provides an inventory of system"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 203" }
+    },
+    {
+      "id": "c2-u14-q060",
+      "stem": "To read the firmware (BIOS) version of a PC at a busy ticket counter, a technician opens System Information (msinfo32.exe) instead of the BIOS setup program. Which of the following is the BEST reason for this choice?",
+      "choices": [
+        { "id": "a", "text": "The tool can also install a newer version" },
+        { "id": "b", "text": "The PC can stay on and in use" },
+        { "id": "c", "text": "The tool also shows how busy the CPU is" },
+        { "id": "d", "text": "The tool works even if Windows will not load" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["14.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.1",
+        "title": "System Information",
+        "quote": "",
+        "find": "firmware and OS versions, driver file"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C53" }
+    },
+    {
+      "id": "c2-u14-q061",
+      "stem": "In Event Viewer, a technician opens the System log on a PC that has had trouble all week. Which of the following events is MOST likely to be in this log?",
+      "choices": [
+        { "id": "a", "text": "A photo editor that closed by itself" },
+        { "id": "b", "text": "A sign-in with the wrong password" },
+        { "id": "c", "text": "A sign-in by an administrator" },
+        { "id": "d", "text": "A graphics driver that failed to load" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["14.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.2",
+        "title": "Event Viewer",
+        "quote": "",
+        "find": "conflicts, driver load failures, and network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 166" }
+    },
+    {
+      "id": "c2-u14-q062",
+      "stem": "A manager thinks that somebody tried to guess the password of a reception PC while the office was closed. Where should a technician look for proof?",
+      "choices": [
+        { "id": "a", "text": "The Security log in Event Viewer" },
+        { "id": "b", "text": "The System log in Event Viewer" },
+        { "id": "c", "text": "The Users tab in Task Manager" },
+        { "id": "d", "text": "The Services tab in Task Manager" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["14.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.2",
+        "title": "Event Viewer",
+        "quote": "",
+        "find": "or failures, like incorrect password entries"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q34" }
+    },
+    {
+      "id": "c2-u14-q063",
+      "stem": "A file server is running well, and a technician reads the four events shown in Event Viewer. Which of the events MOST likely needs action from the technician?",
+      "exhibit": { "type": "text", "text": "1 Information\n  Update installed\n2 Audit Success\n  User signed in\n3 Warning\n  Drive D: 96% full\n4 Information\n  Service started" },
+      "choices": [
+        { "id": "a", "text": "Event 1" },
+        { "id": "b", "text": "Event 2" },
+        { "id": "c", "text": "Event 3" },
+        { "id": "d", "text": "Event 4" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["14.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.2",
+        "title": "Event Viewer",
+        "quote": "",
+        "find": "Conditions that could lead to errors"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 168" }
+    },
+    {
+      "id": "c2-u14-q064",
+      "stem": "An order app crashes several times a day, so a technician opens Event Viewer to see what came before each crash, as shown. Which of the following would MOST likely stop the crashes?",
+      "exhibit": { "type": "text", "text": "EVENT VIEWER\n 9:39 User signs in\n 9:40 Wi-Fi lost\n 9:41 Order app crash\n 1:19 Update added\n 1:20 Wi-Fi lost\n 1:21 Order app crash\n 4:01 Printer added\n 4:02 Wi-Fi lost\n 4:03 Order app crash" },
+      "choices": [
+        { "id": "a", "text": "Fixing the Wi-Fi connection" },
+        { "id": "b", "text": "Rebuilding the user's profile" },
+        { "id": "c", "text": "Removing the new printer" },
+        { "id": "d", "text": "Uninstalling the update" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["14.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.2",
+        "title": "Event Viewer",
+        "quote": "",
+        "find": "driver load failures, and network issues"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A20" }
+    },
+    {
+      "id": "c2-u14-q065",
+      "stem": "A user on the phone says that a PC has just become very slow and that its disk light never stops blinking. Which of the following tools would BEST show which program is using the disk right now?",
+      "choices": [
+        { "id": "a", "text": "Disk Defragment" },
+        { "id": "b", "text": "Event Viewer" },
+        { "id": "c", "text": "System Information" },
+        { "id": "d", "text": "Task Manager" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["14.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.3",
+        "title": "Task Manager Process Monitoring",
+        "quote": "",
+        "find": "view sub-processes and resource usage"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 135" }
+    },
+    {
+      "id": "c2-u14-q066",
+      "stem": "Windows warns that a PC with 8 GB of RAM is running low on memory. Based on the Processes tab shown, which of the following programs is the MOST likely cause?",
+      "exhibit": { "type": "text", "text": "Name    CPU   Memory\nChat     2%   0.4 GB\nEditor  71%   0.9 GB\nMaps     9%   5.8 GB\nMusic    1%   0.2 GB" },
+      "choices": [
+        { "id": "a", "text": "Maps" },
+        { "id": "b", "text": "Editor" },
+        { "id": "c", "text": "Chat" },
+        { "id": "d", "text": "Music" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["14.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.3",
+        "title": "Task Manager Process Monitoring",
+        "quote": "",
+        "find": "each app or background process to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 141" }
+    },
+    {
+      "id": "c2-u14-q067",
+      "stem": "During a class, a teacher's slide show program freezes, but the other open programs still work. Which of the following actions in Task Manager would close only the frozen program?",
+      "choices": [
+        { "id": "a", "text": "Disabling it on the Startup tab" },
+        { "id": "b", "text": "Stopping a service on the Services tab" },
+        { "id": "c", "text": "Signing the teacher out on the Users tab" },
+        { "id": "d", "text": "Ending it on the Processes tab" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["14.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.3",
+        "title": "Task Manager Process Monitoring",
+        "quote": "",
+        "find": "process lets you end a task"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q44" }
+    },
+    {
+      "id": "c2-u14-q068",
+      "stem": "An application needs a CPU with at least six cores, and a technician must check a PC without restarting it. Where in Task Manager can the technician see how many cores the CPU has?",
+      "choices": [
+        { "id": "a", "text": "The CPU column on the Processes tab" },
+        { "id": "b", "text": "The CPU column on the Users tab" },
+        { "id": "c", "text": "The Memory page on the Performance tab" },
+        { "id": "d", "text": "The CPU page on the Performance tab" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["14.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.5",
+        "title": "CPU and GPU Monitoring",
+        "quote": "",
+        "find": "page shows the number of cores"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q31" }
+    },
+    {
+      "id": "c2-u14-q069",
+      "stem": "A technician records how busy the CPU is in each of four PCs, as shown. Which of the PCs MOST likely needs more resources or fewer running programs?",
+      "exhibit": { "type": "text", "text": "CPU USE (%) BY HOUR\nHour   9  10  11  12\nPC 1  12  99  14  10\nPC 2  94  97  95  96\nPC 3  48  51  47  50\nPC 4   8   9  88   7" },
+      "choices": [
+        { "id": "a", "text": "PC 1" },
+        { "id": "b", "text": "PC 2" },
+        { "id": "c", "text": "PC 3" },
+        { "id": "d", "text": "PC 4" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["14.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.5",
+        "title": "CPU and GPU Monitoring",
+        "quote": "",
+        "find": "but sustained periods of high utilization"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q32" }
+    },
+    {
+      "id": "c2-u14-q070",
+      "stem": "A technician plans to add RAM to a PC, but the PC is in use and its case must stay closed until tonight. Which of the following does the Memory page shown tell the technician?",
+      "exhibit": { "type": "text", "text": "MEMORY\nIn use        7.3 GB\nAvailable     0.5 GB\nSpeed      3200 MT/s\nSlots used    1 of 2" },
+      "choices": [
+        { "id": "a", "text": "Both slots are full, so a module must be replaced" },
+        { "id": "b", "text": "The modules are too slow, so both must be replaced" },
+        { "id": "c", "text": "The pagefile is full, so a larger drive is needed" },
+        { "id": "d", "text": "One slot is empty, so a module can go in it" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["14.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.6",
+        "title": "Memory Monitoring",
+        "quote": "",
+        "find": "reports which slots have modules installed"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q35" }
+    },
+    {
+      "id": "c2-u14-q071",
+      "stem": "With ten programs open, a PC slows to a crawl, and a technician opens Task Manager's Performance tab, as shown. Which of the following BEST explains why the disk is so busy?",
+      "exhibit": { "type": "text", "text": "CPU        24%\nMemory     98%\nDisk      100%\nEthernet    1%" },
+      "choices": [
+        { "id": "a", "text": "The disk has no free space left" },
+        { "id": "b", "text": "The network is copying files to the disk" },
+        { "id": "c", "text": "The CPU is too slow to read the disk" },
+        { "id": "d", "text": "Windows is paging data from memory to the disk" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["14.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.7",
+        "title": "Disk and Network Monitoring",
+        "quote": "",
+        "find": "slow HDD technology, excessive paging activity"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 151" }
+    },
+    {
+      "id": "c2-u14-q072",
+      "stem": "To find the weak spots in a museum's Wi-Fi, a technician carries a Windows laptop from room to room. Which of the following tools will show how strong the signal is in each room?",
+      "choices": [
+        { "id": "a", "text": "Task Manager" },
+        { "id": "b", "text": "Device Manager" },
+        { "id": "c", "text": "Event Viewer" },
+        { "id": "d", "text": "System Configuration" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["14.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.7",
+        "title": "Disk and Network Monitoring",
+        "quote": "",
+        "find": "and signal strength are also shown"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 153" }
+    },
+    {
+      "id": "c2-u14-q073",
+      "stem": "Three people are signed in to a shared PC whose memory is almost full, but no single program on the Processes tab uses much of it. Which tab of Task Manager would BEST show whose programs add up to the most?",
+      "choices": [
+        { "id": "a", "text": "Performance" },
+        { "id": "b", "text": "Users" },
+        { "id": "c", "text": "Startup" },
+        { "id": "d", "text": "Services" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["14.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.8",
+        "title": "Task Manager User Monitoring",
+        "quote": "",
+        "find": "usage (CPU, memory, disk) per user"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 159" }
+    },
+    {
+      "id": "c2-u14-q074",
+      "stem": "A technician must restart a shared PC, but the Users tab of Task Manager shows that two other people are still signed in. Which of the following actions on that tab would BEST keep them from losing their work?",
+      "choices": [
+        { "id": "a", "text": "Signing both of them out" },
+        { "id": "b", "text": "Viewing the programs of each one" },
+        { "id": "c", "text": "Sending each of them a message" },
+        { "id": "d", "text": "Checking how much memory each one uses" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["14.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.8",
+        "title": "Task Manager User Monitoring",
+        "quote": "",
+        "find": "Send messages to users"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q45" }
+    },
+    {
+      "id": "c2-u14-q075",
+      "stem": "The service that runs a PC's nightly backups has stopped responding. Which of the following should a technician try FIRST?",
+      "choices": [
+        { "id": "a", "text": "Restart the service in the Services console" },
+        { "id": "b", "text": "Turn off the service in System Configuration" },
+        { "id": "c", "text": "Disable the program on the Startup tab" },
+        { "id": "d", "text": "Reinstall the program from its setup file" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["14.3.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.9",
+        "title": "Startup Processes and Services Console",
+        "quote": "",
+        "find": "consider restarting services as a first"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 144" }
+    },
+    {
+      "id": "c2-u14-q076",
+      "stem": "A PC has a scanner service that is needed on only one day a month. Which of the following would keep it from starting with Windows but let a technician start it on that day?",
+      "choices": [
+        { "id": "a", "text": "Setting the service to Disabled" },
+        { "id": "b", "text": "Setting the service to Automatic" },
+        { "id": "c", "text": "Setting the service to Manual" },
+        { "id": "d", "text": "Stopping the service in Task Manager" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["14.3.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.9",
+        "title": "Startup Processes and Services Console",
+        "quote": "",
+        "find": "Set services to Manual to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 147" }
+    },
+    {
+      "id": "c2-u14-q077",
+      "stem": "Eight programs open with Windows on a studio's PC, and one of them may be why it boots so slowly. Where can a technician see how much each program delays the boot and turn off the worst one?",
+      "choices": [
+        { "id": "a", "text": "The Processes tab of Task Manager" },
+        { "id": "b", "text": "The Services tab of Task Manager" },
+        { "id": "c", "text": "The Startup tab of Task Manager" },
+        { "id": "d", "text": "The System log of Event Viewer" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["14.3.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.9",
+        "title": "Startup Processes and Services Console",
+        "quote": "",
+        "find": "each item's impact on boot times"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A37" }
+    },
+    {
+      "id": "c2-u14-q078",
+      "stem": "A trainee has only a web browser open on a PC, but the Services tab of Task Manager lists more than 100 running services. Why does the tab show so many?",
+      "choices": [
+        { "id": "a", "text": "Each browser tab starts services of its own" },
+        { "id": "b", "text": "The tab lists every program on the drive" },
+        { "id": "c", "text": "Services run in the background by themselves" },
+        { "id": "d", "text": "The tab also shows services on other PCs" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.a"],
+      "units": ["14.3.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.9",
+        "title": "Startup Processes and Services Console",
+        "quote": "",
+        "find": "which run without any user interaction"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 14.0 Harder Q76" }
+    },
+    {
+      "id": "c2-u14-q079",
+      "stem": "A company is about to put a new design program on its PCs and wants to know later whether the program has slowed them down. Which of the following should a technician do before the change?",
+      "choices": [
+        { "id": "a", "text": "Save a report in System Information" },
+        { "id": "b", "text": "Record a baseline in Performance Monitor" },
+        { "id": "c", "text": "Choose Diagnostic startup in System Configuration" },
+        { "id": "d", "text": "Clear the logs in Event Viewer" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["14.3.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.11",
+        "title": "Resource Monitor and Performance Monitor",
+        "quote": "",
+        "find": "a system baseline for long-term analysis"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 148" }
+    },
+    {
+      "id": "c2-u14-q080",
+      "stem": "Task Manager shows that a PC's memory is almost full, and a technician wants more live detail, such as the hard page faults per second. Which of the following tools should the technician open?",
+      "choices": [
+        { "id": "a", "text": "Resource Monitor (resmon.exe)" },
+        { "id": "b", "text": "System Information (msinfo32.exe)" },
+        { "id": "c", "text": "Event Viewer (eventvwr.msc)" },
+        { "id": "d", "text": "Disk Cleanup (cleanmgr.exe)" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["14.3.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.11",
+        "title": "Resource Monitor and Performance Monitor",
+        "quote": "",
+        "find": "hard page faults per second"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 205" }
+    },
+    {
+      "id": "c2-u14-q081",
+      "stem": "A PC freezes a few minutes after each start, but it runs all day once a technician selects Diagnostic startup in System Configuration (msconfig.exe). Which of the following is the MOST likely cause of the freezes?",
+      "choices": [
+        { "id": "a", "text": "A driver that Windows always loads" },
+        { "id": "b", "text": "A memory module that is failing" },
+        { "id": "c", "text": "A hard drive that is wearing out" },
+        { "id": "d", "text": "A service that an app added" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["14.3.13"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.13",
+        "title": "System Configuration Utility",
+        "quote": "",
+        "find": "Loads basic devices and services only"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 210" }
+    },
+    {
+      "id": "c2-u14-q082",
+      "stem": "When a PC with two versions of Windows is turned on, a menu waits 30 seconds and then opens the older version. Where can a technician change both the wait and the version that opens?",
+      "choices": [
+        { "id": "a", "text": "The Boot tab of System Configuration" },
+        { "id": "b", "text": "The General tab of System Configuration" },
+        { "id": "c", "text": "The Startup tab of Task Manager" },
+        { "id": "d", "text": "The Services tab of Task Manager" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["14.3.13"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.13",
+        "title": "System Configuration Utility",
+        "quote": "",
+        "find": "Change the default OS and add"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 209" }
+    },
+    {
+      "id": "c2-u14-q083",
+      "stem": "Since a technician repaired a PC yesterday, it has gone into Safe Mode at every start, although nothing is wrong with Windows anymore. Which of the following would MOST likely end this?",
+      "choices": [
+        { "id": "a", "text": "Rolling back the newest driver in Device Manager" },
+        { "id": "b", "text": "Turning off a program on the Startup tab of Task Manager" },
+        { "id": "c", "text": "Changing a setting on the Boot tab of System Configuration" },
+        { "id": "d", "text": "Running Startup Repair in the recovery environment" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["14.3.13"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.13",
+        "title": "System Configuration Utility",
+        "quote": "",
+        "find": "Ensure Safe Boot or command prompt"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 211" }
+    },
+    {
+      "id": "c2-u14-q084",
+      "stem": "With System Configuration (msconfig.exe), a technician finds that a PC runs well when an old fax service is turned off. Which of the following would BEST keep the service off for good?",
+      "choices": [
+        { "id": "a", "text": "Leaving Diagnostic startup selected in System Configuration" },
+        { "id": "b", "text": "Leaving the service turned off in System Configuration" },
+        { "id": "c", "text": "Disabling the service in the Services console" },
+        { "id": "d", "text": "Disabling the service on the Startup tab" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["14.3.13"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.3.13",
+        "title": "System Configuration Utility",
+        "quote": "",
+        "find": "for diagnostic testing rather than permanent"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q41" }
+    },
+    {
+      "id": "c2-u14-q085",
+      "stem": "A PC shows its maker's logo and then a message that it has no boot device. Which of the following did the PC finish before the message appeared?",
+      "choices": [
+        { "id": "a", "text": "Loading the Windows kernel" },
+        { "id": "b", "text": "Reading the boot configuration data (BCD)" },
+        { "id": "c", "text": "Running the power-on self-test (POST)" },
+        { "id": "d", "text": "Loading the drivers for its devices" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.c"],
+      "units": ["14.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.1",
+        "title": "Boot Process",
+        "quote": "",
+        "find": "runs a power-on self-test (POST)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1340" }
+    },
+    {
+      "id": "c2-u14-q086",
+      "stem": "A PC's boot menu offers two Windows installations, although a technician deleted one of them last month. Which of the following MOST likely still lists the deleted one?",
+      "choices": [
+        { "id": "a", "text": "The boot configuration data (BCD)" },
+        { "id": "b", "text": "The master boot record (MBR)" },
+        { "id": "c", "text": "The hardware abstraction layer (HAL)" },
+        { "id": "d", "text": "The boot order in system setup" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.c"],
+      "units": ["14.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.1",
+        "title": "Boot Process",
+        "quote": "",
+        "find": "identifies operating systems installed on"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q46" }
+    },
+    {
+      "id": "c2-u14-q087",
+      "stem": "A power failure damages a PC's boot configuration data (BCD) and nothing else. Which of the following will the user MOST likely notice?",
+      "choices": [
+        { "id": "a", "text": "The PC starts, but one program keeps closing" },
+        { "id": "b", "text": "The PC starts, but its desktop takes minutes to appear" },
+        { "id": "c", "text": "The PC turns on, but it shuts down once it gets hot" },
+        { "id": "d", "text": "The PC turns on, but it never loads Windows" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.c"],
+      "units": ["14.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.1",
+        "title": "Boot Process",
+        "quote": "",
+        "find": "reads the BCD to identify whether"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q47" }
+    },
+    {
+      "id": "c2-u14-q088",
+      "stem": "A PC freezes about once an hour, and a technician suspects a driver or a background program that was added to Windows. Which of the following would BEST test this idea?",
+      "choices": [
+        { "id": "a", "text": "Checking the PC's memory for errors" },
+        { "id": "b", "text": "Running Startup Repair on the PC" },
+        { "id": "c", "text": "Using the PC in Safe Mode for a day" },
+        { "id": "d", "text": "Resetting the PC with Keep my files" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.c"],
+      "units": ["14.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.2",
+        "title": "Boot Recovery Tools",
+        "quote": "",
+        "find": "problems to add-in drivers or application"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q48" }
+    },
+    {
+      "id": "c2-u14-q089",
+      "stem": "A technician starts a user's PC in Safe Mode to look into a crash, and the user notices that the speakers and the webcam no longer work. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "Windows has loaded only its basic drivers" },
+        { "id": "b", "text": "Windows has gone back to an old restore point" },
+        { "id": "c", "text": "Windows has rolled back its newest drivers" },
+        { "id": "d", "text": "Windows has removed the programs that were added" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.c"],
+      "units": ["14.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.2",
+        "title": "Boot Recovery Tools",
+        "quote": "",
+        "find": "Safe Mode loads only basic"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1375" }
+    },
+    {
+      "id": "c2-u14-q090",
+      "stem": "A technician starts a PC from a recovery drive and runs Startup Repair, and after that Windows loads again. Which of the following was MOST likely wrong with the PC?",
+      "choices": [
+        { "id": "a", "text": "Its user profile was corrupt" },
+        { "id": "b", "text": "Its hard disk had failed" },
+        { "id": "c", "text": "Its memory was faulty" },
+        { "id": "d", "text": "Its boot files were damaged" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.c"],
+      "units": ["14.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.2",
+        "title": "Boot Recovery Tools",
+        "quote": "",
+        "find": "use the Startup Repair option to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1346" }
+    },
+    {
+      "id": "c2-u14-q091",
+      "stem": "Neither Windows nor its startup options will open on a laptop, and a technician wants to check the laptop's disk with chkdsk. Which of the following would make this possible?",
+      "choices": [
+        { "id": "a", "text": "Starting it from the product media" },
+        { "id": "b", "text": "Holding SHIFT while choosing Restart" },
+        { "id": "c", "text": "Opening a command prompt as an administrator" },
+        { "id": "d", "text": "Turning on System Protection for the disk" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.c"],
+      "units": ["14.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.2",
+        "title": "Boot Recovery Tools",
+        "quote": "",
+        "find": "from the product media, a repair"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q49" }
+    },
+    {
+      "id": "c2-u14-q092",
+      "stem": "At a PC's sign-in screen, a technician who has no account on the PC needs to open its startup options, which lead to the recovery tools. Which of the following should the technician do?",
+      "choices": [
+        { "id": "a", "text": "Press CTRL+SHIFT+ESC" },
+        { "id": "b", "text": "Press WINDOWS+CTRL+SHIFT+B" },
+        { "id": "c", "text": "Choose Shut down, and turn the PC on again" },
+        { "id": "d", "text": "Hold SHIFT while choosing Restart" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.c"],
+      "units": ["14.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.2",
+        "title": "Boot Recovery Tools",
+        "quote": "",
+        "find": "Hold the SHIFT key when selecting"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 14.0 Harder Q94" }
+    },
+    {
+      "id": "c2-u14-q093",
+      "stem": "A florist's PC worked on Friday, but since Monday it has never gotten past the Windows logo. No program, driver, or update was added in between, so which of the following recovery options fits this problem BEST?",
+      "choices": [
+        { "id": "a", "text": "Reset This PC" },
+        { "id": "b", "text": "System Restore" },
+        { "id": "c", "text": "Startup Repair" },
+        { "id": "d", "text": "Uninstall Updates" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.c"],
+      "units": ["14.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.2",
+        "title": "Boot Recovery Tools",
+        "quote": "",
+        "find": "Fix problems that keep Windows from"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B85" }
+    },
+    {
+      "id": "c2-u14-q094",
+      "stem": "On Tuesday a user ran a free tune-up tool, and since then several parts of Windows have failed, but nobody can tell which settings it changed. Which of the following would BEST undo the changes?",
+      "choices": [
+        { "id": "a", "text": "Reset This PC, with Remove everything" },
+        { "id": "b", "text": "Disk Cleanup, with system files included" },
+        { "id": "c", "text": "System Restore, with a point from Monday" },
+        { "id": "d", "text": "Roll Back Driver, for every device" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1"],
+      "units": ["14.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.4",
+        "title": "System Restore",
+        "quote": "",
+        "find": "roll back from system configuration changes"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1359" }
+    },
+    {
+      "id": "c2-u14-q095",
+      "stem": "A technician will use System Restore to take a writer's PC back to last week, before a bad update. What will MOST likely happen to the chapters that the writer has typed since then?",
+      "choices": [
+        { "id": "a", "text": "They will be deleted" },
+        { "id": "b", "text": "They will stay as they are now" },
+        { "id": "c", "text": "They will go back to last week's versions" },
+        { "id": "d", "text": "They will be moved to a backup folder" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1"],
+      "units": ["14.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.4",
+        "title": "System Restore",
+        "quote": "",
+        "find": "does not restore (or delete) user"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1383" }
+    },
+    {
+      "id": "c2-u14-q096",
+      "stem": "A technician finds new restore points from Saturday on a PC, and its user says that nobody made them by hand. Which of the following did the user MOST likely do on Saturday?",
+      "choices": [
+        { "id": "a", "text": "Installed a game" },
+        { "id": "b", "text": "Ran Disk Cleanup" },
+        { "id": "c", "text": "Created a second user account" },
+        { "id": "d", "text": "Updated a photo program" },
+        { "id": "e", "text": "Turned on a power-saving mode" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["3.1"],
+      "units": ["14.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.4",
+        "title": "System Restore",
+        "quote": "",
+        "find": "in response to application and update"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1364" }
+    },
+    {
+      "id": "c2-u14-q097",
+      "stem": "Before a risky change, a technician tries to make a restore point, but Windows offers no way to make one for the PC's drive. Which of the following should the technician turn on?",
+      "choices": [
+        { "id": "a", "text": "File History" },
+        { "id": "b", "text": "Fast Startup" },
+        { "id": "c", "text": "Safe boot" },
+        { "id": "d", "text": "System Protection" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1"],
+      "units": ["14.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.4",
+        "title": "System Restore",
+        "quote": "",
+        "find": "disk(s) to enable for system restore"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q52" }
+    },
+    {
+      "id": "c2-u14-q098",
+      "stem": "A bad update keeps Windows from loading on a clinic's PC, which has a restore point from yesterday. From which of the following can a technician go back to that point?",
+      "choices": [
+        { "id": "a", "text": "Programs and Features" },
+        { "id": "b", "text": "The advanced System settings" },
+        { "id": "c", "text": "The recovery environment" },
+        { "id": "d", "text": "The UEFI setup program" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.c"],
+      "units": ["14.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.4",
+        "title": "System Restore",
+        "quote": "",
+        "find": "Repair Your Computer from the recovery"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1382" }
+    },
+    {
+      "id": "c2-u14-q099",
+      "stem": "A PC has restarted at random since a video program was installed on May 6, and a technician decides to use System Restore. Which of the restore points shown should the technician choose?",
+      "exhibit": { "type": "text", "text": "RESTORE POINTS\nMay 20  made by hand\nMay 14  new PDF reader\nMay 9   Windows update\nMay 2   made by hand" },
+      "choices": [
+        { "id": "a", "text": "May 20" },
+        { "id": "b", "text": "May 14" },
+        { "id": "c", "text": "May 9" },
+        { "id": "d", "text": "May 2" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.i"],
+      "units": ["14.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.4",
+        "title": "System Restore",
+        "quote": "",
+        "find": "reverting your computer to a previous"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q53" }
+    },
+    {
+      "id": "c2-u14-q100",
+      "stem": "A scanner has made blank pages since October, so a technician selects Roll Back Driver for it in Device Manager. Based on the driver history shown, which driver will the scanner use after that?",
+      "exhibit": { "type": "text", "text": "SCANNER DRIVERS\nJan  version 3\nMay  version 4\nOct  version 5" },
+      "choices": [
+        { "id": "a", "text": "Version 3" },
+        { "id": "b", "text": "Version 4" },
+        { "id": "c", "text": "Version 5" },
+        { "id": "d", "text": "The newest version online" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["14.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.6",
+        "title": "Update and Driver Roll Back",
+        "quote": "",
+        "find": "Device Manager to revert to the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q59" }
+    },
+    {
+      "id": "c2-u14-q101",
+      "stem": "On Monday a user installed a video-call program and a new wireless driver, and the Wi-Fi has dropped every hour since. Which of the following would BEST fix the Wi-Fi and leave the program in place?",
+      "choices": [
+        { "id": "a", "text": "Going back to Sunday's restore point" },
+        { "id": "b", "text": "Rolling back the wireless driver" },
+        { "id": "c", "text": "Installing the same wireless driver again" },
+        { "id": "d", "text": "Restoring last month's system image" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1"],
+      "units": ["14.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.6",
+        "title": "Update and Driver Roll Back",
+        "quote": "",
+        "find": "revert to the previous driver"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1336" }
+    },
+    {
+      "id": "c2-u14-q102",
+      "stem": "A PC's drive fails in June, and a technician restores the system image that was made in March onto a new drive. Which of the following will be missing from the PC?",
+      "choices": [
+        { "id": "a", "text": "Programs that were installed in January" },
+        { "id": "b", "text": "Files that the user saved in February" },
+        { "id": "c", "text": "The settings that Windows had in March" },
+        { "id": "d", "text": "Files that the user saved in May" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.c"],
+      "units": ["14.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.7",
+        "title": "System Repair, Reinstall, and Reimage",
+        "quote": "",
+        "find": "have to keep the image up-to-date"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1376" }
+    },
+    {
+      "id": "c2-u14-q103",
+      "stem": "Windows is badly damaged on a student's PC, so a technician uses Reset This PC with Keep my files. Which of the following will the student MOST likely have to do afterward?",
+      "choices": [
+        { "id": "a", "text": "Install desktop programs again" },
+        { "id": "b", "text": "Copy documents back from a backup" },
+        { "id": "c", "text": "Make a new user account" },
+        { "id": "d", "text": "Set up the drive's partitions again" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.c"],
+      "units": ["14.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.7",
+        "title": "System Repair, Reinstall, and Reimage",
+        "quote": "",
+        "find": "Remove apps and settings, but keeps"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1379" }
+    },
+    {
+      "id": "c2-u14-q104",
+      "stem": "Windows will not load on an art gallery's PC, even in Safe Mode, and both Startup Repair and System Restore have failed. If nobody ever made a system image of the PC, which of the following should a technician use now?",
+      "choices": [
+        { "id": "a", "text": "Reset This PC" },
+        { "id": "b", "text": "Roll Back Driver" },
+        { "id": "c", "text": "System Image Recovery" },
+        { "id": "d", "text": "System Protection" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.c"],
+      "units": ["14.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.7",
+        "title": "System Repair, Reinstall, and Reimage",
+        "quote": "",
+        "find": "the last option is to reinstall"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 14.0 Harder Q129" }
+    },
+    {
+      "id": "c2-u14-q105",
+      "stem": "A technician replaces a PC's graphics driver, and the PC works well again. Which of the following problems did the PC MOST likely have before?",
+      "choices": [
+        { "id": "a", "text": "It reported that no operating system was found" },
+        { "id": "b", "text": "Its screen stayed black, except in Safe Mode" },
+        { "id": "c", "text": "It turned itself off once its case got hot" },
+        { "id": "d", "text": "Its desktop took minutes to appear for one user" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.c"],
+      "units": ["14.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.8",
+        "title": "Troubleshoot Boot Issues",
+        "quote": "",
+        "find": "then replace the graphics adapter driver."
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1351" }
+    },
+    {
+      "id": "c2-u14-q106",
+      "stem": "A PC worked yesterday, but today it stops with the message shown. Based on the exhibit, which of the following is the MOST likely cause?",
+      "exhibit": { "type": "text", "text": "MESSAGE\nNo operating system\nfound\nSYSTEM SETUP\nBoot device: SSD\nUSB ports: empty" },
+      "choices": [
+        { "id": "a", "text": "A USB drive left in the PC" },
+        { "id": "b", "text": "A faulty SSD in the PC" },
+        { "id": "c", "text": "A corrupt user profile" },
+        { "id": "d", "text": "A wrong boot device in system setup" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.j"],
+      "units": ["14.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.8",
+        "title": "Troubleshoot Boot Issues",
+        "quote": "",
+        "find": "could indicate a faulty disk, so"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1389" }
+    },
+    {
+      "id": "c2-u14-q107",
+      "stem": "A technician notes whether system setup detects the disk in each of four PCs and what Windows does, as shown. On which PC would running bootrec from the recovery environment MOST likely help?",
+      "exhibit": { "type": "text", "text": "PC  DISK  WINDOWS\n1   yes   slow desktop\n2   no    never loads\n3   yes   never loads\n4   yes   app crashes" },
+      "choices": [
+        { "id": "a", "text": "PC 1" },
+        { "id": "b", "text": "PC 2" },
+        { "id": "c", "text": "PC 3" },
+        { "id": "d", "text": "PC 4" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.j"],
+      "units": ["14.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.8",
+        "title": "Troubleshoot Boot Issues",
+        "quote": "",
+        "find": "If the disk's presence is reported"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1342" }
+    },
+    {
+      "id": "c2-u14-q108",
+      "stem": "A repair guide lists bootrec /fixmbr among the commands to try when Windows will not load. On which of the following PCs should a technician skip this command?",
+      "choices": [
+        { "id": "a", "text": "One whose disk uses MBR partitioning" },
+        { "id": "b", "text": "One whose disk uses GPT partitioning" },
+        { "id": "c", "text": "One whose disk is a solid-state drive" },
+        { "id": "d", "text": "One whose disk holds two Windows installations" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.j"],
+      "units": ["14.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.8",
+        "title": "Troubleshoot Boot Issues",
+        "quote": "",
+        "find": "Do not use this option if"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1387" }
+    },
+    {
+      "id": "c2-u14-q109",
+      "stem": "Windows will not load on a PC, and a disk tool gives the report shown. Which of the following commands should a technician enter in the recovery environment?",
+      "exhibit": { "type": "text", "text": "DISK REPORT\nMBR          good\nBoot sector  damaged\nBCD          good\nWindows      good" },
+      "choices": [
+        { "id": "a", "text": "bootrec /fixmbr" },
+        { "id": "b", "text": "bootrec /rebuildbcd" },
+        { "id": "c", "text": "sfc /scannow" },
+        { "id": "d", "text": "bootrec /fixboot" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.j"],
+      "units": ["14.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.8",
+        "title": "Troubleshoot Boot Issues",
+        "quote": "",
+        "find": "/fixboot to attempt repair of the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1388" }
+    },
+    {
+      "id": "c2-u14-q110",
+      "stem": "During a repair in the recovery environment, a PC asks the question shown. Which of the following commands did the technician MOST likely run?",
+      "exhibit": { "type": "text", "text": "Windows installations\nfound: 1\n[1] D:\\Windows\nAdd installation to\nboot list? (Y/N)" },
+      "choices": [
+        { "id": "a", "text": "bootrec /rebuildbcd" },
+        { "id": "b", "text": "bootrec /fixmbr" },
+        { "id": "c", "text": "chkdsk D: /r" },
+        { "id": "d", "text": "diskpart" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.j"],
+      "units": ["14.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.8",
+        "title": "Troubleshoot Boot Issues",
+        "quote": "",
+        "find": "to add missing Windows installations to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1349" }
+    },
+    {
+      "id": "c2-u14-q111",
+      "stem": "Whenever a teacher leaves a USB drive in a classroom PC overnight, the PC reports the next morning that it found no operating system. Based on the system setup screen shown, which of the following changes would stop this?",
+      "exhibit": { "type": "text", "text": "SYSTEM SETUP\nBoot order\n 1  USB drive\n 2  Network\n 3  Internal SSD" },
+      "choices": [
+        { "id": "a", "text": "Putting the network first" },
+        { "id": "b", "text": "Taking the network off the list" },
+        { "id": "c", "text": "Putting the internal SSD first" },
+        { "id": "d", "text": "Taking the internal SSD off the list" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.j"],
+      "units": ["14.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.8",
+        "title": "Troubleshoot Boot Issues",
+        "quote": "",
+        "find": "removable disks, and change the boot"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A61" }
+    },
+    {
+      "id": "c2-u14-q112",
+      "stem": "Every user of a lab PC waits four minutes for the sign-in screen, but each desktop appears right after the password is typed. Which of the following should a technician look into?",
+      "choices": [
+        { "id": "a", "text": "The local profile of each user" },
+        { "id": "b", "text": "The programs that open after sign-in" },
+        { "id": "c", "text": "The password of each account" },
+        { "id": "d", "text": "The services that load with Windows" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.c"],
+      "units": ["14.4.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.10",
+        "title": "Troubleshoot Profile Issues",
+        "quote": "",
+        "find": "caused by loading drivers and services"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 14.0 Harder Q127" }
+    },
+    {
+      "id": "c2-u14-q113",
+      "stem": "An accountant complains of a slow start every morning, and a technician times it, as shown. Which of the following is the MOST likely cause?",
+      "exhibit": { "type": "text", "text": "8:00  power on\n8:01  sign-in screen\n8:02  signed in\n8:09  desktop appears" },
+      "choices": [
+        { "id": "a", "text": "A driver that loads slowly" },
+        { "id": "b", "text": "A corrupt user profile" },
+        { "id": "c", "text": "Damaged boot files" },
+        { "id": "d", "text": "A wrong boot order" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.k"],
+      "units": ["14.4.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.10",
+        "title": "Troubleshoot Profile Issues",
+        "quote": "",
+        "find": "the issue could be a corrupt"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1390" }
+    },
+    {
+      "id": "c2-u14-q114",
+      "stem": "A technician finds that a user's local profile is corrupt and creates a new account for the user on the same PC. Which of the following should the technician do NEXT?",
+      "choices": [
+        { "id": "a", "text": "Copy the user's documents to the new profile" },
+        { "id": "b", "text": "Copy the old NTUSER.DAT file to the new profile" },
+        { "id": "c", "text": "Delete the old profile and everything in it" },
+        { "id": "d", "text": "Run System Restore to repair the old profile" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.k"],
+      "units": ["14.4.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.10",
+        "title": "Troubleshoot Profile Issues",
+        "quote": "",
+        "find": "new account and then copying files"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1374" }
+    },
+    {
+      "id": "c2-u14-q115",
+      "stem": "On a shared PC, one user waits minutes for the desktop to appear after sign-in. Which of the following findings would BEST show that this user's profile is at fault?",
+      "choices": [
+        { "id": "a", "text": "The wait is gone when another user signs in" },
+        { "id": "b", "text": "The wait is just as long for every other user" },
+        { "id": "c", "text": "The wait is much shorter in Safe Mode" },
+        { "id": "d", "text": "The wait for the sign-in screen is long too" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.k"],
+      "units": ["14.4.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.10",
+        "title": "Troubleshoot Profile Issues",
+        "quote": "",
+        "find": "slow to load the desktop following"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A28" }
+    },
+    {
+      "id": "c2-u14-q116",
+      "stem": "A technician replaces a user's corrupt profile with a new account and copies the user's documents into it, but now the mouse speed and the screen colors are different. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "The PC went back to an old restore point" },
+        { "id": "b", "text": "The old settings file was left out of the copy" },
+        { "id": "c", "text": "The new account has no administrator rights" },
+        { "id": "d", "text": "The PC is still running in Safe Mode" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.k"],
+      "units": ["14.4.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.10",
+        "title": "Troubleshoot Profile Issues",
+        "quote": "",
+        "find": "but excluding the following files"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B28" }
+    },
+    {
+      "id": "c2-u14-q117",
+      "stem": "A technician ends a program that had stopped responding, but the PC is still slow with nothing else open. Which of the following should the technician do NEXT?",
+      "choices": [
+        { "id": "a", "text": "Add more RAM to the PC" },
+        { "id": "b", "text": "Restart the PC, and see if the trouble returns" },
+        { "id": "c", "text": "Ask the program's maker about known problems" },
+        { "id": "d", "text": "Replace the PC's hard disk with an SSD" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["14.4.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.11",
+        "title": "Troubleshoot Performance Issues",
+        "quote": "",
+        "find": "system performance, try rebooting the computer."
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1354" }
+    },
+    {
+      "id": "c2-u14-q118",
+      "stem": "A PC has been slow for months, and a technician records how busy its parts are over one week, as shown. Which of the following upgrades would help the PC MOST?",
+      "exhibit": { "type": "text", "text": "CPU      15 to 30%\nMemory   40 to 55%\nDisk     95 to 100%\nDisk type: HDD" },
+      "choices": [
+        { "id": "a", "text": "A faster processor" },
+        { "id": "b", "text": "More RAM" },
+        { "id": "c", "text": "A solid-state drive (SSD)" },
+        { "id": "d", "text": "A faster network adapter" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["14.4.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.11",
+        "title": "Troubleshoot Performance Issues",
+        "quote": "",
+        "find": "Windows performance when installed to a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q33" }
+    },
+    {
+      "id": "c2-u14-q119",
+      "stem": "A technician lists a slow PC's startup programs, how often each is used, and how much it delays the start, as shown. Which of the programs should the technician turn off at startup to help the PC MOST?",
+      "exhibit": { "type": "text", "text": "PROGRAM    USED  DELAY\nAntivirus  daily long\nMap app    never short\nMail app   daily short\nPhoto tool never long" },
+      "choices": [
+        { "id": "a", "text": "Antivirus" },
+        { "id": "b", "text": "Map app" },
+        { "id": "c", "text": "Mail app" },
+        { "id": "d", "text": "Photo tool" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["14.4.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.11",
+        "title": "Troubleshoot Performance Issues",
+        "quote": "",
+        "find": "prevent unnecessary services and programs from"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q40" }
+    },
+    {
+      "id": "c2-u14-q120",
+      "stem": "A technician signs in to a repair shop's PC and opens only Task Manager, which shows that 92% of the memory is already in use. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "The disk of the PC is almost full" },
+        { "id": "b", "text": "Windows is missing some updates" },
+        { "id": "c", "text": "Too many programs start with Windows" },
+        { "id": "d", "text": "The user's local profile is corrupt" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["14.4.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.11",
+        "title": "Troubleshoot Performance Issues",
+        "quote": "",
+        "find": "unnecessary services and programs from running"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B51" }
+    },
+    {
+      "id": "c2-u14-q121",
+      "stem": "To make a PC boot faster, a trainee sets its file-sync service to Disabled, and now nothing is synced. Which of the following should the trainee have done instead, so that the service still runs by itself after every boot?",
+      "choices": [
+        { "id": "a", "text": "Set the service to a delayed start" },
+        { "id": "b", "text": "Set the service to Manual" },
+        { "id": "c", "text": "Ended the service in Task Manager" },
+        { "id": "d", "text": "Run the service under a new account" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.b"],
+      "units": ["14.4.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.11",
+        "title": "Troubleshoot Performance Issues",
+        "quote": "",
+        "find": "setting them to delayed startup or"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 14.0 Harder Q109" }
+    },
+    {
+      "id": "c2-u14-q122",
+      "stem": "A video editor's PC shows a Low memory message only when four large programs are open, and the work needs all four at once. Which of the following should a technician recommend?",
+      "choices": [
+        { "id": "a", "text": "Adding more RAM" },
+        { "id": "b", "text": "Running Disk Cleanup" },
+        { "id": "c", "text": "Reporting a memory leak" },
+        { "id": "d", "text": "Defragmenting the hard disk" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.g"],
+      "units": ["14.4.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.11",
+        "title": "Troubleshoot Performance Issues",
+        "quote": "",
+        "find": "system will need to be fitted"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1331" }
+    },
+    {
+      "id": "c2-u14-q123",
+      "stem": "Each time a PC shows the message Low memory, its user runs Disk Cleanup, but the message is soon back. Which of the following should a technician tell the user to do instead?",
+      "choices": [
+        { "id": "a", "text": "Empty the Recycle Bin" },
+        { "id": "b", "text": "Move large videos to a USB drive" },
+        { "id": "c", "text": "Delete old Windows Update files" },
+        { "id": "d", "text": "Close programs that are not in use" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.g"],
+      "units": ["14.4.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.11",
+        "title": "Troubleshoot Performance Issues",
+        "quote": "",
+        "find": "try running fewer programs, and see"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 142" }
+    },
+    {
+      "id": "c2-u14-q124",
+      "stem": "A PC runs out of memory every afternoon, so a technician writes down how much memory three programs use during one day, as shown. Which of the following would fix the cause of the problem?",
+      "exhibit": { "type": "text", "text": "MEMORY USED (GB)\nTime   Mail Plan Scan\n 8:00  0.4  1.2  0.5\n10:00  0.5  1.1  2.3\n12:00  0.4  1.3  4.2\n 2:00  0.5  1.2  6.0" },
+      "choices": [
+        { "id": "a", "text": "More RAM in the PC" },
+        { "id": "b", "text": "A restart of the PC every noon" },
+        { "id": "c", "text": "A fix from the maker of Plan" },
+        { "id": "d", "text": "A fix from the maker of Scan" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.g"],
+      "units": ["14.4.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.11",
+        "title": "Troubleshoot Performance Issues",
+        "quote": "",
+        "find": "to be fixed by the vendor"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 14.0 Harder Q107" }
+    },
+    {
+      "id": "c2-u14-q125",
+      "stem": "A law office has to approve each repair of its PCs before it is made, and a technician thinks that some files of Windows itself are damaged on one of them. Which of the following commands should the technician run now?",
+      "choices": [
+        { "id": "a", "text": "chkdsk" },
+        { "id": "b", "text": "sfc /verifyonly" },
+        { "id": "c", "text": "chkdsk /f" },
+        { "id": "d", "text": "sfc /scannow" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.f"],
+      "units": ["14.4.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.12",
+        "title": "Troubleshoot System Fault Issues",
+        "quote": "",
+        "find": "file system and sfc /verifyonly"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 14.0 Harder Q116" }
+    },
+    {
+      "id": "c2-u14-q126",
+      "stem": "One of the people who called a help desk this morning had a Windows STOP error. Which of these descriptions MOST likely came from that person?",
+      "choices": [
+        { "id": "a", "text": "\"My drawing program stopped, but my music kept playing.\"" },
+        { "id": "b", "text": "\"The whole screen turned blue and showed a code.\"" },
+        { "id": "c", "text": "\"A message said that a service had failed to start.\"" },
+        { "id": "d", "text": "\"It took six minutes for my desktop to appear.\"" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["14.4.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.12",
+        "title": "Troubleshoot System Fault Issues",
+        "quote": "",
+        "find": "(BSOD) displays a Windows STOP error."
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1328" }
+    },
+    {
+      "id": "c2-u14-q127",
+      "stem": "Since its graphics driver was updated, a PC has shown a blue screen seconds after every sign-in. How can a technician keep Windows running long enough to roll the driver back?",
+      "choices": [
+        { "id": "a", "text": "Start it in Safe Mode" },
+        { "id": "b", "text": "Sign in with another account" },
+        { "id": "c", "text": "Turn off the automatic restart after a failure" },
+        { "id": "d", "text": "Run Startup Repair" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["14.4.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.12",
+        "title": "Troubleshoot System Fault Issues",
+        "quote": "",
+        "find": "boot to Safe Mode) driver rollback,"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1352" }
+    },
+    {
+      "id": "c2-u14-q128",
+      "stem": "A technician makes four changes to a PC on Friday, and since then a blue screen has appeared at every start. Which of the changes MOST likely caused it?",
+      "choices": [
+        { "id": "a", "text": "A newer version of a web browser" },
+        { "id": "b", "text": "A photo program removed from startup" },
+        { "id": "c", "text": "A new storage driver" },
+        { "id": "d", "text": "A second user account" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["14.4.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.12",
+        "title": "Troubleshoot System Fault Issues",
+        "quote": "",
+        "find": "faulty hardware or hardware drivers."
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 14.0 Q60" }
+    },
+    {
+      "id": "c2-u14-q129",
+      "stem": "A school's rule says that students must copy down the stop code of a blue screen before the PC restarts. Which of the following is the BEST reason for this rule?",
+      "choices": [
+        { "id": "a", "text": "A technician can look up known fixes for it" },
+        { "id": "b", "text": "Windows asks for it when it starts again" },
+        { "id": "c", "text": "It shows which restore point to go back to" },
+        { "id": "d", "text": "It lets a technician connect from another PC" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.a"],
+      "units": ["14.4.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.12",
+        "title": "Troubleshoot System Fault Issues",
+        "quote": "",
+        "find": "Make a note of the stop"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 14.0 Q112" }
+    },
+    {
+      "id": "c2-u14-q130",
+      "stem": "A bakery's PC turns itself off after about an hour, and its case is hot to the touch each time. Which of the following would MOST likely fix the problem?",
+      "choices": [
+        { "id": "a", "text": "Repairing its Windows system files" },
+        { "id": "b", "text": "Cleaning the dust from its fans and vents" },
+        { "id": "c", "text": "Updating its graphics driver" },
+        { "id": "d", "text": "Adding more RAM" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.d"],
+      "units": ["14.4.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.12",
+        "title": "Troubleshoot System Fault Issues",
+        "quote": "",
+        "find": "Check fans and chassis vents for"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1353" }
+    },
+    {
+      "id": "c2-u14-q131",
+      "stem": "A warning about USB controller resources appears on a teacher's PC. Which of the following did the teacher MOST likely do just before that?",
+      "choices": [
+        { "id": "a", "text": "Filled the drive with large videos" },
+        { "id": "b", "text": "Opened more programs than the RAM can hold" },
+        { "id": "c", "text": "Turned off a service that other services need" },
+        { "id": "d", "text": "Plugged several more devices into a hub" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.h"],
+      "units": ["14.4.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.12",
+        "title": "Troubleshoot System Fault Issues",
+        "quote": "",
+        "find": "too many devices are connected to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1368" }
+    },
+    {
+      "id": "c2-u14-q132",
+      "stem": "A cashier's hub is connected over USB 3, and the PC warns that it is short of USB controller resources. If the cashier needs every device on the hub, which of the following should a technician try?",
+      "choices": [
+        { "id": "a", "text": "Moving the hub to a USB 2 port" },
+        { "id": "b", "text": "Adding more RAM to the PC" },
+        { "id": "c", "text": "Plugging a second USB hub into the first" },
+        { "id": "d", "text": "Closing the programs that use the devices" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.h"],
+      "units": ["14.4.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.12",
+        "title": "Troubleshoot System Fault Issues",
+        "quote": "",
+        "find": "the hub to a USB 2"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1369" }
+    },
+    {
+      "id": "c2-u14-q133",
+      "stem": "A technician counts the devices on each USB controller in four PCs, as shown. Which of the PCs will MOST likely show a USB controller resource warning?",
+      "exhibit": { "type": "text", "text": "DEVICES ON EACH\nUSB CONTROLLER\n      A   B   C\nPC 1  3   4   4\nPC 2  1   9   0\nPC 3  4   3   4\nPC 4  2   3   2" },
+      "choices": [
+        { "id": "a", "text": "PC 1" },
+        { "id": "b", "text": "PC 2" },
+        { "id": "c", "text": "PC 3" },
+        { "id": "d", "text": "PC 4" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.h"],
+      "units": ["14.4.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.12",
+        "title": "Troubleshoot System Fault Issues",
+        "quote": "",
+        "find": "devices are connected to a single"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C44" }
+    },
+    {
+      "id": "c2-u14-q134",
+      "stem": "A store's checkout PC restarts by itself a few times a week, even when nobody is signed in, and it never shows a message. Nothing on it has changed in months, so which of the following would BEST help a technician find the cause?",
+      "choices": [
+        { "id": "a", "text": "Running Startup Repair" },
+        { "id": "b", "text": "Making a new user profile" },
+        { "id": "c", "text": "Using an older restore point" },
+        { "id": "d", "text": "Running a hardware diagnostic" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.i"],
+      "units": ["14.4.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.12",
+        "title": "Troubleshoot System Fault Issues",
+        "quote": "",
+        "find": "suggests an overheating problem, a power"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C58" }
+    },
+    {
+      "id": "c2-u14-q135",
+      "stem": "A technician writes the notes shown about an office PC and still has to find the cause of the trouble. Which of the following would BEST help with that?",
+      "exhibit": { "type": "text", "text": "TICKET NOTES\nSlow, then freezes\nMessage:  none\nFans:     clean\nCase:     cool\nDisk:     half empty\nNetwork:  works" },
+      "choices": [
+        { "id": "a", "text": "A Windows reset" },
+        { "id": "b", "text": "A malware scan" },
+        { "id": "c", "text": "A disk cleanup" },
+        { "id": "d", "text": "A hardware diagnostic" },
+        { "id": "e", "text": "A network reset" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["3.1", "3.1.i"],
+      "units": ["14.4.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.12",
+        "title": "Troubleshoot System Fault Issues",
+        "quote": "",
+        "find": "Run hardware diagnostics, chkdsk, and scan"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C61" }
+    },
+    {
+      "id": "c2-u14-q136",
+      "stem": "Programs on a PC have crashed at random since 16 GB of RAM was added to it last week. Which of the following would BEST show whether the new RAM has errors?",
+      "choices": [
+        { "id": "a", "text": "The hard faults in Resource Monitor" },
+        { "id": "b", "text": "The Memory page of Task Manager" },
+        { "id": "c", "text": "A test with Windows Memory Diagnostics" },
+        { "id": "d", "text": "A check of the PC with chkdsk /r" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.i"],
+      "units": ["14.4.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.12",
+        "title": "Troubleshoot System Fault Issues",
+        "quote": "",
+        "find": "tool to test memory chips for"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 14.0 Harder Q114" }
+    },
+    {
+      "id": "c2-u14-q137",
+      "stem": "On one PC, a backup program's service will not start, even when a technician starts it by hand, although its account and password are correct. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "It is set to a delayed start" },
+        { "id": "b", "text": "Another service that it needs is disabled" },
+        { "id": "c", "text": "Its startup type is Manual" },
+        { "id": "d", "text": "The PC is in a power-saving mode" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.e"],
+      "units": ["14.4.13"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.13",
+        "title": "Troubleshoot Application and Service Fault Issues",
+        "quote": "",
+        "find": "disabling one service has not inadvertently"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1356" }
+    },
+    {
+      "id": "c2-u14-q138",
+      "stem": "The service behind a hotel's key card program ran well until a technician set it to run under a new account, and now it will not start. The password that was entered is correct, so which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The old account is still on the PC" },
+        { "id": "b", "text": "A service that it needs was turned off" },
+        { "id": "c", "text": "The account has too few permissions" },
+        { "id": "d", "text": "The files of the program are damaged" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.e"],
+      "units": ["14.4.13"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.13",
+        "title": "Troubleshoot Application and Service Fault Issues",
+        "quote": "",
+        "find": "service has sufficient privileges"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A50" }
+    },
+    {
+      "id": "c2-u14-q139",
+      "stem": "An administrator gave every account at a school a new password on Sunday, and on Monday a server's report service failed to start. Which of the following should the administrator do?",
+      "choices": [
+        { "id": "a", "text": "Enter the new password in the service's settings" },
+        { "id": "b", "text": "Choose a longer password for the service's account" },
+        { "id": "c", "text": "Set the service to a delayed start" },
+        { "id": "d", "text": "Reinstall the program that uses the service" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.e"],
+      "units": ["14.4.13"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.13",
+        "title": "Troubleshoot Application and Service Fault Issues",
+        "quote": "",
+        "find": "password configured for the account is"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 14.0 Harder Q125" }
+    },
+    {
+      "id": "c2-u14-q140",
+      "stem": "A user keeps the log shown while working on a PC. Which of the following problems does it describe?",
+      "exhibit": { "type": "text", "text": "2:11 Editor closes\n     by itself\n2:11 Music plays on\n2:40 Editor closes\n     by itself\n2:40 Browser works" },
+      "choices": [
+        { "id": "a", "text": "A Windows STOP error" },
+        { "id": "b", "text": "An application crash" },
+        { "id": "c", "text": "A slow profile load" },
+        { "id": "d", "text": "System instability" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.1", "3.1.f"],
+      "units": ["14.4.13"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.13",
+        "title": "Troubleshoot Application and Service Fault Issues",
+        "quote": "",
+        "find": "isolated to a particular application or"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1360" }
+    },
+    {
+      "id": "c2-u14-q141",
+      "stem": "An accounting program still has a bug that its maker fixed last month, although the PC has every Windows update. Which of the following should a technician do?",
+      "choices": [
+        { "id": "a", "text": "Check Windows Update again the next day" },
+        { "id": "b", "text": "Check the program's files with sfc /scannow" },
+        { "id": "c", "text": "Check the program's Help menu for an update" },
+        { "id": "d", "text": "Check the program's entry in the Services console" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.f"],
+      "units": ["14.4.13"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.13",
+        "title": "Troubleshoot Application and Service Fault Issues",
+        "quote": "",
+        "find": "independently of Windows Update. The option"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1362" }
+    },
+    {
+      "id": "c2-u14-q142",
+      "stem": "The exhibit shows what a technician has learned about a mapping program that keeps crashing. Which of the following is the NEXT step?",
+      "exhibit": { "type": "text", "text": "Event logs: no cause\nOther maps: crashes\nProgram update: added\nResult: still crashes" },
+      "choices": [
+        { "id": "a", "text": "End the program in Task Manager" },
+        { "id": "b", "text": "Reset the PC with Keep my files" },
+        { "id": "c", "text": "Uninstall the newest Windows update" },
+        { "id": "d", "text": "Uninstall and reinstall the program" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.1", "3.1.f"],
+      "units": ["14.4.13"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.13",
+        "title": "Troubleshoot Application and Service Fault Issues",
+        "quote": "",
+        "find": "the next step is to uninstall"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1365" }
+    },
+    {
+      "id": "c2-u14-q143",
+      "stem": "A technician compares a PC's clock with a server's clock for a month and finds the time drift shown. Which of the following BEST explains the drift?",
+      "exhibit": { "type": "text", "text": "DAY  PC CLOCK\n1    exact\n10   4 seconds slow\n20   8 seconds slow\n30   12 seconds slow" },
+      "choices": [
+        { "id": "a", "text": "The clock is set to the wrong time zone" },
+        { "id": "b", "text": "The clock uses the wrong date format" },
+        { "id": "c", "text": "The PC gets its time from its own clock chip" },
+        { "id": "d", "text": "The PC is in a power-saving mode" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.l"],
+      "units": ["14.4.13"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.13",
+        "title": "Troubleshoot Application and Service Fault Issues",
+        "quote": "",
+        "find": "Relying on the internal time can"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1393" }
+    },
+    {
+      "id": "c2-u14-q144",
+      "stem": "Each laptop at a company gets its time from a different Internet source, and some now disagree with the rest by a minute. From which of the following should all of the laptops get their time?",
+      "choices": [
+        { "id": "a", "text": "The servers that they sign in to" },
+        { "id": "b", "text": "The clock chips on their motherboards" },
+        { "id": "c", "text": "The Internet source closest to each user" },
+        { "id": "d", "text": "The clock on each user's phone" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.1", "3.1.l"],
+      "units": ["14.4.13"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.13",
+        "title": "Troubleshoot Application and Service Fault Issues",
+        "quote": "",
+        "find": "to use the servers as authoritative"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1396" }
+    },
+    {
+      "id": "c2-u14-q145",
+      "stem": "A bird watcher's home PC prints the hour and minute on garden photos, but each month its clock falls a little further behind. Which of the following would BEST keep the clock right from now on?",
+      "choices": [
+        { "id": "a", "text": "Setting the clock a few minutes ahead" },
+        { "id": "b", "text": "Setting the clock by hand every month" },
+        { "id": "c", "text": "Having Windows use an Internet time source" },
+        { "id": "d", "text": "Restarting the PC at the end of each day" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.1", "3.1.l"],
+      "units": ["14.4.13"],
+      "reference": {
+        "source": "certmaster",
+        "section": "14.4.13",
+        "title": "Troubleshoot Application and Service Fault Issues",
+        "quote": "",
+        "find": "configured to use Internet time sources"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B64" }
+    }
+  ]
+}
