@@ -5,7 +5,7 @@
     {
       "id": "n-u01-f001",
       "term": "OSI (Open Systems Interconnection) reference model",
-      "definition": "ISO's guideline that separates the jobs of network hardware and software into seven layers, each doing a different group of tasks; used for designing protocols and appliances and for troubleshooting.",
+      "definition": "ISO's guideline that splits the jobs of network hardware and software into seven layers, used to design protocols and to troubleshoot.",
       "objectives": ["1.1"],
       "units": ["1.2.1"],
       "reference": { "source": "certmaster", "section": "1.2.1", "title": "Open Systems Interconnection Model" }
@@ -13,7 +13,7 @@
     {
       "id": "n-u01-f002",
       "term": "Layer 1 - Physical",
-      "definition": "The bottom OSI layer, which sends and receives the signals that represent bits; it sets the specs for cables, connectors, and antennas and the modulation used for signaling, and hubs and repeaters work here.",
+      "definition": "The bottom OSI layer: it sends and receives bits as signals and sets the specs for cables, connectors, and antennas.",
       "objectives": ["1.1", "1.1.a"],
       "units": ["1.2.3", "13.1.1"],
       "reference": { "source": "certmaster", "section": "1.2.3", "title": "Layer 1 - Physical" }
@@ -21,7 +21,7 @@
     {
       "id": "n-u01-f003",
       "term": "Layer 4 - Transport",
-      "definition": "The OSI layer that packages data as segments tagged with each application's port number, multiplexing many streams onto one link and de-multiplexing them at the receiver; it can also resend lost or damaged data for reliable delivery.",
+      "definition": "The OSI layer that packs data into segments, tags each with the application's port number so many streams can share one link, and can resend lost data.",
       "objectives": ["1.1", "1.1.d"],
       "units": ["1.2.6"],
       "reference": { "source": "certmaster", "section": "1.2.6", "title": "Layer 4 - Transport" }
@@ -29,7 +29,7 @@
     {
       "id": "n-u01-f004",
       "term": "Layer 5 - Session",
-      "definition": "The OSI layer that sets up a dialog, the series of messages a client and server exchange, then manages its data transfer and tears it down at the end.",
+      "definition": "The OSI layer that sets up a dialog, a series of messages between client and server, manages its data transfer, and then ends it.",
       "objectives": ["1.1", "1.1.e"],
       "units": ["1.2.7"],
       "reference": { "source": "certmaster", "section": "1.2.7", "title": "Upper Layers" }
@@ -37,7 +37,7 @@
     {
       "id": "n-u01-f005",
       "term": "Layer 6 - Presentation",
-      "definition": "The OSI layer that converts data between the format the network needs and the format the application needs, such as converting character sets between ASCII and Unicode.",
+      "definition": "The OSI layer that converts data between the formats that the network and the application need, such as between ASCII and Unicode.",
       "objectives": ["1.1", "1.1.f"],
       "units": ["1.2.7"],
       "reference": { "source": "certmaster", "section": "1.2.7", "title": "Upper Layers" }
@@ -45,7 +45,7 @@
     {
       "id": "n-u01-f006",
       "term": "Layer 7 - Application",
-      "definition": "The top OSI layer, whose protocols give software programs on hosts an interface for exchanging data and do not encapsulate any other protocol; web and email protocols work here.",
+      "definition": "The top OSI layer: its protocols, such as those for web and email, give programs on hosts an interface for exchanging data.",
       "objectives": ["1.1", "1.1.g"],
       "units": ["1.2.7"],
       "reference": { "source": "certmaster", "section": "1.2.7", "title": "Upper Layers" }
@@ -53,7 +53,7 @@
     {
       "id": "n-u01-f007",
       "term": "Encapsulation",
-      "definition": "Packaging data for sending: each layer above the Physical layer adds its own header to the payload it receives; on a TCP/IP network, the Transport, Network, and Data Link layers wrap an application's data.",
+      "definition": "Packaging data for sending: each layer except Physical adds its own header; on a TCP/IP network, the Transport, Network, and Data Link layers wrap the data.",
       "objectives": ["1.1"],
       "units": ["1.2.2"],
       "reference": { "source": "certmaster", "section": "1.2.2", "title": "Data Encapsulation and Decapsulation" }
@@ -61,7 +61,7 @@
     {
       "id": "n-u01-f008",
       "term": "Frame",
-      "definition": "The Data Link layer's unit of data: a Network layer packet as the payload, with a header holding the source and destination hardware addresses and a trailer at the end holding an error check.",
+      "definition": "The Data Link layer's unit of data: a Network layer packet plus the source and destination hardware addresses and an error check.",
       "objectives": ["1.1", "1.1.b"],
       "units": ["1.2.4"],
       "reference": { "source": "certmaster", "section": "1.2.4", "title": "Layer 2 - Data Link" }
@@ -77,7 +77,7 @@
     {
       "id": "n-u01-f010",
       "term": "NIC (network interface card)",
-      "definition": "The part that joins a host to cabled or wireless media: it assembles and takes apart frames at the Data Link layer, and its transceiver sends and receives Physical layer signals.",
+      "definition": "The part that joins a host to cabled or wireless media; it builds and reads Data Link frames and sends and receives signals.",
       "objectives": ["1.1", "1.1.b"],
       "units": ["1.2.4", "1.2.3"],
       "reference": { "source": "certmaster", "section": "1.2.4", "title": "Layer 2 - Data Link" }
@@ -85,7 +85,7 @@
     {
       "id": "n-u01-f011",
       "term": "Networking appliance",
-      "definition": "A computer with an OS and software designed for one particular network role, such as forwarding data, enforcing security rules, or improving performance, unlike a general-purpose computer or server.",
+      "definition": "A computer with an OS and software made for one role, such as a router or firewall, not for general use.",
       "objectives": ["1.2", "1.2.a"],
       "units": ["1.1.1"],
       "reference": { "source": "certmaster", "section": "1.1.1", "title": "Networking Concepts" }
@@ -93,7 +93,7 @@
     {
       "id": "n-u01-f012",
       "term": "Physical appliance",
-      "definition": "A network device deployed as its own hardware, with its OS and software running on its own CPU, memory, and storage instead of on a hypervisor.",
+      "definition": "A network device deployed as hardware: its OS and software run on its own CPU, memory, and storage, not on a hypervisor.",
       "objectives": ["1.2", "1.2.a"],
       "units": ["1.1.1"],
       "reference": { "source": "certmaster", "section": "1.1.1", "title": "Networking Concepts" }
@@ -101,7 +101,7 @@
     {
       "id": "n-u01-f013",
       "term": "Virtual appliance",
-      "definition": "A network device whose OS and software run on a hypervisor instead of on dedicated hardware; one hypervisor computer can run several of them at once.",
+      "definition": "A network device whose OS and software run on a hypervisor instead of dedicated hardware; one hypervisor can run several at once.",
       "objectives": ["1.2", "1.2.a"],
       "units": ["1.1.1", "14.3.1"],
       "reference": { "source": "certmaster", "section": "1.1.1", "title": "Networking Concepts" }
@@ -109,7 +109,7 @@
     {
       "id": "n-u01-f014",
       "term": "SOHO router",
-      "definition": "The all-in-one appliance for a LAN with only a few hosts: it forwards traffic between the LAN and the WAN, and is also a switch, wireless access point, DHCP server, and firewall.",
+      "definition": "One device for a LAN with few hosts: it forwards traffic to and from the WAN and is also a switch, access point, DHCP server, and firewall.",
       "objectives": ["1.2", "1.2.a"],
       "units": ["1.3.1", "1.3.3", "1.3.4", "1.3.5"],
       "reference": { "source": "certmaster", "section": "1.3.1", "title": "SOHO Routers" }
@@ -117,7 +117,7 @@
     {
       "id": "n-u01-f015",
       "term": "AP (access point)",
-      "definition": "The Data Link layer device that lets nodes with wireless network cards communicate and bridges the wireless network to the cabled one, joining them into one Layer 2 network.",
+      "definition": "The Data Link layer device that connects wireless nodes and bridges them to the wired network.",
       "objectives": ["1.2", "1.2.a"],
       "units": ["1.2.4", "12.2.1"],
       "reference": { "source": "certmaster", "section": "1.2.4", "title": "Layer 2 - Data Link" }
@@ -125,7 +125,7 @@
     {
       "id": "n-u01-f016",
       "term": "Networking application (service)",
-      "definition": "Shared software that lets the network do useful work, such as sharing files or sending email; the nodes and links of the network are deployed to run it.",
+      "definition": "Shared software that lets a network do useful work, such as sending email or sharing files; nodes and links are set up to run it.",
       "objectives": ["1.2", "1.2.b"],
       "units": ["1.1.1"],
       "reference": { "source": "certmaster", "section": "1.1.1", "title": "Networking Concepts" }
@@ -149,7 +149,7 @@
     {
       "id": "n-u01-f019",
       "term": "Network type",
-      "definition": "How a network is classified by size, the number of nodes, and scope, the area over which nodes sharing a network address are spread; LAN and WAN are examples.",
+      "definition": "How a network is classed by its size (the number of nodes) and its scope (the area they are spread over); LAN and WAN are examples.",
       "objectives": ["1.6"],
       "units": ["1.1.2"],
       "reference": { "source": "certmaster", "section": "1.1.2", "title": "Network Types" }
@@ -157,7 +157,7 @@
     {
       "id": "n-u01-f020",
       "term": "LAN (local area network)",
-      "definition": "A network confined to one geographical location, with all nodes directly connected by cables or short-range wireless and most of it owned and managed by one organization.",
+      "definition": "A network confined to one place: its nodes are directly linked by cable or short-range wireless, and one organization owns most of it.",
       "objectives": ["1.6"],
       "units": ["1.1.2"],
       "reference": { "source": "certmaster", "section": "1.1.2", "title": "Network Types" }
@@ -165,7 +165,7 @@
     {
       "id": "n-u01-f021",
       "term": "WAN (wide area network)",
-      "definition": "A network of networks joined by long-distance links, such as a main office linked to branch offices, usually over devices and links leased from a service provider.",
+      "definition": "A network of networks joined by long-distance links between sites, usually leased from a service provider that also manages them.",
       "objectives": ["1.6"],
       "units": ["1.1.2", "13.1.1"],
       "reference": { "source": "certmaster", "section": "1.1.2", "title": "Network Types" }
@@ -173,7 +173,7 @@
     {
       "id": "n-u01-f022",
       "term": "Client-server network",
-      "definition": "A network where most hosts, such as PCs and phones, mainly use services that more powerful computers provide, and services and resources are centrally provisioned, managed, and secured; typical of businesses.",
+      "definition": "A centrally managed and secured network where PCs, phones, and other hosts mostly use resources on more powerful computers.",
       "objectives": ["1.6"],
       "units": ["1.1.1"],
       "reference": { "source": "certmaster", "section": "1.1.1", "title": "Networking Concepts" }
@@ -181,7 +181,7 @@
     {
       "id": "n-u01-f023",
       "term": "Peer-to-peer network",
-      "definition": "A decentralized network, common in homes, where each host acts as both client and server, so providing, managing, and securing services and data are spread around it; a small one is a workgroup.",
+      "definition": "A decentralized network where each host is both a client and a server, so managing and securing data is spread around the hosts.",
       "objectives": ["1.6"],
       "units": ["1.1.1"],
       "reference": { "source": "certmaster", "section": "1.1.1", "title": "Networking Concepts" }
@@ -189,7 +189,7 @@
     {
       "id": "n-u01-f024",
       "term": "Network topology",
-      "definition": "The structure of a network in terms of its nodes and links: the physical one is how nodes are placed and connected by media, and the logical one is how data flows.",
+      "definition": "The structure of a network: the physical one is how nodes are placed and connected, and the logical one is how data flows through it.",
       "objectives": ["1.6"],
       "units": ["1.1.3"],
       "reference": { "source": "certmaster", "section": "1.1.3", "title": "Network Topology" }
@@ -197,7 +197,7 @@
     {
       "id": "n-u01-f025",
       "term": "Bus topology",
-      "definition": "A legacy layout where nodes attach to one trunk cable directly or by drop cables, with a terminator at each end to absorb signals; one break anywhere stops all devices from communicating.",
+      "definition": "A legacy layout with all nodes on one trunk cable and a terminator at each end; any break stops all communication.",
       "objectives": ["1.6"],
       "units": ["1.1.6"],
       "reference": { "source": "certmaster", "section": "1.1.6", "title": "Legacy Topologies" }
@@ -205,7 +205,7 @@
     {
       "id": "n-u01-f026",
       "term": "Ring topology",
-      "definition": "A legacy layout linking each node to its neighbors in a closed loop; signals go one way and each device acts as a repeater, so one break or failed node cuts off the nodes beyond it.",
+      "definition": "A legacy layout with nodes in a closed loop; signals go one way, so one failure can cut off the nodes beyond it.",
       "objectives": ["1.6"],
       "units": ["1.1.6"],
       "reference": { "source": "certmaster", "section": "1.1.6", "title": "Legacy Topologies" }
@@ -213,7 +213,7 @@
     {
       "id": "n-u01-f027",
       "term": "Troubleshooting methodology",
-      "definition": "The seven steps, in order, for resolving a network problem and keeping it from coming back: identify the problem, establish a theory, test it, plan, implement, verify, and document.",
+      "definition": "The seven steps, in order, for fixing a network fault: identify the problem, establish a theory, test it, plan, implement, verify, and document.",
       "objectives": ["5.1"],
       "units": ["1.4.1"],
       "reference": { "source": "certmaster", "section": "1.4.1", "title": "Network Troubleshooting Methodology" }
@@ -221,7 +221,7 @@
     {
       "id": "n-u01-f028",
       "term": "Identify the problem",
-      "definition": "The first step: pin down what is wrong, with its location and scope, by gathering information, questioning users, finding symptoms, checking what changed, reproducing it, and taking separate issues one at a time.",
+      "definition": "The first step: find what is wrong by gathering information, questioning users, noting symptoms, checking for changes, duplicating the fault if possible, and taking faults one at a time.",
       "objectives": ["5.1", "5.1.a"],
       "units": ["1.4.2"],
       "reference": { "source": "certmaster", "section": "1.4.2", "title": "Identify the Problem" }
@@ -229,7 +229,7 @@
     {
       "id": "n-u01-f029",
       "term": "Gather information",
-      "definition": "The first action of the first step: find the fault's location and scope, and if the ticket is unclear, check documentation and job logs, consult other technicians, and search vendor knowledge bases.",
+      "definition": "The first action of the first step: find the fault's location and scope; if the ticket is unclear, check documentation and job logs.",
       "objectives": ["5.1", "5.1.a"],
       "units": ["1.4.2"],
       "reference": { "source": "certmaster", "section": "1.4.2", "title": "Identify the Problem" }
@@ -237,7 +237,7 @@
     {
       "id": "n-u01-f030",
       "term": "Scope (of a problem)",
-      "definition": "The area or number of systems a fault affects, found while gathering information in the first step; a small one may lower its priority, and knowing it helps find the source.",
+      "definition": "The area or number of systems a fault affects; a small one may mean a lower priority, and knowing it can help find the source.",
       "objectives": ["5.1", "5.1.a"],
       "units": ["1.4.2"],
       "reference": { "source": "certmaster", "section": "1.4.2", "title": "Identify the Problem" }
@@ -245,7 +245,7 @@
     {
       "id": "n-u01-f031",
       "term": "Question users",
-      "definition": "Part of the first step: asking the people affected for more facts, first letting them explain in their own words, then asking for yes/no or fixed answers to drill down.",
+      "definition": "Part of the first step: get facts from the people affected, first in their own words and then as yes/no or fixed answers.",
       "objectives": ["5.1", "5.1.a"],
       "units": ["1.4.2"],
       "reference": { "source": "certmaster", "section": "1.4.2", "title": "Identify the Problem" }
@@ -253,7 +253,7 @@
     {
       "id": "n-u01-f032",
       "term": "Identify symptoms",
-      "definition": "Part of the first step: looking for facts and clues in the affected system that match known causes, by a physical inspection and by checking system logs or diagnostic software.",
+      "definition": "Part of the first step: find clues that match known causes, using a physical inspection and system logs or diagnostic software.",
       "objectives": ["5.1", "5.1.a"],
       "units": ["1.4.3"],
       "reference": { "source": "certmaster", "section": "1.4.3", "title": "Identify Problem Symptoms" }
@@ -261,7 +261,7 @@
     {
       "id": "n-u01-f033",
       "term": "Determine if anything has changed",
-      "definition": "Part of the first step: asking whether it ever worked and what is different since it last did, checking the system inventory first and then the local area for undocumented differences.",
+      "definition": "Part of the first step: ask if the system ever worked and, if it did, what is different since it last worked.",
       "objectives": ["5.1", "5.1.a"],
       "units": ["1.4.3"],
       "reference": { "source": "certmaster", "section": "1.4.3", "title": "Identify Problem Symptoms" }
@@ -269,7 +269,7 @@
     {
       "id": "n-u01-f034",
       "term": "Duplicate the problem, if possible",
-      "definition": "Part of the first step: reproducing the fault on the user's system or a test system by following the same steps the user took; faults that come and go are the hardest.",
+      "definition": "Part of the first step: try to make the fault happen again, on a test system or the user's own, by following the user's steps.",
       "objectives": ["5.1", "5.1.a"],
       "units": ["1.4.3"],
       "reference": { "source": "certmaster", "section": "1.4.3", "title": "Identify Problem Symptoms" }
@@ -277,7 +277,7 @@
     {
       "id": "n-u01-f035",
       "term": "Approach multiple problems individually",
-      "definition": "Part of the first step: treating unrelated issues, even one a user raises while you are on the line, as separate cases, each with its own ticket; if they seem related, check open tickets.",
+      "definition": "Part of the first step: treat issues that seem unrelated as separate cases, usually with their own tickets, even from one user.",
       "objectives": ["5.1", "5.1.a"],
       "units": ["1.4.3"],
       "reference": { "source": "certmaster", "section": "1.4.3", "title": "Identify Problem Symptoms" }
@@ -285,7 +285,7 @@
     {
       "id": "n-u01-f036",
       "term": "Establish a theory of probable cause",
-      "definition": "The second step: decide on the most likely reason for the fault by questioning the obvious or, for harder faults, by methodical approaches such as testing OSI layers in order or divide and conquer.",
+      "definition": "The second step: pick the most likely reason for the fault by questioning the obvious or trying multiple approaches, such as testing OSI layers from top or bottom, or divide and conquer.",
       "objectives": ["5.1", "5.1.b"],
       "units": ["1.4.4"],
       "reference": { "source": "certmaster", "section": "1.4.4", "title": "Establish a Theory of Probable Cause" }
@@ -293,7 +293,7 @@
     {
       "id": "n-u01-f037",
       "term": "Question the obvious",
-      "definition": "Part of the second step: stepping through what should happen to find the point of failure, a quick way to catch oversights such as an unplugged network cable.",
+      "definition": "Part of the second step: go through what should happen and see where it fails, to quickly catch oversights such as an unplugged cable.",
       "objectives": ["5.1", "5.1.b"],
       "units": ["1.4.4"],
       "reference": { "source": "certmaster", "section": "1.4.4", "title": "Establish a Theory of Probable Cause" }
@@ -301,7 +301,7 @@
     {
       "id": "n-u01-f038",
       "term": "Consider multiple approaches",
-      "definition": "Part of the second step: for a difficult fault, being ready to switch to a different method when one does not find the cause, such as testing OSI layers in order or divide and conquer.",
+      "definition": "Part of the second step: if one method does not find the fault, try another, such as testing OSI layers from either end or divide and conquer.",
       "objectives": ["5.1", "5.1.b"],
       "units": ["1.4.4"],
       "reference": { "source": "certmaster", "section": "1.4.4", "title": "Establish a Theory of Probable Cause" }
@@ -309,7 +309,7 @@
     {
       "id": "n-u01-f039",
       "term": "Top-to-bottom/bottom-to-top OSI model",
-      "definition": "Part of the second step: testing one layer of the seven-layer stack at a time, in sequence from either end, and moving on only after ruling the current layer out.",
+      "definition": "Part of the second step: test the seven layers in order from either end, and move on only after ruling the current layer out.",
       "objectives": ["5.1", "5.1.b"],
       "units": ["1.4.4"],
       "reference": { "source": "certmaster", "section": "1.4.4", "title": "Establish a Theory of Probable Cause" }
@@ -317,7 +317,7 @@
     {
       "id": "n-u01-f040",
       "term": "Divide and conquer",
-      "definition": "Part of the second step: starting at the OSI layer most likely to be at fault rather than at either end, then working down or up depending on what the tests show.",
+      "definition": "Part of the second step: start at the OSI layer most likely at fault, then work down if it has a problem or up if it does not.",
       "objectives": ["5.1", "5.1.b"],
       "units": ["1.4.4"],
       "reference": { "source": "certmaster", "section": "1.4.4", "title": "Establish a Theory of Probable Cause" }
@@ -325,7 +325,7 @@
     {
       "id": "n-u01-f041",
       "term": "Test the theory to determine the cause",
-      "definition": "The third step: prove or disprove your suspicion, such as by swapping in a known good cable; if you prove it, work out the fix, and if you cannot, form a new suspicion or escalate.",
+      "definition": "The third step: prove or disprove your suspicion. If you prove it, work out the next steps for a fix; if you cannot, form a new one or escalate.",
       "objectives": ["5.1", "5.1.c"],
       "units": ["1.4.5", "1.4.4"],
       "reference": { "source": "certmaster", "section": "1.4.5", "title": "Test the Theory to Determine the Cause" }
@@ -341,7 +341,7 @@
     {
       "id": "n-u01-f043",
       "term": "If theory is not confirmed, establish a new theory or escalate",
-      "definition": "Part of the third stage, testing: if you cannot prove the cause, form and test another idea, or refer the problem to a senior technician, manager, or third party.",
+      "definition": "Part of the third step: if you cannot prove the cause, test another idea or refer the problem to senior staff or a third party.",
       "objectives": ["5.1", "5.1.c"],
       "units": ["1.4.5"],
       "reference": { "source": "certmaster", "section": "1.4.5", "title": "Test the Theory to Determine the Cause" }
@@ -349,7 +349,7 @@
     {
       "id": "n-u01-f044",
       "term": "Escalate (escalation)",
-      "definition": "Referring a fault to a senior technician, manager, or third party, such as when it is beyond your skill, under warranty, or very large in scope; an option in the third step and again in the fifth.",
+      "definition": "Referring a fault to senior staff, a manager, or a third party, such as when it is beyond your skill, under warranty, or very large.",
       "objectives": ["5.1", "5.1.c"],
       "units": ["1.4.5"],
       "reference": { "source": "certmaster", "section": "1.4.5", "title": "Test the Theory to Determine the Cause" }
@@ -357,7 +357,7 @@
     {
       "id": "n-u01-f045",
       "term": "Establish a plan of action to resolve the problem and identify potential effects",
-      "definition": "The fourth step: map out the fix by choosing to repair, replace, or accept the fault if neither is worth the cost, weighing time and how the fix could affect the rest of the system.",
+      "definition": "The fourth step: map out the fix (repair, replace, or accept the fault) and weigh its cost, time, and impact on the rest of the system.",
       "objectives": ["5.1", "5.1.d"],
       "units": ["1.4.6"],
       "reference": { "source": "certmaster", "section": "1.4.6", "title": "Establish a Plan of Action" }
@@ -365,7 +365,7 @@
     {
       "id": "n-u01-f046",
       "term": "Implement the solution or escalate as necessary",
-      "definition": "The fifth step: put the fix in place, backing up data and configuration first and testing after each change, under change management if needed; without authorization, refer it to more senior staff.",
+      "definition": "The fifth step: back up, apply the fix, and test after each change, under change management if needed; without authorization, refer it to senior staff.",
       "objectives": ["5.1", "5.1.e"],
       "units": ["1.4.7"],
       "reference": { "source": "certmaster", "section": "1.4.7", "title": "Implement the Solution" }
@@ -373,7 +373,7 @@
     {
       "id": "n-u01-f047",
       "term": "Verify full system functionality and implement preventive measures if applicable",
-      "definition": "The sixth step: check that the fix solved the reported fault and everything else still works normally, get the customer's acceptance, and remove what could make the fault happen again, such as by labeling jacks.",
+      "definition": "The sixth step: check that the fix worked and nothing else broke, get the customer's acceptance, then remove whatever could bring the fault back.",
       "objectives": ["5.1", "5.1.f"],
       "units": ["1.4.8"],
       "reference": { "source": "certmaster", "section": "1.4.8", "title": "Verify the Solution" }
@@ -381,7 +381,7 @@
     {
       "id": "n-u01-f048",
       "term": "Document findings, actions, outcomes, and lessons learned throughout the process",
-      "definition": "The seventh and last step: record what you found, what you did, and the result in the ticket, so similar faults can be solved faster and reviews of past incidents can improve designs and procedures.",
+      "definition": "The seventh and last step: write up what you found, what you did, the result, and what to do better, so similar faults get solved faster.",
       "objectives": ["5.1", "5.1.g"],
       "units": ["1.4.9"],
       "reference": { "source": "certmaster", "section": "1.4.9", "title": "Document Findings, Actions, and Outcomes" }
@@ -389,7 +389,7 @@
     {
       "id": "n-u01-f049",
       "term": "Ticket system",
-      "definition": "The help desk tool that manages troubleshooting: a user's report or a monitoring alert opens a record in the first step, and it shows who is responsible and its status.",
+      "definition": "The help desk tool that manages troubleshooting: each problem gets a record showing who is responsible for it and its status.",
       "objectives": ["5.1", "5.1.g"],
       "units": ["1.4.9", "1.4.2"],
       "reference": { "source": "certmaster", "section": "1.4.9", "title": "Document Findings, Actions, and Outcomes" }
@@ -405,7 +405,7 @@
     {
       "id": "n-u01-f051",
       "term": "Multilayer switch",
-      "definition": "A device that forwards frames at the Data Link layer and also works at higher layers, such as Transport, where it usually acts as a load balancer.",
+      "definition": "A device that forwards frames at the Data Link layer and also works at higher layers, usually as a Transport layer load balancer.",
       "objectives": ["1.2", "1.2.a"],
       "units": ["1.2.6", "1.2.4"],
       "reference": { "source": "certmaster", "section": "1.2.6", "title": "Layer 4 - Transport" }
