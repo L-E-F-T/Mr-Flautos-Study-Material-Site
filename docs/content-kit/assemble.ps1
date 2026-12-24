@@ -21,6 +21,7 @@
   "A Command line pass"), and nothing of the question and card code below runs:
 
     powershell -ExecutionPolicy Bypass -File assemble.ps1 -Scratch "<scratchpad>" -Exam network-plus -Unit 4.0 -CommandsOnly
+    powershell -ExecutionPolicy Bypass -File assemble.ps1 -Scratch "<scratchpad>" -Exam a-plus-core-2 -Unit 13.0 -CommandsOnly
 
   Reads, under -Scratch:
     spec.json            { "lessons": { "2.1": [ { "slot": "q01" }, ... ], "2.2": [ ... ] } }
@@ -200,18 +201,29 @@ if ($CommandsOnly) {
     ($t -match '^\d{1,3}(\.\d{1,3}){3}$') -or ($t -match '^[0-9a-f]{2}([-:][0-9a-f]{2}){5}$') -or ($t -match '^[0-9a-f]{4}(\.[0-9a-f]{4}){2}$') -or (($t -match '^[a-z0-9]([a-z0-9-]*[a-z0-9])?(\.[a-z0-9]([a-z0-9-]*[a-z0-9])?)+$') -and ($t -match '[a-z]'))
   }
   # A task's words in lower case, without the punctuation at either end of each.
-  function Get-Words([string]$s) { @(($s -split '\s+') | ForEach-Object { (($_ -replace '^[("''\[{]+', '') -replace '[.,!?;:)\]}"'']+$', '').ToLowerInvariant() } | Where-Object { $_ }) }
+  function Get-Words([string]$s) { $s = ($s -replace ('[' + [char]0x2018 + [char]0x2019 + ']'), "'") -replace ('[' + [char]0x201C + [char]0x201D + ']'), '"'; @(($s -split '\s+') | ForEach-Object { (($_ -replace '^[("''\[{]+', '') -replace '[.,!?;:)\]}"'']+$', '').ToLowerInvariant() } | Where-Object { $_ }) }
+  # True when the task prints a path, drive, share, or user name, whole or in parts (D:\Maps when it prints
+  # D: and Maps), as the matcher reads a given value.
+  function Test-Printed([string]$v, [string[]]$words) {
+    $have = @($words | ForEach-Object { ($_ -replace "'s$", '') -split '[\\/:]+' } | Where-Object { $_ })
+    $parts = @(($v.ToLowerInvariant() -replace '["'']', '') -split '[\\/:\s]+' | Where-Object { $_ -and $_ -notmatch '^(\.+|~)$' })
+    ($parts.Count -gt 0) -and -not @($parts | Where-Object { $have -notcontains $_ }).Count
+  }
   # A row of the line list is the stored line word for word, where a word in angle brackets (<address>,
-  # @<server>) is an address or host name that the task prints.
+  # @<server>, <path>, <user>:<group>) is a value that the task prints. A path in quotes is one word.
   function Test-Row([string]$row, [string]$line, [string[]]$words) {
-    $a = @($row -split ' ' | Where-Object { $_ }); $b = @($line -split ' ' | Where-Object { $_ })
+    $word = '(?:[^\s"<]|"[^"]*"|<[^>]*>)+'
+    $a = @([regex]::Matches($row, $word) | ForEach-Object { $_.Value }); $b = @([regex]::Matches($line, '(?:[^\s"]|"[^"]*")+') | ForEach-Object { $_.Value })
     if ($a.Count -ne $b.Count) { return $false }
     for ($i = 0; $i -lt $a.Count; $i++) {
-      if ($a[$i] -match '^([^<]*)<[^>]+>$') {
-        $pre = $Matches[1]
-        if (-not $b[$i].StartsWith($pre, [StringComparison]::Ordinal)) { return $false }
-        $rest = $b[$i].Substring($pre.Length)
-        if ((-not (Test-Target $rest)) -or ($words -notcontains $rest.ToLowerInvariant())) { return $false }
+      if ($a[$i] -match '<[^>]+>') {
+        $m = [regex]::Match($b[$i], '^' + (@([regex]::Split($a[$i], '<[^>]+>') | ForEach-Object { [regex]::Escape($_) }) -join '(.+)') + '$')
+        if (-not $m.Success) { return $false }
+        for ($n = 1; $n -lt $m.Groups.Count; $n++) {
+          $rest = $m.Groups[$n].Value
+          if (Test-Target $rest) { if ($words -notcontains $rest.ToLowerInvariant()) { return $false } }
+          elseif (-not (Test-Printed $rest $words)) { return $false }
+        }
       } elseif (-not [string]::Equals($a[$i], $b[$i], [StringComparison]::Ordinal)) { return $false }
     }
     $true
@@ -325,7 +337,8 @@ if ($CommandsOnly) {
       if ($sentences -gt 2) { $cp.Add("$tag task has $sentences sentences (2 at most)") }
       if ($task -match $dash) { $cp.Add("$tag em or en dash in the task") }
       if ($systemWord.ContainsKey($system) -and $task -notmatch ('\b' + $systemWord[$system] + '\b')) { $cp.Add("$tag task does not name its system in words ($($systemWord[$system]))") }
-      $sw = @($words | Where-Object { $_ -match '^[/-]+[a-z?]' })
+      # On Linux a word that starts with a slash is a path.
+      $sw = @($words | Where-Object { $_ -match $(if ($system -eq 'linux') { '^-+[a-z?]' } else { '^[/-]+[a-z?]' }) })
       if ($sw.Count) { $cp.Add("$tag task holds a switch ($($sw[0]))") }
     }
 
@@ -350,7 +363,9 @@ if ($CommandsOnly) {
       foreach ($line in $lines) {
         if ($line -cne ($line -replace '\s+', ' ').Trim()) { $cp.Add("$tag stored line ""$line"" is not trimmed to single spaces") }
         if ($line.Length -gt 36) { $cp.Add("$tag stored line ""$line"" is longer than 36 characters") }
-        if ($system -ne 'linux' -and $line -cne $line.ToLowerInvariant()) { $cp.Add("$tag stored line ""$line"" must be lower case on Windows and on devices") }
+        # A path, drive, share, or user name that the task prints keeps its case.
+        $cased = @($line -split ' ' | Where-Object { (Test-Target $_) -or $_ -match '^[/-]' -or -not (Test-Printed $_ $words) }) -join ' '
+        if ($system -ne 'linux' -and $cased -cne $cased.ToLowerInvariant()) { $cp.Add("$tag stored line ""$line"" must be lower case on Windows and on devices") }
         if ($line -and $joined.Contains(' ' + $line.ToLowerInvariant() + ' ')) { $cp.Add("$tag task holds the stored line ""$line""") }
         foreach ($word in @($line -split ' ' | Where-Object { $_ })) {
           $body = $word.TrimStart('@'); $low = $body.ToLowerInvariant()
@@ -361,6 +376,7 @@ if ($CommandsOnly) {
             if ($words -notcontains $low) { $cp.Add("$tag task does not print $body, which stored line ""$line"" holds") }
             continue
           }
+          if ($word -cmatch '[\\/:A-Z]' -and (Test-Printed $word $words)) { continue }   # a path the task gives
           if ($readable.Count -and -not (Test-Taught $word $readable)) { $cp.Add("$tag NOTE stored line ""$line"": ""$word"" is not a word of the text of $($readable -join ' or '). Check that a command section teaches it, and name that section in the group's sections") }
         }
       }

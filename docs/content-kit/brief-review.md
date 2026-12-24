@@ -52,7 +52,7 @@ The chat rewrites or drops every card the first agent cannot name uniquely, ever
 
 ## 4. Blind command check (a Command line pass: one agent per unit)
 
-Sees `SP\check\commands-blind.json` (each command's id, system, and task) and the command sections: <<THE COMMAND SECTIONS OF EVERY WRITTEN UNIT, as SP\text\<section>.txt: the sections of the lessons that list the exam's command line objective (Network+: 5.5), plus each command's cited section>>. Nothing else: not `data/`, not the packs, not the line list, not the partner questions, not the source items. The same check, given each item's job instead of its task (`SP\check\jobs-<unit>.json`, which the chat writes from the line list: the slot as `id`, the system, and the job as `task`), is the second line finder of step 2 of the pass.
+Sees `SP\check\commands-blind.json` (each command's id, system, and task) and the command sections: <<THE COMMAND SECTIONS OF EVERY WRITTEN UNIT, as SP\text\<section>.txt: the sections of the lessons that list the exam's command line objective (Network+: 5.5; A+ Core 2: 1.5 and 1.9), plus each command's cited section>>. Nothing else: not `data/`, not the packs, not the line list, not the partner questions, not the source items. The same check, given each item's job instead of its task (`SP\check\jobs-<unit>.json`, which the chat writes from the line list: the slot as `id`, the system, and the job as `task`), is the second line finder of step 2 of the pass.
 
 For each command: every line it would type at that system's prompt to do the job as asked, from the sections alone, with the section and the words that teach each line, written the way the section prints it with the task's own addresses and names. Then, apart, any line a real system would also run for that job that no section teaches. Then write
 
@@ -66,7 +66,7 @@ to `SP\findings\blind-commands-<unit>.json`. Nothing goes in `lines` that the ag
 
 The chat runs every line in `lines` and `alsoRuns` through the try-a-line box (the content check's Command line panel, `docs/CONTENT-HANDOFF.md`, "A Command line pass", step 7), writes the result next to each line in `SP\findings\blind-lines-<unit>.tsv` (id, line, taught or also, section, the box's result), and settles each one:
 
-- **Accepted**, or a slip that uses no try (Wrong address, Not in this tool, Not counted): nothing to do.
+- **Accepted**, or a slip that uses no try (Wrong address, Wrong path, Not in this tool, Not counted): nothing to do.
 - **A taught line the command refuses** (Wrong command, or Right command, wrong details): add it to `accept` (its own group when it prints other output, as the guide's "The accepted lines" says) and to the line list, or narrow the task so that it no longer does the job.
 - **A line that works on a real system but no command section teaches:** put it in the command's `alsoWorks` and in the line list (group `also`), so it costs no try. A Windows line goes in only after the chat has run it on its PC, and only if it is a line the guide's "Output" lists as safe to run. A Linux or device line goes in, and the report lists it for Mr. Flauto's look. Never a second spelling of an accepted line: how a line may be typed is the matcher's.
 - **A real spelling of an accepted line that the box charges a try for** (capitals, the order of switches): never stored. The report lists it for a website chat: it needs a test row in the matcher's case table (`tools/command-cases.json`).

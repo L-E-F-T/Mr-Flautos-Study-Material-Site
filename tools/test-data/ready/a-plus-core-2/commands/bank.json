@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../../../schemas/command-bank.schema.json",
+  "bank": {
+    "title": "TEST DATA. Core 2 test bank",
+    "placeholder": true,
+    "reviewed": false,
+    "notes": "Fake test data for the help of a second exam (tools/test-data/README.md). Every word is TEST. Not content. Never copy any of it into data/."
+  },
+  "entries": [
+    {
+      "system": "windows",
+      "command": "cd",
+      "does": "TEST WORDS FOR A COMMAND",
+      "syntax": "cd <TEST PATH>",
+      "section": "13.2.2",
+      "switches": []
+    },
+    {
+      "system": "windows",
+      "command": "whoami",
+      "does": "TEST WORDS FOR A COMMAND",
+      "section": "13.2.1",
+      "switches": []
+    },
+    {
+      "system": "windows",
+      "command": "net use",
+      "does": "TEST WORDS FOR A COMMAND",
+      "syntax": "net use <DRIVE:> <TEST SHARE>",
+      "section": "14.1.1",
+      "switches": []
+    },
+    {
+      "system": "windows",
+      "command": "chkdsk",
+      "does": "TEST WORDS FOR A COMMAND",
+      "syntax": "chkdsk <DRIVE:> /f",
+      "section": "13.2.5",
+      "switches": [
+        {
+          "switch": "/f",
+          "does": "TEST WORDS FOR A SWITCH"
+        }
+      ]
+    },
+    {
+      "system": "linux",
+      "command": "chmod",
+      "does": "TEST WORDS FOR A COMMAND",
+      "syntax": "chmod <TEST MODE> <FILE>",
+      "section": "17.1.2",
+      "switches": []
+    },
+    {
+      "system": "linux",
+      "command": "apt",
+      "does": "TEST WORDS FOR A COMMAND",
+      "section": "17.2.1",
+      "switches": []
+    },
+    {
+      "system": "linux",
+      "command": "ls",
+      "does": "TEST WORDS FOR A COMMAND",
+      "section": "17.1.3",
+      "switches": [
+        {
+          "switch": "-l",
+          "does": "TEST WORDS FOR A SWITCH"
+        },
+        {
+          "switch": "-a",
+          "does": "TEST WORDS FOR A SWITCH"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Command line: build plan
 
-A third study tool for Network+ only: a typed command drill. This is the plan a website chat builds from and the list of what the content chat writes.
+A third study tool for Network+, and since 2026-12-24 for A+ Core 2 too (section 16, hidden until its switch): a typed command drill. This is the plan a website chat builds from and the list of what the content chat writes.
 
 **Status: approved by Mr. Flauto on 2026-11-19 ("Yes to all four", questions A to D in section 2). The build is under way. Section 14 says where it stands, what the next push is, and how a new chat picks it up. Read section 14 first.** The exam-style terminal of 2026-11-26 (help in place of the Command bank, no limit on tries) is section 15, which says where that work stands.
 
@@ -590,6 +590,21 @@ Section 14's rules for a build chat hold, with these changes. The pushes run in 
 - Cost to the build commit, the reading and the scratchpad proofs included: the weekly limit went from 29% to 31%, and the Fable line from 7% to 9%, with two content chats running. Context 40% full.
 
 **Not verified.** What a simulation prints comes from forum reports. The Linux and device help forms and errors are general knowledge, and nobody here can run them (section 12).
+
+## 16. A+ Core 2 (2026-12-24)
+
+**His words, 2026-12-24:** "Oh I think Core2 tests students on their command line knowledge as well like Net+ Maybe we create a command line practice tool for core 2 if this is true using core 2 commands." Then: "Only if this is true like it is for Net+". Asked "Show the Core 2 command tool to students as soon as it's finished and checked?", he answered "Yes, show it" (relayed by the coordinator the same day).
+
+**It is true.** Objective 1.5 of 220-1202 is "Given a scenario, use the appropriate Microsoft command-line tools", and 1.9 lists the Linux commands. In his keyed pools the right answer is a command on 5.1 percent of the Core 2 rows (Network+: 2.8), and 8 of the 15 performance-based items in Messer's Core 2 exams are command tasks.
+
+**Built on 2026-12-24, and hidden.** Matcher 6 (section 6, Appendix H), the content rules and the kit for both exams, and a fake Core 2 pack on port 8091 (`tools/test-data/README.md`). The pages needed no change: they are built from the data, and each exam's drill is saved apart. Students see nothing: `a-plus-core-2` has no `commandUnits` and no command pack.
+
+**Next, on that word:**
+
+1. A Command line pass and a Command bank pass for Units 13.0, 14.0, 15.0, and 17.0, whose lessons list 1.5 or 1.9, then help off on a quarter (`docs/CONTENT-HANDOFF.md`), all pushed hidden. Anyone can look with `commands.html?exam=a-plus-core-2&drafts=1`.
+2. The switch, one line on `a-plus-core-2` in `data/exams.json`, as the same chat's last push: the steps are in the handoff, "The A+ Core 2 switch".
+
+**What the matcher does not do.** The name of an app after `apt install`, a text after `grep`, and a `chmod` mode are not given values, so one typed wrong uses a try. A line with a pipe is compared as typed. A drive letter alone (`G:`, the key of `c2-u13-q046`) is not a line a command can store: typed, it reads Not in this tool.
 
 ## Appendices: the planners' tables
 

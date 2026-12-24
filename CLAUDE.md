@@ -1,6 +1,6 @@
 # CompTIA Cert Prep (study site)
 
-Static study site for Mr. Flauto's CompTIA classes: flashcards and practice tests for A+ Core 1 (finished), then Network+ (which also has Command line, a typed command drill), then Core 2 and Security+. Plain HTML, CSS, and JavaScript modules with JSON content. No build step, no dependencies.
+Static study site for Mr. Flauto's CompTIA classes: flashcards and practice tests for A+ Core 1 (finished), then Network+ (which also has Command line, a typed command drill; A+ Core 2 gets it too), then Core 2 and Security+. Plain HTML, CSS, and JavaScript modules with JSON content. No build step, no dependencies.
 
 Read `docs/PLAN.md` (plan, site layout, sign-in and scoreboard design) and `docs/CONTENT-GUIDE.md` (content format and rules) before changing anything substantial.
 
@@ -26,13 +26,14 @@ A chat that was not started with that prompt, and has not been asked for content
 
 ## Command line tool
 
-A third tool, for Network+ only: a typed command drill. It was built one push at a time and switched on for students on 2026-11-20 by one line, `commandUnits` in `data/exams.json`, on Mr. Flauto's word. Taking that line out hides it again.
+A third tool, for Network+, and next for A+ Core 2: a typed command drill. It was built one push at a time and switched on for students on 2026-11-20 by one line, `commandUnits` in `data/exams.json`, on Mr. Flauto's word. Taking that line out hides it again.
 
 - The plan is `docs/COMMAND-LINE-PLAN.md`. **Read its section 14 first:** it says where the build stands, what waits on him, and the rules for a build chat. `docs/archive/COMMAND-LINE-CHECKLISTS.md` has the proofs for each push.
 - One push to a chat, working alone. Commit when the proofs pass. Never push to `main` without his word in that chat.
 - **A day apart.** New exports are pushed at least a day before the code that imports them, and the switch at least a day after the last code push. GitHub Pages lets a browser keep a script for 10 minutes, and a new script that imports a name an old cached script does not export leaves the page on Loading.
 - **His word of 2026-11-19** (section 14 of the plan): the rest of the build runs without him. It counts as his word for every push of this build, the chat that finishes phase 1c starts the content chat for the commands, and while the tool is hidden 30 minutes stand in for the day above. He gave his word for the switch the same night ("switch it on"): the last chat of the build makes it, a day after the last code push. On 2026-11-20 at 14:29 he waived the day and the class time for the switch ("Yes, switch now", section 14), so the switch chat makes it as soon as its proofs pass. The switch went out on 2026-11-20 and ended the build: a push from now on needs his word again, and the day above holds in full.
 - **The exam-style terminal** (2026-11-26): help in place of the Command bank, and no limit on tries. It is planned and tracked in section 15 of the plan. His word that day ("all the pushes should be asap it is break time no student is on the tool") is the word for its pushes, and it waives the day above for them.
+- **A+ Core 2 gets the tool** (Mr. Flauto, 2026-12-24: "Oh I think Core2 tests students on their command line knowledge as well like Net+ Maybe we create a command line practice tool for core 2 if this is true using core 2 commands.", then "Only if this is true like it is for Net+"; it is: objectives 1.5 and 1.9). The matcher and the rules serve it since that day. It stays hidden, with no `commandUnits` on `a-plus-core-2`, until its commands are written and its switch goes out on his word (section 16 of the plan).
 - A build chat uses ports 8081 to 8085 and 8091 to 8095 only. It never starts, stops, or opens port 8080, and its content check is http://localhost:8081/tools/validate.html. For a build chat this replaces what the Run and test section says about port 8080.
 - Every change to the matcher (`assets/js/lib/command-match.js`) or its test lines (`tools/command-cases.json`) is run through the content check on port 8081 (the real packs) and port 8091 (the example pack), pushed alone, and its GitHub run is watched.
 - A website chat never writes commands, tasks, outputs, questions, or the command bank's words. The content chat does, on his word, once phase 1c has given it the rules and the kit.

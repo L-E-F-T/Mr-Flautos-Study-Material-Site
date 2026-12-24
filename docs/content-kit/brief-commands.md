@@ -14,7 +14,7 @@ The rules are `C:\CompTIA Website\docs\CONTENT-GUIDE.md`, the section "A command
 
 <<THE ROWS OF SP\command-lines-<unit>.tsv FOR THIS UNIT: for each item, its slot, its partners, its system, its job, its lines by answer group with the section that teaches each, its follow-ups if any, and its source item if it has no question partner>>
 
-The lines are settled. Store exactly these lines, in these groups, in this order. Where a line holds a word in angle brackets (`ping <address>`, `dig @<server> <name>`), write the address or host name your task prints in its place, and keep the rest as it is (`@` and all). Add no line and drop none. If a line looks wrong to you, say so in your reply instead of changing it.
+The lines are settled. Store exactly these lines, in these groups, in this order. Where a line holds a word in angle brackets (`ping <address>`, `dig @<server> <name>`, `md <path>`), write the value your task prints in its place, in the same capitals, and keep the rest as it is (`@` and all). Add no line and drop none. If a line looks wrong to you, say so in your reply instead of changing it.
 
 You may read each partner question or card in `C:\CompTIA Website\data\<<EXAM FOLDER>>\questions\` and `flashcards\` (by its id), and the source item of a command that has one (`SP\pool\`), to know what is being asked. Copy nothing from them.
 
@@ -25,7 +25,7 @@ The guide's "The task" is the rule. In short:
 - One or two sentences in CompTIA voice that end by asking which command, with a question mark. Plain wording a 10th grader can read. No em dashes.
 - A new scenario: not the partner question's, not the source item's.
 - It names the system in words: a Windows PC, a Linux server, a router, a switch.
-- It prints every address, host name, and interface the lines need, except the loopback address (`127.0.0.1`, `localhost`), which is the answer.
+- It prints every address, host name, and interface the lines need, except the loopback address (`127.0.0.1`, `localhost`), which is the answer, and every path, file, drive, share, and user name, whole or in parts (D: and Maps for `D:\Maps`).
 - It never holds a line, a switch (`-a`, `/all`), or the command's name in any form, a verb included ("ping the server"), unless the task may name the tool: only where the partner question's stem names it, or every choice of that question is a line of that tool.
 - It is worded so that the lines below are the only taught lines that do the job as asked.
 - Where the command has a follow-up, the task leads into it: the same system, the same addresses, and nothing its stem contradicts.
@@ -46,7 +46,7 @@ The guide's "Output" is the rule. In short:
 
 ## Follow-ups
 
-A follow-up is a published question about the output, asked under it in the tool. Only these commands have one, each a question whose exhibit is that command's own output (`docs/COMMAND-LINE-PLAN.md` section 3):
+A follow-up is a published question about the output, asked under it in the tool. A+ Core 2 has none. For Network+ only these commands have one, each a question whose exhibit is that command's own output (`docs/COMMAND-LINE-PLAN.md` section 3):
 
 - `ipconfig` (Unit 4.0): two versions, one following `n-u04-q054` and one following `n-u04-q059`.
 - `show ip route` (Unit 5.0): `n-u05-q013`.
@@ -59,7 +59,7 @@ A version with a follow-up has `"followUp": { "question": "<id>" }`. The output 
 
 ## Tags and the reference
 
-As for a question (the guide, "A question"): `objectives` the CompTIA objective and its best bullet (`5.5`, `5.5.a`); `units` and `reference.section` the section of Unit <<UNIT>> that teaches the command (the item's row says which); `reference.title` copied exactly from `units.json`; `reference.quote` empty (Mr. Flauto adds quotes); `reference.find` three to six words from one line of `SP\text\<section>.raw.txt`, inside the sentence that teaches the command. A group whose lines another section teaches names it in `sections` (the item's row says which). <<KNOWN READING PROBLEMS: key nothing to these>>
+As for a question (the guide, "A question"): `objectives` the CompTIA objective and its best bullet (Network+ `5.5`, `5.5.a`; A+ Core 2 `1.5`, `1.5.d`); `units` and `reference.section` the section of Unit <<UNIT>> that teaches the command (the item's row says which); `reference.title` copied exactly from `units.json`; `reference.quote` empty (Mr. Flauto adds quotes); `reference.find` three to six words from one line of `SP\text\<section>.raw.txt`, inside the sentence that teaches the command. A group whose lines another section teaches names it in `sections` (the item's row says which). <<KNOWN READING PROBLEMS: key nothing to these>>
 
 ## Command JSON
 
