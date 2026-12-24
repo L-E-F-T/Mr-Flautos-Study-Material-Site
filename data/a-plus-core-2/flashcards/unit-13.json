@@ -1,0 +1,310 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-13", "title": "Unit 13.0 Managing Windows", "reviewed": false },
+  "flashcards": [
+    {
+      "id": "c2-u13-f001",
+      "term": "Microsoft Management Console (MMC)",
+      "definition": "A container for snap-ins: a technician adds the ones needed, such as those for devices and certificates, and saves the set as one tool.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.11"],
+      "reference": { "source": "certmaster", "section": "13.1.11", "title": "Custom Microsoft Management Consoles" }
+    },
+    {
+      "id": "c2-u13-f002",
+      "term": "Disk Management (diskmgmt.msc)",
+      "definition": "The graphical Windows tool that shows each drive's volumes, initializes new drives, and creates, formats, or resizes volumes.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.2"],
+      "reference": { "source": "certmaster", "section": "13.1.2", "title": "Disk Management Console" }
+    },
+    {
+      "id": "c2-u13-f003",
+      "term": "Task Scheduler (taskschd.msc)",
+      "definition": "The tool that runs a program or script by itself, at a set time or when something happens, such as a user signing in.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.5"],
+      "reference": { "source": "certmaster", "section": "13.1.5", "title": "Task Scheduler" }
+    },
+    {
+      "id": "c2-u13-f004",
+      "term": "Certificate Manager (certmgr.msc)",
+      "definition": "The console for the current user's digital proofs of identity, which a trusted authority issues. It can request, import, or remove them.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.8"],
+      "reference": { "source": "certmaster", "section": "13.1.8", "title": "Certificate Manager" }
+    },
+    {
+      "id": "c2-u13-f005",
+      "term": "Local Users and Groups (lusrmgr.msc)",
+      "definition": "The console that creates, disables, or deletes a PC's own accounts, resets passwords, and puts accounts with the same permissions together.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.6"],
+      "reference": { "source": "certmaster", "section": "13.1.6", "title": "Local Users and Groups Console" }
+    },
+    {
+      "id": "c2-u13-f006",
+      "term": "Group Policy Editor (gpedit.msc)",
+      "definition": "The tool that changes Windows settings by enabling or disabling rules, instead of changing the registry directly.",
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.9"],
+      "reference": { "source": "certmaster", "section": "13.1.9", "title": "Group Policy Editor" }
+    },
+    {
+      "id": "c2-u13-f007",
+      "term": "Disk Cleanup (cleanmgr.exe)",
+      "definition": "The tool that frees up space by finding files that are safe to delete, such as temporary files and those in the Recycle Bin.",
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["13.1.3"],
+      "reference": { "source": "certmaster", "section": "13.1.3", "title": "Disk Maintenance Tools" }
+    },
+    {
+      "id": "c2-u13-f008",
+      "term": "Disk Defragment (dfrgui.exe, Defragment and Optimize Drives)",
+      "definition": "The Windows tool that puts the scattered pieces of files back together on an HDD, so they load faster.",
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["13.1.3"],
+      "reference": { "source": "certmaster", "section": "13.1.3", "title": "Disk Maintenance Tools" }
+    },
+    {
+      "id": "c2-u13-f009",
+      "term": "Registry Editor (regedit.exe)",
+      "definition": "The tool for viewing and changing the database that stores the settings of Windows, its devices, and its apps.",
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["13.1.10"],
+      "reference": { "source": "certmaster", "section": "13.1.10", "title": "Registry Editor" }
+    },
+    {
+      "id": "c2-u13-f010",
+      "term": "cd",
+      "definition": "The command that goes to another folder, such as up one level or back to the root, so the next commands work there.",
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["13.2.2"],
+      "reference": { "source": "certmaster", "section": "13.2.2", "title": "Navigation Commands" }
+    },
+    {
+      "id": "c2-u13-f011",
+      "term": "dir",
+      "definition": "The Windows command that lists the files and folders in a location. Its switches can sort the list or show only hidden files.",
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["13.2.2"],
+      "reference": { "source": "certmaster", "section": "13.2.2", "title": "Navigation Commands" }
+    },
+    {
+      "id": "c2-u13-f012",
+      "term": "chkdsk (Check Disk)",
+      "definition": "The Windows command that scans a drive for file system errors and bad sectors, and can try to repair them.",
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["13.2.5"],
+      "reference": { "source": "certmaster", "section": "13.2.5", "title": "Disk Management Commands" }
+    },
+    {
+      "id": "c2-u13-f013",
+      "term": "format",
+      "definition": "The Windows command that puts a new file system, such as NTFS, on a drive. Every file on the drive is deleted.",
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["13.2.5"],
+      "reference": { "source": "certmaster", "section": "13.2.5", "title": "Disk Management Commands" }
+    },
+    {
+      "id": "c2-u13-f014",
+      "term": "diskpart",
+      "definition": "The Windows command-line tool for drives. At its own prompt, you select a volume, then assign it a letter, extend it, or delete it.",
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["13.2.5"],
+      "reference": { "source": "certmaster", "section": "13.2.5", "title": "Disk Management Commands" }
+    },
+    {
+      "id": "c2-u13-f015",
+      "term": "md (mkdir)",
+      "definition": "The Windows command that creates a new folder.",
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["13.2.3"],
+      "reference": { "source": "certmaster", "section": "13.2.3", "title": "File Management Commands" }
+    },
+    {
+      "id": "c2-u13-f016",
+      "term": "rmdir (rd)",
+      "definition": "The Windows command that deletes an empty folder. With a switch, it also deletes a folder that has files in it.",
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["13.2.3"],
+      "reference": { "source": "certmaster", "section": "13.2.3", "title": "File Management Commands" }
+    },
+    {
+      "id": "c2-u13-f017",
+      "term": "robocopy (robust copy)",
+      "definition": "The Windows command that duplicates a folder and its subfolders, handles long file names and NTFS attributes well, and can skip chosen files.",
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["13.2.3"],
+      "reference": { "source": "certmaster", "section": "13.2.3", "title": "File Management Commands" }
+    },
+    {
+      "id": "c2-u13-f018",
+      "term": "net user",
+      "definition": "The command that adds or manages an account on a PC, such as to set its password or make the person change it at the next logon.",
+      "objectives": ["1.5", "1.5.e"],
+      "units": ["13.1.6"],
+      "reference": { "source": "certmaster", "section": "13.1.6", "title": "Local Users and Groups Console" }
+    },
+    {
+      "id": "c2-u13-f019",
+      "term": "winver",
+      "definition": "The command that shows which feature update and OS build a PC is running.",
+      "objectives": ["1.5", "1.5.e"],
+      "units": ["13.2.6"],
+      "reference": { "source": "certmaster", "section": "13.2.6", "title": "System Management Commands" }
+    },
+    {
+      "id": "c2-u13-f020",
+      "term": "whoami",
+      "definition": "The command that shows the name of the signed-in account, after the name of its domain or computer.",
+      "objectives": ["1.5", "1.5.e"],
+      "units": ["13.2.6"],
+      "reference": { "source": "certmaster", "section": "13.2.6", "title": "System Management Commands" }
+    },
+    {
+      "id": "c2-u13-f021",
+      "term": "[command name] /?",
+      "definition": "The switch typed after a Windows tool, such as netstat, to see its syntax and what its other switches do.",
+      "objectives": ["1.5", "1.5.e"],
+      "units": ["13.2.1"],
+      "reference": { "source": "certmaster", "section": "13.2.1", "title": "Command Prompt" }
+    },
+    {
+      "id": "c2-u13-f022",
+      "term": "sfc (System File Checker)",
+      "definition": "The command that scans Windows' own protected files and replaces any damaged ones with good copies from a cache.",
+      "objectives": ["1.5", "1.5.f"],
+      "units": ["13.2.6"],
+      "reference": { "source": "certmaster", "section": "13.2.6", "title": "System Management Commands" }
+    },
+    {
+      "id": "c2-u13-f023",
+      "term": "Application restrictions and exceptions (firewall)",
+      "definition": "The settings that let chosen programs through Windows Defender Firewall or block them, on private networks, public networks, or both.",
+      "objectives": ["1.7", "1.7.b"],
+      "units": ["13.3.5"],
+      "reference": { "source": "certmaster", "section": "13.3.5", "title": "Windows Defender Firewall Configuration" }
+    },
+    {
+      "id": "c2-u13-f024",
+      "term": "Internet Protocol (IP) addressing scheme",
+      "definition": "The plan that gives every host on a LAN its own number from the same range. Hosts in another range are reached through a router.",
+      "objectives": ["1.7", "1.7.c"],
+      "units": ["13.3.2"],
+      "reference": { "source": "certmaster", "section": "13.3.2", "title": "IP Addressing Schemes" }
+    },
+    {
+      "id": "c2-u13-f025",
+      "term": "Domain Name System (DNS) settings",
+      "definition": "The servers a PC is told to ask when it needs the IP address of a host such as www.example.com.",
+      "objectives": ["1.7", "1.7.c"],
+      "units": ["13.3.2", "13.3.3"],
+      "reference": { "source": "certmaster", "section": "13.3.2", "title": "IP Addressing Schemes" }
+    },
+    {
+      "id": "c2-u13-f026",
+      "term": "Subnet mask",
+      "definition": "The value, such as 255.255.255.0, that shows which part of an IPv4 address is the network and which part is the host.",
+      "objectives": ["1.7", "1.7.c"],
+      "units": ["13.3.2"],
+      "reference": { "source": "certmaster", "section": "13.3.2", "title": "IP Addressing Schemes" }
+    },
+    {
+      "id": "c2-u13-f027",
+      "term": "Gateway (default gateway)",
+      "definition": "The IP address of the local router, which a host uses to reach addresses outside its own network.",
+      "objectives": ["1.7", "1.7.c"],
+      "units": ["13.3.2"],
+      "reference": { "source": "certmaster", "section": "13.3.2", "title": "IP Addressing Schemes" }
+    },
+    {
+      "id": "c2-u13-f028",
+      "term": "Static (IP configuration)",
+      "definition": "Typing in a host's address, mask, and other IP values by hand: precise, but slow and easy to get wrong on a large network.",
+      "objectives": ["1.7", "1.7.c"],
+      "units": ["13.3.2", "13.3.3"],
+      "reference": { "source": "certmaster", "section": "13.3.2", "title": "IP Addressing Schemes" }
+    },
+    {
+      "id": "c2-u13-f029",
+      "term": "Dynamic (IP configuration)",
+      "definition": "Letting a host get its address, mask, and other IP values automatically from a DHCP server, as most hosts do.",
+      "objectives": ["1.7", "1.7.c"],
+      "units": ["13.3.2", "13.3.3"],
+      "reference": { "source": "certmaster", "section": "13.3.2", "title": "IP Addressing Schemes" }
+    },
+    {
+      "id": "c2-u13-f030",
+      "term": "Virtual private network (VPN)",
+      "definition": "An encrypted tunnel through the Internet that lets a remote computer, such as a home worker's, act as part of the company LAN.",
+      "objectives": ["1.7", "1.7.d"],
+      "units": ["13.3.6"],
+      "reference": { "source": "certmaster", "section": "13.3.6", "title": "VPN and WWAN Connection Types" }
+    },
+    {
+      "id": "c2-u13-f031",
+      "term": "Wireless (network connection)",
+      "definition": "Joining a LAN through an access point: pick its SSID from the list, or type it in if it is hidden, and enter the credentials.",
+      "objectives": ["1.7", "1.7.d"],
+      "units": ["13.3.1"],
+      "reference": { "source": "certmaster", "section": "13.3.1", "title": "Windows Network Connection Types" }
+    },
+    {
+      "id": "c2-u13-f032",
+      "term": "Wired (network connection)",
+      "definition": "Joining a LAN with a cable from the PC's adapter to a switch, almost always using a type of Ethernet.",
+      "objectives": ["1.7", "1.7.d"],
+      "units": ["13.3.1"],
+      "reference": { "source": "certmaster", "section": "13.3.1", "title": "Windows Network Connection Types" }
+    },
+    {
+      "id": "c2-u13-f033",
+      "term": "Wireless wide area network (WWAN)/cellular network",
+      "definition": "Internet access for a PC through a mobile provider's towers, usually with a SIM card that the provider issues.",
+      "objectives": ["1.7", "1.7.d"],
+      "units": ["13.3.6"],
+      "reference": { "source": "certmaster", "section": "13.3.6", "title": "VPN and WWAN Connection Types" }
+    },
+    {
+      "id": "c2-u13-f034",
+      "term": "Proxy settings",
+      "definition": "The IP address and port a client needs to send its Internet requests through a server that forwards them and may save pages.",
+      "objectives": ["1.7", "1.7.e"],
+      "units": ["13.3.8"],
+      "reference": { "source": "certmaster", "section": "13.3.8", "title": "Proxy Settings" }
+    },
+    {
+      "id": "c2-u13-f035",
+      "term": "Public network (network profile)",
+      "definition": "The Windows setting for a place you do not trust, such as a coffee shop: other devices cannot find the PC, and sharing is off.",
+      "objectives": ["1.7", "1.7.f"],
+      "units": ["13.3.4"],
+      "reference": { "source": "certmaster", "section": "13.3.4", "title": "Network Location" }
+    },
+    {
+      "id": "c2-u13-f036",
+      "term": "Private network (network profile)",
+      "definition": "The Windows setting for a place you trust, such as home: other devices can find the PC, and it can share files and printers.",
+      "objectives": ["1.7", "1.7.f"],
+      "units": ["13.3.4"],
+      "reference": { "source": "certmaster", "section": "13.3.4", "title": "Network Location" }
+    },
+    {
+      "id": "c2-u13-f037",
+      "term": "Network paths (UNC, universal naming convention)",
+      "definition": "The way to write where a shared folder on another computer is, such as \\\\SERVER1\\Reports, so File Explorer can open it.",
+      "objectives": ["1.7", "1.7.g"],
+      "units": ["13.3.4"],
+      "reference": { "source": "certmaster", "section": "13.3.4", "title": "Network Location" }
+    },
+    {
+      "id": "c2-u13-f038",
+      "term": "Metered connections",
+      "definition": "The Windows setting for an Internet service, such as cellular, that charges extra past a data cap. A data limit helps you stay under it.",
+      "objectives": ["1.7", "1.7.h"],
+      "units": ["13.3.6"],
+      "reference": { "source": "certmaster", "section": "13.3.6", "title": "VPN and WWAN Connection Types" }
+    }
+  ]
+}

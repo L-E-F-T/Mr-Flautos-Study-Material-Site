@@ -1,0 +1,2067 @@
+{
+  "$schema": "../../../schemas/question-pack.schema.json",
+  "pack": { "id": "unit-13", "title": "Unit 13.0 Managing Windows", "reviewed": false },
+  "questions": [
+    {
+      "id": "c2-u13-q001",
+      "stem": "A technician opens Device Manager (devmgmt.msc) to do the jobs shown. Which of the jobs needs a different console?",
+      "exhibit": { "type": "text", "text": "TODAY'S JOBS\n1 Update sound driver\n2 Disable webcam\n3 Format new drive\n4 Uninstall scanner" },
+      "choices": [
+        { "id": "a", "text": "Job 1" },
+        { "id": "b", "text": "Job 2" },
+        { "id": "c", "text": "Job 3" },
+        { "id": "d", "text": "Job 4" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.1",
+        "title": "Device Manager",
+        "quote": "",
+        "find": "update drivers, and remove or disable"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 178" }
+    },
+    {
+      "id": "c2-u13-q002",
+      "stem": "An office finds an unopened card reader from 2016 and plugs it into a new PC, where Device Manager lists it as an Unknown Device. Which of the following is the BEST place to get a driver for it?",
+      "choices": [
+        { "id": "a", "text": "The manufacturer's website" },
+        { "id": "b", "text": "An older PC with the same card reader" },
+        { "id": "c", "text": "A website of free driver downloads" },
+        { "id": "d", "text": "The disc that came in the box" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.1",
+        "title": "Device Manager",
+        "quote": "",
+        "find": "often provide updated drivers on their"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q10" }
+    },
+    {
+      "id": "c2-u13-q003",
+      "stem": "A PC kept crashing at startup until a coworker changed something in Device Manager, and now no app can use the PC's webcam. Based on the list shown, which of the following did the coworker MOST likely do?",
+      "exhibit": { "type": "text", "text": "DEVICE MANAGER\nCameras\n  Webcam (down arrow)\nKeyboards\n  USB keyboard\nMice\n  USB mouse" },
+      "choices": [
+        { "id": "a", "text": "Disabled the webcam" },
+        { "id": "b", "text": "Uninstalled the webcam" },
+        { "id": "c", "text": "Updated the webcam's driver" },
+        { "id": "d", "text": "Rolled back the webcam's driver" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.1",
+        "title": "Device Manager",
+        "quote": "",
+        "find": "Disabled devices are indicated by a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q7" }
+    },
+    {
+      "id": "c2-u13-q004",
+      "stem": "A technician checks a donated PC and writes down the mark beside each device in Device Manager, as shown. Which of the devices MOST likely still needs a driver?",
+      "exhibit": { "type": "text", "text": "DEVICE     MARK\nKeyboard   none\nScanner    yellow !\nSpeakers   down arrow\nWebcam     none" },
+      "choices": [
+        { "id": "a", "text": "Scanner" },
+        { "id": "b", "text": "Keyboard" },
+        { "id": "c", "text": "Speakers" },
+        { "id": "d", "text": "Webcam" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.1",
+        "title": "Device Manager",
+        "quote": "",
+        "find": "type with a yellow exclamation mark"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Q11" }
+    },
+    {
+      "id": "c2-u13-q005",
+      "stem": "A technician is about to unplug four USB devices from an office PC. Which of the following should the technician uninstall in Device Manager before unplugging it?",
+      "choices": [
+        { "id": "a", "text": "A webcam that moves between two desks" },
+        { "id": "b", "text": "A keyboard that needs to be cleaned" },
+        { "id": "c", "text": "A flash drive that holds photos" },
+        { "id": "d", "text": "A scanner that has been sold" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.1",
+        "title": "Device Manager",
+        "quote": "",
+        "find": "select Uninstall device before unplugging"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Q15" }
+    },
+    {
+      "id": "c2-u13-q006",
+      "stem": "A laptop's touch screen reacts to taps that nobody makes, and a new screen will take a week to arrive. Which of the following tools can turn off touch and leave the rest of the laptop working until then?",
+      "choices": [
+        { "id": "a", "text": "Device Manager (devmgmt.msc)" },
+        { "id": "b", "text": "System Information (msinfo32.exe)" },
+        { "id": "c", "text": "Local Users and Groups (lusrmgr.msc)" },
+        { "id": "d", "text": "System Configuration (msconfig.exe)" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.1",
+        "title": "Device Manager",
+        "quote": "",
+        "find": "you can disable a device if"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B15" }
+    },
+    {
+      "id": "c2-u13-q007",
+      "stem": "A technician puts a new, empty solid-state drive (SSD) in a PC and opens Disk Management, but the option to create a partition on the SSD is grayed out. Which of the following will make the option available?",
+      "choices": [
+        { "id": "a", "text": "Formatting the SSD with NTFS" },
+        { "id": "b", "text": "Running TRIM on the SSD" },
+        { "id": "c", "text": "Giving the SSD a drive letter" },
+        { "id": "d", "text": "Initializing the SSD as MBR or GPT" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.2",
+        "title": "Disk Management Console",
+        "quote": "",
+        "find": "initialize it using master boot record"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q13" }
+    },
+    {
+      "id": "c2-u13-q008",
+      "stem": "The E: partition on the disk shown is almost full, but Windows will not let a technician make it larger. Which of the following BEST explains why?",
+      "exhibit": { "type": "text", "text": "DISK 1      500 GB\n  E: NTFS   200 GB\n  F: NTFS   300 GB" },
+      "choices": [
+        { "id": "a", "text": "The partition is smaller than F:" },
+        { "id": "b", "text": "The partition is formatted with NTFS" },
+        { "id": "c", "text": "The disk has more than one partition" },
+        { "id": "d", "text": "The disk has no unpartitioned space" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.2",
+        "title": "Disk Management Console",
+        "quote": "",
+        "find": "when needed if there is unpartitioned"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 173" }
+    },
+    {
+      "id": "c2-u13-q009",
+      "stem": "A family's second drive has one large, almost empty partition, D:, and the family wants half of it to become an E: drive for videos. Where should a technician go to make this change?",
+      "choices": [
+        { "id": "a", "text": "Device Manager (devmgmt.msc)" },
+        { "id": "b", "text": "Disk Cleanup (cleanmgr.exe)" },
+        { "id": "c", "text": "Disk Management (diskmgmt.msc)" },
+        { "id": "d", "text": "Disk Defragment (dfrgui.exe)" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.2",
+        "title": "Disk Management Console",
+        "quote": "",
+        "find": "supports the following disk and partitioning"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A78" }
+    },
+    {
+      "id": "c2-u13-q010",
+      "stem": "A technician runs Disk Defragment (dfrgui.exe) on a hard disk drive (HDD) that holds 300 GB of files. Which of the following will be different afterward?",
+      "choices": [
+        { "id": "a", "text": "How much free space the drive has" },
+        { "id": "b", "text": "Which file system the drive uses" },
+        { "id": "c", "text": "Where each file's pieces are stored" },
+        { "id": "d", "text": "How many partitions the drive has" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["13.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.3",
+        "title": "Disk Maintenance Tools",
+        "quote": "",
+        "find": "defragmenting reorganizes file data into contiguous"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q12" }
+    },
+    {
+      "id": "c2-u13-q011",
+      "stem": "A technician replaces a PC's second hard drive, which holds only photos, with a solid-state drive (SSD) but leaves the weekly run of Disk Defragment (dfrgui.exe) turned on. Which of the following will the tool do to the SSD?",
+      "choices": [
+        { "id": "a", "text": "Format it with NTFS so that old data is gone" },
+        { "id": "b", "text": "Defragment it so that files open faster" },
+        { "id": "c", "text": "Run TRIM so that deleted space can be reused" },
+        { "id": "d", "text": "Initialize it so that it can be partitioned" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["13.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.3",
+        "title": "Disk Maintenance Tools",
+        "quote": "",
+        "find": "operations, allowing the controller to mark"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q6" }
+    },
+    {
+      "id": "c2-u13-q012",
+      "stem": "Disk Defragment (dfrgui.exe) shows that a PC's hard drive was optimized three days ago, but the PC's only user has never opened the tool. Which of the following MOST likely started it?",
+      "choices": [
+        { "id": "a", "text": "Disk Cleanup" },
+        { "id": "b", "text": "Windows Update" },
+        { "id": "c", "text": "The drive's controller" },
+        { "id": "d", "text": "Task Scheduler" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["13.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.3",
+        "title": "Disk Maintenance Tools",
+        "quote": "",
+        "find": "Windows uses Task Scheduler to automatically"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q1" }
+    },
+    {
+      "id": "c2-u13-q013",
+      "stem": "A technician has time to run Disk Cleanup (cleanmgr.exe) on only one of four slow PCs. Which of the PCs would it help MOST?",
+      "choices": [
+        { "id": "a", "text": "One with a hard drive that was damaged in a power cut" },
+        { "id": "b", "text": "One with a drive that is nearly full of family videos" },
+        { "id": "c", "text": "One with a drive that is nearly full of temporary files" },
+        { "id": "d", "text": "One with a hard drive that has files in scattered pieces" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["13.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.3",
+        "title": "Disk Maintenance Tools",
+        "quote": "",
+        "find": "identifies files safe for deletion to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 214" }
+    },
+    {
+      "id": "c2-u13-q014",
+      "stem": "Disk Cleanup (cleanmgr.exe) lists only the files shown on a nearly full PC, although old Windows Update files take up 9 GB of its drive. Which of the following would free that space?",
+      "exhibit": { "type": "text", "text": "FILES TO DELETE\nRecycle Bin     40 MB\nTemporary      210 MB\nThumbnails      12 MB" },
+      "choices": [
+        { "id": "a", "text": "Running Disk Cleanup again with every box checked" },
+        { "id": "b", "text": "Choosing Clean up system files in Disk Cleanup" },
+        { "id": "c", "text": "Moving the files together with Disk Defragment" },
+        { "id": "d", "text": "Shrinking the C: partition in Disk Management" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["13.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.3",
+        "title": "Disk Maintenance Tools",
+        "quote": "",
+        "find": "the Clean up system files option"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 216" }
+    },
+    {
+      "id": "c2-u13-q015",
+      "stem": "A photographer's PC takes longer every month to open large files, and a technician checks its hard disk drive (HDD), as shown. Which of the following would help MOST?",
+      "exhibit": { "type": "text", "text": "D: DRIVE (HDD)\nFree space: 62%\nBad sectors: 0\nFiles in pieces: 47%" },
+      "choices": [
+        { "id": "a", "text": "Running Disk Cleanup (cleanmgr.exe)" },
+        { "id": "b", "text": "Running Disk Defragment (dfrgui.exe)" },
+        { "id": "c", "text": "Repairing the drive with chkdsk D: /r" },
+        { "id": "d", "text": "Extending D: in Disk Management" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["13.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.3",
+        "title": "Disk Maintenance Tools",
+        "quote": "",
+        "find": "defragmenting reorganizes file data into contiguous"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B33" }
+    },
+    {
+      "id": "c2-u13-q016",
+      "stem": "A PC has 6 GB more free space than it had this morning, but a photo that was in its Recycle Bin is gone. Which of the following tools did someone MOST likely run on the PC?",
+      "choices": [
+        { "id": "a", "text": "Disk Defragment (dfrgui.exe)" },
+        { "id": "b", "text": "Disk Cleanup (cleanmgr.exe)" },
+        { "id": "c", "text": "Disk Management (diskmgmt.msc)" },
+        { "id": "d", "text": "Registry Editor (regedit.exe)" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["13.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.3",
+        "title": "Disk Maintenance Tools",
+        "quote": "",
+        "find": "identifies files safe for deletion"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C38" }
+    },
+    {
+      "id": "c2-u13-q017",
+      "stem": "A task in Task Scheduler (taskschd.msc) should make a report on the last day of every month, but it ran on October 31 and has never run again. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The task is set to run only once" },
+        { "id": "b", "text": "The task runs a batch file" },
+        { "id": "c", "text": "The task has more than one action" },
+        { "id": "d", "text": "The task's account lacks permissions" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.5",
+        "title": "Task Scheduler",
+        "quote": "",
+        "find": "can be set to run once"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 175" }
+    },
+    {
+      "id": "c2-u13-q018",
+      "stem": "Every night, a task in Task Scheduler copies a clinic's files to a server, but two employees disagree about whether it ran last night. Which of the following would show who is right?",
+      "choices": [
+        { "id": "a", "text": "The task's trigger" },
+        { "id": "b", "text": "The task's log" },
+        { "id": "c", "text": "The task's account" },
+        { "id": "d", "text": "The task's folder" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.5",
+        "title": "Task Scheduler",
+        "quote": "",
+        "find": "activity is logged so you can"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 177" }
+    },
+    {
+      "id": "c2-u13-q019",
+      "stem": "A library's front desk PC has a program that reads a closing announcement aloud, but the staff often forget to start it at 8:45 each evening. What should a technician use to make it start by itself at that time?",
+      "choices": [
+        { "id": "a", "text": "Event Viewer (eventvwr.msc)" },
+        { "id": "b", "text": "Performance Monitor (perfmon.msc)" },
+        { "id": "c", "text": "System Configuration (msconfig.exe)" },
+        { "id": "d", "text": "Task Scheduler (taskschd.msc)" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.5",
+        "title": "Task Scheduler",
+        "quote": "",
+        "find": "The Task Scheduler automates commands"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A51" }
+    },
+    {
+      "id": "c2-u13-q020",
+      "stem": "Only managers may open a company's payroll folder, and the task in Task Scheduler (taskschd.msc) that should back it up fails every time. Which part of the task should a technician change to fix this?",
+      "choices": [
+        { "id": "a", "text": "The action that it takes" },
+        { "id": "b", "text": "The time when it starts" },
+        { "id": "c", "text": "The account that it runs under" },
+        { "id": "d", "text": "The folder that it is kept in" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.5",
+        "title": "Task Scheduler",
+        "quote": "",
+        "find": "account lacks sufficient permissions, the task"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 13.1 slide 14" }
+    },
+    {
+      "id": "c2-u13-q021",
+      "stem": "A script must run on a shared PC each time that a user signs in, which can happen at any hour. Which of the following should a technician give the script's task in Task Scheduler (taskschd.msc)?",
+      "choices": [
+        { "id": "a", "text": "A trigger that is based on an event" },
+        { "id": "b", "text": "A trigger that is based on a daily time" },
+        { "id": "c", "text": "A second action that runs the script again" },
+        { "id": "d", "text": "A folder of its own in Task Scheduler" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.5",
+        "title": "Task Scheduler",
+        "quote": "",
+        "find": "Tasks can be triggered by events"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 134" }
+    },
+    {
+      "id": "c2-u13-q022",
+      "stem": "A seasonal worker will be away until June, and nobody may sign in with the worker's account on a shared PC before then. Which of the following should a technician do?",
+      "choices": [
+        { "id": "a", "text": "Stop the account's tasks in Task Scheduler (taskschd.msc)" },
+        { "id": "b", "text": "Disable the account in Device Manager (devmgmt.msc)" },
+        { "id": "c", "text": "Disable the account in Local Users and Groups (lusrmgr.msc)" },
+        { "id": "d", "text": "Remove the account's certificates in Certificate Manager (certmgr.msc)" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.6",
+        "title": "Local Users and Groups Console",
+        "quote": "",
+        "find": "accounts, including creating, modifying, disabling, deleting"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 190" }
+    },
+    {
+      "id": "c2-u13-q023",
+      "stem": "All 40 of a museum's volunteers have accounts in one security group, which can edit the files in a shared folder. Which of the following is the BEST way to let the volunteers read the files but no longer edit them?",
+      "choices": [
+        { "id": "a", "text": "Change the permissions of the group" },
+        { "id": "b", "text": "Take the accounts out of the group" },
+        { "id": "c", "text": "Add the accounts to the Administrators group" },
+        { "id": "d", "text": "Reset the passwords of the accounts" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.6",
+        "title": "Local Users and Groups Console",
+        "quote": "",
+        "find": "group user accounts with similar permissions"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 191" }
+    },
+    {
+      "id": "c2-u13-q024",
+      "stem": "A technician is deleting the security groups that a used PC's last owner made. Which of the following groups came with Windows and should be kept?",
+      "choices": [
+        { "id": "a", "text": "Administrators" },
+        { "id": "b", "text": "Guests" },
+        { "id": "c", "text": "Managers" },
+        { "id": "d", "text": "Technicians" },
+        { "id": "e", "text": "Users" }
+      ],
+      "answer": ["a", "b", "e"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.6",
+        "title": "Local Users and Groups Console",
+        "quote": "",
+        "find": "Default groups, such as Administrators, Users,"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 157" }
+    },
+    {
+      "id": "c2-u13-q025",
+      "stem": "A supplier sends each of a shop's employees a file that proves to the supplier's website who the employee is. Which of the following tools should a technician use to add this file to an employee's PC?",
+      "choices": [
+        { "id": "a", "text": "Registry Editor (regedit.exe)" },
+        { "id": "b", "text": "Local Users and Groups (lusrmgr.msc)" },
+        { "id": "c", "text": "Group Policy Editor (gpedit.msc)" },
+        { "id": "d", "text": "Certificate Manager (certmgr.msc)" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.8",
+        "title": "Certificate Manager",
+        "quote": "",
+        "find": "allows for requesting and importing new"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 189" }
+    },
+    {
+      "id": "c2-u13-q026",
+      "stem": "A lawyer's certificate for signing contracts was left behind when the lawyer moved to a new PC. In which Certificate Manager folder on the old PC should a technician look for it?",
+      "choices": [
+        { "id": "a", "text": "Personal" },
+        { "id": "b", "text": "Trusted Publishers" },
+        { "id": "c", "text": "Trusted Root Certification Authorities" },
+        { "id": "d", "text": "Third-party Root Certification Authorities" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.8",
+        "title": "Certificate Manager",
+        "quote": "",
+        "find": "Stores certificates issued to the user"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 187" }
+    },
+    {
+      "id": "c2-u13-q027",
+      "stem": "An app that promises free movies asks the user to let Windows trust a certification authority (CA) that the user has never heard of. Which of the following is the MOST serious risk of saying yes?",
+      "choices": [
+        { "id": "a", "text": "Windows could stop looking for updates" },
+        { "id": "b", "text": "A fake bank website could look real" },
+        { "id": "c", "text": "The user's own certificates could be erased" },
+        { "id": "d", "text": "Other users could open the user's files" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.8",
+        "title": "Certificate Manager",
+        "quote": "",
+        "find": "might allow a website to masquerade"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q11" }
+    },
+    {
+      "id": "c2-u13-q028",
+      "stem": "A technician wants to take Task Manager off the Ctrl+Alt+Delete screen of a lobby PC, but neither the Settings app nor Control Panel has an option for this. Which of the following tools will MOST likely have one?",
+      "choices": [
+        { "id": "a", "text": "Group Policy Editor (gpedit.msc)" },
+        { "id": "b", "text": "System Configuration (msconfig.exe)" },
+        { "id": "c", "text": "Device Manager (devmgmt.msc)" },
+        { "id": "d", "text": "Task Scheduler (taskschd.msc)" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.9",
+        "title": "Group Policy Editor",
+        "quote": "",
+        "find": "Windows settings without directly editing the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q14" }
+    },
+    {
+      "id": "c2-u13-q029",
+      "stem": "Windows refuses three new passwords that an employee tries but never says which rule they break. Which of the following consoles shows the PC's password rules?",
+      "choices": [
+        { "id": "a", "text": "Local Users and Groups (lusrmgr.msc)" },
+        { "id": "b", "text": "Group Policy Editor (gpedit.msc)" },
+        { "id": "c", "text": "Certificate Manager (certmgr.msc)" },
+        { "id": "d", "text": "Task Scheduler (taskschd.msc)" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.9",
+        "title": "Group Policy Editor",
+        "quote": "",
+        "find": "Group Policy Editor to view the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q4" }
+    },
+    {
+      "id": "c2-u13-q030",
+      "stem": "To keep students out of the Command Prompt on a lab PC, a teacher sets one policy in Group Policy Editor, as shown. What will MOST likely happen when a student tries to open the Command Prompt?",
+      "exhibit": { "type": "text", "text": "GROUP POLICY EDITOR\nPrevent access to the\ncommand prompt:\n  Disabled" },
+      "choices": [
+        { "id": "a", "text": "It will be blocked" },
+        { "id": "b", "text": "It will open as usual" },
+        { "id": "c", "text": "It will ask for a password" },
+        { "id": "d", "text": "It will open with fewer commands" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.9",
+        "title": "Group Policy Editor",
+        "quote": "",
+        "find": "read each policy carefully to understand"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 199" }
+    },
+    {
+      "id": "c2-u13-q031",
+      "stem": "To fix a crash, an application's maker tells a technician to change one value under HKEY_LOCAL_MACHINE on a PC. Which of the following tools should the technician open?",
+      "choices": [
+        { "id": "a", "text": "System Configuration (msconfig.exe)" },
+        { "id": "b", "text": "Certificate Manager (certmgr.msc)" },
+        { "id": "c", "text": "Device Manager (devmgmt.msc)" },
+        { "id": "d", "text": "Registry Editor (regedit.exe)" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["13.1.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.10",
+        "title": "Registry Editor",
+        "quote": "",
+        "find": "Use the Registry Editor (regedit) to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 221" }
+    },
+    {
+      "id": "c2-u13-q032",
+      "stem": "A user wants to speed up a PC by deleting registry keys that look unused. Which of the following is the BEST reason to leave the keys alone?",
+      "choices": [
+        { "id": "a", "text": "They hold copies of files that were deleted" },
+        { "id": "b", "text": "They hold the user's photos and documents" },
+        { "id": "c", "text": "They hold settings that Windows and applications use" },
+        { "id": "d", "text": "They hold updates that are waiting to be installed" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.c"],
+      "units": ["13.1.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.10",
+        "title": "Registry Editor",
+        "quote": "",
+        "find": "database for storing configuration information for"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 219" }
+    },
+    {
+      "id": "c2-u13-q033",
+      "stem": "A technician's PC has the tool shown, which did not come with Windows. How did the technician MOST likely make it?",
+      "exhibit": { "type": "text", "text": "SERVICE CALL TOOLS\n  Device Manager\n  Group Policy Editor\n  Certificate Manager" },
+      "choices": [
+        { "id": "a", "text": "By making a folder in Task Scheduler (taskschd.msc)" },
+        { "id": "b", "text": "By merging files in Registry Editor (regedit.exe)" },
+        { "id": "c", "text": "By adding snap-ins to Microsoft Management Console (mmc)" },
+        { "id": "d", "text": "By changing a policy in Group Policy Editor (gpedit.msc)" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.11",
+        "title": "Custom Microsoft Management Consoles",
+        "quote": "",
+        "find": "customize and create a console with"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q8" }
+    },
+    {
+      "id": "c2-u13-q034",
+      "stem": "A technician walks to another building on the same company network each time that one PC's disks must be checked in Disk Management. Which of the following would BEST save the walk?",
+      "choices": [
+        { "id": "a", "text": "Copying a custom console file to the other PC" },
+        { "id": "b", "text": "Setting a snap-in in a console (mmc) to manage the other PC" },
+        { "id": "c", "text": "Scheduling Disk Cleanup (cleanmgr.exe) on the other PC" },
+        { "id": "d", "text": "Changing a policy on the other PC in Group Policy Editor (gpedit.msc)" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.4", "1.4.b"],
+      "units": ["13.1.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.1.11",
+        "title": "Custom Microsoft Management Consoles",
+        "quote": "",
+        "find": "can manage both local and remote"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 163" }
+    },
+    {
+      "id": "c2-u13-q035",
+      "stem": "At a command prompt, a command works for a senior technician, but a trainee who uses the same account on the same PC gets the message shown. Which of the following did the trainee MOST likely forget to do?",
+      "exhibit": { "type": "text", "text": "The requested\noperation requires\nelevation.\n\nC:\\Users\\Kai>" },
+      "choices": [
+        { "id": "a", "text": "Open the prompt with Run as administrator" },
+        { "id": "b", "text": "Open the prompt from the Run dialog" },
+        { "id": "c", "text": "Change to the C:\\Windows\\System32 directory" },
+        { "id": "d", "text": "Restart the PC before typing the command" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5"],
+      "units": ["13.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.1",
+        "title": "Command Prompt",
+        "quote": "",
+        "find": "and confirm the UAC prompt"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q17" }
+    },
+    {
+      "id": "c2-u13-q036",
+      "stem": "A technician has used whoami only to see a user's name and wants a list of everything else that it can show. Which of the following should the technician type at the command prompt?",
+      "choices": [
+        { "id": "a", "text": "whoami /?" },
+        { "id": "b", "text": "whoami" },
+        { "id": "c", "text": "whoami /groups" },
+        { "id": "d", "text": "whoami /priv" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.e"],
+      "units": ["13.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.1",
+        "title": "Command Prompt",
+        "quote": "",
+        "find": "Use the /? switch for"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 293" }
+    },
+    {
+      "id": "c2-u13-q037",
+      "stem": "A laptop starts only to a command prompt, and its owner asks whether any files are left in the D:\\Taxes folder. Which of the following commands will give a technician the answer?",
+      "choices": [
+        { "id": "a", "text": "cd" },
+        { "id": "b", "text": "chkdsk" },
+        { "id": "c", "text": "dir" },
+        { "id": "d", "text": "diskpart" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["13.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.2",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "Use the dir command to list"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 228" }
+    },
+    {
+      "id": "c2-u13-q038",
+      "stem": "A drive is almost full, and a technician wants dir to sort a folder's files so that the largest ones are easy to find. Which of the following lines does this?",
+      "choices": [
+        { "id": "a", "text": "dir /o:s" },
+        { "id": "b", "text": "dir /a:s" },
+        { "id": "c", "text": "dir /o:e" },
+        { "id": "d", "text": "dir /t:a" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["13.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.2",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "Use /o:x to sort files"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 230" }
+    },
+    {
+      "id": "c2-u13-q039",
+      "stem": "An office manager needs to know when each file in a folder was first saved there, but the dates that dir shows are from later edits. Which of the following switches should a technician add to the command?",
+      "choices": [
+        { "id": "a", "text": "/a:a" },
+        { "id": "b", "text": "/o:d" },
+        { "id": "c", "text": "/t:w" },
+        { "id": "d", "text": "/t:c" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["13.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.2",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "Use /t:x to specify the date"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q25" }
+    },
+    {
+      "id": "c2-u13-q040",
+      "stem": "A folder holds 30 files, and 4 of them have the hidden attribute. Which of the following will a technician see after typing dir /a:h in that folder?",
+      "choices": [
+        { "id": "a", "text": "All 30 files, with the 4 hidden ones first" },
+        { "id": "b", "text": "Only the 4 hidden files" },
+        { "id": "c", "text": "Only the 26 other files" },
+        { "id": "d", "text": "All 30 files, in order by name" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["13.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.2",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "Use /a:x to show files with"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q20" }
+    },
+    {
+      "id": "c2-u13-q041",
+      "stem": "At the C:\\> prompt, a technician has a dozen commands to run on the files in C:\\Shop\\Invoices. Which of the following should the technician type so that each command can leave out that path?",
+      "choices": [
+        { "id": "a", "text": "cd \\" },
+        { "id": "b", "text": "dir C:\\Shop\\Invoices" },
+        { "id": "c", "text": "cd C:\\Shop\\Invoices" },
+        { "id": "d", "text": "C:\\Shop\\Invoices" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["13.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.2",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "Use the cd command to change"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 226" }
+    },
+    {
+      "id": "c2-u13-q042",
+      "stem": "At the prompt C:\\Users\\Dana\\Music>, a technician enters cd .., and then enters it again. Which of the following prompts appears after the second time?",
+      "choices": [
+        { "id": "a", "text": "C:\\>" },
+        { "id": "b", "text": "C:\\Users>" },
+        { "id": "c", "text": "C:\\Users\\Dana>" },
+        { "id": "d", "text": "C:\\Users\\Dana\\Music>" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["13.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.2",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "To move up to the parent"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q21" }
+    },
+    {
+      "id": "c2-u13-q043",
+      "stem": "In a folder of vacation photos, a technician types the command shown. Which of the following files in the folder will be left out of the list?",
+      "exhibit": { "type": "text", "text": "E:\\Trips>dir Day?.jpg" },
+      "choices": [
+        { "id": "a", "text": "Day1.jpg" },
+        { "id": "b", "text": "Day7.jpg" },
+        { "id": "c", "text": "Day10.jpg" },
+        { "id": "d", "text": "Days.jpg" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["13.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.2",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "question mark ? represents a single"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B13" }
+    },
+    {
+      "id": "c2-u13-q044",
+      "stem": "At the prompt D:\\Cafe\\Menus>, a technician has to work with the files in D:\\Cafe\\Menus\\Drinks. Which of the following commands moves to that folder?",
+      "choices": [
+        { "id": "a", "text": "cd \\Drinks" },
+        { "id": "b", "text": "cd ..\\Drinks" },
+        { "id": "c", "text": "cd Menus\\Drinks" },
+        { "id": "d", "text": "cd Drinks" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["13.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.2",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "type: cd Documents"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A40" }
+    },
+    {
+      "id": "c2-u13-q045",
+      "stem": "A technician is writing steps that must bring users back to D:\\ from any folder on that drive, whether they are one folder deep or five. Which of the following commands should the steps use?",
+      "choices": [
+        { "id": "a", "text": "cd .." },
+        { "id": "b", "text": "cd \\" },
+        { "id": "c", "text": "cd ..\\.." },
+        { "id": "d", "text": "dir \\" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["13.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.2",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "To change to the root directory"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Q45" }
+    },
+    {
+      "id": "c2-u13-q046",
+      "stem": "The prompt reads C:\\Users\\Lena>, and a technician wants it to read G:\\> before working with the files on a flash drive. Which of the following will do this?",
+      "choices": [
+        { "id": "a", "text": "G:" },
+        { "id": "b", "text": "cd G" },
+        { "id": "c", "text": "cd \\" },
+        { "id": "d", "text": "dir G:" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.a"],
+      "units": ["13.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.2",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "drive letter followed by a colon"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 13.2 slide 8" }
+    },
+    {
+      "id": "c2-u13-q047",
+      "stem": "A company's old script uses xcopy to copy a set of folders and their subfolders to another drive, and it keeps stopping at files with very long names. Which of the following should replace xcopy in the script?",
+      "choices": [
+        { "id": "a", "text": "copy" },
+        { "id": "b", "text": "diskpart" },
+        { "id": "c", "text": "move" },
+        { "id": "d", "text": "robocopy" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["13.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.3",
+        "title": "File Management Commands",
+        "quote": "",
+        "find": "using robocopy over xcopy for better"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 282" }
+    },
+    {
+      "id": "c2-u13-q048",
+      "stem": "A technician copies a folder to a new server with robocopy and its /S switch, but a few of the subfolders never arrive. Which of the following is MOST likely true of the missing subfolders?",
+      "choices": [
+        { "id": "a", "text": "They have very long names" },
+        { "id": "b", "text": "They hold read-only files" },
+        { "id": "c", "text": "They are empty" },
+        { "id": "d", "text": "They are inside other subfolders" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["13.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.3",
+        "title": "File Management Commands",
+        "quote": "",
+        "find": "Copies subdirectories, excluding empty ones"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 284" }
+    },
+    {
+      "id": "c2-u13-q049",
+      "stem": "At the prompt D:\\Receipts>, a technician must sort the folder's 300 scanned receipts into a new subfolder for each month. Which of the following commands should the technician use FIRST?",
+      "choices": [
+        { "id": "a", "text": "move" },
+        { "id": "b", "text": "rmdir" },
+        { "id": "c", "text": "md" },
+        { "id": "d", "text": "cd" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["13.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.3",
+        "title": "File Management Commands",
+        "quote": "",
+        "find": "To create a directory, use the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 278" }
+    },
+    {
+      "id": "c2-u13-q050",
+      "stem": "A program looks for a Maps folder on the D: drive, but it still finds none after a technician types the command shown. Which of the following should the technician have typed?",
+      "exhibit": { "type": "text", "text": "C:\\Users\\Amir>md Maps\n\nC:\\Users\\Amir>" },
+      "choices": [
+        { "id": "a", "text": "md \\Maps" },
+        { "id": "b", "text": "md Maps D:" },
+        { "id": "c", "text": "md ..\\Maps" },
+        { "id": "d", "text": "md D:\\Maps" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["13.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.3",
+        "title": "File Management Commands",
+        "quote": "",
+        "find": "while the current path is C:"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 2039" }
+    },
+    {
+      "id": "c2-u13-q051",
+      "stem": "A technician tries to delete a folder of old scans and gets the message shown. Which of the following would make the command delete the folder along with everything in it?",
+      "exhibit": { "type": "text", "text": "D:\\>rmdir OldScans\nThe directory is not\nempty." },
+      "choices": [
+        { "id": "a", "text": "Adding the /s switch" },
+        { "id": "b", "text": "Adding the /q switch" },
+        { "id": "c", "text": "Moving into the folder with cd first" },
+        { "id": "d", "text": "Switching to the C: drive first" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["13.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.3",
+        "title": "File Management Commands",
+        "quote": "",
+        "find": "use the /s switch to remove"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 281" }
+    },
+    {
+      "id": "c2-u13-q052",
+      "stem": "A technician runs dir, one other command, and then dir again, as shown. Which of the following was the command in between?",
+      "exhibit": { "type": "text", "text": "E:\\Team>dir\n  <DIR>  Rosters\n  <DIR>  Scores\n\nE:\\Team>(one command)\n\nE:\\Team>dir\n  <DIR>  Photos\n  <DIR>  Rosters\n  <DIR>  Scores" },
+      "choices": [
+        { "id": "a", "text": "cd Photos" },
+        { "id": "b", "text": "dir Photos" },
+        { "id": "c", "text": "rmdir Photos" },
+        { "id": "d", "text": "md Photos" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["13.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.3",
+        "title": "File Management Commands",
+        "quote": "",
+        "find": "use the md or mkdir command"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C20" }
+    },
+    {
+      "id": "c2-u13-q053",
+      "stem": "After a hardware change, a program cannot find its files, because the drive that it knows as F: is now G:. Once a technician has selected that volume in diskpart, which of the following commands will fix the problem?",
+      "choices": [
+        { "id": "a", "text": "assign" },
+        { "id": "b", "text": "delete volume" },
+        { "id": "c", "text": "detail volume" },
+        { "id": "d", "text": "extend" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["13.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.5",
+        "title": "Disk Management Commands",
+        "quote": "",
+        "find": "assign (to change the drive letter)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 276" }
+    },
+    {
+      "id": "c2-u13-q054",
+      "stem": "A choir keeps its recordings on a portable drive, and a technician plans to give the drive a new file system with the format command. Which of the following should the technician do FIRST?",
+      "choices": [
+        { "id": "a", "text": "Copy the files to another drive with robocopy" },
+        { "id": "b", "text": "Repair the old file system with chkdsk" },
+        { "id": "c", "text": "Change the drive letter with diskpart" },
+        { "id": "d", "text": "Delete the folders with rmdir" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["13.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.5",
+        "title": "Disk Management Commands",
+        "quote": "",
+        "find": "a drive, deleting all existing data"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 275" }
+    },
+    {
+      "id": "c2-u13-q055",
+      "stem": "Windows runs well, but it reports that several files on a PC's second drive are corrupted and unreadable. Which of the following commands should a technician use to find and repair the trouble?",
+      "choices": [
+        { "id": "a", "text": "diskpart" },
+        { "id": "b", "text": "chkdsk" },
+        { "id": "c", "text": "sfc" },
+        { "id": "d", "text": "format" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["13.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.5",
+        "title": "Disk Management Commands",
+        "quote": "",
+        "find": "scans the file system and disk"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 272" }
+    },
+    {
+      "id": "c2-u13-q056",
+      "stem": "A technician runs chkdsk D: three times in a row on a customer's PC, and every report lists the same file system errors. Which of the following BEST explains why the errors are still there?",
+      "choices": [
+        { "id": "a", "text": "chkdsk can repair errors only on the C: drive" },
+        { "id": "b", "text": "chkdsk without a switch only reports errors" },
+        { "id": "c", "text": "chkdsk can repair errors only in Windows system files" },
+        { "id": "d", "text": "chkdsk without a switch repairs only bad sectors" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["13.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.5",
+        "title": "Disk Management Commands",
+        "quote": "",
+        "find": "reporting any errors that need repair"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 274" }
+    },
+    {
+      "id": "c2-u13-q057",
+      "stem": "File system errors on a cash register's E: drive must be repaired before a store opens, but the search for bad sectors has to wait until tonight. Which of the following should a technician run this morning?",
+      "choices": [
+        { "id": "a", "text": "chkdsk E:" },
+        { "id": "b", "text": "chkdsk E: /?" },
+        { "id": "c", "text": "chkdsk E: /r" },
+        { "id": "d", "text": "chkdsk E: /f" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["13.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.5",
+        "title": "Disk Management Commands",
+        "quote": "",
+        "find": "attempts to fix file system errors"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 2041" }
+    },
+    {
+      "id": "c2-u13-q058",
+      "stem": "A drive full of family videos has bad sectors, and a technician runs chkdsk F: /r on it. Which of the following will the command try to do with the videos?",
+      "choices": [
+        { "id": "a", "text": "List the damaged ones, but leave them as they are" },
+        { "id": "b", "text": "Erase them, and set up a new file system" },
+        { "id": "c", "text": "Save the parts of them that can still be read" },
+        { "id": "d", "text": "Replace them with copies that Windows keeps" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["13.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.5",
+        "title": "Disk Management Commands",
+        "quote": "",
+        "find": "and tries to recover bad sectors"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q23" }
+    },
+    {
+      "id": "c2-u13-q059",
+      "stem": "A server has only a command prompt, and a technician must delete the empty F: volume and add its space to E:, the volume just before it. Which of the following commands can do both jobs?",
+      "choices": [
+        { "id": "a", "text": "chkdsk" },
+        { "id": "b", "text": "diskpart" },
+        { "id": "c", "text": "format" },
+        { "id": "d", "text": "rmdir" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["13.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.5",
+        "title": "Disk Management Commands",
+        "quote": "",
+        "find": "diskpart command serves as the"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 13.2 slide 16" }
+    },
+    {
+      "id": "c2-u13-q060",
+      "stem": "A user typed format F: /fs:NTFS /q for the wrong drive and hopes to get the old files back with a recovery tool. Which of the following is it MOST important to avoid until the tool has run?",
+      "choices": [
+        { "id": "a", "text": "Unplugging the drive from the PC" },
+        { "id": "b", "text": "Saving anything new on the drive" },
+        { "id": "c", "text": "Reading the drive on another PC" },
+        { "id": "d", "text": "Running chkdsk F: with no switch" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.c"],
+      "units": ["13.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.5",
+        "title": "Disk Management Commands",
+        "quote": "",
+        "find": "but data recovery is possible"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Review 13.0 slide 43" }
+    },
+    {
+      "id": "c2-u13-q061",
+      "stem": "A tax program needs Windows 11 24H2 or later. Which of the following commands would show a technician whether a PC meets this requirement?",
+      "choices": [
+        { "id": "a", "text": "hostname" },
+        { "id": "b", "text": "net user" },
+        { "id": "c", "text": "whoami" },
+        { "id": "d", "text": "winver" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.e"],
+      "units": ["13.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.6",
+        "title": "System Management Commands",
+        "quote": "",
+        "find": "The winver command provides Windows version"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 290" }
+    },
+    {
+      "id": "c2-u13-q062",
+      "stem": "On a PC that several clerks share, a technician types a command and gets the line shown. Which of the following commands was it?",
+      "exhibit": { "type": "text", "text": "COMMAND OUTPUT\nharborcafe\\jpark" },
+      "choices": [
+        { "id": "a", "text": "hostname" },
+        { "id": "b", "text": "ipconfig" },
+        { "id": "c", "text": "whoami" },
+        { "id": "d", "text": "net user" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.e"],
+      "units": ["13.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.6",
+        "title": "System Management Commands",
+        "quote": "",
+        "find": "shows the username in the format"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B87" }
+    },
+    {
+      "id": "c2-u13-q063",
+      "stem": "On the same PC, Priya can open the sales team's folder, but Sam, who just joined the team, is refused. Which of the following commands, typed while each of them is signed in, would BEST show why?",
+      "choices": [
+        { "id": "a", "text": "whoami" },
+        { "id": "b", "text": "whoami /priv" },
+        { "id": "c", "text": "hostname" },
+        { "id": "d", "text": "whoami /groups" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.e"],
+      "units": ["13.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.6",
+        "title": "System Management Commands",
+        "quote": "",
+        "find": "to list security groups the user"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Q73" }
+    },
+    {
+      "id": "c2-u13-q064",
+      "stem": "A technician runs winver on two PCs and gets the results shown. Which of the following does PC B have that PC A lacks?",
+      "exhibit": { "type": "text", "text": "PC A\n  Version 23H2\n  OS Build 22631.2861\nPC B\n  Version 23H2\n  OS Build 22631.4037" },
+      "choices": [
+        { "id": "a", "text": "A newer feature update" },
+        { "id": "b", "text": "An activated license" },
+        { "id": "c", "text": "A newer quality update" },
+        { "id": "d", "text": "A higher Windows edition" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.5", "1.5.e"],
+      "units": ["13.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.6",
+        "title": "System Management Commands",
+        "quote": "",
+        "find": "indicates quality updates or patches"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 289" }
+    },
+    {
+      "id": "c2-u13-q065",
+      "stem": "A technician has four PCs to repair and plans to run sfc /scannow on one of them. Which of the following PCs is it MOST likely to fix?",
+      "choices": [
+        { "id": "a", "text": "One whose Settings app and Task Manager crash as they open" },
+        { "id": "b", "text": "One whose second drive keeps losing files to bad sectors" },
+        { "id": "c", "text": "One whose new drive is missing from File Explorer" },
+        { "id": "d", "text": "One whose user deleted an important report by mistake" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.5", "1.5.f"],
+      "units": ["13.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.6",
+        "title": "System Management Commands",
+        "quote": "",
+        "find": "verify and restore system files from"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q18" }
+    },
+    {
+      "id": "c2-u13-q066",
+      "stem": "The PC that records a bank's cameras has a healthy drive, but several of its Windows system files are damaged. Which of the following should a technician run to repair the files?",
+      "choices": [
+        { "id": "a", "text": "chkdsk C: /f" },
+        { "id": "b", "text": "sfc /scannow" },
+        { "id": "c", "text": "chkdsk C: /r" },
+        { "id": "d", "text": "sfc /?" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.5", "1.5.f"],
+      "units": ["13.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.6",
+        "title": "System Management Commands",
+        "quote": "",
+        "find": "Runs an immediate scan"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 300" }
+    },
+    {
+      "id": "c2-u13-q067",
+      "stem": "A photo program on a PC keeps crashing, and a technician gets the result shown. Which of the following causes does the result rule out?",
+      "exhibit": { "type": "text", "text": "C:\\>sfc /scannow\nWindows Resource\nProtection did not\nfind any integrity\nviolations." },
+      "choices": [
+        { "id": "a", "text": "A damaged copy of the program" },
+        { "id": "b", "text": "Bad sectors on the drive that holds Windows" },
+        { "id": "c", "text": "Too little RAM for both Windows and the program" },
+        { "id": "d", "text": "Damaged files in Windows itself" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.5", "1.5.f"],
+      "units": ["13.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.6",
+        "title": "System Management Commands",
+        "quote": "",
+        "find": "manually verify and restore system files"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C60" }
+    },
+    {
+      "id": "c2-u13-q068",
+      "stem": "A technician is about to connect a new desktop PC to the wired network of an office that the technician has never visited. Which of the following cables is MOST likely to fit both the PC and the office's switch?",
+      "choices": [
+        { "id": "a", "text": "A coaxial cable with F-type connectors" },
+        { "id": "b", "text": "A copper cable with RJ11 connectors" },
+        { "id": "c", "text": "A fiber optic cable with LC connectors" },
+        { "id": "d", "text": "A copper cable with RJ45 connectors" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.7", "1.7.d"],
+      "units": ["13.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.1",
+        "title": "Windows Network Connection Types",
+        "quote": "",
+        "find": "copper wire cable with RJ45 jacks"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 456" }
+    },
+    {
+      "id": "c2-u13-q069",
+      "stem": "A PC and a switch are joined by a cable that tests good, but the wired connection never comes up. Based on the settings shown, which of the following should a technician do?",
+      "exhibit": { "type": "text", "text": "PC ADAPTER\n  Speed: 100 Mbps\n  Duplex: half\nSWITCH PORT\n  Speed: 1 Gbps\n  Duplex: full" },
+      "choices": [
+        { "id": "a", "text": "Set both ends to autonegotiate" },
+        { "id": "b", "text": "Set the switch port to half duplex" },
+        { "id": "c", "text": "Set the PC's adapter to full duplex" },
+        { "id": "d", "text": "Set the PC to get an IP address automatically" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.7", "1.7.d"],
+      "units": ["13.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.1",
+        "title": "Windows Network Connection Types",
+        "quote": "",
+        "find": "autonegotiate, and a link will be"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 459" }
+    },
+    {
+      "id": "c2-u13-q070",
+      "stem": "A guest at a motel opens the network status icon on a laptop and sees nine wireless networks. Which of the following must the guest get from the front desk to go online?",
+      "choices": [
+        { "id": "a", "text": "The IP address and the subnet mask" },
+        { "id": "b", "text": "The proxy address and the port" },
+        { "id": "c", "text": "The SSID and the password" },
+        { "id": "d", "text": "The VPN server and the user name" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.7", "1.7.d"],
+      "units": ["13.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.1",
+        "title": "Windows Network Connection Types",
+        "quote": "",
+        "find": "select the network, and then enter"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 451" }
+    },
+    {
+      "id": "c2-u13-q071",
+      "stem": "A new laptop lists three neighbors' wireless networks but not the office's own, which laptops at the next desks are using. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "The laptop's wireless adapter is turned off" },
+        { "id": "b", "text": "The laptop is out of the access point's range" },
+        { "id": "c", "text": "The office's network uses encryption" },
+        { "id": "d", "text": "The access point does not broadcast its SSID" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.7", "1.7.d"],
+      "units": ["13.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.1",
+        "title": "Windows Network Connection Types",
+        "quote": "",
+        "find": "then the network will appear in"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q28" }
+    },
+    {
+      "id": "c2-u13-q072",
+      "stem": "A clinic turns off SSID broadcast on its access point. Which of the following becomes an extra step for a user who connects a new laptop?",
+      "choices": [
+        { "id": "a", "text": "Typing in the name of the network" },
+        { "id": "b", "text": "Entering the password of the network" },
+        { "id": "c", "text": "Typing in a static IP address" },
+        { "id": "d", "text": "Connecting to the clinic's VPN" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.7", "1.7.d"],
+      "units": ["13.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.1",
+        "title": "Windows Network Connection Types",
+        "quote": "",
+        "find": "SSID broadcast is suppressed, input WLAN"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q32" }
+    },
+    {
+      "id": "c2-u13-q073",
+      "stem": "A PC has the IP address 10.20.30.40 and the subnet mask 255.255.255.0. Which of the following networks is the PC on?",
+      "choices": [
+        { "id": "a", "text": "10.0.0.0" },
+        { "id": "b", "text": "10.20.0.0" },
+        { "id": "c", "text": "10.20.30.0" },
+        { "id": "d", "text": "10.20.30.40" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.7", "1.7.c"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "IP Addressing Schemes",
+        "quote": "",
+        "find": "mask distinguishes the logical network from"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q38" }
+    },
+    {
+      "id": "c2-u13-q074",
+      "stem": "A shop has no DHCP server, and its three PCs are plugged into one switch. Based on the settings shown, which of the following would let PC 3 reach the other PCs?",
+      "exhibit": { "type": "text", "text": "PC 1: 192.168.6.21\nPC 2: 192.168.6.22\nPC 3: 192.168.9.23\nSubnet mask (all):\n  255.255.255.0" },
+      "choices": [
+        { "id": "a", "text": "Obtaining its IP address automatically" },
+        { "id": "b", "text": "Changing its IP address to 192.168.6.23" },
+        { "id": "c", "text": "Changing its subnet mask to 255.255.255.255" },
+        { "id": "d", "text": "Adding a DNS server to its settings" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.7", "1.7.c"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "IP Addressing Schemes",
+        "quote": "",
+        "find": "must use addresses from within the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 435" }
+    },
+    {
+      "id": "c2-u13-q075",
+      "stem": "A technician gives a new PC the static IP address 10.1.8.35 and the subnet mask 255.255.255.0. Based on the router's addresses shown, which of the following should the technician enter as the PC's default gateway?",
+      "exhibit": { "type": "text", "text": "ROUTER ADDRESSES\nPort 1: 10.1.4.1\nPort 2: 10.1.8.1\nPort 3: 10.1.12.1\nInternet: 203.0.113.6" },
+      "choices": [
+        { "id": "a", "text": "10.1.4.1" },
+        { "id": "b", "text": "10.1.8.1" },
+        { "id": "c", "text": "10.1.12.1" },
+        { "id": "d", "text": "203.0.113.6" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.7", "1.7.c"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "IP Addressing Schemes",
+        "quote": "",
+        "find": "IP address of a local router"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q31" }
+    },
+    {
+      "id": "c2-u13-q076",
+      "stem": "One PC in an office opens the company's internal website by IP address but not by name, while every other PC opens it by name. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The PC is set to use the wrong DNS server" },
+        { "id": "b", "text": "The PC's firewall is blocking the website" },
+        { "id": "c", "text": "The company's DNS server has stopped working" },
+        { "id": "d", "text": "The PC is set to use the wrong default gateway" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.7", "1.7.c"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "IP Addressing Schemes",
+        "quote": "",
+        "find": "addresses of domain name system (DNS)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q35" }
+    },
+    {
+      "id": "c2-u13-q077",
+      "stem": "A trainee says that the settings shown, from a PC on a home network, must be wrong because two of the addresses match. Which of the following BEST explains why they can be right?",
+      "exhibit": { "type": "text", "text": "HOME PC SETTINGS\nIP: 192.168.0.24\nMask: 255.255.255.0\nGateway: 192.168.0.1\nDNS: 192.168.0.1" },
+      "choices": [
+        { "id": "a", "text": "The DNS server is used only when the router is down" },
+        { "id": "b", "text": "The PC looks up names without any DNS server" },
+        { "id": "c", "text": "The gateway is used only for other PCs at home" },
+        { "id": "d", "text": "The router forwards DNS requests for the PC" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.7", "1.7.c"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "IP Addressing Schemes",
+        "quote": "",
+        "find": "router is usually configured to forward"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 440" }
+    },
+    {
+      "id": "c2-u13-q078",
+      "stem": "A company has a PC named FRONT1 in each of its two domains, east.example and west.example. Which of the following is the fully qualified domain name (FQDN) of the one in west.example?",
+      "choices": [
+        { "id": "a", "text": "FRONT1.west.example" },
+        { "id": "b", "text": "west.example.FRONT1" },
+        { "id": "c", "text": "FRONT1@west.example" },
+        { "id": "d", "text": "\\\\west.example\\FRONT1" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.7", "1.7.c"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "IP Addressing Schemes",
+        "quote": "",
+        "find": "the FQDN of PC1"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 431" }
+    },
+    {
+      "id": "c2-u13-q079",
+      "stem": "After a company gives its router a new IP address, most PCs go online the next day as usual, but a technician must change a setting on each of six PCs. Which of the following is MOST likely true of those six?",
+      "choices": [
+        { "id": "a", "text": "They use the Private network profile" },
+        { "id": "b", "text": "They use settings from a DHCP server" },
+        { "id": "c", "text": "They use static IP settings" },
+        { "id": "d", "text": "They use wireless network adapters" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.7", "1.7.c"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "IP Addressing Schemes",
+        "quote": "",
+        "find": "Each host is manually assigned an"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 425" }
+    },
+    {
+      "id": "c2-u13-q080",
+      "stem": "A technician types the wrong default gateway into a PC's IP settings, but every other setting is right. Which of the following will still work on the PC?",
+      "choices": [
+        { "id": "a", "text": "Opening a public website by name" },
+        { "id": "b", "text": "Printing to a printer on the same network" },
+        { "id": "c", "text": "Opening a public website by IP address" },
+        { "id": "d", "text": "Opening a folder on a server at another branch" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.7", "1.7.c"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "IP Addressing Schemes",
+        "quote": "",
+        "find": "can only be contacted by forwarding"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C48" }
+    },
+    {
+      "id": "c2-u13-q081",
+      "stem": "A technician takes a new Windows laptop out of its box and connects it to a school's network without typing in any IP settings. From which of the following does the laptop get its IP address?",
+      "choices": [
+        { "id": "a", "text": "The school's DNS server" },
+        { "id": "b", "text": "The laptop's manufacturer" },
+        { "id": "c", "text": "The laptop's network adapter" },
+        { "id": "d", "text": "The school's DHCP server" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.7", "1.7.c"],
+      "units": ["13.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.3",
+        "title": "Windows Client Configuration",
+        "quote": "",
+        "find": "which uses a DHCP server"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q27" }
+    },
+    {
+      "id": "c2-u13-q082",
+      "stem": "The network team tells a technician to use the subnet mask 255.255.255.0 on a PC, but the Windows settings page asks for the mask as a prefix length. Which of the following should the technician enter?",
+      "choices": [
+        { "id": "a", "text": "8" },
+        { "id": "b", "text": "16" },
+        { "id": "c", "text": "24" },
+        { "id": "d", "text": "32" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.7", "1.7.c"],
+      "units": ["13.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.3",
+        "title": "Windows Client Configuration",
+        "quote": "",
+        "find": "255.255.255.0 mask is 24 bits"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 439" }
+    },
+    {
+      "id": "c2-u13-q083",
+      "stem": "The printer on a family's den PC is shared, but none of the other PCs on the home network can find the den PC. Which of the following changes to the den PC would BEST fix this?",
+      "choices": [
+        { "id": "a", "text": "Setting its network profile to Private" },
+        { "id": "b", "text": "Setting its network profile to Public" },
+        { "id": "c", "text": "Setting its connection as metered" },
+        { "id": "d", "text": "Setting its IP address by hand" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.7", "1.7.f"],
+      "units": ["13.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.4",
+        "title": "Network Location",
+        "quote": "",
+        "find": "as Private, the PC is discoverable"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 473" }
+    },
+    {
+      "id": "c2-u13-q084",
+      "stem": "A technician checks the network profiles saved on a salesperson's laptop, as shown. Which of these networks should have a different profile?",
+      "exhibit": { "type": "text", "text": "NETWORK     PROFILE\nHome        Private\nAirport     Private\nOffice      Private\nGym         Public" },
+      "choices": [
+        { "id": "a", "text": "Home" },
+        { "id": "b", "text": "Airport" },
+        { "id": "c", "text": "Office" },
+        { "id": "d", "text": "Gym" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.7", "1.7.f"],
+      "units": ["13.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.4",
+        "title": "Network Location",
+        "quote": "",
+        "find": "only advisable when connecting to a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 428" }
+    },
+    {
+      "id": "c2-u13-q085",
+      "stem": "A PC named KITCHEN shares a folder named Menus. Which of the following should a user on another PC type into File Explorer's address bar to open the folder?",
+      "choices": [
+        { "id": "a", "text": "KITCHEN:\\Menus" },
+        { "id": "b", "text": "\\KITCHEN\\\\Menus" },
+        { "id": "c", "text": "\\\\Menus\\KITCHEN" },
+        { "id": "d", "text": "\\\\KITCHEN\\Menus" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.7", "1.7.g"],
+      "units": ["13.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.4",
+        "title": "Network Location",
+        "quote": "",
+        "find": "syntax for a UNC network path"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 417" }
+    },
+    {
+      "id": "c2-u13-q086",
+      "stem": "The PCs in an office can all find one another, but a user has forgotten the name of the PC that shares the scanned maps. Where in File Explorer can the user see a list of the other PCs?",
+      "choices": [
+        { "id": "a", "text": "Network" },
+        { "id": "b", "text": "This PC" },
+        { "id": "c", "text": "Quick access" },
+        { "id": "d", "text": "OneDrive" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.7", "1.7.g"],
+      "units": ["13.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.4",
+        "title": "Network Location",
+        "quote": "",
+        "find": "With network discovery enabled, other computers"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 13.3 slide 15" }
+    },
+    {
+      "id": "c2-u13-q087",
+      "stem": "A user's new scheduling program cannot reach its server until a technician turns off the PC's firewall for a quick test. Which of the following should the technician do NEXT?",
+      "choices": [
+        { "id": "a", "text": "Leave the firewall off, and install the program again" },
+        { "id": "b", "text": "Turn the firewall on, and allow the program through it" },
+        { "id": "c", "text": "Turn the firewall on, and block all incoming connections" },
+        { "id": "d", "text": "Leave the firewall off, and set the network to Public" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.7", "1.7.b"],
+      "units": ["13.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.5",
+        "title": "Windows Defender Firewall Configuration",
+        "quote": "",
+        "find": "an app through the firewall"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 467" }
+    },
+    {
+      "id": "c2-u13-q088",
+      "stem": "A laptop's firewall has the settings shown for a game that the user hosts only on a trusted home network. Which of the following changes would make the laptop safer and keep the game working?",
+      "exhibit": { "type": "text", "text": "ALLOWED APPS\nCastle Quest\n  Private: yes\n  Public:  yes" },
+      "choices": [
+        { "id": "a", "text": "Blocking the game on private networks" },
+        { "id": "b", "text": "Blocking the game on public networks" },
+        { "id": "c", "text": "Blocking the game on both kinds of networks" },
+        { "id": "d", "text": "Blocking all incoming connections" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.7", "1.7.b"],
+      "units": ["13.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.5",
+        "title": "Windows Defender Firewall Configuration",
+        "quote": "",
+        "find": "either or both network profile types"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 13.0 Harder Q112" }
+    },
+    {
+      "id": "c2-u13-q089",
+      "stem": "At a hotel, a consultant sets the Wi-Fi network's profile to Public and then connects to the company's VPN. Which of the following is the VPN's job?",
+      "choices": [
+        { "id": "a", "text": "Keeping other guests from finding the laptop" },
+        { "id": "b", "text": "Keeping the laptop under its data limit" },
+        { "id": "c", "text": "Keeping copies of often-used web pages" },
+        { "id": "d", "text": "Keeping other guests from reading what the laptop sends" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.7", "1.7.d"],
+      "units": ["13.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.6",
+        "title": "VPN and WWAN Connection Types",
+        "quote": "",
+        "find": "encryption technology to ensure that the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 447" }
+    },
+    {
+      "id": "c2-u13-q090",
+      "stem": "A help desk emails each employee a user name and password for the company's new VPN, but nobody can finish setting it up on a home PC. Which of the following did the email MOST likely leave out?",
+      "choices": [
+        { "id": "a", "text": "The VPN's SSID" },
+        { "id": "b", "text": "The VPN server's address" },
+        { "id": "c", "text": "The VPN's subnet mask" },
+        { "id": "d", "text": "The VPN's proxy port" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.7", "1.7.d"],
+      "units": ["13.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.6",
+        "title": "VPN and WWAN Connection Types",
+        "quote": "",
+        "find": "the Server name or address is"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 448" }
+    },
+    {
+      "id": "c2-u13-q091",
+      "stem": "A wildlife researcher must send photos from a laptop each night at a campsite that has 5G coverage but no buildings nearby. Which of the following would BEST connect the laptop to the Internet?",
+      "choices": [
+        { "id": "a", "text": "An 802.11 wireless network adapter" },
+        { "id": "b", "text": "A copper Ethernet network adapter" },
+        { "id": "c", "text": "A wireless wide area network (WWAN) adapter" },
+        { "id": "d", "text": "A virtual private network (VPN) connection" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.7", "1.7.d"],
+      "units": ["13.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.6",
+        "title": "VPN and WWAN Connection Types",
+        "quote": "",
+        "find": "using a cellular adapter to connect"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 460" }
+    },
+    {
+      "id": "c2-u13-q092",
+      "stem": "A technician plugs a new 5G cellular adapter into a laptop, and Windows recognizes it, but it cannot join the provider's network. Which of the following is MOST likely missing from the adapter?",
+      "choices": [
+        { "id": "a", "text": "An SSID" },
+        { "id": "b", "text": "A SIM card" },
+        { "id": "c", "text": "An RJ45 jack" },
+        { "id": "d", "text": "A subnet mask" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.7", "1.7.d"],
+      "units": ["13.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.6",
+        "title": "VPN and WWAN Connection Types",
+        "quote": "",
+        "find": "must also be fitted with a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q40" }
+    },
+    {
+      "id": "c2-u13-q093",
+      "stem": "On a train's Wi-Fi, a manager's laptop can open websites and cloud email but not the company's internal schedule page, which opened at the office this morning. Which of the following should a technician check FIRST?",
+      "choices": [
+        { "id": "a", "text": "Whether the laptop has a default gateway" },
+        { "id": "b", "text": "Whether the laptop gets its IP address automatically" },
+        { "id": "c", "text": "Whether the train's Wi-Fi broadcasts its SSID" },
+        { "id": "d", "text": "Whether the laptop is connected to the VPN" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.7", "1.7.d"],
+      "units": ["13.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.6",
+        "title": "VPN and WWAN Connection Types",
+        "quote": "",
+        "find": "the remote computer becomes part of"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A54" }
+    },
+    {
+      "id": "c2-u13-q094",
+      "stem": "A reporter's laptop goes online through a cellular plan with a monthly data cap, and going over the cap costs extra. Which of the following should a technician do in Windows to help the reporter avoid the charges?",
+      "choices": [
+        { "id": "a", "text": "Set the connection as metered" },
+        { "id": "b", "text": "Set the connection's profile to Public" },
+        { "id": "c", "text": "Give the connection a static IP address" },
+        { "id": "d", "text": "Send the connection through a VPN" }
+      ],
+      "answer": ["a"],
+      "objectives": ["1.7", "1.7.h"],
+      "units": ["13.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.6",
+        "title": "VPN and WWAN Connection Types",
+        "quote": "",
+        "find": "as metered connection and set a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 474" }
+    },
+    {
+      "id": "c2-u13-q095",
+      "stem": "A school's Internet connection slows down each morning when hundreds of students open the same news page. Which of the following would BEST cut down on this traffic?",
+      "choices": [
+        { "id": "a", "text": "A DNS server" },
+        { "id": "b", "text": "A DHCP server" },
+        { "id": "c", "text": "A proxy server" },
+        { "id": "d", "text": "A VPN server" }
+      ],
+      "answer": ["c"],
+      "objectives": ["1.7", "1.7.e"],
+      "units": ["13.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.8",
+        "title": "Proxy Settings",
+        "quote": "",
+        "find": "cache pages and content that is"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 13.0 Q36" }
+    },
+    {
+      "id": "c2-u13-q096",
+      "stem": "A laptop opens websites at the office, but at an employee's home it joins the Wi-Fi and opens none. Which of the following settings on the laptop is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "An IP address that is obtained automatically" },
+        { "id": "b", "text": "A home network that connects automatically" },
+        { "id": "c", "text": "A VPN connection to the office that is turned off" },
+        { "id": "d", "text": "A proxy server at the office that was typed in by hand" }
+      ],
+      "answer": ["d"],
+      "objectives": ["1.7", "1.7.e"],
+      "units": ["13.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.8",
+        "title": "Proxy Settings",
+        "quote": "",
+        "find": "each client must be configured with"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 466" }
+    },
+    {
+      "id": "c2-u13-q097",
+      "stem": "A company adds a proxy server over a weekend, and on Monday the web traffic of all its PCs goes through it, although nobody changed a setting on any PC. Which of the following kinds of proxy would explain this?",
+      "choices": [
+        { "id": "a", "text": "A caching proxy" },
+        { "id": "b", "text": "A transparent proxy" },
+        { "id": "c", "text": "An autoconfiguring proxy" },
+        { "id": "d", "text": "A manually configured proxy" },
+        { "id": "e", "text": "An intercepting proxy" }
+      ],
+      "answer": ["b", "c", "e"],
+      "objectives": ["1.7", "1.7.e"],
+      "units": ["13.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.8",
+        "title": "Proxy Settings",
+        "quote": "",
+        "find": "does not require any client configuration"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 463" }
+    }
+  ]
+}
