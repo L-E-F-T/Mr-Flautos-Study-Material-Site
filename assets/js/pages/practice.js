@@ -362,7 +362,7 @@ function start(ctx) {
     for (const id of questionIds) {
       const question = ctx.questionById.get(id);
       const ids = question.choices.map((choice) => choice.id);
-      choiceOrder[id] = setup.shuffleChoices && question.shuffleChoices !== false ? shuffle([...ids]) : ids;
+      choiceOrder[id] = setup.shuffleChoices && question.shuffleChoices !== false ? shuffle([...ids], question.choices.map((choice) => choice.text)) : ids;
     }
     run = {
       version: 1,

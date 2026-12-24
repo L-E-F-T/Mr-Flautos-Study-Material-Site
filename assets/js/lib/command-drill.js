@@ -145,10 +145,13 @@ export function gradeAnswer(command, answer, ctx) {
   return { state: shown ? 'shown' : 'open', tries: misses, steps: steps, group: 0, shown: shown, cleared: cleared };
 }
 
-/** The choice ids of a follow-up question in a new order: shuffled, unless the question says shuffleChoices false. */
+/**
+ * The choice ids of a follow-up question in a new order: shuffled, unless the question says
+ * shuffleChoices false or its choices stand in number order.
+ */
 export function newChoiceOrder(question) {
   const ids = choiceIds(question);
-  return question && question.shuffleChoices === false ? ids : shuffle(ids);
+  return question && question.shuffleChoices === false ? ids : shuffle(ids, question && question.choices.map(function (choice) { return choice.text; }));
 }
 
 /** A saved choice order kept for the choices that still exist, then any choice added since. */

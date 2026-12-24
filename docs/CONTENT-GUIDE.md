@@ -118,7 +118,7 @@ A pack file looks like this:
 | `origin` | Where the idea came from: `certmaster-variation`, `messer-variation` (A+ Core 1's practice exams), `practice-exam-variation` (Network+'s practice exam book), `original`, or `teacher`. `basedOn` names the item ("CertMaster 3.0 Q41", "CertMaster All Q679", "XLS row 4713", "Messer B44", "Practice Tests 1 Q33"), numbered as in "Numbering source items" below. |
 | `status` | Leave out (published) or `"draft"` to hide it from students. Preview drafts with `?drafts=1` on the URL. |
 
-The site shuffles choices for every student (turn off per question with `"shuffleChoices": false`), but a student can switch shuffling off, so spread the keys evenly across a, b, c, and d within each lesson and within the pack (the kit's `assemble.ps1` does this). Where the choices have a natural order (sizes, voltages, RAID levels), keep that order and let the key fall where it falls.
+The site shuffles choices for every student (turn off per question with `"shuffleChoices": false`), but a student can switch shuffling off, so spread the keys evenly across a, b, c, and d within each lesson and within the pack (the kit's `assemble.ps1` does this). Where the choices have a natural order (sizes, voltages, RAID levels), keep that order and let the key fall where it falls. The site keeps it too when the choices are the same words around one number each (PC 1 to PC 4, Cat 5e to Cat 7).
 
 What students see with a question: right or wrong immediately, the reading reference and quote, and at the end of a test a list of every question they missed with a button to retry those.
 
@@ -302,7 +302,7 @@ The bank is one file per exam, `data/<exam folder>/commands/bank.json`, beside t
 | Field | Rule |
 |---|---|
 | `system` | `windows`, `linux`, `router`, or `switch`. A student sees only the entries of the task's system, in the order of the file. |
-| `command` | The tool, written the way a stored line of that system starts with it: `ipconfig`, `ip`, `dig`. On a router or switch it is `show`. One entry for each tool on each system. |
+| `command` | The tool, written the way a stored line of that system starts with it: `ipconfig`, `ip`, `dig`. On a router or switch it is the first word: `show`, or `configure`. One entry for each tool on each system. |
 | `does` | What the command does, in 3 to 6 words. |
 | `syntax` | Only for a command that takes an address or a name: one line that starts with the command and shows where each value goes, in angle brackets (`arp -s <IP> <MAC>`), 36 characters at most. Left out for any other command. |
 | `section` | The command section that teaches the command, for the record and the checks: help does not print it. |
