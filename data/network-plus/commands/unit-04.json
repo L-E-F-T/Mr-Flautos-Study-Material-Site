@@ -264,7 +264,7 @@
       "system": "linux",
       "task": "An electronic sign at an airport gets no flight times from a Linux server, which has only the current networking tools, not the older, deprecated ones. Which command will list the MAC addresses the server has learned lately for other devices, each with its IPv4 address?",
       "accept": [
-        { "lines": ["ip neigh", "ip neigh show"] }
+        { "lines": ["ip neigh"] }
       ],
       "alsoWorks": ["ip -4 neigh", "ip -s neigh", "ip -br neigh", "ip -c neigh"],
       "versions": [
@@ -319,7 +319,7 @@
       "task": "Before a concert, a sound engineer needs to know if eth1, the backup interface on a Linux server, is up or down. Which command will report this without printing any IPv4 addresses or traffic counts?",
       "accept": [
         { "lines": ["ip link show eth1"] },
-        { "lines": ["ip link", "ip link show"] }
+        { "lines": ["ip link"] }
       ],
       "alsoWorks": ["ip -br link", "ip -br link show eth1", "ip -o link show eth1", "ip -c link", "ip -d link show eth1"],
       "versions": [
@@ -348,7 +348,7 @@
       "task": "The live stream from a radio station's Linux server keeps skipping, and the server has only the current networking tools, not the older, deprecated ones. Which command will report both the state of the eth0 interface (up or down) and its counts of packets, errors, and dropped packets?",
       "accept": [
         { "lines": ["ip -s link show eth0"] },
-        { "lines": ["ip -s link", "ip -s link show"] }
+        { "lines": ["ip -s link"] }
       ],
       "alsoWorks": ["ip -s addr", "ip -s addr show eth0", "ip -s -s link show eth0", "ip -s -h link show eth0"],
       "versions": [

@@ -485,10 +485,11 @@ const SYSTEM_WORDS = { windows: 'Windows', linux: 'Linux', router: 'router', swi
 // The loopback answer: never given, so a task whose stored line holds it never prints it.
 const LOOPBACK = ['127.0.0.1', 'localhost'];
 // Results that read a typed line as one of the command's own lines, with at most a given value typed differently.
-const SAME_SHAPE = ['accepted', 'wrong-address', 'wrong-name'];
+const LOGIN = /\s([^\s@]+)@[^\s@]+(\s|$)/;
+const SAME_SHAPE = ['accepted', 'wrong-address', 'wrong-name', 'wrong-user'];
 // The same, and a line with every given value left off: the right choice of a question that asks only for
 // the tool (bare ping) reads as the command's own line.
-const RIGHT_SHAPE = ['accepted', 'wrong-address', 'wrong-name', 'address-missing', 'name-missing'];
+const RIGHT_SHAPE = ['accepted', 'wrong-address', 'wrong-name', 'wrong-user', 'address-missing', 'name-missing'];
 
 /** A text's words in lower case, without the punctuation at either end of each. */
 function taskWords(text) {
@@ -837,13 +838,18 @@ function checkCommandLine(env) {
       const alsoSpec = also.length ? { system, groups: also.map((line) => [line]), given: givenTargets(task, also), alsoWorks: [] } : null;
       for (const q of partnerQuestions(command, questionById)) {
         const answer = Array.isArray(q.answer) ? q.answer : [];
-        for (const choice of Array.isArray(q.choices) ? q.choices : []) {
-          if (!isPlainObject(choice) || !isCommandLine(choice.text)) continue;
+        const lines = (Array.isArray(q.choices) ? q.choices : []).filter((choice) => isPlainObject(choice) && isCommandLine(choice.text));
+        // Two choices that sign in as two accounts have one shape. The task names its own account.
+        const userOf = (text) => (LOGIN.exec(text) || [])[1];
+        const rightUsers = lines.filter((choice) => answer.includes(choice.id) && userOf(choice.text)
+          && SAME_SHAPE.includes(matchSpec(spec, choice.text, ctx).code)).map((choice) => userOf(choice.text));
+        for (const choice of lines) {
           const r = matchSpec(spec, choice.text, ctx);
           if (answer.includes(choice.id)) {
             if (!RIGHT_SHAPE.includes(r.code)) warn(where, `The right choice "${choice.text}" of ${q.id} reads ${resultWords(r)}, not one of its stored lines.`);
             continue;
           }
+          if (r.code.startsWith('wrong-') && rightUsers.length && userOf(choice.text) && !rightUsers.includes(userOf(choice.text))) continue;
           if (SAME_SHAPE.includes(r.code)) error(where, `Stored line "${r.line}" has the shape of the wrong choice "${choice.text}" of ${q.id}.`);
           else if (r.code === 'not-counted' && !also.includes(r.line)) {
             error(where, `The wrong choice "${choice.text}" of ${q.id} reads ${notCounted}, as a short form of "${r.line}".`);

@@ -19,18 +19,19 @@
  *   2 never    an empty line; help, the question mark, or a command's own help (Help); cls on
  *              Windows and clear on Linux (Clear screen); exit. A help line for a word that is no
  *              command of the system reads Not recognized.
- *   3 read     the line the way its system does (readLine). On Linux, an nmap or tcpdump line is
- *              read the way getopt reads it, so its options may sit anywhere (LINUX_ROWS).
+ *   3 read     the line the way its system does (readLine). On Linux, a command with a row in
+ *              LINUX_ROWS is read the way the tool reads its options, so they may sit anywhere.
  *   4 compare  stored lines are read the same way; equal keys mean accepted; the first group wins.
- *   5 free     Not counted: an alsoWorks line, or on a router or switch a short form of each word.
- *   6 name     a given address, host name, subnet, or interface typed wrong or left off; an extra
+ *   5 free     Not counted: an alsoWorks line; a line that does the job and adds something the task
+ *              did not ask (freeForm); or on a router or switch a short form of each word.
+ *   6 name     a given address, host name, subnet, interface, or login typed wrong or left off; an extra
  *              period; a switch one letter off (Windows); another system's command; the right
  *              command with wrong details; a command the tool asks elsewhere; a real command with
  *              no item; anything else.
  */
 
 /** tools/command-cases.json carries the same number. Change the two together. */
-export const MATCHER_VERSION = 4;
+export const MATCHER_VERSION = 5;
 
 export const SYSTEMS = ['windows', 'linux', 'router', 'switch'];
 
@@ -48,6 +49,7 @@ export const VERDICTS = freezeAll({
   'wrong-details':   { verdict: 'miss', label: 'Right command, wrong details', counts: true, keepLine: true },
   'wrong-address':   { verdict: 'slip', label: 'Wrong address', counts: false, keepLine: true },
   'wrong-name':      { verdict: 'slip', label: 'Wrong host name', counts: false, keepLine: true },
+  'wrong-user':      { verdict: 'slip', label: 'Wrong user name', counts: false, keepLine: true },
   'address-missing': { verdict: 'slip', label: 'Address missing', counts: false, keepLine: true },
   'name-missing':    { verdict: 'slip', label: 'Host name missing', counts: false, keepLine: true },
   'extra-period':    { verdict: 'slip', label: 'Extra period', counts: false, keepLine: true },
@@ -102,10 +104,14 @@ const KNOWN = {
 const PING_VALUE_SWITCHES = ['n', 'l', 'i', 'v', 'r', 's', 'j', 'k', 'w', 'S', 'c'];
 
 // Device words that may be shortened, with the fewest letters taken. Cisco's own guide gives
-// "sh ver" and says "s" is not enough. Every other word is typed in full to be accepted.
+// "sh ver" and says "s" is not enough. Its Catalyst 6500 guide shortens configure terminal to
+// "config t", so configure is shortened only with a word after it (matcher 5), and that word may be
+// any beginning of terminal. Every other word is typed in full to be accepted.
 const DEVICE_SHORT = [['show', 2]];
+const CONFIGURE_MIN = 6;
 
-// A short form of a device word (the Not counted rule) has at least this many letters.
+// A short form of a device line (the Not counted rule): its first word has at least two letters.
+// One letter is enough for a word after it (matcher 5).
 const SHORT_WORD_MIN = 2;
 
 // Never given, even when the task prints them: there the address is the answer.
@@ -151,6 +157,40 @@ const TCPDUMP_VALUE_LETTERS = 'BcCEFGijmMQrsTVwWyzZ';
 const H_HELP_TOOLS = ['nmap', 'tcpdump'];
 // A subnet in CIDR form: a target of an nmap or tcpdump line.
 const SUBNET = /^\d{1,3}(\.\d{1,3}){3}\/\d{1,2}$/;
+
+// Linux ping, traceroute, and ssh (matcher 5): the options that take a value, from ping(8) (iputils),
+// traceroute(8), and the option string of OpenSSH's ssh.c.
+const PING_VALUE_LETTERS = 'cFiIlmMNpQsStTwWe';
+const TRACEROUTE_VALUE_LETTERS = 'fgimNptlwqszMOP';
+const TRACEROUTE_LONG = { '--icmp': '-I', '--tcp': '-T' };
+const SSH_VALUE_LETTERS = 'bceilmopBDEFIJLOPQRSwW';
+const DIG_VALUE_LETTERS = 'bcfkmpqtxy';
+// Linux netstat's long options and their letters, from netstat(8).
+const NETSTAT_LONG = { '--tcp': 't', '--udp': 'u', '--all': 'a', '--listening': 'l', '--continuous': 'c', '--inet': '4', '--inet6': '6',
+  '--numeric': 'n', '--route': 'r', '--statistics': 's', '--interfaces': 'i', '--program': 'p', '--groups': 'g', '--extend': 'e',
+  '--timers': 'o', '--wide': 'W', '--verbose': 'v', '--raw': 'w' };
+// The record types dig reads (dig(1)), and the words after ip in the order ip.c looks them up: the
+// first one that starts with the typed word wins, so n is neighbor, l is link, and r is route.
+const DIG_TYPES = ['A', 'AAAA', 'ANY', 'AXFR', 'CAA', 'CNAME', 'DNSKEY', 'DS', 'HINFO', 'MX', 'NAPTR', 'NS', 'PTR', 'RRSIG', 'SOA', 'SPF', 'SRV', 'TXT'];
+const IP_OBJECTS = ['address', 'addrlabel', 'maddress', 'route', 'rule', 'neighbor', 'neighbour', 'ntable', 'ntbl', 'link'];
+// tracert's switches that take a value (tracert /? on this PC).
+const TRACERT_VALUE_SWITCHES = ['h', 'j', 'w', 'S'];
+
+// Switches that only add something the task did not ask, or say the default, as each row reads
+// them: a line that is an accepted line but for these is Not counted (matcher 5, freeForm). The
+// defaults: tracert 30 hops and 4000 ms (Microsoft's tracert page), traceroute 30 hops and 3
+// probes (traceroute(8)), ping 1 second and 56 bytes (ping(8)), tcpdump -s 0 (tcpdump(1)), and ssh
+// port 22. -4 is free only when the target is an IPv4 address.
+const FREE_SWITCHES = {
+  'windows': { 'tracert': ['-h 30', '-w 4000', '-4'] },
+  'linux': {
+    'ping': ['-n', '-q', '-4', '-i 1', '-s 56'],
+    'traceroute': ['-n', '-4', '-m 30', '-q 3'],
+    'tcpdump': ['-n', '-s 0'],
+    'ssh': ['-q', '-4', '-p 22'],
+    'dig': ['-4'],
+  },
+};
 
 /* ---------- small helpers ---------- */
 
@@ -218,6 +258,17 @@ function fullIPv4(token) {
   return bytes.concat(tail).join('.');
 }
 
+// user@host on an ssh line, as one target, or null. The user name keeps its case, and the host does not.
+function loginOf(token) {
+  const found = /^([A-Za-z_][A-Za-z0-9._-]*)@([^@]+)$/.exec(token);
+  if (!found) return null;
+  const at = targetOf(found[2]);
+  const hostKind = at && at.sig === '' ? at.kind : (looseName(found[2]) ? 'name' : '');
+  if (hostKind !== 'ip4' && hostKind !== 'name') return null;
+  const host = found[2].toLowerCase();
+  return { k: 't', v: found[1] + '@' + host, kind: 'login', sig: '', user: found[1], host: host, hostKind: hostKind };
+}
+
 // A one-label host name typed where a dotted name was given.
 function looseName(token) {
   const body = token.charAt(0) === '@' ? token.substring(1) : token;
@@ -225,8 +276,9 @@ function looseName(token) {
 }
 
 // The word a label uses for a kind: a host name, or else an address (an IPv4 address, a subnet, a
-// MAC address, or an interface, since VERDICTS has no label of its own for an interface).
-function labelKind(kind) { return kind === 'name' ? 'name' : 'address'; }
+// MAC address, or an interface, since VERDICTS has no label of its own for an interface). In a
+// login, the user name has a label of its own.
+function labelKind(kind) { return kind === 'name' || kind === 'user' ? kind : 'address'; }
 
 // Two values of one kind are the same value: an interface name with its case (Linux names are case
 // sensitive), any other value in any case.
@@ -242,6 +294,8 @@ function plain(token, foldWords) {
   if (t) return { k: 't', v: t.v, kind: t.kind, sig: t.sig };
   return word(foldWords ? token.toLowerCase() : token);
 }
+
+function byValue(a, b) { return a.v < b.v ? -1 : (a.v > b.v ? 1 : 0); }
 
 function isMarked(token, marks) { return token.length > 1 && marks.indexOf(token.charAt(0)) >= 0; }
 
@@ -260,7 +314,25 @@ function genericTokens(rest, marks, foldSwitch, foldWords) {
 const WINDOWS_ROWS = {
   'ipconfig': function (rest) { return genericTokens(rest, '/-', true, true); },
   'arp': function (rest) { return genericTokens(rest, '/-', true, true); },
-  'tracert': function (rest) { return genericTokens(rest, '/-', false, true); },   // switch letters exact, host names any case
+  'tracert': function (rest) {
+    // Switch letters exact, host names in any case. The switches before the target, each with its
+    // value, are read in any order (-d -h 1 and -h 1 -d both ran). What follows the target stays
+    // as typed: Windows refuses a switch there. A switch tracert does not have is read with its
+    // value too when one follows it, so a misspelled -w is still one switch off.
+    const units = [];
+    let i = 0;
+    for (; i < rest.length && isMarked(rest[i], '/-'); i++) {
+      const body = rest[i].substring(1);
+      const next = i + 1 < rest.length && !isMarked(rest[i + 1], '/-') ? rest[i + 1] : null;
+      const takes = TRACERT_VALUE_SWITCHES.indexOf(body) >= 0 || (WINDOWS_SWITCHES.tracert.indexOf(body) < 0 && i + 2 < rest.length);
+      if (takes && next !== null) { units.push(sw('-' + body + ' ' + next)); i++; }
+      else units.push(sw('-' + body + (takes ? ' ' : '')));
+    }
+    // The hyphen left off a switch that takes a value, or the letter left off its hyphen: one unit still.
+    if (rest.length === i + 3 && (rest[i] === '-' || TRACERT_VALUE_SWITCHES.indexOf(rest[i]) >= 0)) { units.push(word(rest[i] + ' ' + rest[i + 1])); i += 2; }
+    units.sort(byValue);
+    return units.concat(genericTokens(rest.slice(i), '/-', false, true));
+  },
   'route': function (rest) { return genericTokens(rest, '/-', true, true); },
   'ping': function (rest) {
     // Switch letters exact. Each switch, with its value, moves in front of the target. What
@@ -325,7 +397,9 @@ function everyIn(text, letters) {
 }
 
 // The words a Linux shell passes to a command: the quotes come off, and a space inside single or
-// double quotes stays in its word. null when a quote is left open (the shell would wait for more).
+// double quotes stays in its word. A backslash takes the next character as it is. null when a quote
+// is left open or a backslash ends the line (the shell would wait for more), and for a ! right
+// before a word outside single quotes, which Bash takes for an old line of its history.
 function shellWords(text) {
   const out = [];
   let cur = '';
@@ -333,9 +407,17 @@ function shellWords(text) {
   let started = false;
   for (let i = 0; i < text.length; i++) {
     const c = text.charAt(i);
+    const next = text.charAt(i + 1);
+    if (c === '!' && open !== "'" && next !== '' && next !== open && ' =('.indexOf(next) < 0) return null;
     if (open) {
       if (c === open) open = '';
+      else if (open === '"' && c === '\\' && next !== '' && '"\\$`'.indexOf(next) >= 0) { cur += next; i++; }
       else cur += c;
+    } else if (c === '\\') {
+      if (next === '') return null;
+      cur += next;
+      started = true;
+      i++;
     } else if (c === "'" || c === '"') {
       open = c;
       started = true;
@@ -384,6 +466,29 @@ function getoptReading(words, unitsOf, readOperand) {
   return toks;
 }
 
+// One option word of a tool that reads single letters with getopt: letters joined in one word are
+// one option each, and a letter that takes a value takes the rest of the word or the next word.
+// A long option is read as typed.
+function letterUnits(w, next, valueLetters) {
+  if (w.charAt(1) === '-') return { units: [[sw(w)]], used: false };
+  const units = [];
+  for (let k = 1; k < w.length; k++) {
+    const letter = w.charAt(k);
+    if (valueLetters.indexOf(letter) >= 0) {
+      const joined = w.substring(k + 1);
+      const value = joined !== '' ? joined : next;
+      if (value !== null) {
+        units.push([sw('-' + letter + ' ' + value)]);
+        return { units: units, used: joined === '' };
+      }
+      units.push([sw('-' + letter + ' ')]);   // its value is missing: the space keeps it from reading as one with the next word
+      continue;
+    }
+    units.push([sw('-' + letter)]);
+  }
+  return { units: units, used: false };
+}
+
 // One nmap option word. A long option is read as typed (-traceroute is not --traceroute, and
 // --top-ports=25 is not --top-ports 25); a value option takes its value with it, joined
 // (-p1-65535 is -p 1-65535) or the next word; each letter after -s is a scan type of its own.
@@ -406,33 +511,163 @@ function nmapUnits(w, next) {
   return { units: [[sw(w)]], used: false };
 }
 
-// One tcpdump option word. A value option takes its value with it, joined (-ieth1 is -i eth1) or
-// the next word. The interface after -i is a target of its own. A long option is read as typed
-// (--interface=eth1 is not -i eth1).
+// One tcpdump option word (letterUnits). The interface after -i is a target of its own, and
+// --interface is -i, with its value after = or as the next word (tcpdump(1)). ./ in front of the
+// file after -r is the same file.
 function tcpdumpUnits(w, next) {
-  const letter = w.charAt(1);
-  if (letter !== '-' && TCPDUMP_VALUE_LETTERS.indexOf(letter) >= 0) {
-    const joined = w.substring(2);
-    const value = joined !== '' ? joined : next;
-    if (value !== null) {
-      const unit = letter === 'i' ? [sw('-i'), { k: 't', v: value, kind: 'iface', sig: '' }] : [sw('-' + letter + ' ' + value)];
-      return { units: [unit], used: joined === '' };
-    }
-  }
-  return { units: [[sw(w)]], used: false };
+  if (w === '--interface' && next !== null) return { units: [interfaceUnit(next)], used: true };
+  if (w.substring(0, 12) === '--interface=' && w.length > 12) return { units: [interfaceUnit(w.substring(12))], used: false };
+  const read = letterUnits(w, next, TCPDUMP_VALUE_LETTERS);
+  read.units = read.units.map(function (unit) {
+    const v = unit[0].v;
+    if (v.substring(0, 3) === '-i ' && v.length > 3) return interfaceUnit(v.substring(3));
+    return v.substring(0, 5) === '-r ./' ? [sw('-r ' + v.substring(5))] : unit;
+  });
+  return read;
 }
+function interfaceUnit(name) { return [sw('-i'), { k: 't', v: name, kind: 'iface', sig: '' }]; }
 
 // tcpdump joins the words of its filter with spaces (tcpdump(1)), so a quoted filter is read word
-// by word, the same as the words typed apart.
+// by word, the same as the words typed apart. A ! needs no space after it.
 function tcpdumpOperand(w) {
   const out = [];
-  for (const part of w.split(' ')) if (part !== '') out.push(operand(part));
+  for (const part of w.split(' ')) {
+    if (part.length > 1 && part.charAt(0) === '!') out.push(operand('!'), operand(part.substring(1)));
+    else if (part !== '') out.push(operand(part));
+  }
   return out;
+}
+
+// The words after ip, or null to read them as typed. The options in any order, -stats and
+// -statistics as -s; the object by any beginning (ip(8), IP_OBJECTS); no action word means show, and
+// list, lst, and ls are show; dev in front of the interface may be left out (ip-address(8),
+// ip-link(8)); in ip link set, up or down may come before the interface. A lone s after link is set,
+// which ip looks up first.
+function ipReading(rest) {
+  const options = [];
+  let i = 0;
+  for (; i < rest.length && isMarked(rest[i], '-'); i++) {
+    const body = rest[i].substring(1);
+    options.push(sw('-' + (isPrefix(body, 'stats') || isPrefix(body, 'statistics') ? 's' : body)));
+  }
+  let object = '';
+  for (const name of IP_OBJECTS) if (!object && i < rest.length && isPrefix(rest[i], name)) object = name;
+  if (object === 'neighbour') object = 'neighbor';
+  if (['address', 'link', 'neighbor', 'route'].indexOf(object) < 0) return null;
+  let words = rest.slice(i + 1);
+  const verb = words.length ? words[0] : 'show';
+  const set = object === 'link' && isPrefix(verb, 'set');
+  if (set) words = ['set'].concat(words.slice(1));
+  const show = isPrefix(verb, 'show') || isPrefix(verb, 'list') || isPrefix(verb, 'lst');
+  if (show && !set) words = ['show'].concat(words.slice(1));
+  if (object === 'address' || object === 'link') {
+    if (words[0] === 'show' && words.length === 3 && words[1] === 'dev') words.splice(1, 1);
+    if (object === 'link' && words[0] === 'set') {
+      const at = words.indexOf('dev');
+      if (at > 0 && at < words.length - 1 && words[at + 1] !== 'up' && words[at + 1] !== 'down') words.splice(at, 1);
+      if (words.length === 3 && (words[1] === 'up' || words[1] === 'down')) words = ['set', words[2], words[1]];
+    }
+  }
+  options.sort(byValue);
+  return options.concat([word(object)], words.map(function (w) { return isMarked(w, '-') ? sw(w) : plain(w, false); }));
+}
+
+// The words after dig (dig(1)): the server wherever it sits, the options and the + words in any
+// order, the record type in any case, by itself or after -t, and the class IN left out. A type typed
+// by itself before the name is marked early: dig takes it, and here it is Not counted (freeForm).
+function digReading(rest) {
+  const servers = [];
+  const options = [];
+  const names = [];
+  const plus = [];
+  let type = null;
+  for (let i = 0; i < rest.length; i++) {
+    const w = rest[i];
+    if (w.charAt(0) === '@') { servers.push(plain(w, false)); continue; }
+    if (w.charAt(0) === '+') { plus.push(word(w)); continue; }
+    if (isMarked(w, '-')) {
+      const read = letterUnits(w, i + 1 < rest.length ? rest[i + 1] : null, DIG_VALUE_LETTERS);
+      if (read.used) i++;
+      for (const unit of read.units) {
+        const v = unit[0].v;
+        const named = v.substring(0, 3) === '-t ' ? v.substring(3).toUpperCase() : '';
+        if (named && DIG_TYPES.indexOf(named) >= 0) {
+          if (type) return null;
+          type = { k: 'w', v: named, rr: true };
+        } else if (v.substring(0, 3) === '-x ') options.push([sw('-x'), plain(v.substring(3), false)]);
+        else options.push(unit);
+      }
+      continue;
+    }
+    const upper = w.toUpperCase();
+    if (DIG_TYPES.indexOf(upper) >= 0) {
+      if (type) return null;
+      type = { k: 'w', v: upper, rr: true, early: names.length === 0 };
+    } else if (upper !== 'IN') names.push(plain(w, false));
+  }
+  options.sort(function (a, b) { return byValue(a[0], b[0]); });
+  plus.sort(byValue);
+  let toks = servers;
+  for (const unit of options) toks = toks.concat(unit);
+  if (type && type.early) toks = toks.concat([type], names);
+  else toks = toks.concat(names, type ? [type] : []);
+  return toks.concat(plus);
+}
+
+// The words after ssh, or null to read them as typed. ssh.c reads options before and after the
+// host, and joins the words of the remote command with spaces, so the command reads the same in
+// quotes and with none.
+function sshReading(rest) {
+  const words = shellWords(rest.join(' '));
+  if (!words) return null;
+  const options = [];
+  let host = null;
+  let i = 0;
+  for (; i < words.length; i++) {
+    const w = words[i];
+    if (w === '--') return null;
+    if (isMarked(w, '-')) {
+      const read = letterUnits(w, i + 1 < words.length ? words[i + 1] : null, SSH_VALUE_LETTERS);
+      for (const unit of read.units) options.push(unit[0]);
+      if (read.used) i++;
+    } else if (host === null && w.indexOf(' ') < 0) host = loginOf(w) || plain(w, false);
+    else break;
+  }
+  options.sort(byValue);
+  const command = words.slice(i).join(' ').split(' ').filter(Boolean).map(word);
+  // The command in quotes with no host before it is a host left off. A host inside the quotes is no host.
+  if (host === null && command.length && (targetOf(command[0].v) || loginOf(command[0].v))) return null;
+  return options.concat(host ? [host] : [], command);
+}
+
+// The words after a Linux netstat: letters and long options are one set, in any order, joined or
+// apart, letters in their own case (netstat(8)). Anything else, -A with its value too, is read as typed.
+function netstatReading(rest) {
+  const letters = [];
+  for (const w of rest) {
+    const body = own(NETSTAT_LONG, w) ? NETSTAT_LONG[w] : (/^-[A-Za-z0-9]+$/.test(w) && w.indexOf('A') < 0 ? w.substring(1) : '');
+    if (!body) return null;
+    for (let i = 0; i < body.length; i++) if (letters.indexOf(body.charAt(i)) < 0) letters.push(body.charAt(i));
+  }
+  letters.sort();
+  return letters.length ? [sw('-' + letters.join(''))] : [];
 }
 
 // One row of rules for each Linux command whose words are read the way getopt reads them. A row
 // takes the words after the command and returns their tokens, or null to read the line as typed.
 const LINUX_ROWS = {
+  'ip': ipReading,
+  'dig': digReading,
+  'ssh': sshReading,
+  'netstat': netstatReading,
+  'ping': function (rest) {
+    return getoptReading(rest, function (w, next) { return letterUnits(w, next, PING_VALUE_LETTERS); }, function (w) { return [plain(w, false)]; });
+  },
+  'traceroute': function (rest) {
+    return getoptReading(rest, function (w, next) {
+      return letterUnits(own(TRACEROUTE_LONG, w) ? TRACEROUTE_LONG[w] : w, next, TRACEROUTE_VALUE_LETTERS);
+    }, function (w) { return [plain(w, false)]; });
+  },
   'nmap': function (rest) {
     // Everything that is not an option or an option's value is a target (Nmap reference guide,
     // Target Specification), so options may come before or after the targets, in any order.
@@ -473,35 +708,27 @@ export function readLine(text, system) {
     parts[0] = typedFirst.charAt(0).toLowerCase() + typedFirst.substring(1);
     if (parts[0] === 'sudo' && parts.length > 1) { parts.shift(); out.first = parts[0]; }
     else out.first = typedFirst;
-    let rest = parts.slice(1);
-    if (parts[0] === 'ip' && rest.length && isPrefix(rest[0], 'address')) {
-      rest[0] = 'address';
-      if (rest.length === 1) rest.push('show');                 // no action word means show
-      else if (isPrefix(rest[1], 'show') || isPrefix(rest[1], 'list') || isPrefix(rest[1], 'lst')) rest[1] = 'show';
-    }
-    if (parts[0] === 'dig') {                                   // dig reads @server wherever it sits
-      const at = [];
-      const other = [];
-      for (const token of rest) (token.charAt(0) === '@' ? at : other).push(token);
-      rest = at.concat(other);
-    }
+    const rest = parts.slice(1);
     toks = [word(parts[0])];
     const row = own(LINUX_ROWS, parts[0]) ? LINUX_ROWS[parts[0]](rest) : null;
     if (row) toks = toks.concat(row);
     else for (const token of rest) toks.push(token.charAt(0) === '-' && token.length > 1 ? sw(token) : plain(token, false));
   } else {
-    // Router and switch: any case. sh, sho, and show are show. Every other word as typed.
+    // Router and switch: any case. sh, sho, and show are show, and config t is configure
+    // terminal (DEVICE_SHORT, CONFIGURE_MIN). Every other word as typed.
     out.first = parts[0];
     toks = [];
     for (let p = 0; p < parts.length; p++) {
       let w = parts[p].toLowerCase();
       if (p === 0) for (const pair of DEVICE_SHORT) if (w.length >= pair[1] && isPrefix(w, pair[0])) w = pair[0];
+      if (p === 0 && parts.length > 1 && w.length >= CONFIGURE_MIN && isPrefix(w, 'configure')) w = 'configure';
+      if (p === 1 && toks[0].v === 'configure' && isPrefix(w, 'terminal')) w = 'terminal';
       toks.push(p === 0 ? word(w) : plain(w, true));
     }
   }
   out.toks = toks;
   out.name = toks[0].v;
-  out.key = toks.map(function (t) { return t.v; }).join(' ');
+  out.key = keyOfToks(toks);
   return out;
 }
 
@@ -510,7 +737,8 @@ export function readLine(text, system) {
 /**
  * The addresses and host names of the stored lines that the task prints as whole words. With the
  * system 'linux', also a subnet in CIDR form on an nmap or tcpdump line and the interface after
- * tcpdump's -i, as readLine reads them (matcher 4). A wrong value of the same kind in the same place
+ * tcpdump's -i, as readLine reads them (matcher 4), and the user@host of an ssh line when the task
+ * prints both parts, together or apart (matcher 5). A wrong value of the same kind in the same place
  * then costs no try. The task is split at spaces. A period, comma, question mark, exclamation
  * mark, semicolon, colon, or closing bracket at the end of a word is dropped, and case does not
  * matter. An @ in front of a server in a line is dropped. 127.0.0.1 and localhost are never given.
@@ -535,6 +763,9 @@ export function givenTargets(task, lines, system) {
     if (system === 'linux') {
       for (const tok of readLine(cleanLine(line, system), system).toks) {
         if (tok.k === 't' && (tok.kind === 'iface' || SUBNET.test(tok.v))) values.push(tok.v);
+        if (tok.kind === 'login' && words.indexOf(tok.v.toLowerCase()) < 0 && words.indexOf(tok.user.toLowerCase()) >= 0
+          && words.indexOf(tok.host) >= 0) words.push(tok.v.toLowerCase());
+        if (tok.kind === 'login') values.push(tok.v);
       }
     }
     for (const body of values) {
@@ -590,24 +821,65 @@ function findAccepted(stored, typed) {
 }
 
 // Each typed word is the stored word in the same place, or a beginning of it at least two
-// letters long. Only plain words: an address, a host name, or a switch is typed whole.
+// letters long in the first place and one letter after it. Only plain words: an address, a host
+// name, or a switch is typed whole.
 function shortFormOf(T, S) {
   if (T.length !== S.length) return false;
   for (let i = 0; i < S.length; i++) {
     if (T[i].v === S[i].v) continue;
     if (S[i].k !== 'w' || T[i].k !== 'w') return false;
-    if (T[i].v.length < SHORT_WORD_MIN || !isPrefix(T[i].v, S[i].v)) return false;
+    if (T[i].v.length < (i === 0 ? SHORT_WORD_MIN : 1) || !isPrefix(T[i].v, S[i].v)) return false;
   }
   return true;
 }
 
+function keyOfToks(toks) { return toks.map(function (t) { return t.v; }).join(' '); }
+
+// A typed line without what costs nothing against the stored line S (matcher 5): the switches of
+// FREE_SWITCHES that S does not hold, a dig type before the name put after it, a dig type A that S
+// leaves out (the default), and -l user with a host read as the user@host S holds. Every other
+// token stays, so a line of another job never comes out as S.
+function freeForm(typed, S, system) {
+  let T = typed.toks;
+  const name = typed.name;
+  if (S[0].v !== name || !own(FREE_SWITCHES[system] || {}, name)) return T;
+  const free = FREE_SWITCHES[system][name];
+  const held = S.map(function (t) { return t.v; });
+  // Windows reads a switch only before the target.
+  const other = function (v) {   // S holds the same switch with another value: -w 4000 when -w 8000 is asked
+    return v.indexOf(' ') > 0 && held.some(function (h) { return h.substring(0, v.indexOf(' ') + 1) === v.substring(0, v.indexOf(' ') + 1); });
+  };
+  const last = system === 'windows' ? T.map(function (t, i) { return i > 0 && t.k !== 's'; }).indexOf(true) : T.length;
+  const toIPv4 = T.some(function (t) { return t.k === 't' && (t.kind === 'ip4' || t.hostKind === 'ip4'); });
+  T = T.filter(function (t, i) { return !(t.k === 's' && (last < 0 || i < last) && free.indexOf(t.v) >= 0 && held.indexOf(t.v) < 0 && !other(t.v) && (t.v !== '-4' || toIPv4)); });
+  if (name === 'dig') {
+    const type = T.filter(function (t) { return t.rr; })[0];
+    if (type && (type.early || !S.some(function (t) { return t.rr; }))) {
+      T = T.filter(function (t) { return t !== type; });
+      let at = T.length;
+      while (at > 1 && T[at - 1].v.charAt(0) === '+') at--;
+      if (type.v !== 'A' || S.some(function (t) { return t.rr; })) T.splice(at, 0, type);
+    }
+  }
+  if (name === 'ssh' && S.some(function (t) { return t.kind === 'login'; }) && !T.some(function (t) { return t.kind === 'login'; })) {
+    const user = T.filter(function (t) { return t.k === 's' && t.v.substring(0, 3) === '-l '; });
+    const at = T.map(function (t, i) { return i > 0 && t.k !== 's'; }).indexOf(true);
+    const login = user.length === 1 && at > 0 ? loginOf(user[0].v.substring(3) + '@' + T[at].v) : null;
+    if (login) T = T.map(function (t, i) { return i === at ? login : t; }).filter(function (t) { return t !== user[0]; });
+  }
+  return T;
+}
+
 // Step 5, a line a real system would run that the tool does not hold (Not counted, no try):
-// an alsoWorks line, read the same way as a stored line; or on a router or switch, a line with
+// an alsoWorks line, read the same way as a stored line; an accepted or alsoWorks line with
+// something added that costs nothing (freeForm); or on a router or switch, a line with
 // the same number of words as an accepted line or an alsoWorks line, each word that line's word
-// or a beginning of it. It carries the line it matched, and the group only for a short form of
-// an accepted line.
+// or a beginning of it. It carries the line it matched, and the group only for a form of an
+// accepted line.
 function notCounted(stored, also, typed, system) {
   for (const a of also) if (a.reading.key === typed.key) return { group: null, line: a.line };
+  for (const s of stored) if (keyOfToks(freeForm(typed, s.reading.toks, system)) === s.reading.key) return { group: s.group, line: s.line };
+  for (const a of also) if (keyOfToks(freeForm(typed, a.reading.toks, system)) === a.reading.key) return { group: null, line: a.line };
   if (system !== 'router' && system !== 'switch') return null;
   for (const s of stored) if (shortFormOf(typed.toks, s.reading.toks)) return { group: s.group, line: s.line };
   for (const a of also) if (shortFormOf(typed.toks, a.reading.toks)) return { group: null, line: a.line };
@@ -615,15 +887,17 @@ function notCounted(stored, also, typed, system) {
 }
 
 // The line is right except for a target the task gave: a value of the same kind in the place of
-// each given target with at least one value different, or every given target left off.
-function targetSlip(stored, typed, given) {
+// each given target with at least one value different, or every given target left off. In a given
+// login the user or the host may be the wrong one. A login turned around (host@user) is no slip,
+// and neither is a login with the user left off: that is what the task asks.
+function targetSlip(stored, typed, given, system) {
   for (const s of stored) {
     const S = s.reading.toks;
-    const T = typed.toks;
+    const T = freeForm(typed, S, system);
     const givenIdx = [];
     for (let a = 1; a < S.length; a++) if (isGiven(S[a], given)) givenIdx.push(a);
     if (!givenIdx.length) continue;
-    const firstKind = S[givenIdx[0]].kind || 'name';
+    const firstKind = S[givenIdx[0]].hostKind || S[givenIdx[0]].kind || 'name';
     if (T.length === S.length) {
       let ok = true;
       let differs = null;
@@ -634,6 +908,10 @@ function targetSlip(stored, typed, given) {
           const sigS = S[j].v.charAt(0) === '@' ? '@' : '';
           const sigT = T[j].v.charAt(0) === '@' ? '@' : '';
           if (gotKind !== want || sigS !== sigT) ok = false;
+          else if (want === 'login') {
+            if (T[j].hostKind !== S[j].hostKind || T[j].user.toLowerCase() === S[j].host) ok = false;
+            else if (T[j].v !== S[j].v && differs === null) differs = T[j].host !== S[j].host ? S[j].hostKind : 'user';
+          }
           else if (!sameValue(want, T[j].v, S[j].v) && differs === null) differs = want;
         } else if (T[j].v !== S[j].v) ok = false;
       }
@@ -644,7 +922,7 @@ function targetSlip(stored, typed, given) {
       let t = 0;
       for (let k = 0; k < S.length && same; k++) {
         if (givenIdx.indexOf(k) >= 0) continue;
-        if (T[t].v !== S[k].v) same = false;
+        if (T[t].v.replace(/ $/, '') !== S[k].v) same = false;
         t++;
       }
       if (same) return { code: labelKind(firstKind) + '-missing', line: s.line };
@@ -692,7 +970,7 @@ function realSwitch(name, value) {
     if (list.indexOf(option) < 0) return false;
     return option !== 'type' || eq < 0 || NSLOOKUP_TYPES.indexOf(body.substring(eq + 1)) >= 0;
   }
-  if (name === 'ping' && body.indexOf(' ') >= 0) body = body.substring(0, body.indexOf(' '));   // a switch and its value
+  if ((name === 'ping' || name === 'tracert') && body.indexOf(' ') >= 0) body = body.substring(0, body.indexOf(' '));   // a switch and its value
   return list.indexOf(body) >= 0;
 }
 
@@ -712,6 +990,7 @@ function switchTypo(stored, typed, system) {
     let at = 0;
     for (let i = 1; i < S.length && at >= 0; i++) if (S[i].v !== T[i].v) at = at ? -1 : i;
     if (at <= 0 || S[at].k !== 's') continue;
+    if (name === 'tracert' && (S[at].v.indexOf(' ') >= 0) !== (T[at].v.indexOf(' ') >= 0)) continue;   // -w8000 is not -w 8000
     const near = name === 'netstat' && T[at].k === 's' ? oneOffSet(S[at].v, T[at].v) : oneOff(T[at].v, S[at].v);
     if (near && !realSwitch(name, T[at].v)) return { line: s.line };
   }
@@ -819,13 +1098,13 @@ export function matchSpec(spec, raw, ctx) {
   const free = notCounted(stored, also, typed, system);
   if (free) return result('not-counted', text, free);
 
-  const slip = targetSlip(stored, typed, given);
+  const slip = targetSlip(stored, typed, given, system);
   if (slip) return result(slip.code, text, { line: slip.line });
 
   const noDots = stripPeriods(text);
   if (noDots !== text && noDots !== '') {
     const typed2 = readLine(noDots, system);
-    if (findAccepted(stored, typed2) || notCounted(stored, also, typed2, system) || targetSlip(stored, typed2, given)) return result('extra-period', text);
+    if (findAccepted(stored, typed2) || notCounted(stored, also, typed2, system) || targetSlip(stored, typed2, given, system)) return result('extra-period', text);
   }
 
   const typo = switchTypo(stored, typed, system);

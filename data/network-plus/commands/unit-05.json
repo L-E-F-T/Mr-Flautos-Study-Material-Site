@@ -197,7 +197,7 @@
       "system": "linux",
       "task": "An upgrade removed the older, deprecated networking tools from a Linux file server and left only the current ones. Which command will list where the server sends traffic for every network it knows, along with its default gateway?",
       "accept": [
-        { "lines": ["ip route show", "ip route"] }
+        { "lines": ["ip route show"] }
       ],
       "alsoWorks": ["ip -4 route", "ip -c route", "ip route show table main", "ip route show table all"],
       "versions": [
