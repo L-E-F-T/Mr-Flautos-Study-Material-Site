@@ -1,0 +1,590 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-18", "title": "Unit 18.0 Configuring SOHO Network Security", "reviewed": false },
+  "flashcards": [
+    {
+      "id": "c2-u18-f001",
+      "term": "Social engineering",
+      "definition": "Tricking or pressuring people, instead of attacking their computers, to get confidential information or access.",
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.2"],
+      "reference": { "source": "certmaster", "section": "18.1.2", "title": "Social Engineering" }
+    },
+    {
+      "id": "c2-u18-f002",
+      "term": "Phishing",
+      "definition": "An attack that sends a fake message, usually an email to many people, to get them to sign in on a false website or install malware.",
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.4"],
+      "reference": { "source": "certmaster", "section": "18.1.4", "title": "Phishing and Evil Twins" }
+    },
+    {
+      "id": "c2-u18-f003",
+      "term": "Vishing",
+      "definition": "A phishing attack made over the telephone or VoIP, such as by a caller who claims to be from the target's bank.",
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.4"],
+      "reference": { "source": "certmaster", "section": "18.1.4", "title": "Phishing and Evil Twins" }
+    },
+    {
+      "id": "c2-u18-f004",
+      "term": "Smishing",
+      "definition": "A phishing attack that arrives as a text message, often an urgent one, with a link to a false website.",
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.4"],
+      "reference": { "source": "certmaster", "section": "18.1.4", "title": "Phishing and Evil Twins" }
+    },
+    {
+      "id": "c2-u18-f005",
+      "term": "QR code phishing (quishing)",
+      "definition": "An attack that gets people to scan a square barcode, which opens a false sign-in page or downloads malware.",
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.4"],
+      "reference": { "source": "certmaster", "section": "18.1.4", "title": "Phishing and Evil Twins" }
+    },
+    {
+      "id": "c2-u18-f006",
+      "term": "Spear phishing",
+      "definition": "A false message made for one person or group, with details about them, such as names and job titles, to make it believable.",
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.4"],
+      "reference": { "source": "certmaster", "section": "18.1.4", "title": "Phishing and Evil Twins" }
+    },
+    {
+      "id": "c2-u18-f007",
+      "term": "Whaling",
+      "definition": "A phishing attack aimed at the top managers of an organization, such as the CEO.",
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.4"],
+      "reference": { "source": "certmaster", "section": "18.1.4", "title": "Phishing and Evil Twins" }
+    },
+    {
+      "id": "c2-u18-f008",
+      "term": "Shoulder surfing",
+      "definition": "Learning a password or PIN by watching someone type it, from close by or from far away with binoculars or a camera.",
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.2"],
+      "reference": { "source": "certmaster", "section": "18.1.2", "title": "Social Engineering" }
+    },
+    {
+      "id": "c2-u18-f009",
+      "term": "Tailgating",
+      "definition": "Getting into a secure area without permission by walking in close behind someone who was allowed to open the door.",
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.2"],
+      "reference": { "source": "certmaster", "section": "18.1.2", "title": "Social Engineering" }
+    },
+    {
+      "id": "c2-u18-f010",
+      "term": "Impersonation",
+      "definition": "Pretending to be someone else, such as a worker from IT support, to win a person's trust and get information or access.",
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.2"],
+      "reference": { "source": "certmaster", "section": "18.1.2", "title": "Social Engineering" }
+    },
+    {
+      "id": "c2-u18-f011",
+      "term": "Dumpster diving",
+      "definition": "Searching through the trash of a company or a person to find useful papers or storage media.",
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.2"],
+      "reference": { "source": "certmaster", "section": "18.1.2", "title": "Social Engineering" }
+    },
+    {
+      "id": "c2-u18-f012",
+      "term": "Denial of service (DoS)",
+      "definition": "An attack, from one computer or many, that makes a website or server stop answering its real users, such as with a flood of fake requests.",
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.5"],
+      "reference": { "source": "certmaster", "section": "18.1.5", "title": "Threat Types" }
+    },
+    {
+      "id": "c2-u18-f013",
+      "term": "Distributed denial of service (DDoS)",
+      "definition": "An attack that brings down a website or server with traffic from many hacked computers at once, called a botnet.",
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.5"],
+      "reference": { "source": "certmaster", "section": "18.1.5", "title": "Threat Types" }
+    },
+    {
+      "id": "c2-u18-f014",
+      "term": "Evil twin",
+      "definition": "A fake Wi-Fi access point with the real network's name or one like it, set up to capture what people type when they join it.",
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.4", "18.1.5"],
+      "reference": { "source": "certmaster", "section": "18.1.4", "title": "Phishing and Evil Twins" }
+    },
+    {
+      "id": "c2-u18-f015",
+      "term": "Zero-day attack",
+      "definition": "An attack on a software flaw that the maker does not know about or has no patch for yet.",
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.1"],
+      "reference": { "source": "certmaster", "section": "18.1.1", "title": "Vulnerabilities" }
+    },
+    {
+      "id": "c2-u18-f016",
+      "term": "Spoofing",
+      "definition": "Hiding behind a false identity, such as a copied MAC or IP address or a faked sender, to pass as a trusted user or computer.",
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.5"],
+      "reference": { "source": "certmaster", "section": "18.1.5", "title": "Threat Types" }
+    },
+    {
+      "id": "c2-u18-f017",
+      "term": "On-path attack (man-in-the-middle, MitM)",
+      "definition": "An attack in which someone secretly gets between two hosts to read, and maybe change, what they send each other.",
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.5"],
+      "reference": { "source": "certmaster", "section": "18.1.5", "title": "Threat Types" }
+    },
+    {
+      "id": "c2-u18-f018",
+      "term": "Brute-force attack",
+      "definition": "Cracking a password by trying every possible combination of characters, which takes much longer when the password is long.",
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.6"],
+      "reference": { "source": "certmaster", "section": "18.1.6", "title": "Password Attacks" }
+    },
+    {
+      "id": "c2-u18-f019",
+      "term": "Dictionary attack",
+      "definition": "Cracking a password by trying a list of likely ones, such as common words, the names of pets, and dates.",
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.6"],
+      "reference": { "source": "certmaster", "section": "18.1.6", "title": "Password Attacks" }
+    },
+    {
+      "id": "c2-u18-f020",
+      "term": "Insider threat",
+      "definition": "Danger from someone who already has access, such as an employee or a contractor, on purpose or by mistake.",
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.5"],
+      "reference": { "source": "certmaster", "section": "18.1.5", "title": "Threat Types" }
+    },
+    {
+      "id": "c2-u18-f021",
+      "term": "Structured Query Language (SQL) injection",
+      "definition": "An attack that types database commands into a web form that does not check its input, to read or change the data behind it.",
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.8"],
+      "reference": { "source": "certmaster", "section": "18.1.8", "title": "SQL Injection Attacks" }
+    },
+    {
+      "id": "c2-u18-f022",
+      "term": "Cross-site scripting (XSS)",
+      "definition": "An attack that plants harmful code in a web page people trust, so that the code runs in their own browsers.",
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.7"],
+      "reference": { "source": "certmaster", "section": "18.1.7", "title": "Cross-site Scripting Attacks" }
+    },
+    {
+      "id": "c2-u18-f023",
+      "term": "Business email compromise (BEC)",
+      "definition": "An attack that takes over a real mailbox at a company and uses it to trick coworkers into sending money or information.",
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.2"],
+      "reference": { "source": "certmaster", "section": "18.1.2", "title": "Social Engineering" }
+    },
+    {
+      "id": "c2-u18-f024",
+      "term": "Supply chain/pipeline attack",
+      "definition": "An attack that reaches a company through a weaker business it relies on, such as a vendor or a service provider.",
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.5"],
+      "reference": { "source": "certmaster", "section": "18.1.5", "title": "Threat Types" }
+    },
+    {
+      "id": "c2-u18-f025",
+      "term": "Vulnerability",
+      "definition": "A weakness in a system that an attacker could use, such as a missing patch, a bad setting, or a weak password.",
+      "objectives": ["2.5", "2.5.c"],
+      "units": ["18.1.1"],
+      "reference": { "source": "certmaster", "section": "18.1.1", "title": "Vulnerabilities" }
+    },
+    {
+      "id": "c2-u18-f026",
+      "term": "Non-compliant systems",
+      "definition": "Computers whose settings no longer match the secure setup, or baseline, that the organization requires.",
+      "objectives": ["2.5", "2.5.c"],
+      "units": ["18.1.1"],
+      "reference": { "source": "certmaster", "section": "18.1.1", "title": "Vulnerabilities" }
+    },
+    {
+      "id": "c2-u18-f027",
+      "term": "Unpatched systems",
+      "definition": "Computers whose owner has not installed the security fixes that already exist for the operating system and programs.",
+      "objectives": ["2.5", "2.5.c"],
+      "units": ["18.1.1"],
+      "reference": { "source": "certmaster", "section": "18.1.1", "title": "Vulnerabilities" }
+    },
+    {
+      "id": "c2-u18-f028",
+      "term": "Unprotected systems",
+      "definition": "Computers on which antivirus software or a firewall is missing, turned off, or set up wrong.",
+      "objectives": ["2.5", "2.5.c"],
+      "units": ["18.1.1"],
+      "reference": { "source": "certmaster", "section": "18.1.1", "title": "Vulnerabilities" }
+    },
+    {
+      "id": "c2-u18-f029",
+      "term": "Bring your own device (BYOD)",
+      "definition": "Letting employees use their personal phones, tablets, and laptops for work, which makes it hard to keep them all secure.",
+      "objectives": ["2.5", "2.5.c"],
+      "units": ["18.1.1"],
+      "reference": { "source": "certmaster", "section": "18.1.1", "title": "Vulnerabilities" }
+    },
+    {
+      "id": "c2-u18-f030",
+      "term": "Wi-Fi Protected Access 2 (WPA2)",
+      "definition": "The Wi-Fi security standard that brought in AES encryption. Choose it when some devices cannot use the newest standard.",
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["18.2.1", "18.2.2"],
+      "reference": { "source": "certmaster", "section": "18.2.1", "title": "Wi-Fi Protected Access" }
+    },
+    {
+      "id": "c2-u18-f031",
+      "term": "Wi-Fi Protected Access 3 (WPA3)",
+      "definition": "The newest Wi-Fi security standard, with stronger encryption and a safer way to join with a passphrase. Choose it if your devices can use it.",
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["18.2.1", "18.2.2"],
+      "reference": { "source": "certmaster", "section": "18.2.1", "title": "Wi-Fi Protected Access" }
+    },
+    {
+      "id": "c2-u18-f032",
+      "term": "Temporal Key Integrity Protocol (TKIP)",
+      "definition": "An old way to encrypt Wi-Fi that came with the first WPA. It is weak and has been replaced, so do not choose it.",
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["18.2.1"],
+      "reference": { "source": "certmaster", "section": "18.2.1", "title": "Wi-Fi Protected Access" }
+    },
+    {
+      "id": "c2-u18-f033",
+      "term": "Advanced Encryption Standard (AES)",
+      "definition": "The strong cipher that protects data on WPA2 and WPA3 networks. The same key scrambles the data and makes it readable again.",
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["18.2.1"],
+      "reference": { "source": "certmaster", "section": "18.2.1", "title": "Wi-Fi Protected Access" }
+    },
+    {
+      "id": "c2-u18-f034",
+      "term": "Remote Authentication Dial-in User Service (RADIUS)",
+      "definition": "The protocol that lets access points and VPNs ask one central server whether a person's sign-in is right.",
+      "objectives": ["2.3", "2.3.b"],
+      "units": ["18.2.5"],
+      "reference": { "source": "certmaster", "section": "18.2.5", "title": "RADIUS, TACACS+, and Kerberos" }
+    },
+    {
+      "id": "c2-u18-f035",
+      "term": "Terminal Access Controller Access-control System (TACACS+)",
+      "definition": "The protocol that is often used to check the sign-ins of administrators who manage routers and switches.",
+      "objectives": ["2.3", "2.3.b"],
+      "units": ["18.2.5"],
+      "reference": { "source": "certmaster", "section": "18.2.5", "title": "RADIUS, TACACS+, and Kerberos" }
+    },
+    {
+      "id": "c2-u18-f036",
+      "term": "Kerberos",
+      "definition": "The protocol that signs people in to a Windows domain. It gives them tickets, so they can open other servers without signing in again.",
+      "objectives": ["2.3", "2.3.b"],
+      "units": ["18.2.5"],
+      "reference": { "source": "certmaster", "section": "18.2.5", "title": "RADIUS, TACACS+, and Kerberos" }
+    },
+    {
+      "id": "c2-u18-f037",
+      "term": "Change default passwords",
+      "definition": "Replacing the login that a new router came with, so that a stranger cannot look it up and get into the settings.",
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.1"],
+      "reference": { "source": "certmaster", "section": "18.3.1", "title": "Home Router Setup" }
+    },
+    {
+      "id": "c2-u18-f038",
+      "term": "IP filtering",
+      "definition": "Allowing or blocking traffic by the address of the host it comes from or goes to, such as 192.168.1.50.",
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.5"],
+      "reference": { "source": "certmaster", "section": "18.3.5", "title": "Home Router Firewall Configuration" }
+    },
+    {
+      "id": "c2-u18-f039",
+      "term": "Firmware updates",
+      "definition": "New versions of a router's built-in software, which fix security holes. Get them only from the maker's own website.",
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.3"],
+      "reference": { "source": "certmaster", "section": "18.3.3", "title": "Firmware Update" }
+    },
+    {
+      "id": "c2-u18-f040",
+      "term": "Content filtering",
+      "definition": "Blocking websites by their category or by keywords, as parental controls do. It can also limit the hours of Internet use.",
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.5"],
+      "reference": { "source": "certmaster", "section": "18.3.5", "title": "Home Router Firewall Configuration" }
+    },
+    {
+      "id": "c2-u18-f041",
+      "term": "Physical placement/secure locations",
+      "definition": "Putting a router where strangers cannot touch it, such as in a company's locked room, so that nobody can reset it or plug into it.",
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.1"],
+      "reference": { "source": "certmaster", "section": "18.3.1", "title": "Home Router Setup" }
+    },
+    {
+      "id": "c2-u18-f042",
+      "term": "Universal Plug and Play (UPnP)",
+      "definition": "A router feature that lets devices, such as game consoles, open the ports they need by themselves. Turn it off if nobody needs it.",
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.7"],
+      "reference": { "source": "certmaster", "section": "18.3.7", "title": "Universal Plug-and-Play" }
+    },
+    {
+      "id": "c2-u18-f043",
+      "term": "Screened subnet (demilitarized zone, DMZ)",
+      "definition": "A separate part of a network for servers that the Internet can reach, with firewall rules that keep the other computers safe.",
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.8"],
+      "reference": { "source": "certmaster", "section": "18.3.8", "title": "Screened Subnets" }
+    },
+    {
+      "id": "c2-u18-f044",
+      "term": "Configure secure management access",
+      "definition": "Making sure that a router's settings can be reached only over an encrypted connection, HTTPS or SSH, and never plain HTTP.",
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.1"],
+      "reference": { "source": "certmaster", "section": "18.3.1", "title": "Home Router Setup" }
+    },
+    {
+      "id": "c2-u18-f045",
+      "term": "Service set identifier (SSID)",
+      "definition": "The name of a Wi-Fi network. Change the one a router came with to one that shows no brand, model, or personal details.",
+      "objectives": ["2.10", "2.10.b"],
+      "units": ["18.3.4"],
+      "reference": { "source": "certmaster", "section": "18.3.4", "title": "Home Router LAN and WLAN Configuration" }
+    },
+    {
+      "id": "c2-u18-f046",
+      "term": "Disabling SSID broadcast",
+      "definition": "Hiding the name of a Wi-Fi network, so that it is not in the list of networks. Tools can still find it, so encryption is needed too.",
+      "objectives": ["2.10", "2.10.b"],
+      "units": ["18.3.4"],
+      "reference": { "source": "certmaster", "section": "18.3.4", "title": "Home Router LAN and WLAN Configuration" }
+    },
+    {
+      "id": "c2-u18-f047",
+      "term": "Encryption settings (router)",
+      "definition": "Where you choose how a router protects its Wi-Fi. Pick the strongest choice that your devices support, such as WPA3.",
+      "objectives": ["2.10", "2.10.b"],
+      "units": ["18.3.4"],
+      "reference": { "source": "certmaster", "section": "18.3.4", "title": "Home Router LAN and WLAN Configuration" }
+    },
+    {
+      "id": "c2-u18-f048",
+      "term": "Configuring guest access (guest network)",
+      "definition": "Giving visitors a Wi-Fi network of their own, which reaches the Internet but not your local devices, or turning that network off.",
+      "objectives": ["2.10", "2.10.b"],
+      "units": ["18.3.4"],
+      "reference": { "source": "certmaster", "section": "18.3.4", "title": "Home Router LAN and WLAN Configuration" }
+    },
+    {
+      "id": "c2-u18-f049",
+      "term": "Disabling unused ports",
+      "definition": "Closing the openings in a router's firewall that no service needs, so that an attacker has fewer ways in.",
+      "objectives": ["2.10", "2.10.c"],
+      "units": ["18.3.6"],
+      "reference": { "source": "certmaster", "section": "18.3.6", "title": "Home Router Port Forwarding Configuration" }
+    },
+    {
+      "id": "c2-u18-f050",
+      "term": "Port forwarding/mapping",
+      "definition": "A router rule that sends requests from the Internet for one service, such as a game server, to one computer on the local network.",
+      "objectives": ["2.10", "2.10.c"],
+      "units": ["18.3.6"],
+      "reference": { "source": "certmaster", "section": "18.3.6", "title": "Home Router Port Forwarding Configuration" }
+    },
+    {
+      "id": "c2-u18-f051",
+      "term": "Physical security",
+      "definition": "Measures that control who can get into a building or a room, such as fences, guards, locks, and cameras.",
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.1"],
+      "reference": { "source": "certmaster", "section": "18.4.1", "title": "Physical Access Control" }
+    },
+    {
+      "id": "c2-u18-f052",
+      "term": "Bollards",
+      "definition": "Short, strong posts that keep vehicles from driving up to or into a building.",
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.1"],
+      "reference": { "source": "certmaster", "section": "18.4.1", "title": "Physical Access Control" }
+    },
+    {
+      "id": "c2-u18-f053",
+      "term": "Access control vestibule",
+      "definition": "A small space between two doors that lets one person through at a time, so that nobody can slip in behind someone else.",
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.1"],
+      "reference": { "source": "certmaster", "section": "18.4.1", "title": "Physical Access Control" }
+    },
+    {
+      "id": "c2-u18-f054",
+      "term": "Badge reader",
+      "definition": "The device beside a door that unlocks it when someone swipes or taps the right card or fob.",
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.3"],
+      "reference": { "source": "certmaster", "section": "18.4.3", "title": "Lock Types" }
+    },
+    {
+      "id": "c2-u18-f055",
+      "term": "Video surveillance",
+      "definition": "Cameras, such as CCTV or IP cameras, that watch entrances and secure areas so that staff can notice a break-in.",
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.4"],
+      "reference": { "source": "certmaster", "section": "18.4.4", "title": "Alarms and Surveillance" }
+    },
+    {
+      "id": "c2-u18-f056",
+      "term": "Alarm systems",
+      "definition": "Devices that sound or alert staff when a door is opened, a fence is cut, or a worker under threat sets them off.",
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.4"],
+      "reference": { "source": "certmaster", "section": "18.4.4", "title": "Alarms and Surveillance" }
+    },
+    {
+      "id": "c2-u18-f057",
+      "term": "Motion sensors",
+      "definition": "Devices that notice movement or a moving source of heat in a room, and can set off an alarm.",
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.4"],
+      "reference": { "source": "certmaster", "section": "18.4.4", "title": "Alarms and Surveillance" }
+    },
+    {
+      "id": "c2-u18-f058",
+      "term": "Door locks",
+      "definition": "Hardware that keeps a room or building closed until someone uses a key, a PIN, a card, a phone, or a fingerprint.",
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.3"],
+      "reference": { "source": "certmaster", "section": "18.4.3", "title": "Lock Types" }
+    },
+    {
+      "id": "c2-u18-f059",
+      "term": "Equipment locks",
+      "definition": "Hardware that protects the devices themselves: a cable that ties a laptop to a desk, or a cabinet or case that only staff can open.",
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.3"],
+      "reference": { "source": "certmaster", "section": "18.4.3", "title": "Lock Types" }
+    },
+    {
+      "id": "c2-u18-f060",
+      "term": "Security guards",
+      "definition": "People who protect a site: they check IDs, decide who may come in, and keep a record of who enters.",
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.1"],
+      "reference": { "source": "certmaster", "section": "18.4.1", "title": "Physical Access Control" }
+    },
+    {
+      "id": "c2-u18-f061",
+      "term": "Fences",
+      "definition": "A tall barrier around a site that is hard to cut or climb but can be seen through, so that staff can spot an intruder.",
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.1"],
+      "reference": { "source": "certmaster", "section": "18.4.1", "title": "Physical Access Control" }
+    },
+    {
+      "id": "c2-u18-f062",
+      "term": "Key fobs",
+      "definition": "A small electronic item, not a card, that you carry and hold near a reader to open a door. It is hard to copy.",
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["18.4.3"],
+      "reference": { "source": "certmaster", "section": "18.4.3", "title": "Lock Types" }
+    },
+    {
+      "id": "c2-u18-f063",
+      "term": "Smart cards",
+      "definition": "A plastic pass with a chip inside that you hold near a reader to open a door. It is much harder to copy than a magnetic one.",
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["18.4.3"],
+      "reference": { "source": "certmaster", "section": "18.4.3", "title": "Lock Types" }
+    },
+    {
+      "id": "c2-u18-f064",
+      "term": "Mobile digital key",
+      "definition": "Using an app on your phone, over Bluetooth or NFC, to open a door lock.",
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["18.4.3"],
+      "reference": { "source": "certmaster", "section": "18.4.3", "title": "Lock Types" }
+    },
+    {
+      "id": "c2-u18-f065",
+      "term": "Keys (key-operated locks)",
+      "definition": "Metal pieces that open an ordinary door: without the right one, the handle does not turn.",
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["18.4.3"],
+      "reference": { "source": "certmaster", "section": "18.4.3", "title": "Lock Types" }
+    },
+    {
+      "id": "c2-u18-f066",
+      "term": "Biometrics",
+      "definition": "Checking who someone is by a part of the body or by the voice, such as a fingerprint, the palm, the face, or the eye.",
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["18.4.3"],
+      "reference": { "source": "certmaster", "section": "18.4.3", "title": "Lock Types" }
+    },
+    {
+      "id": "c2-u18-f067",
+      "term": "Retina scanner",
+      "definition": "A device that shines infrared light into the eye and checks the pattern of its blood vessels.",
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["18.4.3"],
+      "reference": { "source": "certmaster", "section": "18.4.3", "title": "Lock Types" }
+    },
+    {
+      "id": "c2-u18-f068",
+      "term": "Fingerprint scanner (fingerprint reader)",
+      "definition": "A small sensor that checks the pattern of ridges on your skin when you touch it. Dirt or moisture can keep it from working.",
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["18.4.3"],
+      "reference": { "source": "certmaster", "section": "18.4.3", "title": "Lock Types" }
+    },
+    {
+      "id": "c2-u18-f069",
+      "term": "Palm print scanner",
+      "definition": "A camera that checks the veins and other features of your whole hand, with no touch needed.",
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["18.4.3"],
+      "reference": { "source": "certmaster", "section": "18.4.3", "title": "Lock Types" }
+    },
+    {
+      "id": "c2-u18-f070",
+      "term": "Facial recognition technology (FRT)",
+      "definition": "A camera that takes a picture of the person at the door and compares it with stored images of the people who may enter.",
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["18.4.3"],
+      "reference": { "source": "certmaster", "section": "18.4.3", "title": "Lock Types" }
+    },
+    {
+      "id": "c2-u18-f071",
+      "term": "Voice recognition technology",
+      "definition": "A lock that opens when someone speaks a set command and it matches a stored recording of how that person sounds.",
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["18.4.3"],
+      "reference": { "source": "certmaster", "section": "18.4.3", "title": "Lock Types" }
+    },
+    {
+      "id": "c2-u18-f072",
+      "term": "Lighting",
+      "definition": "Brightening an area at night, so that people feel safe and cameras and guards can see an intruder.",
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["18.4.4"],
+      "reference": { "source": "certmaster", "section": "18.4.4", "title": "Alarms and Surveillance" }
+    },
+    {
+      "id": "c2-u18-f073",
+      "term": "Magnetometers (metal detectors)",
+      "definition": "Walk-through or handheld devices that find hidden weapons on the people who come in, as at an airport.",
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["18.4.1"],
+      "reference": { "source": "certmaster", "section": "18.4.1", "title": "Physical Access Control" }
+    }
+  ]
+}

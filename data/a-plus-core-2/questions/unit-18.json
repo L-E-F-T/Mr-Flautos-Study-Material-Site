@@ -1,0 +1,3053 @@
+{
+  "$schema": "../../../schemas/question-pack.schema.json",
+  "pack": { "id": "unit-18", "title": "Unit 18.0 Configuring SOHO Network Security", "reviewed": false },
+  "questions": [
+    {
+      "id": "c2-u18-q001",
+      "stem": "A flaw in a bakery's ordering app goes through these steps, in the order listed. At which of the following steps does it stop being a zero-day?",
+      "choices": [
+        { "id": "a", "text": "Someone finds it in the app" },
+        { "id": "b", "text": "Attackers begin to use it" },
+        { "id": "c", "text": "The app's maker releases a patch" },
+        { "id": "d", "text": "The bakery installs the patch" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.1",
+        "title": "Vulnerabilities",
+        "quote": "",
+        "find": "knows about it or can release"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q15" }
+    },
+    {
+      "id": "c2-u18-q002",
+      "stem": "A technician writes four notes about a shop's website. Which of the notes describes a vulnerability?",
+      "choices": [
+        { "id": "a", "text": "The search box does not check what visitors type" },
+        { "id": "b", "text": "A flood of requests kept customers out on Monday" },
+        { "id": "c", "text": "Someone tried 5,000 passwords on the owner's account" },
+        { "id": "d", "text": "A fake copy of the site asks customers for passwords" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.5", "2.5.c"],
+      "units": ["18.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.1",
+        "title": "Vulnerabilities",
+        "quote": "",
+        "find": "fault or weakness in a system"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 15.0 Q1" }
+    },
+    {
+      "id": "c2-u18-q003",
+      "stem": "The exhibit compares a post office's baseline for its counter PCs (PLAN) with the settings found on one of them (FOUND). Which of the following BEST describes this PC?",
+      "exhibit": { "type": "text", "text": "SETTING    PLAN FOUND\nAntivirus  on   on\nFirewall   on   on\nUpdates    on   on\nFile share off  on\nFax app    off  on" },
+      "choices": [
+        { "id": "a", "text": "A non-compliant system" },
+        { "id": "b", "text": "An end-of-life (EOL) system" },
+        { "id": "c", "text": "An unpatched system" },
+        { "id": "d", "text": "An unprotected system" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.5", "2.5.c"],
+      "units": ["18.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.1",
+        "title": "Vulnerabilities",
+        "quote": "",
+        "find": "has drifted from its hardened configuration"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q14" }
+    },
+    {
+      "id": "c2-u18-q004",
+      "stem": "A company's baseline for its call center PCs turns off Bluetooth and file sharing, which the work there does not need. Neither of the two has a known flaw, so why does the baseline turn them off?",
+      "choices": [
+        { "id": "a", "text": "To keep workers from changing the settings" },
+        { "id": "b", "text": "To make all of the company's PCs alike" },
+        { "id": "c", "text": "To make up for patches that are missing" },
+        { "id": "d", "text": "To leave fewer ways to get into the PCs" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.5", "2.5.c"],
+      "units": ["18.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.1",
+        "title": "Vulnerabilities",
+        "quote": "",
+        "find": "configuration baseline is to reduce the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1037" }
+    },
+    {
+      "id": "c2-u18-q005",
+      "stem": "On a security report, each PC gets a label for its main weakness. Which label fits a PC with a supported version of Windows, every update, current antivirus software, and a firewall that lets all traffic in?",
+      "choices": [
+        { "id": "a", "text": "End-of-life (EOL)" },
+        { "id": "b", "text": "Unpatched" },
+        { "id": "c", "text": "Unprotected" },
+        { "id": "d", "text": "Zero-day" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.5", "2.5.c"],
+      "units": ["18.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.1",
+        "title": "Vulnerabilities",
+        "quote": "",
+        "find": "is either missing or improperly configured"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1043" }
+    },
+    {
+      "id": "c2-u18-q006",
+      "stem": "A technician checks the patches for four devices at a flower shop, as shown. Which of the devices is an unpatched system that can be fixed today?",
+      "exhibit": { "type": "text", "text": "DEVICE   PATCH\nTablet   none made yet\nLaptop   not installed\nServer   installed May\nOld PC   support ended" },
+      "choices": [
+        { "id": "a", "text": "Laptop" },
+        { "id": "b", "text": "Tablet" },
+        { "id": "c", "text": "Server" },
+        { "id": "d", "text": "Old PC" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.5", "2.5.c"],
+      "units": ["18.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.1",
+        "title": "Vulnerabilities",
+        "quote": "",
+        "find": "its owner has not updated with"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1041" }
+    },
+    {
+      "id": "c2-u18-q007",
+      "stem": "A technician is listing the computers at a clinic that leave it open to attack. Which of the following belong on the list?",
+      "choices": [
+        { "id": "a", "text": "A laptop that has skipped the last six updates" },
+        { "id": "b", "text": "A laptop whose warranty has run out" },
+        { "id": "c", "text": "A PC whose firewall is still off after a test" },
+        { "id": "d", "text": "A PC with too little memory for its programs" },
+        { "id": "e", "text": "A server whose Windows version gets no more fixes" }
+      ],
+      "answer": ["a", "c", "e"],
+      "objectives": ["2.5", "2.5.c"],
+      "units": ["18.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.1",
+        "title": "Vulnerabilities",
+        "quote": "",
+        "find": "unpatched or legacy systems in use"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1039" }
+    },
+    {
+      "id": "c2-u18-q008",
+      "stem": "A school lets teachers open student records on phones that it owns, but it does not allow bring your own device (BYOD). Which of the following is the BEST reason for the difference?",
+      "choices": [
+        { "id": "a", "text": "The settings of a personal phone are hard to control" },
+        { "id": "b", "text": "The screen of a personal phone can be seen by others" },
+        { "id": "c", "text": "The maker of a personal phone will end its updates one day" },
+        { "id": "d", "text": "The owner of a personal phone can get fake messages" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.5", "2.5.c"],
+      "units": ["18.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.1",
+        "title": "Vulnerabilities",
+        "quote": "",
+        "find": "identify secure configuration baselines for each"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1045" }
+    },
+    {
+      "id": "c2-u18-q009",
+      "stem": "A dental office teaches its staff to question any unusual request for money or information. Which of the following will this help to stop?",
+      "choices": [
+        { "id": "a", "text": "A call from someone who claims to be IT support" },
+        { "id": "b", "text": "A camera that is aimed at a keyboard" },
+        { "id": "c", "text": "A flaw that a software maker has not fixed" },
+        { "id": "d", "text": "An email sent from the owner's hacked account" },
+        { "id": "e", "text": "A search through the office's trash" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.2",
+        "title": "Social Engineering",
+        "quote": "",
+        "find": "intimidate people into revealing this kind"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 990" }
+    },
+    {
+      "id": "c2-u18-q010",
+      "stem": "A bank's security team sorts last month's events into social engineering and other attacks. Which of the following belong under social engineering?",
+      "choices": [
+        { "id": "a", "text": "A visitor watched a teller type a password" },
+        { "id": "b", "text": "A program tried 90,000 passwords overnight" },
+        { "id": "c", "text": "Thousands of hijacked devices flooded the website" },
+        { "id": "d", "text": "Someone took old account letters from the trash" },
+        { "id": "e", "text": "Code typed into a web form changed the database" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.2",
+        "title": "Social Engineering",
+        "quote": "",
+        "find": "Dumpster diving refers to combing"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q8" }
+    },
+    {
+      "id": "c2-u18-q011",
+      "stem": "A stranger with a toolbox tells a receptionist that the landlord sent someone to check the heating, and is shown into the network closet. The landlord sent nobody, so which of the following does this describe?",
+      "choices": [
+        { "id": "a", "text": "Evil twin" },
+        { "id": "b", "text": "Impersonation" },
+        { "id": "c", "text": "Insider threat" },
+        { "id": "d", "text": "Tailgating" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.2",
+        "title": "Social Engineering",
+        "quote": "",
+        "find": "social engineer develops a pretext scenario"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1007" }
+    },
+    {
+      "id": "c2-u18-q012",
+      "stem": "A shipping company hires a guard who stops everyone at the front door and checks each person's ID. Which of the following attacks are now less likely to work?",
+      "choices": [
+        { "id": "a", "text": "Dumpster diving" },
+        { "id": "b", "text": "Evil twin" },
+        { "id": "c", "text": "Impersonation" },
+        { "id": "d", "text": "Smishing" },
+        { "id": "e", "text": "Tailgating" }
+      ],
+      "answer": ["c", "e"],
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.2",
+        "title": "Social Engineering",
+        "quote": "",
+        "find": "impersonate a member of the cleaning"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 989" }
+    },
+    {
+      "id": "c2-u18-q013",
+      "stem": "A company's public website lists every employee's name, job title, manager, and desk phone number. Which of the following attacks does this list help the MOST?",
+      "choices": [
+        { "id": "a", "text": "Cross-site scripting (XSS)" },
+        { "id": "b", "text": "Denial of service (DoS)" },
+        { "id": "c", "text": "Impersonation" },
+        { "id": "d", "text": "Shoulder surfing" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.2",
+        "title": "Social Engineering",
+        "quote": "",
+        "find": "such as department employee lists, job"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q7" }
+    },
+    {
+      "id": "c2-u18-q014",
+      "stem": "A law firm buys a paper shredder and a machine that crushes old flash drives. Which of the following attacks is the firm trying to prevent?",
+      "choices": [
+        { "id": "a", "text": "Dumpster diving" },
+        { "id": "b", "text": "Shoulder surfing" },
+        { "id": "c", "text": "Tailgating" },
+        { "id": "d", "text": "Vishing" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.2",
+        "title": "Social Engineering",
+        "quote": "",
+        "find": "files stored on discarded removable media"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1009" }
+    },
+    {
+      "id": "c2-u18-q015",
+      "stem": "A pharmacy's manager wants to make shoulder surfing harder at the front counter. Which of the following changes would help MOST?",
+      "choices": [
+        { "id": "a", "text": "Asking the clerks to choose longer passwords" },
+        { "id": "b", "text": "Checking the name and number of every caller" },
+        { "id": "c", "text": "Locking the trash bins behind the counter" },
+        { "id": "d", "text": "Turning the keyboard away from the customers" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.2",
+        "title": "Social Engineering",
+        "quote": "",
+        "find": "by watching the user type it"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1001" }
+    },
+    {
+      "id": "c2-u18-q016",
+      "stem": "Only the staff can get near the PCs in a tax office's back room, but the keyboards can be seen through a window. Which of the following attacks does the window make possible?",
+      "choices": [
+        { "id": "a", "text": "Dumpster diving" },
+        { "id": "b", "text": "On-path attack" },
+        { "id": "c", "text": "Shoulder surfing" },
+        { "id": "d", "text": "Tailgating" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.2",
+        "title": "Social Engineering",
+        "quote": "",
+        "find": "attacker may not have to be"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1003" }
+    },
+    {
+      "id": "c2-u18-q017",
+      "stem": "An employee remembers coming in through the side door alone, but a technician finds the record shown. Which of the following MOST likely happened?",
+      "exhibit": { "type": "text", "text": "SIDE DOOR, 8:01 AM\nBadges read        1\nPeople who went in 2" },
+      "choices": [
+        { "id": "a", "text": "An intruder copied the employee's badge" },
+        { "id": "b", "text": "An intruder guessed the employee's PIN" },
+        { "id": "c", "text": "An intruder picked the lock of the door" },
+        { "id": "d", "text": "An intruder tailgated the employee" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.2",
+        "title": "Social Engineering",
+        "quote": "",
+        "find": "authorization by following closely behind"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1005" }
+    },
+    {
+      "id": "c2-u18-q018",
+      "stem": "A security team checks four entrances of a factory for the risk of tailgating. Which of the following entrances has the MOST risk?",
+      "choices": [
+        { "id": "a", "text": "A badge reader door that a whole shift uses at 7:00" },
+        { "id": "b", "text": "A gate where a guard checks each person's ID" },
+        { "id": "c", "text": "An access control vestibule that the night staff uses" },
+        { "id": "d", "text": "An emergency exit that is opened only in fire drills" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.2",
+        "title": "Social Engineering",
+        "quote": "",
+        "find": "allowed to open the door or"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1006" }
+    },
+    {
+      "id": "c2-u18-q019",
+      "stem": "Which of the following makes business email compromise (BEC) harder to notice than an ordinary phishing email?",
+      "choices": [
+        { "id": "a", "text": "It asks the reader to act right away" },
+        { "id": "b", "text": "It comes from a real account at the company" },
+        { "id": "c", "text": "It goes to thousands of people at once" },
+        { "id": "d", "text": "It has a link to a copy of the company's site" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.2",
+        "title": "Social Engineering",
+        "quote": "",
+        "find": "access to an email account in"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 18.0 Q12" }
+    },
+    {
+      "id": "c2-u18-q020",
+      "stem": "A user gets an email that warns of a virus and installs the free antivirus program that it offers. The program turns out to be malware, so which of the following attacks was this?",
+      "choices": [
+        { "id": "a", "text": "Brute-force attack" },
+        { "id": "b", "text": "Phishing" },
+        { "id": "c", "text": "SQL injection" },
+        { "id": "d", "text": "Zero-day attack" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.4",
+        "title": "Phishing and Evil Twins",
+        "quote": "",
+        "find": "installing malware disguised as an antivirus"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q6" }
+    },
+    {
+      "id": "c2-u18-q021",
+      "stem": "A user's email password was stolen, although the user told nobody and the PC has no malware. The day before, the user signed in through a link in a message about a full mailbox, so how was the password MOST likely stolen?",
+      "choices": [
+        { "id": "a", "text": "A program tried every possible password" },
+        { "id": "b", "text": "A stranger watched the user type it" },
+        { "id": "c", "text": "The link opened a copy of the sign-in page" },
+        { "id": "d", "text": "The link installed a program that logs keys" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.4",
+        "title": "Phishing and Evil Twins",
+        "quote": "",
+        "find": "their login credentials are captured"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 999" }
+    },
+    {
+      "id": "c2-u18-q022",
+      "stem": "An office can pay for extra security training for only one employee, and its biggest worry is whaling. Which of the following employees should get the training?",
+      "choices": [
+        { "id": "a", "text": "The administrator who runs the network" },
+        { "id": "b", "text": "The chief executive officer (CEO)" },
+        { "id": "c", "text": "The newest help desk technician" },
+        { "id": "d", "text": "The receptionist at the front desk" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.4",
+        "title": "Phishing and Evil Twins",
+        "quote": "",
+        "find": "directed specifically against upper levels of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 994" }
+    },
+    {
+      "id": "c2-u18-q023",
+      "stem": "The police warn a town's shops about a wave of vishing. Which of the following should the shops' workers watch for?",
+      "choices": [
+        { "id": "a", "text": "A QR code taped over the one on the counter" },
+        { "id": "b", "text": "A text message with a link to track a package" },
+        { "id": "c", "text": "An email with a bill for something never bought" },
+        { "id": "d", "text": "A caller who asks them to confirm a card number" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.4",
+        "title": "Phishing and Evil Twins",
+        "quote": "",
+        "find": "conducted through a voice channel"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 993" }
+    },
+    {
+      "id": "c2-u18-q024",
+      "stem": "A clerk ignores an email that asks for a customer's card number but gives the number to a caller an hour later. Which of the following BEST explains why the call worked when the email failed?",
+      "choices": [
+        { "id": "a", "text": "A call gets past the filter that stops fake emails" },
+        { "id": "b", "text": "A call reaches more people at the same time" },
+        { "id": "c", "text": "A request is harder to refuse on the phone" },
+        { "id": "d", "text": "A phone number is harder to fake than an address" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.4",
+        "title": "Phishing and Evil Twins",
+        "quote": "",
+        "find": "difficult for someone to refuse a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 995" }
+    },
+    {
+      "id": "c2-u18-q025",
+      "stem": "Which of the following text messages is MOST likely smishing?",
+      "choices": [
+        { "id": "a", "text": "Your order is ready: pick it up at the store by Friday" },
+        { "id": "b", "text": "Your package is held: pay the $2 fee today at this link" },
+        { "id": "c", "text": "Your dentist visit is on Tuesday at 3 PM: reply YES to confirm" },
+        { "id": "d", "text": "Your sign-in code is 482913: do not share it with anyone" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.4",
+        "title": "Phishing and Evil Twins",
+        "quote": "",
+        "find": "sense of urgency and encourage the"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 18.0 Q22" }
+    },
+    {
+      "id": "c2-u18-q026",
+      "stem": "A sticker with a new QR code covers the old one on a restaurant's menu. Which of the following would be the BEST sign that the new code is part of an attack?",
+      "choices": [
+        { "id": "a", "text": "It opens a page that asks for an email password" },
+        { "id": "b", "text": "It opens a page with the restaurant's opening hours" },
+        { "id": "c", "text": "It opens the menu in the phone's web browser" },
+        { "id": "d", "text": "It opens a page that asks for the table number" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.4",
+        "title": "Phishing and Evil Twins",
+        "quote": "",
+        "find": "website to enter their credentials and"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 18.0 Q23" }
+    },
+    {
+      "id": "c2-u18-q027",
+      "stem": "Four emails each try to steal a password. Which of the emails is the BEST example of spear phishing?",
+      "choices": [
+        { "id": "a", "text": "It tells every customer of a bank that all accounts are locked" },
+        { "id": "b", "text": "It asks every user of a website to update an account" },
+        { "id": "c", "text": "It greets a payroll clerk by name and mentions the clerk's manager" },
+        { "id": "d", "text": "It tells thousands of readers that each has won a prize" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.5", "2.5.a"],
+      "units": ["18.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.4",
+        "title": "Phishing and Evil Twins",
+        "quote": "",
+        "find": "attacker has some information that makes"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B67" }
+    },
+    {
+      "id": "c2-u18-q028",
+      "stem": "A diner has one access point, and its network is named MillDiner. Which of the networks in the exhibit is MOST likely an evil twin?",
+      "exhibit": { "type": "text", "text": "WI-FI NETWORKS\nCityBus_7       open\nMillDiner       locked\nMillDiner_Free  open\nPrint-4F21      locked" },
+      "choices": [
+        { "id": "a", "text": "CityBus_7" },
+        { "id": "b", "text": "MillDiner" },
+        { "id": "c", "text": "MillDiner_Free" },
+        { "id": "d", "text": "Print-4F21" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.4",
+        "title": "Phishing and Evil Twins",
+        "quote": "",
+        "find": "might have a similar network name"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1015" }
+    },
+    {
+      "id": "c2-u18-q029",
+      "stem": "Guests at a hotel keep losing its Wi-Fi, and a technician finds an evil twin nearby and a flood of traffic at the hotel's real access point. Which of the following is the MOST likely reason for the flood?",
+      "choices": [
+        { "id": "a", "text": "To find out the name of the network" },
+        { "id": "b", "text": "To guess the password of the network" },
+        { "id": "c", "text": "To put malware on the access point" },
+        { "id": "d", "text": "To push devices onto the fake network" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.4",
+        "title": "Phishing and Evil Twins",
+        "quote": "",
+        "find": "use some denial of service (DoS)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1016" }
+    },
+    {
+      "id": "c2-u18-q030",
+      "stem": "On one floor of an office, laptops join the company's Wi-Fi with no password, and then a web page asks for the Wi-Fi password. On every other floor, laptops need the password to join, so which of the following MOST likely explains the one floor?",
+      "choices": [
+        { "id": "a", "text": "An attacker has put up an evil twin there" },
+        { "id": "b", "text": "An attacker is flooding the access point there" },
+        { "id": "c", "text": "The access point there hides its name" },
+        { "id": "d", "text": "The access point there missed an update" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.4",
+        "title": "Phishing and Evil Twins",
+        "quote": "",
+        "find": "connect via open authentication and then"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1018" }
+    },
+    {
+      "id": "c2-u18-q031",
+      "stem": "A hospital finds that four people copied its patient records last year. Which of the four was an insider threat?",
+      "choices": [
+        { "id": "a", "text": "A burglar who stole a server at night" },
+        { "id": "b", "text": "A contractor who used a work account" },
+        { "id": "c", "text": "A stranger who used a stolen password" },
+        { "id": "d", "text": "A visitor who used an unlocked PC" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.5",
+        "title": "Threat Types",
+        "quote": "",
+        "find": "one who has been granted permissions"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1029" }
+    },
+    {
+      "id": "c2-u18-q032",
+      "stem": "The exhibit lists the devices on a travel agency's network, and nobody there knows the one named NEW. Which of the following does the list MOST likely show?",
+      "exhibit": { "type": "text", "text": "NAME MAC ADDRESS\nPC1  3C-52-82-0A-61-F4\nPC2  3C-52-82-0A-7B-19\nTV1  A4-77-33-5E-02-C8\nNEW  3C-52-82-0A-61-F4" },
+      "choices": [
+        { "id": "a", "text": "A brute-force attack" },
+        { "id": "b", "text": "A denial of service (DoS) attack" },
+        { "id": "c", "text": "A zero-day attack" },
+        { "id": "d", "text": "A spoofing attack" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.5",
+        "title": "Threat Types",
+        "quote": "",
+        "find": "Spoofing can mean cloning a valid"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1023" }
+    },
+    {
+      "id": "c2-u18-q033",
+      "stem": "An attacker steals the web cookie that a site gave a user at sign-in, sends it to the site, and gets into the user's account. Which of the following BEST explains why the site asked for no password?",
+      "choices": [
+        { "id": "a", "text": "The cookie let the attacker guess the password" },
+        { "id": "b", "text": "The cookie made the attacker look like the user" },
+        { "id": "c", "text": "The cookie put malware on the site's server" },
+        { "id": "d", "text": "The cookie turned off the site's firewall" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.5",
+        "title": "Threat Types",
+        "quote": "",
+        "find": "present the token again and impersonate"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1024" }
+    },
+    {
+      "id": "c2-u18-q034",
+      "stem": "On a hotel's network, an attacker's laptop sits between a guest's phone and a small web store. Which of the following can the attacker MOST likely do?",
+      "choices": [
+        { "id": "a", "text": "Change the guest's order before the store gets it" },
+        { "id": "b", "text": "Open the photos that are stored on the guest's phone" },
+        { "id": "c", "text": "Read the orders of the store's other customers" },
+        { "id": "d", "text": "Stop the store's website from working for everyone" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.5",
+        "title": "Threat Types",
+        "quote": "",
+        "find": "read and possibly modify the packets"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1026" }
+    },
+    {
+      "id": "c2-u18-q035",
+      "stem": "A zoo's ticket website is under a denial of service (DoS) attack. Which of the following problems is the attack MOST likely to cause?",
+      "choices": [
+        { "id": "a", "text": "The prices on the site are changed" },
+        { "id": "b", "text": "The pages of the site stop loading" },
+        { "id": "c", "text": "The passwords of visitors are stolen" },
+        { "id": "d", "text": "The records of visitors are copied" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.5",
+        "title": "Threat Types",
+        "quote": "",
+        "find": "to fail or to become unavailable"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q10" }
+    },
+    {
+      "id": "c2-u18-q036",
+      "stem": "A store's security team spends a morning on a denial of service (DoS) attack against its website, and meanwhile someone copies customer files from another server. Which of the following was the DoS attack MOST likely meant to do?",
+      "choices": [
+        { "id": "a", "text": "Distract the people who protect the files" },
+        { "id": "b", "text": "Guess the password of the other server" },
+        { "id": "c", "text": "Open a way into the other server" },
+        { "id": "d", "text": "Shut down the server with the files" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.5",
+        "title": "Threat Types",
+        "quote": "",
+        "find": "mask a different type of attack"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1011" }
+    },
+    {
+      "id": "c2-u18-q037",
+      "stem": "Last year, blocking one IP address ended a flood of requests to a game company's website. This year a technician blocks one address after another, but the flood goes on, so which of the following is MOST likely under way?",
+      "choices": [
+        { "id": "a", "text": "A brute-force attack" },
+        { "id": "b", "text": "A denial of service (DoS) attack from one PC" },
+        { "id": "c", "text": "A distributed denial of service (DDoS) attack" },
+        { "id": "d", "text": "An on-path attack" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.5",
+        "title": "Threat Types",
+        "quote": "",
+        "find": "launched from multiple compromised systems"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1013" }
+    },
+    {
+      "id": "c2-u18-q038",
+      "stem": "An attacker breaks into the network of the company that services a hospital's heating and uses that company's access to get into the hospital's network. Which of the following attacks is this?",
+      "choices": [
+        { "id": "a", "text": "Evil twin attack" },
+        { "id": "b", "text": "Business email compromise (BEC)" },
+        { "id": "c", "text": "Supply chain attack" },
+        { "id": "d", "text": "On-path attack" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.5",
+        "title": "Threat Types",
+        "quote": "",
+        "find": "such as vendors, suppliers, or service"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A90" }
+    },
+    {
+      "id": "c2-u18-q039",
+      "stem": "An attacker wants the secret plans of a large car maker but breaks into the small company that makes its seats. Which of the following is the MOST likely reason for this choice?",
+      "choices": [
+        { "id": "a", "text": "The small company is easier to flood with requests" },
+        { "id": "b", "text": "The small company puts its plans online" },
+        { "id": "c", "text": "The small company is less well protected" },
+        { "id": "d", "text": "The small company has a faster network" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.5",
+        "title": "Threat Types",
+        "quote": "",
+        "find": "access to weaker links in the"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 18.0 Q28" }
+    },
+    {
+      "id": "c2-u18-q040",
+      "stem": "Late at night, six office PCs that nobody is using send thousands of requests a minute to the same website. Which of the following BEST describes the PCs?",
+      "choices": [
+        { "id": "a", "text": "Targets of an evil twin attack" },
+        { "id": "b", "text": "Targets of a distributed denial of service (DDoS) attack" },
+        { "id": "c", "text": "Sources of an evil twin attack" },
+        { "id": "d", "text": "Sources of a distributed denial of service (DDoS) attack" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.5",
+        "title": "Threat Types",
+        "quote": "",
+        "find": "launched from multiple compromised systems, referred"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C71" }
+    },
+    {
+      "id": "c2-u18-q041",
+      "stem": "An attacker floods a large company's website from one home PC, but the site keeps working. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "One PC cannot send enough traffic" },
+        { "id": "b", "text": "A flood works only from the same network" },
+        { "id": "c", "text": "A flood works only with the site's password" },
+        { "id": "d", "text": "One PC cannot flood a site that uses HTTPS" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.5",
+        "title": "Threat Types",
+        "quote": "",
+        "find": "single system can't produce enough bandwidth"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 18.0 Harder Q35" }
+    },
+    {
+      "id": "c2-u18-q042",
+      "stem": "By mistake, an employee shares a folder of customer files with everyone on the Internet. Which of the following describes this employee?",
+      "choices": [
+        { "id": "a", "text": "No threat, because the employee did not use malware" },
+        { "id": "b", "text": "No threat, because the employee did not plan any harm" },
+        { "id": "c", "text": "An external threat, because people outside can open the files" },
+        { "id": "d", "text": "An insider threat, because the employee has access to the files" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.5",
+        "title": "Threat Types",
+        "quote": "",
+        "find": "can be either malicious or non-malicious"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 18.0 Q26" }
+    },
+    {
+      "id": "c2-u18-q043",
+      "stem": "A technician learns that an attacker has the hash of an employee's password, but nobody broke into the employee's PC or the server that stores the hashes. Which of the following attacks MOST likely gave the hash to the attacker?",
+      "choices": [
+        { "id": "a", "text": "A brute-force attack on the password" },
+        { "id": "b", "text": "A denial of service (DoS) attack on the server" },
+        { "id": "c", "text": "A dictionary attack on the password" },
+        { "id": "d", "text": "An on-path attack on the network" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.6",
+        "title": "Password Attacks",
+        "quote": "",
+        "find": "transmitted during user authentication"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q4" }
+    },
+    {
+      "id": "c2-u18-q044",
+      "stem": "An employee thinks that xq7vk is a safe password because no dictionary has it. How can a brute-force attack still find it?",
+      "choices": [
+        { "id": "a", "text": "By asking the server for the plain password" },
+        { "id": "b", "text": "By testing the names of people and pets" },
+        { "id": "c", "text": "By turning the hash back into the password" },
+        { "id": "d", "text": "By trying every mix of letters and numbers" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.6",
+        "title": "Password Attacks",
+        "quote": "",
+        "find": "hash against one of every possible"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q3" }
+    },
+    {
+      "id": "c2-u18-q045",
+      "stem": "A security tester runs a dictionary attack on a company's password hashes, which finds Rocky2015 but misses bT7xq9Lw2. Which of the following made the first password easier to find?",
+      "choices": [
+        { "id": "a", "text": "It has a capital letter" },
+        { "id": "b", "text": "It has a name and a year" },
+        { "id": "c", "text": "It has both letters and digits" },
+        { "id": "d", "text": "It has fewer characters" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.6",
+        "title": "Password Attacks",
+        "quote": "",
+        "find": "pet names, significant dates, or any"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1030" }
+    },
+    {
+      "id": "c2-u18-q046",
+      "stem": "An attacker copies the file of password hashes from a server and runs cracking software on the copy. Which of the following does the software do?",
+      "choices": [
+        { "id": "a", "text": "It signs in to the server with one guess after another" },
+        { "id": "b", "text": "It hashes one guess after another and looks for a match" },
+        { "id": "c", "text": "It waits until the users type their passwords again" },
+        { "id": "d", "text": "It runs each hash backward to get the password" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.6",
+        "title": "Password Attacks",
+        "quote": "",
+        "find": "software matches the hash to those"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C19" }
+    },
+    {
+      "id": "c2-u18-q047",
+      "stem": "A town's website lets people post notices about lost pets, and a cross-site scripting (XSS) attack hides a script in one notice. On which of the following does the script run?",
+      "choices": [
+        { "id": "a", "text": "The computer of the person who posted it" },
+        { "id": "b", "text": "The computer of each visitor who opens it" },
+        { "id": "c", "text": "The server that holds the town's database" },
+        { "id": "d", "text": "The server that sends out the town's pages" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.7",
+        "title": "Cross-site Scripting Attacks",
+        "quote": "",
+        "find": "the malicious code runs in the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q1" }
+    },
+    {
+      "id": "c2-u18-q048",
+      "stem": "A developer is adding a guest book to a museum's website. Which of the following should the developer do to keep a message from carrying a cross-site scripting (XSS) attack?",
+      "choices": [
+        { "id": "a", "text": "Check and clean each message before showing it" },
+        { "id": "b", "text": "Limit how many messages a visitor can send" },
+        { "id": "c", "text": "Run antivirus software on the web server" },
+        { "id": "d", "text": "Send each message over an encrypted connection" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.7",
+        "title": "Cross-site Scripting Attacks",
+        "quote": "",
+        "find": "converts special characters into safe format"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q2" }
+    },
+    {
+      "id": "c2-u18-q049",
+      "stem": "In a cross-site scripting (XSS) attack on a theater's website, a hidden script sends visitors' cookies to the attacker. Which of the following BEST explains why the script could read the cookies?",
+      "choices": [
+        { "id": "a", "text": "It broke the encryption of the theater's website" },
+        { "id": "b", "text": "It guessed the password of each visitor's account" },
+        { "id": "c", "text": "It seemed to be part of the theater's own page" },
+        { "id": "d", "text": "It turned off the antivirus software of each visitor" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.7",
+        "title": "Cross-site Scripting Attacks",
+        "quote": "",
+        "find": "browser is likely to trust scripts"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1036" }
+    },
+    {
+      "id": "c2-u18-q050",
+      "stem": "A ski club's database suddenly lists 30 members that nobody at the club added. Its log shows that they all came in through the search box on the club's website, so which of the following attacks MOST likely put them there?",
+      "choices": [
+        { "id": "a", "text": "Cross-site scripting (XSS)" },
+        { "id": "b", "text": "Dictionary attack" },
+        { "id": "c", "text": "Spoofing" },
+        { "id": "d", "text": "SQL injection" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.8",
+        "title": "SQL Injection Attacks",
+        "quote": "",
+        "find": "extract or insert information into the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q9" }
+    },
+    {
+      "id": "c2-u18-q051",
+      "stem": "The exhibit shows what four visitors typed in the city field of a web form. Which of the entries is MOST likely an attack on the site's database?",
+      "exhibit": { "type": "text", "text": "CITY FIELD\n1  Coeur d'Alene\n2  ' or 1=1--\n3  St. Paul\n4  <script>" },
+      "choices": [
+        { "id": "a", "text": "Entry 1" },
+        { "id": "b", "text": "Entry 2" },
+        { "id": "c", "text": "Entry 3" },
+        { "id": "d", "text": "Entry 4" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.8",
+        "title": "SQL Injection Attacks",
+        "quote": "",
+        "find": "The logical statement 1=1 is always"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1033" }
+    },
+    {
+      "id": "c2-u18-q052",
+      "stem": "A bookstore's web app puts whatever a shopper types straight into the commands for its database. Which of the following would BEST stop an attacker from adding commands of their own?",
+      "choices": [
+        { "id": "a", "text": "Antivirus scans" },
+        { "id": "b", "text": "Encrypted connections" },
+        { "id": "c", "text": "Longer passwords" },
+        { "id": "d", "text": "Parameterized queries" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.5", "2.5.b"],
+      "units": ["18.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.1.8",
+        "title": "SQL Injection Attacks",
+        "quote": "",
+        "find": "input is treated as data input"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1031" }
+    },
+    {
+      "id": "c2-u18-q053",
+      "stem": "A bakery replaces an old access point, which supported only the first version of Wi-Fi Protected Access (WPA), with one that uses WPA2-Personal. Which of the following has changed about the bakery's Wi-Fi?",
+      "choices": [
+        { "id": "a", "text": "AES has taken the place of TKIP" },
+        { "id": "b", "text": "TKIP has taken the place of AES" },
+        { "id": "c", "text": "SAE has taken the place of the passphrase" },
+        { "id": "d", "text": "User names have taken the place of the passphrase" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["18.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.2.1",
+        "title": "Wi-Fi Protected Access",
+        "quote": "",
+        "find": "AES replaced TKIP and is used"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 919" }
+    },
+    {
+      "id": "c2-u18-q054",
+      "stem": "The exhibit shows the security settings of a hotel's five access points. Which of the access points still use encryption that is now considered weak?",
+      "exhibit": { "type": "text", "text": "Cafe\n  WEP\nGym\n  WPA2-Personal, AES\nLobby\n  WPA3-Personal, AES\nOffice\n  WPA2-Enterprise, AES\nShop\n  WPA2-Personal, TKIP" },
+      "choices": [
+        { "id": "a", "text": "Cafe" },
+        { "id": "b", "text": "Gym" },
+        { "id": "c", "text": "Lobby" },
+        { "id": "d", "text": "Office" },
+        { "id": "e", "text": "Shop" }
+      ],
+      "answer": ["a", "e"],
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["18.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.2.1",
+        "title": "Wi-Fi Protected Access",
+        "quote": "",
+        "find": "vulnerabilities and has since been deprecated"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q25" }
+    },
+    {
+      "id": "c2-u18-q055",
+      "stem": "The menu of an office's access point offers WPA2 with AES, with TKIP, or with TKIP+AES. Which of the following is the BEST reason to choose TKIP+AES?",
+      "choices": [
+        { "id": "a", "text": "A few of the devices are very old" },
+        { "id": "b", "text": "Visitors should join without a passphrase" },
+        { "id": "c", "text": "Two kinds of encryption are safer than one" },
+        { "id": "d", "text": "Each employee has a separate user name" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["18.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.2.1",
+        "title": "Wi-Fi Protected Access",
+        "quote": "",
+        "find": "This provides support for legacy clients"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 918" }
+    },
+    {
+      "id": "c2-u18-q056",
+      "stem": "An office's Wi-Fi uses WPA2-Enterprise. Which of the following keeps a stranger in the parking lot from reading the files that an employee sends over the Wi-Fi?",
+      "choices": [
+        { "id": "a", "text": "AES" },
+        { "id": "b", "text": "RADIUS" },
+        { "id": "c", "text": "SAE" },
+        { "id": "d", "text": "Kerberos" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["18.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.2.1",
+        "title": "Wi-Fi Protected Access",
+        "quote": "",
+        "find": "is an encryption method that uses"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 935" }
+    },
+    {
+      "id": "c2-u18-q057",
+      "stem": "A technician tells a travel agency to change its Wi-Fi from WPA2-Personal to WPA3-Personal. Which of the following is the BEST reason for the change?",
+      "choices": [
+        { "id": "a", "text": "WPA3 encrypts the traffic more strongly" },
+        { "id": "b", "text": "WPA3 gives each employee a user name" },
+        { "id": "c", "text": "WPA3 hides the network from strangers" },
+        { "id": "d", "text": "WPA3 puts visitors on a separate network" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["18.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.2.1",
+        "title": "Wi-Fi Protected Access",
+        "quote": "",
+        "find": "replaces AES CCMP with the stronger"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1261" }
+    },
+    {
+      "id": "c2-u18-q058",
+      "stem": "An access point encrypts its traffic with Galois Counter Mode Protocol (GCMP). Which of the following standards is the access point MOST likely using?",
+      "choices": [
+        { "id": "a", "text": "WEP" },
+        { "id": "b", "text": "WPA (first version)" },
+        { "id": "c", "text": "WPA2" },
+        { "id": "d", "text": "WPA3" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["18.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.2.1",
+        "title": "Wi-Fi Protected Access",
+        "quote": "",
+        "find": "Galois Counter Mode Protocol (GCMP) mode"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 933" }
+    },
+    {
+      "id": "c2-u18-q059",
+      "stem": "A laptop and an access point go through a 4-way handshake, in which they prove that both know the pre-shared key and agree on an encryption key for the laptop's traffic. Which of the following is the laptop joining?",
+      "choices": [
+        { "id": "a", "text": "An open network" },
+        { "id": "b", "text": "A Wi-Fi Enhanced Open network" },
+        { "id": "c", "text": "A WPA2-Personal network" },
+        { "id": "d", "text": "A WPA2-Enterprise network" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["18.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.2.1",
+        "title": "Wi-Fi Protected Access",
+        "quote": "",
+        "find": "handshake with a preshared key (PSK)"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 921" }
+    },
+    {
+      "id": "c2-u18-q060",
+      "stem": "A technician warns a shop owner that a recording of one laptop joining the shop's WPA2-Personal network could be used to work out the passphrase. Which of the following changes would BEST protect the shop from this?",
+      "choices": [
+        { "id": "a", "text": "Setting a new passphrase" },
+        { "id": "b", "text": "Changing to WPA3-Personal" },
+        { "id": "c", "text": "Changing to WPA2-Personal with TKIP" },
+        { "id": "d", "text": "Turning off SSID broadcast" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["18.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.2.1",
+        "title": "Wi-Fi Protected Access",
+        "quote": "",
+        "find": "WPA3 replaces WPA2-PSK with the more"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q22" }
+    },
+    {
+      "id": "c2-u18-q061",
+      "stem": "Visitors join a library's Wi-Fi without a passphrase, and a technician suggests turning on Wi-Fi Enhanced Open. Which of the following would this do?",
+      "choices": [
+        { "id": "a", "text": "Encrypt the visitors' traffic" },
+        { "id": "b", "text": "Ask the visitors for a passphrase" },
+        { "id": "c", "text": "Check the visitors' user names" },
+        { "id": "d", "text": "Hide the network from the visitors' phones" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["18.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.2.1",
+        "title": "Wi-Fi Protected Access",
+        "quote": "",
+        "find": "station can still join the network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q23" }
+    },
+    {
+      "id": "c2-u18-q062",
+      "stem": "The Wi-Fi at a train station has no passphrase and no encryption. Which of the following would an attacker need in order to capture what a traveler sends?",
+      "choices": [
+        { "id": "a", "text": "An account on the station's server" },
+        { "id": "b", "text": "A cable to the station's router" },
+        { "id": "c", "text": "A device within range of the signal" },
+        { "id": "d", "text": "The password of the traveler's laptop" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["18.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.2.1",
+        "title": "Wi-Fi Protected Access",
+        "quote": "",
+        "find": "prevent anything within range from listening"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 18.0 Q58" }
+    },
+    {
+      "id": "c2-u18-q063",
+      "stem": "An office moves its Wi-Fi from WPA2-Personal to WPA3-Personal. Which of the following will this MOST likely stop?",
+      "choices": [
+        { "id": "a", "text": "Phishing emails that ask for a user's password" },
+        { "id": "b", "text": "Fake messages that push laptops off the network" },
+        { "id": "c", "text": "Viruses that a user downloads from a website" },
+        { "id": "d", "text": "Friends who get the passphrase from an employee" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["18.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.2.1",
+        "title": "Wi-Fi Protected Access",
+        "quote": "",
+        "find": "DoS attacks that force stations to"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 18.0 Harder Q59" }
+    },
+    {
+      "id": "c2-u18-q064",
+      "stem": "A worker who knows the passphrase of a salon's WPA2-Personal network leaves on bad terms. Which of the following must the owner do to keep the former worker off the Wi-Fi?",
+      "choices": [
+        { "id": "a", "text": "Delete the former worker's passphrase from the access point" },
+        { "id": "b", "text": "Hide the network's name on the access point" },
+        { "id": "c", "text": "Change the network's name on the access point and every device" },
+        { "id": "d", "text": "Change the passphrase on the access point and every device" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["18.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.2.2",
+        "title": "Wi-Fi Authentication Methods",
+        "quote": "",
+        "find": "The same secret must be configured"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q21" }
+    },
+    {
+      "id": "c2-u18-q065",
+      "stem": "A boat shop must keep WPA2-Personal, because its label printer supports nothing newer. Which of the following would be the BEST choice for its Wi-Fi passphrase?",
+      "choices": [
+        { "id": "a", "text": "The shop's phone number" },
+        { "id": "b", "text": "The name of the shop's owner" },
+        { "id": "c", "text": "A sentence of eight words" },
+        { "id": "d", "text": "A mix of eight letters and symbols" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["18.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.2.2",
+        "title": "Wi-Fi Authentication Methods",
+        "quote": "",
+        "find": "The passphrase must be at least"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 923" }
+    },
+    {
+      "id": "c2-u18-q066",
+      "stem": "An attacker records a month of traffic on an accountant's WPA3-Personal network and finds a way to read one afternoon of it. Which of the following keeps the rest of the recording unreadable?",
+      "choices": [
+        { "id": "a", "text": "Each connection gets a new encryption key" },
+        { "id": "b", "text": "Each user has a separate passphrase" },
+        { "id": "c", "text": "Each laptop is checked by a server" },
+        { "id": "d", "text": "Each access point hides its name" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.3", "2.3.a"],
+      "units": ["18.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.2.2",
+        "title": "Wi-Fi Authentication Methods",
+        "quote": "",
+        "find": "method that generates a new key"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 917" }
+    },
+    {
+      "id": "c2-u18-q067",
+      "stem": "The exhibit shows what three Wi-Fi networks ask for when a laptop joins. Which of the following gives their authentication types in the same order?",
+      "exhibit": { "type": "text", "text": "Park\n  asks for nothing\nBank\n  asks for the user's\n  name and password\nMotel\n  asks for the one\n  passphrase that\n  everybody uses" },
+      "choices": [
+        { "id": "a", "text": "Open, personal, enterprise" },
+        { "id": "b", "text": "Open, enterprise, personal" },
+        { "id": "c", "text": "Personal, enterprise, open" },
+        { "id": "d", "text": "Enterprise, personal, open" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.3", "2.3.b"],
+      "units": ["18.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.2.2",
+        "title": "Wi-Fi Authentication Methods",
+        "quote": "",
+        "find": "authentication comes in three types: open"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q24" }
+    },
+    {
+      "id": "c2-u18-q068",
+      "stem": "A research lab wants its staff to use a smart card and a PIN to join the Wi-Fi. Which of the following security settings on the access points would make this possible?",
+      "choices": [
+        { "id": "a", "text": "Wi-Fi Enhanced Open" },
+        { "id": "b", "text": "WPA2-Personal" },
+        { "id": "c", "text": "WPA3-Personal" },
+        { "id": "d", "text": "WPA3-Enterprise" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.3", "2.3.b"],
+      "units": ["18.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.2.3",
+        "title": "Enterprise Authentication Protocols",
+        "quote": "",
+        "find": "support for more advanced authentication methods"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 926" }
+    },
+    {
+      "id": "c2-u18-q069",
+      "stem": "Each time a gym changes the passphrase of its staff Wi-Fi, some employees soon give it to their friends. Which of the following changes would BEST fix this?",
+      "choices": [
+        { "id": "a", "text": "Using WPA3-Personal" },
+        { "id": "b", "text": "Using WPA2-Enterprise" },
+        { "id": "c", "text": "Using a longer passphrase" },
+        { "id": "d", "text": "Using a hidden SSID" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.3", "2.3.b"],
+      "units": ["18.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.2.3",
+        "title": "Enterprise Authentication Protocols",
+        "quote": "",
+        "find": "main problems with personal modes of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q17" }
+    },
+    {
+      "id": "c2-u18-q070",
+      "stem": "A clinic's manager asks who was using the Wi-Fi when a file was copied at midnight, but a technician has no way to tell on the WPA2-Personal network. Which of the following is the reason?",
+      "choices": [
+        { "id": "a", "text": "The network's name is hidden" },
+        { "id": "b", "text": "The traffic is encrypted with AES" },
+        { "id": "c", "text": "Everyone joins with the same passphrase" },
+        { "id": "d", "text": "The user names are on a RADIUS server" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.3", "2.3.b"],
+      "units": ["18.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.2.3",
+        "title": "Enterprise Authentication Protocols",
+        "quote": "",
+        "find": "authentication also fails to provide accounting"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 927" }
+    },
+    {
+      "id": "c2-u18-q071",
+      "stem": "A bank's WPA3-Enterprise Wi-Fi uses EAP-TLS, in which each laptop and the RADIUS server check each other at every sign-in. Which of the following must a replacement laptop be issued before it can join?",
+      "choices": [
+        { "id": "a", "text": "A one-time passcode" },
+        { "id": "b", "text": "A digital certificate" },
+        { "id": "c", "text": "A pre-shared key" },
+        { "id": "d", "text": "An encryption key pair" },
+        { "id": "e", "text": "A Kerberos ticket" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["2.3", "2.3.b"],
+      "units": ["18.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.2.3",
+        "title": "Enterprise Authentication Protocols",
+        "quote": "",
+        "find": "issued with an encryption key pair"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 913" }
+    },
+    {
+      "id": "c2-u18-q072",
+      "stem": "At an office with WPA2-Enterprise, the only RADIUS server is turned off for a repair. Which of the following will MOST likely happen when an employee tries to join the Wi-Fi?",
+      "choices": [
+        { "id": "a", "text": "The employee is asked for one shared passphrase" },
+        { "id": "b", "text": "The employee is checked by the access point itself" },
+        { "id": "c", "text": "The employee is not able to join the network" },
+        { "id": "d", "text": "The employee joins the network as a guest" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.3", "2.3.b"],
+      "units": ["18.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.2.5",
+        "title": "RADIUS, TACACS+, and Kerberos",
+        "quote": "",
+        "find": "storing and validating user credentials directly"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 938" }
+    },
+    {
+      "id": "c2-u18-q073",
+      "stem": "A company has a RADIUS server and a TACACS+ server. Which of the following is the RADIUS server MOST likely to check?",
+      "choices": [
+        { "id": "a", "text": "An administrator's sign-in to a network switch" },
+        { "id": "b", "text": "An employee's PIN on a locked phone" },
+        { "id": "c", "text": "A visitor's connection to an open guest network" },
+        { "id": "d", "text": "A salesperson's connection to the VPN" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.3", "2.3.b"],
+      "units": ["18.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.2.5",
+        "title": "RADIUS, TACACS+, and Kerberos",
+        "quote": "",
+        "find": "authenticate connections by wireless and VPN"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q18" }
+    },
+    {
+      "id": "c2-u18-q074",
+      "stem": "An employee brings an access point from home, connects it to the office network, and types in the address of the company's RADIUS server. Which of the following keeps the server from trusting the access point?",
+      "choices": [
+        { "id": "a", "text": "The access point has no copy of the user accounts" },
+        { "id": "b", "text": "The access point does not know the shared secret" },
+        { "id": "c", "text": "The access point has a different network name" },
+        { "id": "d", "text": "The access point comes from a different maker" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.3", "2.3.b"],
+      "units": ["18.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.2.5",
+        "title": "RADIUS, TACACS+, and Kerberos",
+        "quote": "",
+        "find": "The shared secret allows the RADIUS"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 936" }
+    },
+    {
+      "id": "c2-u18-q075",
+      "stem": "Someone erased the settings of a hospital's main switch, which all five network administrators sign in to with one shared account. Which of the following would BEST show who makes a change like this in the future?",
+      "choices": [
+        { "id": "a", "text": "HTTPS" },
+        { "id": "b", "text": "Kerberos" },
+        { "id": "c", "text": "WPA3-Enterprise" },
+        { "id": "d", "text": "TACACS+" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.3", "2.3.b"],
+      "units": ["18.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.2.5",
+        "title": "RADIUS, TACACS+, and Kerberos",
+        "quote": "",
+        "find": "is often used in authenticating administrative"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 939" }
+    },
+    {
+      "id": "c2-u18-q076",
+      "stem": "After an employee signs in to a Windows domain, the payroll and email servers accept the employee without asking for the password again. Which of the following protocols makes this possible?",
+      "choices": [
+        { "id": "a", "text": "HTTPS" },
+        { "id": "b", "text": "RADIUS" },
+        { "id": "c", "text": "Kerberos" },
+        { "id": "d", "text": "SAE" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.3", "2.3.b"],
+      "units": ["18.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.2.5",
+        "title": "RADIUS, TACACS+, and Kerberos",
+        "quote": "",
+        "find": "Kerberos facilitates single"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 946" }
+    },
+    {
+      "id": "c2-u18-q077",
+      "stem": "On a Windows domain, an employee who signed in this morning opens a folder on a file server. Which of the following does the employee's PC show the server in place of a password?",
+      "choices": [
+        { "id": "a", "text": "A digital certificate" },
+        { "id": "b", "text": "A ticket" },
+        { "id": "c", "text": "A shared secret" },
+        { "id": "d", "text": "A one-time passcode" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.3", "2.3.b"],
+      "units": ["18.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.2.5",
+        "title": "RADIUS, TACACS+, and Kerberos",
+        "quote": "",
+        "find": "authorization tickets that give the user"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q20" }
+    },
+    {
+      "id": "c2-u18-q078",
+      "stem": "An office's access points now use a RADIUS server that looks users up in Active Directory. Which of the following will an employee type to join the Wi-Fi?",
+      "choices": [
+        { "id": "a", "text": "The shared secret of the RADIUS server" },
+        { "id": "b", "text": "The host name of the RADIUS server" },
+        { "id": "c", "text": "The passphrase on the access point's label" },
+        { "id": "d", "text": "The user name and password of their Windows account" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.3", "2.3.b"],
+      "units": ["18.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.2.5",
+        "title": "RADIUS, TACACS+, and Kerberos",
+        "quote": "",
+        "find": "credentials and tokens that allow a"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B21" }
+    },
+    {
+      "id": "c2-u18-q079",
+      "stem": "A company trusts everyone who walks past the hallway shelf where its router and switch stand. Which of the following is the BEST reason to move the devices to a locked room anyway?",
+      "choices": [
+        { "id": "a", "text": "They could be missing a firmware update" },
+        { "id": "b", "text": "They could be found by someone on the Internet" },
+        { "id": "c", "text": "They could be switched off by accident" },
+        { "id": "d", "text": "They could be sending passwords without encryption" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.1",
+        "title": "Home Router Setup",
+        "quote": "",
+        "find": "damage or power off an appliance"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q34" }
+    },
+    {
+      "id": "c2-u18-q080",
+      "stem": "A family wants its new wireless router on the top floor, out of the children's reach. Which of the following is MOST likely to keep a technician from putting it there?",
+      "choices": [
+        { "id": "a", "text": "The place where the provider's cable enters the house" },
+        { "id": "b", "text": "The number of devices that will join the Wi-Fi" },
+        { "id": "c", "text": "The distance to the neighbors' wireless networks" },
+        { "id": "d", "text": "The range of addresses that DHCP gives out" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.1",
+        "title": "Home Router Setup",
+        "quote": "",
+        "find": "must be placed near the minimum"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q36" }
+    },
+    {
+      "id": "c2-u18-q081",
+      "stem": "The owner of a laundromat never changed a setting on the router, but somebody else keeps changing the name of its Wi-Fi. Which of the following is this person MOST likely using to do it?",
+      "choices": [
+        { "id": "a", "text": "The router's default SSID" },
+        { "id": "b", "text": "The router's guest network" },
+        { "id": "c", "text": "The router's content filter" },
+        { "id": "d", "text": "The router's default password" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.1",
+        "title": "Home Router Setup",
+        "quote": "",
+        "find": "you to change the default password"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q35" }
+    },
+    {
+      "id": "c2-u18-q082",
+      "stem": "To clear a fault, a technician resets a dry cleaner's router to its factory settings and then enters the same Wi-Fi name and passphrase as before. Which of the following did the technician MOST likely miss?",
+      "choices": [
+        { "id": "a", "text": "The firmware has been erased" },
+        { "id": "b", "text": "The firewall has been turned off" },
+        { "id": "c", "text": "The default password is back in use" },
+        { "id": "d", "text": "The port forwarding rules are still in use" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.1",
+        "title": "Home Router Setup",
+        "quote": "",
+        "find": "factory reset mechanism and log on"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1217" }
+    },
+    {
+      "id": "c2-u18-q083",
+      "stem": "Each time a technician signs in to the router of a small office, the address in the browser starts with http://. Which of the following is the risk of this?",
+      "choices": [
+        { "id": "a", "text": "Someone on the network could read the password" },
+        { "id": "b", "text": "The router could go back to its default password" },
+        { "id": "c", "text": "The firewall could stop blocking inbound traffic" },
+        { "id": "d", "text": "The router could miss a firmware update" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.1",
+        "title": "Home Router Setup",
+        "quote": "",
+        "find": "should use HTTPS rather than unencrypted"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1251" }
+    },
+    {
+      "id": "c2-u18-q084",
+      "stem": "The sticker on a new router is shown. Which of the following should a technician type into a web browser on a connected PC to open the router's settings?",
+      "exhibit": { "type": "text", "text": "SSID HomeNet-5521\nMAC  3C:52:A1:0F:77:2B\nIP   192.168.0.1\nS/N  40917-3386" },
+      "choices": [
+        { "id": "a", "text": "HomeNet-5521" },
+        { "id": "b", "text": "40917-3386" },
+        { "id": "c", "text": "192.168.0.1" },
+        { "id": "d", "text": "3C:52:A1:0F:77:2B" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.1",
+        "title": "Home Router Setup",
+        "quote": "",
+        "find": "be an IP address or a"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 18.0 Q77" }
+    },
+    {
+      "id": "c2-u18-q085",
+      "stem": "A technician wants to turn on WPA3, but the list of encryption settings on an office's router ends at WPA2. Which of the following should the technician try FIRST?",
+      "choices": [
+        { "id": "a", "text": "Replace the router with a newer model" },
+        { "id": "b", "text": "Reset the router to its factory settings" },
+        { "id": "c", "text": "Change the name of the network (SSID)" },
+        { "id": "d", "text": "Update the router's firmware" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.3",
+        "title": "Firmware Update",
+        "quote": "",
+        "find": "security holes and support the latest"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1223" }
+    },
+    {
+      "id": "c2-u18-q086",
+      "stem": "A technician is going to update the firmware of a school office's router by hand. Which of the following files should the technician use?",
+      "choices": [
+        { "id": "a", "text": "The one for the router's exact model, from the maker's website" },
+        { "id": "b", "text": "The one for the maker's newest model, from the maker's website" },
+        { "id": "c", "text": "The one for the maker's newest model, from a file-sharing site" },
+        { "id": "d", "text": "The one for the router's exact model, from a file-sharing site" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.3",
+        "title": "Firmware Update",
+        "quote": "",
+        "find": "correct patch for your device make"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1228" }
+    },
+    {
+      "id": "c2-u18-q087",
+      "stem": "The exhibit shows a new technician's plan for updating a router's firmware. Which of the steps could ruin the update?",
+      "exhibit": { "type": "text", "text": "1 Look up the exact\n  model on the label\n2 Get the file from\n  the maker's website\n3 Start the update and\n  restart the router\n  if it seems slow\n4 Sign in and check\n  the version number" },
+      "choices": [
+        { "id": "a", "text": "Step 1" },
+        { "id": "b", "text": "Step 2" },
+        { "id": "c", "text": "Step 3" },
+        { "id": "d", "text": "Step 4" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.3",
+        "title": "Firmware Update",
+        "quote": "",
+        "find": "not interrupted during the update process"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1224" }
+    },
+    {
+      "id": "c2-u18-q088",
+      "stem": "Two dentists on one floor use the same model of router with its original settings, and their staffs keep trying to join each other's Wi-Fi. Which of the following would BEST end the mix-up?",
+      "choices": [
+        { "id": "a", "text": "A new SSID on each router" },
+        { "id": "b", "text": "A longer passphrase on each router" },
+        { "id": "c", "text": "A guest network on each router" },
+        { "id": "d", "text": "A firmware update on each router" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.10", "2.10.b"],
+      "units": ["18.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.4",
+        "title": "Home Router LAN and WLAN Configuration",
+        "quote": "",
+        "find": "change it to something that your"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1254" }
+    },
+    {
+      "id": "c2-u18-q089",
+      "stem": "A technician checks the Wi-Fi names (SSIDs) of four homes for anything that a stranger could learn from them. Which of the following names can stay as it is?",
+      "choices": [
+        { "id": "a", "text": "MillerFamily" },
+        { "id": "b", "text": "88CedarLane" },
+        { "id": "c", "text": "TP-LINK_4F2A" },
+        { "id": "d", "text": "PurpleKite" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.10", "2.10.b"],
+      "units": ["18.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.4",
+        "title": "Home Router LAN and WLAN Configuration",
+        "quote": "",
+        "find": "not use an SSID that reveals"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q31" }
+    },
+    {
+      "id": "c2-u18-q090",
+      "stem": "The owner of a bookstore turns off SSID broadcast and asks a technician whether the Wi-Fi still needs encryption. Which of the following is the BEST answer?",
+      "choices": [
+        { "id": "a", "text": "No, because hiding the name also encrypts the traffic" },
+        { "id": "b", "text": "No, because strangers cannot join a network they cannot see" },
+        { "id": "c", "text": "Yes, because Wi-Fi analyzers can still find the network" },
+        { "id": "d", "text": "Yes, because phones nearby will still show the network's name" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.10", "2.10.b"],
+      "units": ["18.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.4",
+        "title": "Home Router LAN and WLAN Configuration",
+        "quote": "",
+        "find": "the SSID can still be detected"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1258" }
+    },
+    {
+      "id": "c2-u18-q091",
+      "stem": "The exhibit shows the newest Wi-Fi security that each kind of device in an office can use. Which of the following router settings is the MOST secure one that lets every device join?",
+      "exhibit": { "type": "text", "text": "Laptops  WPA3\nPhones   WPA3\nPrinter  WPA2 (AES)\nTablets  WPA3" },
+      "choices": [
+        { "id": "a", "text": "WPA3 only" },
+        { "id": "b", "text": "WPA3 with support for WPA2 (AES)" },
+        { "id": "c", "text": "WPA3 with support for WPA2 (TKIP)" },
+        { "id": "d", "text": "WPA2 with TKIP+AES" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.10", "2.10.b"],
+      "units": ["18.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.4",
+        "title": "Home Router LAN and WLAN Configuration",
+        "quote": "",
+        "find": "If necessary, enable compatibility support for"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1253" }
+    },
+    {
+      "id": "c2-u18-q092",
+      "stem": "Neighbors' phones are using a home office's Internet connection, although nobody there has ever given out the Wi-Fi passphrase. Which of the following router settings is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "SSID broadcast is turned on" },
+        { "id": "b", "text": "Content filtering is turned on" },
+        { "id": "c", "text": "Port forwarding is turned on" },
+        { "id": "d", "text": "Guest access is turned on" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.10", "2.10.b"],
+      "units": ["18.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.4",
+        "title": "Home Router LAN and WLAN Configuration",
+        "quote": "",
+        "find": "clients to connect to the network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1262" }
+    },
+    {
+      "id": "c2-u18-q093",
+      "stem": "Strangers' phones keep joining a tailor shop's Wi-Fi, which has the settings shown. Which of the following changes would BEST keep them off?",
+      "exhibit": { "type": "text", "text": "Name        TailorDesk\nBroadcast   On\nSecurity    None\nGuests      Off" },
+      "choices": [
+        { "id": "a", "text": "Setting the security to Enhanced Open" },
+        { "id": "b", "text": "Setting the security to WPA3-Personal" },
+        { "id": "c", "text": "Setting the name to Private" },
+        { "id": "d", "text": "Setting guest access to On" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.10", "2.10.b"],
+      "units": ["18.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.4",
+        "title": "Home Router LAN and WLAN Configuration",
+        "quote": "",
+        "find": "Ideally, select WPA3. If necessary, enable"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B27" }
+    },
+    {
+      "id": "c2-u18-q094",
+      "stem": "A laptop on a shop's guest network can open websites but cannot print on the shop's network printer. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "The guest network has a weaker signal than the main one" },
+        { "id": "b", "text": "The laptop has no IP address on the network" },
+        { "id": "c", "text": "The shop's printer needs a port forwarding rule" },
+        { "id": "d", "text": "The guest network is kept apart from the shop's devices" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.10", "2.10.b"],
+      "units": ["18.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.4",
+        "title": "Home Router LAN and WLAN Configuration",
+        "quote": "",
+        "find": "guest network is usually isolated from"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 18.0 Harder Q90" }
+    },
+    {
+      "id": "c2-u18-q095",
+      "stem": "A clinic's router has a main network and a guest network. Which of the following devices belongs on the guest network?",
+      "choices": [
+        { "id": "a", "text": "A printer that the front desk uses" },
+        { "id": "b", "text": "A nurse's laptop that opens patient files" },
+        { "id": "c", "text": "A patient's phone that plays videos" },
+        { "id": "d", "text": "A check-in PC that saves names on the server" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.10", "2.10.b"],
+      "units": ["18.3.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.4",
+        "title": "Home Router LAN and WLAN Configuration",
+        "quote": "",
+        "find": "connect to the network and use"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 18.0 Q89" }
+    },
+    {
+      "id": "c2-u18-q096",
+      "stem": "A technician adds an IP filtering rule to a shop's router that blocks all outbound traffic from 192.168.1.30. Which of the following is the effect of the rule?",
+      "choices": [
+        { "id": "a", "text": "One website is blocked for every PC in the shop" },
+        { "id": "b", "text": "One PC in the shop can no longer open websites" },
+        { "id": "c", "text": "One kind of website is blocked for every PC in the shop" },
+        { "id": "d", "text": "One person on the Internet can no longer reach the router" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.5",
+        "title": "Home Router Firewall Configuration",
+        "quote": "",
+        "find": "or block traffic based on source"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1222" }
+    },
+    {
+      "id": "c2-u18-q097",
+      "stem": "A car dealer wants to block gambling sites on the Wi-Fi in its waiting room but has no time to look up the address of every such site. Which of the following router settings BEST fits this need?",
+      "choices": [
+        { "id": "a", "text": "IP filtering" },
+        { "id": "b", "text": "Guest access" },
+        { "id": "c", "text": "Port forwarding" },
+        { "id": "d", "text": "Content filtering" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.5",
+        "title": "Home Router Firewall Configuration",
+        "quote": "",
+        "find": "to host various categories of content"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1230" }
+    },
+    {
+      "id": "c2-u18-q098",
+      "stem": "Since a fireplace store's router was set up again, its staff cannot open any web page about fireplace pokers, although other pages on the same websites open. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "A keyword in the content filter" },
+        { "id": "b", "text": "An address in the IP filter" },
+        { "id": "c", "text": "A rule in the port forwarding list" },
+        { "id": "d", "text": "An entry in the DHCP reservation list" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.5",
+        "title": "Home Router Firewall Configuration",
+        "quote": "",
+        "find": "search terms using keywords and phrases"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1232" }
+    },
+    {
+      "id": "c2-u18-q099",
+      "stem": "A parent opens the parental control (content filtering) page of a home router. Which of the following can be set on that page?",
+      "choices": [
+        { "id": "a", "text": "The name that the Wi-Fi network shows" },
+        { "id": "b", "text": "The password that opens the router's settings" },
+        { "id": "c", "text": "The hours when the Internet is available" },
+        { "id": "d", "text": "The PC that receives requests from the Internet" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.5",
+        "title": "Home Router Firewall Configuration",
+        "quote": "",
+        "find": "restrict the times at which the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1231" }
+    },
+    {
+      "id": "c2-u18-q100",
+      "stem": "A shop's web server gets hundreds of sign-in attempts a day, all from one address on the Internet. Which of the following router settings would stop them and keep the site open to customers?",
+      "choices": [
+        { "id": "a", "text": "Guest access" },
+        { "id": "b", "text": "IP filtering" },
+        { "id": "c", "text": "Port forwarding" },
+        { "id": "d", "text": "Universal Plug and Play (UPnP)" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.5",
+        "title": "Home Router Firewall Configuration",
+        "quote": "",
+        "find": "or block traffic based on source"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A87" }
+    },
+    {
+      "id": "c2-u18-q101",
+      "stem": "The firewall on a family's router was on with its default settings, yet malware on a PC sent the family's files to a server in another country. Which of the following BEST explains why the files got out?",
+      "choices": [
+        { "id": "a", "text": "The firewall blocks only connections that start on the Internet" },
+        { "id": "b", "text": "The firewall blocks only connections that start in the home" },
+        { "id": "c", "text": "The firewall blocks only connections from the guest network" },
+        { "id": "d", "text": "The firewall blocks only connections to forwarded ports" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.10", "2.10.c"],
+      "units": ["18.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.5",
+        "title": "Home Router Firewall Configuration",
+        "quote": "",
+        "find": "outbound connections are allowed by default"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q28" }
+    },
+    {
+      "id": "c2-u18-q102",
+      "stem": "A shop wants its PCs to reach only two websites and nothing else on the Internet. Which of the following should a technician set up on the router?",
+      "choices": [
+        { "id": "a", "text": "A DHCP reservation" },
+        { "id": "b", "text": "Rules for outbound traffic" },
+        { "id": "c", "text": "A port forwarding rule" },
+        { "id": "d", "text": "Rules for inbound traffic" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.10", "2.10.c"],
+      "units": ["18.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.5",
+        "title": "Home Router Firewall Configuration",
+        "quote": "",
+        "find": "Outbound filtering determines the hosts and"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 18.0 Harder Q92" }
+    },
+    {
+      "id": "c2-u18-q103",
+      "stem": "A student runs a game server on a PC at home, and a sister in the kitchen can join the game, but friends at other houses cannot. Which of the following is MOST likely missing on the router?",
+      "choices": [
+        { "id": "a", "text": "A guest network" },
+        { "id": "b", "text": "A port forwarding rule" },
+        { "id": "c", "text": "A content filter" },
+        { "id": "d", "text": "A DHCP reservation" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.10", "2.10.c"],
+      "units": ["18.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.6",
+        "title": "Home Router Port Forwarding Configuration",
+        "quote": "",
+        "find": "make it accessible to the Internet"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1273" }
+    },
+    {
+      "id": "c2-u18-q104",
+      "stem": "A home router sends visitors from the Internet to a small web server on a PC in the house. Which address do the visitors' browsers connect to?",
+      "choices": [
+        { "id": "a", "text": "The private IP address of the PC" },
+        { "id": "b", "text": "The private IP address of the router" },
+        { "id": "c", "text": "The public IP address of the router" },
+        { "id": "d", "text": "The MAC address of the PC" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.10", "2.10.c"],
+      "units": ["18.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.6",
+        "title": "Home Router Port Forwarding Configuration",
+        "quote": "",
+        "find": "WAN interface and its public IP"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1267" }
+    },
+    {
+      "id": "c2-u18-q105",
+      "stem": "A forwarding rule for an office's web server stops working whenever the router gives the server a different IP address. Which of the following would BEST prevent this?",
+      "choices": [
+        { "id": "a", "text": "A DHCP reservation" },
+        { "id": "b", "text": "A second forwarding rule" },
+        { "id": "c", "text": "An IP filtering rule" },
+        { "id": "d", "text": "A screened subnet" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.10", "2.10.c"],
+      "units": ["18.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.6",
+        "title": "Home Router Port Forwarding Configuration",
+        "quote": "",
+        "find": "always assigns the same IP address"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1244" }
+    },
+    {
+      "id": "c2-u18-q106",
+      "stem": "An office moved its website to a hosting company, but its router still forwards TCP port 80 to the old web server. Which of the following is the danger of leaving the rule in place?",
+      "choices": [
+        { "id": "a", "text": "PCs in the office can no longer open websites" },
+        { "id": "b", "text": "The hosting company cannot use port 80 for the site" },
+        { "id": "c", "text": "The router stops blocking all of the other ports" },
+        { "id": "d", "text": "People on the Internet still have a way into the network" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.10", "2.10.c"],
+      "units": ["18.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.6",
+        "title": "Home Router Port Forwarding Configuration",
+        "quote": "",
+        "find": "should either be disabled or deleted"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1265" }
+    },
+    {
+      "id": "c2-u18-q107",
+      "stem": "Customers on the Internet must be able to open a web page on a server in a small shop. Which of the following lets them in with the LEAST risk to the rest of the shop's network?",
+      "choices": [
+        { "id": "a", "text": "Forwarding every TCP port to the server" },
+        { "id": "b", "text": "Forwarding only the web server's TCP port" },
+        { "id": "c", "text": "Turning off the router's firewall" },
+        { "id": "d", "text": "Turning on the router's guest access" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.10", "2.10.c"],
+      "units": ["18.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.6",
+        "title": "Home Router Port Forwarding Configuration",
+        "quote": "",
+        "find": "only to enable services that must"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1272" }
+    },
+    {
+      "id": "c2-u18-q108",
+      "stem": "A technician forwards a port on a clinic's router for a one-week test. Which of the following would BEST help to get the port closed again after the test?",
+      "choices": [
+        { "id": "a", "text": "Documenting the change in the network's records" },
+        { "id": "b", "text": "Restarting the router at the end of the week" },
+        { "id": "c", "text": "Choosing a port that no other device uses" },
+        { "id": "d", "text": "Updating the router's firmware before the test" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.10", "2.10.c"],
+      "units": ["18.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.6",
+        "title": "Home Router Port Forwarding Configuration",
+        "quote": "",
+        "find": "should be documented so they can"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 18.3 slide 19" }
+    },
+    {
+      "id": "c2-u18-q109",
+      "stem": "A request from the Internet for port 9090 reaches a router that has the two port forwarding rules shown. Where does the router send the request?",
+      "exhibit": { "type": "text", "text": "Rule 1\n Outside port 8080\n To 192.168.1.20\n Inside port 80\nRule 2\n Outside port 9090\n To 192.168.1.30\n Inside port 8181" },
+      "choices": [
+        { "id": "a", "text": "Port 8181 on 192.168.1.20" },
+        { "id": "b", "text": "Port 80 on 192.168.1.20" },
+        { "id": "c", "text": "Port 9090 on 192.168.1.30" },
+        { "id": "d", "text": "Port 8181 on 192.168.1.30" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.10", "2.10.c"],
+      "units": ["18.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.6",
+        "title": "Home Router Port Forwarding Configuration",
+        "quote": "",
+        "find": "also be sent to a different"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 18.3 slide 18" }
+    },
+    {
+      "id": "c2-u18-q110",
+      "stem": "A new Internet phone (VoIP) in a home office needs certain ports opened in the router's firewall, and the owner does not know how to write forwarding rules. Which of the following router settings would BEST help?",
+      "choices": [
+        { "id": "a", "text": "Guest access" },
+        { "id": "b", "text": "Content filtering" },
+        { "id": "c", "text": "Universal Plug and Play (UPnP)" },
+        { "id": "d", "text": "Dynamic Host Configuration Protocol (DHCP)" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.7",
+        "title": "Universal Plug-and-Play",
+        "quote": "",
+        "find": "configure the firewall automatically to open"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q40" }
+    },
+    {
+      "id": "c2-u18-q111",
+      "stem": "A law office has no game consoles or Internet phones, and a technician wants to remove known weak spots from its router. Which of the following should the technician turn off?",
+      "choices": [
+        { "id": "a", "text": "The HTTPS setting for the management page" },
+        { "id": "b", "text": "The default block on inbound traffic" },
+        { "id": "c", "text": "The automatic download of firmware updates" },
+        { "id": "d", "text": "The Universal Plug and Play (UPnP) service" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.7",
+        "title": "Universal Plug-and-Play",
+        "quote": "",
+        "find": "is best disabled if not required"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1241" }
+    },
+    {
+      "id": "c2-u18-q112",
+      "stem": "A pizza shop's router forwards a TCP port to its ordering server, and an attacker who took over the server went on to attack the office PCs. Which of the following would have BEST protected the PCs?",
+      "choices": [
+        { "id": "a", "text": "Giving the server a DHCP reservation" },
+        { "id": "b", "text": "Putting the server in a screened subnet" },
+        { "id": "c", "text": "Forwarding a different port to the server" },
+        { "id": "d", "text": "Turning off the router's SSID broadcast" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.8",
+        "title": "Screened Subnets",
+        "quote": "",
+        "find": "other LAN hosts can be attacked"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1246" }
+    },
+    {
+      "id": "c2-u18-q113",
+      "stem": "A furniture company moves its web server from the office LAN into a new screened subnet. Which of the following is true for the customers who shop on the site?",
+      "choices": [
+        { "id": "a", "text": "They can now reach the office PCs as well" },
+        { "id": "b", "text": "They can still open the site from the Internet" },
+        { "id": "c", "text": "They must join the company's VPN to see the site" },
+        { "id": "d", "text": "They must sign in with an office account" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.8",
+        "title": "Screened Subnets",
+        "quote": "",
+        "find": "When making a server accessible on"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1245" }
+    },
+    {
+      "id": "c2-u18-q114",
+      "stem": "An attacker has taken over the email server in a company's screened subnet. Which of the following firewall rules now matter MOST for keeping the attacker away from the office PCs?",
+      "choices": [
+        { "id": "a", "text": "Those between the screened subnet and the LAN" },
+        { "id": "b", "text": "Those between the Internet and the LAN" },
+        { "id": "c", "text": "Those between the Internet and the screened subnet" },
+        { "id": "d", "text": "Those between the guest network and the Internet" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.10", "2.10.a"],
+      "units": ["18.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.3.8",
+        "title": "Screened Subnets",
+        "quote": "",
+        "find": "between the LAN and the screened"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q38" }
+    },
+    {
+      "id": "c2-u18-q115",
+      "stem": "A warehouse owner sets aside money for perimeter security only. Which of the following can the owner buy with this money?",
+      "choices": [
+        { "id": "a", "text": "Biometric door locks" },
+        { "id": "b", "text": "Bollards" },
+        { "id": "c", "text": "Fences" },
+        { "id": "d", "text": "Lockable rack cabinets" },
+        { "id": "e", "text": "Security lighting" }
+      ],
+      "answer": ["b", "c", "e"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.1",
+        "title": "Physical Access Control",
+        "quote": "",
+        "find": "uses barricades, fences, lighting, and surveillance"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 741" }
+    },
+    {
+      "id": "c2-u18-q116",
+      "stem": "A toy store puts a row of bollards in front of its glass entrance. Which of the following is the row meant to stop?",
+      "choices": [
+        { "id": "a", "text": "A burglar who climbs in through a window" },
+        { "id": "b", "text": "A stranger who walks in behind an employee" },
+        { "id": "c", "text": "A thief who drives a van into the door" },
+        { "id": "d", "text": "A visitor who hides a knife in a coat" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.1",
+        "title": "Physical Access Control",
+        "quote": "",
+        "find": "used to prevent vehicles from getting"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q46" }
+    },
+    {
+      "id": "c2-u18-q117",
+      "stem": "Every employee of a lab opens the front door with a badge, but strangers still slip in behind them. Which of the following would BEST solve this problem?",
+      "choices": [
+        { "id": "a", "text": "A camera above the door" },
+        { "id": "b", "text": "A fingerprint scanner on the door" },
+        { "id": "c", "text": "An access control vestibule at the door" },
+        { "id": "d", "text": "A badge that is harder to copy" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.1",
+        "title": "Physical Access Control",
+        "quote": "",
+        "find": "This restricts access to one person"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 744" }
+    },
+    {
+      "id": "c2-u18-q118",
+      "stem": "An architect shows the owner of a data center four plans for the staff entrance. Which of the plans is an access control vestibule?",
+      "choices": [
+        { "id": "a", "text": "One door with a badge reader and a camera above it" },
+        { "id": "b", "text": "One door with a guard who checks each person's badge" },
+        { "id": "c", "text": "Two doors in a row with a small space between them" },
+        { "id": "d", "text": "Two doors side by side, one to enter and one to leave" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.1",
+        "title": "Physical Access Control",
+        "quote": "",
+        "find": "one gateway leads to an enclosed"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 745" }
+    },
+    {
+      "id": "c2-u18-q119",
+      "stem": "An insurance office replaces the guard at its entrance with a badge reader. Which of the following will the office lose?",
+      "choices": [
+        { "id": "a", "text": "A door that opens for an employee's smart card" },
+        { "id": "b", "text": "A door that stays locked for people with no badge" },
+        { "id": "c", "text": "A way for employees to get in without a metal key" },
+        { "id": "d", "text": "A way to notice that a visitor's story is false" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.1",
+        "title": "Physical Access Control",
+        "quote": "",
+        "find": "apply their own knowledge and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q48" }
+    },
+    {
+      "id": "c2-u18-q120",
+      "stem": "A warehouse needs a fence, and its guards must be able to notice anyone who tries to cut through it. Which of the following fits BEST?",
+      "choices": [
+        { "id": "a", "text": "A tall fence of solid boards" },
+        { "id": "b", "text": "A tall fence of steel mesh" },
+        { "id": "c", "text": "A tall fence of concrete panels" },
+        { "id": "d", "text": "A tall fence of sheet metal" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.1",
+        "title": "Physical Access Control",
+        "quote": "",
+        "find": "so that guards can see any"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 18.0 Harder Q111" }
+    },
+    {
+      "id": "c2-u18-q121",
+      "stem": "Which of the following would a magnetometer MOST likely miss?",
+      "choices": [
+        { "id": "a", "text": "A glass bottle" },
+        { "id": "b", "text": "A pair of scissors" },
+        { "id": "c", "text": "A pocketknife" },
+        { "id": "d", "text": "A wrench" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["18.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.1",
+        "title": "Physical Access Control",
+        "quote": "",
+        "find": "This type of metal detector is"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q45" }
+    },
+    {
+      "id": "c2-u18-q122",
+      "stem": "A concert hall has a guard, cameras, and bright lights at its entrance, but someone still got in with a hidden knife. Which of the following would BEST close this gap?",
+      "choices": [
+        { "id": "a", "text": "A badge reader" },
+        { "id": "b", "text": "A magnetometer" },
+        { "id": "c", "text": "A motion sensor" },
+        { "id": "d", "text": "A row of bollards" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["18.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.1",
+        "title": "Physical Access Control",
+        "quote": "",
+        "find": "identify concealed weapons or other items"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q47" }
+    },
+    {
+      "id": "c2-u18-q123",
+      "stem": "During flu season, a nursing home wants a door lock that nobody has to touch and that opens only for something a worker carries. Which of the following fits BEST?",
+      "choices": [
+        { "id": "a", "text": "A badge reader" },
+        { "id": "b", "text": "A facial recognition lock" },
+        { "id": "c", "text": "A fingerprint scanner" },
+        { "id": "d", "text": "A key-operated lock" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.3",
+        "title": "Lock Types",
+        "quote": "",
+        "find": "with a cryptographic contactless smart card"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 746" }
+    },
+    {
+      "id": "c2-u18-q124",
+      "stem": "The laptops at a car dealer have encrypted drives, long passwords, and fingerprint sign-in, but one disappears from the sales desk during lunch. Which of the following would have kept it there?",
+      "choices": [
+        { "id": "a", "text": "A Kensington cable lock" },
+        { "id": "b", "text": "A server chassis lock" },
+        { "id": "c", "text": "A smart card for sign-in" },
+        { "id": "d", "text": "An automatic screen lock" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.3",
+        "title": "Lock Types",
+        "quote": "",
+        "find": "secure a laptop or other device"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q44" }
+    },
+    {
+      "id": "c2-u18-q125",
+      "stem": "An office's servers, switches, and router share a supply room that the whole staff must be able to enter. Which of the following would BEST keep the staff away from this equipment?",
+      "choices": [
+        { "id": "a", "text": "A badge reader on the room's door" },
+        { "id": "b", "text": "A camera on the room's ceiling" },
+        { "id": "c", "text": "A Kensington lock on each device" },
+        { "id": "d", "text": "A lockable rack cabinet for all of it" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.3",
+        "title": "Lock Types",
+        "quote": "",
+        "find": "control access to servers, switches, and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 755" }
+    },
+    {
+      "id": "c2-u18-q126",
+      "stem": "A stranger watched an employee open a door and opened the same door that night, although nothing was taken from the employee. Which of the following locks does the door MOST likely have?",
+      "choices": [
+        { "id": "a", "text": "A lock with a badge reader" },
+        { "id": "b", "text": "A lock with a PIN keypad" },
+        { "id": "c", "text": "A lock with a metal key" },
+        { "id": "d", "text": "A lock with a palm print scanner" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.3",
+        "title": "Lock Types",
+        "quote": "",
+        "find": "operated by entering a PIN on"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 18.0 Q113" }
+    },
+    {
+      "id": "c2-u18-q127",
+      "stem": "A server stands in a room that many people use. Which of the following would keep them from opening its case and using its USB ports?",
+      "choices": [
+        { "id": "a", "text": "A proximity alarm with a tag" },
+        { "id": "b", "text": "A motion sensor with a light" },
+        { "id": "c", "text": "A chassis lock with a faceplate" },
+        { "id": "d", "text": "A Kensington lock with a cable" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.3",
+        "title": "Lock Types",
+        "quote": "",
+        "find": "prevent the covers of server equipment"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Review 18.0 slide 100" }
+    },
+    {
+      "id": "c2-u18-q128",
+      "stem": "A thief copied an employee's magnetic swipe card and opened an office with the copy. Which of the following would be the BEST replacement for the company's swipe cards?",
+      "choices": [
+        { "id": "a", "text": "Keypads with a shared PIN" },
+        { "id": "b", "text": "Contactless smart cards" },
+        { "id": "c", "text": "Metal keys for each door" },
+        { "id": "d", "text": "Swipe cards with photos" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["18.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.3",
+        "title": "Lock Types",
+        "quote": "",
+        "find": "These are much more difficult to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 747" }
+    },
+    {
+      "id": "c2-u18-q129",
+      "stem": "A gym installs badge readers on its office doors. Which of the following could an employee use to open one of the doors?",
+      "choices": [
+        { "id": "a", "text": "A contactless smart card" },
+        { "id": "b", "text": "A fingerprint" },
+        { "id": "c", "text": "A four-digit PIN" },
+        { "id": "d", "text": "A key fob" },
+        { "id": "e", "text": "A spoken password" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["18.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.3",
+        "title": "Lock Types",
+        "quote": "",
+        "find": "work with a hardware token rather"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 761" }
+    },
+    {
+      "id": "c2-u18-q130",
+      "stem": "At a computer chip factory, everyone wears gloves and a face mask, and loud machines run day and night. Which of the following door locks would work BEST there?",
+      "choices": [
+        { "id": "a", "text": "Facial recognition" },
+        { "id": "b", "text": "Fingerprint scanner" },
+        { "id": "c", "text": "Retina scanner" },
+        { "id": "d", "text": "Voice recognition" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["18.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.3",
+        "title": "Lock Types",
+        "quote": "",
+        "find": "into the eye to identify the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 753" }
+    },
+    {
+      "id": "c2-u18-q131",
+      "stem": "A research lab's new rule says that its sample room may be opened only with biometrics. Which of the following follow the rule?",
+      "choices": [
+        { "id": "a", "text": "A badge that shows the employee's photo" },
+        { "id": "b", "text": "A face that is compared with a stored picture" },
+        { "id": "c", "text": "A PIN that only one employee knows" },
+        { "id": "d", "text": "A scan of the blood vessels in an eye" },
+        { "id": "e", "text": "A spoken phrase that is checked against a voiceprint" }
+      ],
+      "answer": ["b", "d", "e"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["18.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.3",
+        "title": "Lock Types",
+        "quote": "",
+        "find": "use a biometric scanner so that"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 762" }
+    },
+    {
+      "id": "c2-u18-q132",
+      "stem": "An office wants each employee to open its doors with a mobile digital key. Which of the following must the door locks be able to use?",
+      "choices": [
+        { "id": "a", "text": "Bluetooth or NFC" },
+        { "id": "b", "text": "Voiceprints or face scans" },
+        { "id": "c", "text": "PINs or passwords" },
+        { "id": "d", "text": "Metal keys or swipe cards" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["18.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.3",
+        "title": "Lock Types",
+        "quote": "",
+        "find": "technology such as Bluetooth or NFC"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 18.0 Q114" }
+    },
+    {
+      "id": "c2-u18-q133",
+      "stem": "The biometric lock of a lab turns away an employee who has cataracts, although it works well for everyone else. Which of the following does the lock MOST likely check?",
+      "choices": [
+        { "id": "a", "text": "The voice" },
+        { "id": "b", "text": "The fingerprint" },
+        { "id": "c", "text": "The retina" },
+        { "id": "d", "text": "The palm" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["18.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.3",
+        "title": "Lock Types",
+        "quote": "",
+        "find": "produced by diseases such as cataracts"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 18.0 Harder Q120" }
+    },
+    {
+      "id": "c2-u18-q134",
+      "stem": "The workers of a car wash often have wet and dirty hands. Which of the following door locks is MOST likely to give them trouble?",
+      "choices": [
+        { "id": "a", "text": "A retina scanner" },
+        { "id": "b", "text": "A facial recognition camera" },
+        { "id": "c", "text": "A badge reader" },
+        { "id": "d", "text": "A fingerprint reader" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["18.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.3",
+        "title": "Lock Types",
+        "quote": "",
+        "find": "moisture or dirt can prevent readings"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 18.0 Q119" }
+    },
+    {
+      "id": "c2-u18-q135",
+      "stem": "A hospital worries that the fingerprint readers on its doors pass germs from one worker to the next. Why would palm print scanners be a better choice?",
+      "choices": [
+        { "id": "a", "text": "They ask for a PIN as well as the hand" },
+        { "id": "b", "text": "They store no information about the staff" },
+        { "id": "c", "text": "They read the hand with a camera" },
+        { "id": "d", "text": "They open the door for any clean hand" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["18.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.3",
+        "title": "Lock Types",
+        "quote": "",
+        "find": "contactless type of camera-based scanner"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 18.0 Harder Q119" }
+    },
+    {
+      "id": "c2-u18-q136",
+      "stem": "An office's facial recognition lock opens for every employee except one who started today. Which of the following was MOST likely forgotten?",
+      "choices": [
+        { "id": "a", "text": "Adding the new employee's picture to the system" },
+        { "id": "b", "text": "Recording the new employee's spoken command" },
+        { "id": "c", "text": "Telling the new employee the PIN of the lock" },
+        { "id": "d", "text": "Giving the new employee a key fob or a badge" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["18.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.3",
+        "title": "Lock Types",
+        "quote": "",
+        "find": "compared with stored templates that were"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 18.0 Q121" }
+    },
+    {
+      "id": "c2-u18-q137",
+      "stem": "A visitor overhears the command that opens a voice recognition lock and says it at the door, but the door stays locked. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "The lock also needs the badge of the speaker" },
+        { "id": "b", "text": "The lock also scans the face of the speaker" },
+        { "id": "c", "text": "The lock opens only once for each command" },
+        { "id": "d", "text": "The lock also checks who is speaking" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["18.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.3",
+        "title": "Lock Types",
+        "quote": "",
+        "find": "door and speaks the command, the"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 18.0 Q122" }
+    },
+    {
+      "id": "c2-u18-q138",
+      "stem": "A library wants to be warned as soon as someone opens its fire exit, but people walk past that door all day. Which of the following does the library need?",
+      "choices": [
+        { "id": "a", "text": "A circuit alarm on the door" },
+        { "id": "b", "text": "A duress alarm at the front desk" },
+        { "id": "c", "text": "A motion sensor alarm beside the door" },
+        { "id": "d", "text": "A proximity alarm with tags on the books" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.4",
+        "title": "Alarms and Surveillance",
+        "quote": "",
+        "find": "caused by a door or window"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q41" }
+    },
+    {
+      "id": "c2-u18-q139",
+      "stem": "At 2:00 AM, the passive infrared (PIR) motion sensor in a locked shoe store triggers the alarm. Which of the following MOST likely set it off?",
+      "choices": [
+        { "id": "a", "text": "A box that fell off a shelf" },
+        { "id": "b", "text": "A cat that crossed the floor" },
+        { "id": "c", "text": "A computer that was left on" },
+        { "id": "d", "text": "A phone that rang on the counter" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.4",
+        "title": "Alarms and Surveillance",
+        "quote": "",
+        "find": "infrared (PIR), which detects moving heat"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 752" }
+    },
+    {
+      "id": "c2-u18-q140",
+      "stem": "A motel is planning an alarm system and a set of cameras. Which of the following needs is a job for the alarm system?",
+      "choices": [
+        { "id": "a", "text": "A clerk wants to call for help in secret" },
+        { "id": "b", "text": "A guard wants to watch four hallways from one desk" },
+        { "id": "c", "text": "A manager wants to see who is at the back door" },
+        { "id": "d", "text": "The owner wants to spot the face of a known thief" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.4",
+        "title": "Alarms and Surveillance",
+        "quote": "",
+        "find": "triggered manually by staff if they"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q49" }
+    },
+    {
+      "id": "c2-u18-q141",
+      "stem": "At night, nobody watches the screens of a storage yard's video surveillance system. Which of the following can the system still do?",
+      "choices": [
+        { "id": "a", "text": "Find a knife that is hidden under a coat" },
+        { "id": "b", "text": "Open the gate when it reads a badge" },
+        { "id": "c", "text": "Stop a second person from following the first" },
+        { "id": "d", "text": "Send an alert when someone climbs the fence" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.4",
+        "title": "Alarms and Surveillance",
+        "quote": "",
+        "find": "alert staff to intrusion attempts"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 748" }
+    },
+    {
+      "id": "c2-u18-q142",
+      "stem": "A college puts radio frequency ID (RFID) tags on its equipment and tag readers at its exits. Which of the following would set off this alarm system?",
+      "choices": [
+        { "id": "a", "text": "A visitor walks through a dark room" },
+        { "id": "b", "text": "A window is opened after closing time" },
+        { "id": "c", "text": "A worker presses a hidden button" },
+        { "id": "d", "text": "A projector is carried out of the building" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.1", "2.1.a"],
+      "units": ["18.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.4",
+        "title": "Alarms and Surveillance",
+        "quote": "",
+        "find": "movement of tagged objects within an"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 18.0 Q42" }
+    },
+    {
+      "id": "c2-u18-q143",
+      "stem": "The cameras over an apartment building's parking lot show people only as dark shapes after sunset. Which of the following would BEST help the cameras show who is there?",
+      "choices": [
+        { "id": "a", "text": "Facial recognition software" },
+        { "id": "b", "text": "Security lighting" },
+        { "id": "c", "text": "Motion sensors near the cars" },
+        { "id": "d", "text": "Two more cameras" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["18.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.4",
+        "title": "Alarms and Surveillance",
+        "quote": "",
+        "find": "intrusion more difficult and surveillance"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 765" }
+    },
+    {
+      "id": "c2-u18-q144",
+      "stem": "A city replaces the few dim lamps in the tunnel under a train station with bright lights along its whole length. Which of the following will the new lights MOST likely do?",
+      "choices": [
+        { "id": "a", "text": "Give an attacker fewer places to hide" },
+        { "id": "b", "text": "Keep bicycles out of the tunnel" },
+        { "id": "c", "text": "Make people feel safer at night" },
+        { "id": "d", "text": "Scare off some thieves" },
+        { "id": "e", "text": "Stop strangers from following riders through a gate" }
+      ],
+      "answer": ["a", "c", "d"],
+      "objectives": ["2.1", "2.1.b"],
+      "units": ["18.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "18.4.4",
+        "title": "Alarms and Surveillance",
+        "quote": "",
+        "find": "helps to make people feel safe"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 766" }
+    }
+  ]
+}
