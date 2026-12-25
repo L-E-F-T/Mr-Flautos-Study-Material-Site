@@ -1137,6 +1137,7 @@ He has a deck for every lesson, a review deck, and two Blookets for every unit, 
 - Unit 17.0 (2026-12-24) took all 191 rows the workbook gives it: 100 are questions, 21 ask a fact that a question already asks, 16 have no reading, 46 are not on the objectives (30 of them the troubleshooting steps of Core 1's 5.1), and 8 belong to other units (all below).
 - Unit 18.0 (2026-12-24) took the 187 rows the workbook gives it and one that Unit 15.0 left to it: 114 are questions, 56 ask a fact that a question already asks, one has a key that the reading contradicts, 8 have no reading, 6 are not on the objectives, and 3 belong to other units (all below).
 - Unit 19.0 (2026-12-24) took all 279 rows the workbook gives it: 132 are questions, 100 ask a fact that a question already asks, 14 have a key that no section settles, 22 have no reading, 10 are not on the objectives, and one belongs to another unit (all below).
+- Unit 20.0 (2026-12-25) took all 164 rows the workbook gives it: 105 are questions, 46 ask a fact that a question already asks, 5 have a key that no section settles, 2 have no reading, and 6 are not on the objectives (all below).
 - For Units 13.0 and 14.0 together it sorted the Messer items tagged 1.4, 1.5, 1.7, 3.1, or 4.9 that are not performance-based, and the ones a script had placed in these units by their words: the reading of Unit 13.0 settles 15, the reading of Unit 14.0 settles 28, and 6 belong to Unit 15.0 (below).
 - For Units 11.0 and 12.0 together it sorted 88 Messer items: the ones tagged 1.1, 1.6, 1.10, 1.11, 4.1, 4.6, or 4.7 that are not performance-based, and 51 more that a script had placed by their words in Units 14.0, 19.0, and 20.0. The reading of Unit 11.0 settles 15, the reading of Unit 12.0 settles 7, 14 belong to later units (below), and one has no reading (B82). None of the 51 turns on a line of these two units. An eighth for Unit 12.0 came in while it was weighed: A17, which the book tags 2.2 (12.1.4; User Accounts is a line of 1.6). C4 is performance-based (match each filesystem to its use) and was counted as exam evidence only.
 
@@ -1147,7 +1148,6 @@ He has a deck for every lesson, a review deck, and two Blookets for every unit, 
 - **Unit 13.0:** XLS row 433 (13.3.2, 1.7.c), two PCs that cannot reach each other because they are on two subnets. It came up after Unit 13.0 was published, and no question asks it.
 - **Unit 14.0:** XLS row 2040 (14.1.3, 1.5.b), a `ping` by name that shows the address. It came up after Unit 14.0 was published, and no question asks it.
 - **Unit 15.0:** XLS row 2051 (15.2.2, 2.2.d), a new user's account in Active Directory. It came up after Unit 15.0 was published. With Unit 18.0's rows came XLS row 806 (15.1.9, 2.1.c), an authenticator app in place of text messages.
-- **Unit 20.0:** XLS rows 482 and 483 (20.3.2, 3.3), where the apps of an iPhone come from.
 - **Unit 21.0:** Messer A14, B75, and C73 (21.2.1, 4.6.d); A46, B83, and C57 (21.2.2, 4.6.b); B71 (21.2.3, 4.6.a); A65, B17, and C51 (21.2.4, 4.6.a). XLS rows 1783, 1785, 1786, 1787, 1790, and 1791 (21.2.2, 4.6.b; 1790 and 1791 are one fact turned around, and no section teaches 1785's reactivation prompt), 1774 (21.2.3, 4.6.a), and 1594 (21.2.5, 4.6.d). From Unit 17.0's rows: XLS rows 2003 and 2036 (21.1.1, 4.3.a), File History and why data is backed up. From Unit 19.0's rows: XLS row 2004 (21.1.1, 4.3.a), restoring a file over the one that is there.
 - **Unit 22.0:** Messer A70 and C85 (22.1.5, 4.1.b) and XLS rows 1595, 1600, and 1604 (22.1.5, 4.1.b).
 
@@ -1179,6 +1179,9 @@ He has a deck for every lesson, a review deck, and two Blookets for every unit, 
 - Unit 19.0 rows that no section answers: CertMaster 19.0 Q33 and XLS row 1556 (a wrong clock behind a certificate warning), CertMaster 19.0 Q40 and XLS row 1522 (what a real desktop alert looks like and is for), and XLS rows 1099 to 1101 (BIOS and UEFI passwords), 1301 (Do Not Track), 1305 (the cache against cookies), 1561 (the HOSTS file on Windows), 2000 to 2002 (active hours, one setting, and the troubleshooter of Windows Update), 2018 and 2020 to 2026 (the names of settings in Local Security Policy), and 2028 (a form that reads only a part of what is typed into it).
 - Unit 19.0 rows whose key the reading contradicts or leaves open: CertMaster 19.0 Q47 (counts updating and scanning as parts of remediation, and 19.4.8 prints ten steps), and XLS rows 1103 and 1104 (a screensaver lock for START+L, and a timeout lock counted as wrong), 1302 (a pop-up blocker for ads that are part of the page), 1319 (Secure DNS as what hides the lookups), 1518 to 1521, 1537, 1538, and 1544 (one kind of alert against another), 1539 (two of its choices fit 19.4.5), and 1628 (the wrong name for Microsoft's site).
 - Unit 19.0 rows not on the objectives: concurrent logins (CertMaster 19.0 Q6), a walled garden (CertMaster 19.0 Q11), a backdoor (CertMaster 19.0 Q37), and XLS rows 828 (an untrusted package on Linux), 949 and 955 (worms), 1090 (the name of Microsoft's site), 1274 (which browser shares Chrome's code), 1300 (the address of a settings page), and 1993 (geo-redundant storage).
+- Unit 20.0 rows that no section answers: CertMaster 20.0 Q18 (what the cache of an app holds) and XLS row 1147 (a screen lock that is too hard to remember).
+- Unit 20.0 rows whose key the reading contradicts or leaves open: XLS rows 1153 (anti-malware for what 20.3.2 gives to MDM), 1414 (a factory reset in the Settings app only), 1434 (the radio that AirDrop uses), 1438 (a low battery behind a weak signal), and 1493 (the data-limit message for slow apps and a drained battery).
+- Unit 20.0 rows not on the objectives: a firewall app for phones (CertMaster 20.0 Q5 and XLS row 1149), AirDrop (CertMaster 20.0 Q12 and XLS row 1428), Apple Business Manager and Managed Google Play (XLS row 1459), and why a real app asks for the location (XLS row 1488).
 
 ### Known problems in the reading
 
@@ -1451,6 +1454,38 @@ Unit 19.0 keyed nothing to these (what they say about real products and standard
 - 19.4.11 calls a full reinstall a "complete system restore", which is not System Restore, and does not tell a reimage from a reinstall. The objective's recovery console is the Windows Recovery Environment here, and a preinstallation environment is only named.
 - Quarantine means two things: a PC off the network (19.4.10) and a file that antivirus software has locked away (19.4.11).
 
+Unit 20.0 keyed nothing to these (what they say about real products is general knowledge and was not looked up, except where a section is named):
+
+- 20.1.1 ranks only some of the locks: a swipe checks nobody, a pattern is weak, a PIN is adequate, and a strong password is for high-risk use. 15.1.9 says that a photo can fool a face. No question asks for the strongest lock.
+- "Swipe" is a lock that checks nobody in 20.1.1, and a "swipe pattern" in 20.1.5 is the pattern lock.
+- 20.1.1 locks a phone for 30 seconds after the first wrong try, as an example. The erase after 10 tries is an option of iOS, and only a figure in 20.1.6 describes it. 19.1.7's lockout is a policy on an account.
+- 20.1.2 and 20.2.4 print two paths to Android's updates, and makers of phones use others. Only Settings > General > Software Update (iOS) is the same in both. The paths to a factory reset and to an iPhone's storage (20.2.1, 20.2.3) are out of date.
+- 20.1.2 says that mobile antivirus is hard to keep effective and then lists what it does well, and 20.3.3 says that it varies. An iPhone app cannot scan other apps. No question asks whether a phone needs one.
+- 20.1.2's firewall apps are on no line of 2.8, and the ones that need root break 20.3.1's rule.
+- 20.1.3 is titled Enterprise Mobility Management and never says what that is. MAM is in no section. 14.2.7 joins MDM with desktop management.
+- COPE and CYOD differ only in who picks the device (20.1.3), and the objective names only BYOD and corporate-owned devices.
+- 20.1.5 describes two-factor authentication, which 15.1.9 teaches as multifactor authentication.
+- 20.1.6 says that an iPhone does not protect contacts and messages. That was true of early versions only. It dates Android's file-based encryption to version 10; it is older. No question asks for a version, or for what is left out.
+- "Google Sync" (20.1.6) was retired, and OneDrive as a phone's own backup belongs to Windows phones, which 11.3.1 calls discontinued.
+- 20.1.7: GPS is weak indoors, not useless. The section never says that a lost phone has to be online to be locked or wiped, so no question asks what happens while it is offline.
+- An enterprise wipe is remote too (20.1.7), so a question with "remote wipe" among its choices says what must go and what must stay.
+- 20.2.1 uses soft reset for powering off and on and for the button combination, and 13.2.6 for the Restart of Windows. "Hard reset" is in no section.
+- 20.2.1 and 20.2.3 reboot first, and 20.2.4 force-stops a bad app first, so no question offers both as the first step. 20.2.3 checks the free space last and 20.2.4 first.
+- The 72 hours after a password change (20.2.1) is Google's rule, and not an iPhone's.
+- By the figure in 20.2.3, "on" keeps the screen of an iPhone from turning (rotation lock) and lets the screen of an Android phone turn (autorotate).
+- 20.2.4: Apple now lets users delete many of its own apps. Only Android clears the cache of one app, and Disable takes an app out of use, which fixes nothing.
+- Android's Safe Mode (20.2.1) turns off added apps. The one of Windows (14.4.2) starts with few drivers. No line of 3.2 names it.
+- 20.2.5 has a phone and an access point need the same 802.11 standard. Newer access points work with older phones unless they are set not to. It blames weak signals on a low battery.
+- 20.2.5 calls AirDrop an iOS feature with cellular as one of its radios. 14.2.9 has Bluetooth set up a direct Wi-Fi link. Neither it nor Nearby Share is on a line of 3.2.
+- 20.3.1: Android is rooted and iOS is jailbroken, and the objective has both on one line. MDM can detect it, and rooting can break the MDM software, so nothing says that it always does. Developer mode is no weakness by itself there, and is on the objective's list of concerns.
+- 20.3.2 says that iOS, unlike Android, has one store. The same lesson has company apps, developer tools, and jailbreaking as other ways in.
+- A spoofed app and a bootleg app have nearly one definition (20.3.2), and the objective's unauthorized or malicious application has none. A stem gives the similar name, the store, or the .APK file.
+- An official store lowers the risk of a bad app and does not end it (20.3.2).
+- The signs of malware on a phone (20.3.3) all have plain causes in 20.2, so a stem for 3.3 has a clue that only malware explains. The same signs on a PC are in 19.4, so a stem names the device.
+- 20.3.3 has one paragraph for limited and for no Internet, and gives the data-limit message as a feature, not a proof. It says what each sign means and never what to do first with an infected phone.
+- 20.3.3 mixes a leak from a phone with a breach at a website. The first calls for the quarantine of devices, the second for new passwords.
+- Profile, reset, root, swipe, and PIN each have a second meaning in another section, so a question spells them out.
+
 ### Disagreements between a source and the reading
 
 - Unit 11.0: Messer's key agrees with the reading on all 15 of its items. C54, C78, and C80 need one more fact in the stem before the reading settles them alone (C54 is unused).
@@ -1472,6 +1507,7 @@ Unit 19.0 keyed nothing to these (what they say about real products and standard
 - Unit 18.0: Messer's key agrees with the reading on all of its items. C19 offers decryption as a wrong choice for a stolen hash, which is right: a hash is guessed, not decrypted.
 - Unit 18.0: Items of his that rest on one of the problems above, so nothing uses them as they stand: Blooket Q4 and Harder Blooket Q4 (a scanner as the thing that finds drifted PCs), Harder Blooket Q11 (what a pretext is), Blooket Q16 and Harder Blooket Q16 (piggybacking), Blooket Q27 (why insiders are hard to detect), Blooket Q32 and Harder Blooket Q32 (cutting the power as a DoS), Blooket Q34 and Harder Blooket Q34 (what a botnet is and what gives it orders), slide 6 of his 18.1.5 deck (the old name of an on-path attack), Blooket Q42 and Harder Blooket Q42 (the two kinds of XSS), slide 44 of his review deck (EAP-TLS as two factors), Harder Blooket Q73 (Kerberos and access points), Blooket Q101, Blooket Q102, and Harder Blooket Q102 (the two meanings of DMZ), and Harder Blooket Q131 (cameras that record).
 - Unit 19.0: Messer's keys agree with the reading on the items of Unit 19.0 that it answers. Five it does not answer: A43 (Secure DNS against someone who reads the traffic), A79 (turning off notifications while some programs run), A88 (a firewall that keeps an out-of-date PC off the network), and B56 and C62 (a wrong clock behind certificate warnings).
+- Unit 20.0: Messer's keys agree with the reading on the items of Unit 20.0 that it answers. Five it does not answer: A68 (a wrong Wi-Fi password), B14 (a speed test for a slow app), B47 (a new OS version behind random restarts), B74 (cloud storage as the way that photos leaked), and C8 (an unknown Bluetooth device).
 
 ### Gaps
 
@@ -1540,6 +1576,10 @@ Unit 19.0 keyed nothing to these (what they say about real products and standard
 - Cards that Unit 19.0 shares, each with its section and its tag added: Windows Defender Firewall (Unit 12.0) and Application restrictions and exceptions (Unit 13.0) for 2.2.b; BitLocker (Unit 16.0) for 2.2.h; the Principle of least privilege and Guest user (Unit 15.0) for 2.7.e; Equipment locks (Unit 18.0) for 2.7.d; Proxy settings (Unit 13.0) for 2.11.f; and Safe Mode and System Restore (Unit 14.0) for 2.6.f, 2.6.c, and 2.6.i.
 - Published questions that also ask a line of Unit 19.0 carry its tag now: c2-u12-q063 and q064 and c2-u13-q087 and q088 (2.2.b), c2-u16-q015 to q017 (2.2.h, and q016 also 2.7.a), c2-u16-q031 (2.4.c), c2-u18-q065 (2.7.b), c2-u18-q124 (2.7.d), c2-u15-q005 to q007 and q014 (2.7.e), c2-u18-q004 (2.7.h, its only question), c2-u12-q092 (2.11.a), and c2-u18-q083 (2.11.e).
 - 2.2, 2.4, 2.6, 2.7, 2.11, and 3.4 are finished with Unit 19.0. Its Antivirus (anti-malware) card also serves 2.8.c: Unit 20.0 adds its section.
+- Unit 20.0 carded the terms of 2.8, 3.2, and 3.3, and Mobile device management (MDM) of 2.1.c: 43 cards, checked four ways like Unit 11.0's. No card for force stop, a factory reset, airplane mode, AirDrop, sideloading, or a custom ROM: no line names them, and no Messer item keys them.
+- Cards that Unit 20.0 shares, each with its section added: PIN, Fingerprint, and Facial recognition (Unit 15.0) and Timeout/screen lock (Unit 19.0) for 2.8.a; Antivirus (Unit 19.0) and Content filtering (Unit 18.0) for 2.8.c; Bring your own device (Unit 18.0) for 2.8.h; False alerts regarding antivirus protection (Unit 19.0) for 3.3.b; and Multifactor authentication, Authenticator application, and One-time password (Unit 15.0), which keep their tags. The backs of Fingerprint and Facial recognition speak only of signing in to Windows, and the guide has a later unit add its section and change nothing else.
+- Published questions that also ask a line of Unit 20.0 carry its tag now: c2-u11-q094 (2.8.b) and c2-u18-q008 (2.8.h).
+- 2.8, 3.2, and 3.3 are finished with Unit 20.0, and so is MDM (2.1.c). Of 2.1.c, DLP is still Unit 21.0's (21.2.1).
 
 ### Command line
 

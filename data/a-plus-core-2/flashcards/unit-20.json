@@ -1,0 +1,350 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-20", "title": "Unit 20.0 Supporting Mobile Software", "reviewed": false },
+  "flashcards": [
+    {
+      "id": "c2-u20-f001",
+      "term": "Mobile device management (MDM)",
+      "definition": "Software that puts a company's security rules on every enrolled phone and tablet, such as which apps it may run.",
+      "objectives": ["2.1", "2.1.c", "2.8", "2.8.h"],
+      "units": ["20.1.4"],
+      "reference": { "source": "certmaster", "section": "20.1.4", "title": "Mobile Device Management" }
+    },
+    {
+      "id": "c2-u20-f002",
+      "term": "Device encryption (mobile)",
+      "definition": "Scrambling what is stored on a phone, so a thief cannot read it. Setting a passcode or another secure lock strengthens it.",
+      "objectives": ["2.8", "2.8.a"],
+      "units": ["20.1.6"],
+      "reference": { "source": "certmaster", "section": "20.1.6", "title": "Mobile Data Security" }
+    },
+    {
+      "id": "c2-u20-f003",
+      "term": "Pattern (screen lock)",
+      "definition": "Opening a phone by joining dots in a secret shape. It is weak: people can watch you, or see the smudge you leave.",
+      "objectives": ["2.8", "2.8.a"],
+      "units": ["20.1.1"],
+      "reference": { "source": "certmaster", "section": "20.1.1", "title": "Screen Locks" }
+    },
+    {
+      "id": "c2-u20-f004",
+      "term": "Swipe (screen lock)",
+      "definition": "Opening a phone by sliding a finger across it. It protects nothing, because it never checks who you are.",
+      "objectives": ["2.8", "2.8.a"],
+      "units": ["20.1.1"],
+      "reference": { "source": "certmaster", "section": "20.1.1", "title": "Screen Locks" }
+    },
+    {
+      "id": "c2-u20-f005",
+      "term": "Configuration profiles (profile security requirements)",
+      "definition": "Groups of settings that MDM sends to phones: Wi-Fi, VPN, password and encryption rules, and which apps are allowed.",
+      "objectives": ["2.8", "2.8.a", "2.8.h"],
+      "units": ["20.1.4", "20.1.3"],
+      "reference": { "source": "certmaster", "section": "20.1.4", "title": "Mobile Device Management" }
+    },
+    {
+      "id": "c2-u20-f006",
+      "term": "Patch management",
+      "definition": "Keeping the software of every device current with its maker's fixes, so that known security holes are closed.",
+      "objectives": ["2.8", "2.8.b"],
+      "units": ["20.1.2"],
+      "reference": { "source": "certmaster", "section": "20.1.2", "title": "Mobile Security Software" }
+    },
+    {
+      "id": "c2-u20-f007",
+      "term": "OS updates (mobile)",
+      "definition": "New versions and fixes for iOS or Android itself, not for a phone's programs. They close security holes.",
+      "objectives": ["2.8", "2.8.b"],
+      "units": ["20.1.2"],
+      "reference": { "source": "certmaster", "section": "20.1.2", "title": "Mobile Security Software" }
+    },
+    {
+      "id": "c2-u20-f008",
+      "term": "Application updates (mobile)",
+      "definition": "Newer versions of the programs on a phone, which fix bugs and close security holes.",
+      "objectives": ["2.8", "2.8.b"],
+      "units": ["20.1.2"],
+      "reference": { "source": "certmaster", "section": "20.1.2", "title": "Mobile Security Software" }
+    },
+    {
+      "id": "c2-u20-f009",
+      "term": "Endpoint security software (mobile)",
+      "definition": "Programs that protect a phone: antivirus and anti-malware, plus content filtering, which blocks known phishing sites.",
+      "objectives": ["2.8", "2.8.c"],
+      "units": ["20.1.2"],
+      "reference": { "source": "certmaster", "section": "20.1.2", "title": "Mobile Security Software" }
+    },
+    {
+      "id": "c2-u20-f010",
+      "term": "Locator applications (find-my-phone)",
+      "definition": "Software that shows a lost device on a map. It can also lock it, make it ring, or put a message on its screen.",
+      "objectives": ["2.8", "2.8.d"],
+      "units": ["20.1.7"],
+      "reference": { "source": "certmaster", "section": "20.1.7", "title": "Locator Apps and Remote Wipe" }
+    },
+    {
+      "id": "c2-u20-f011",
+      "term": "Remote wipes (device wipe)",
+      "definition": "Erasing everything on a lost phone over the Internet, as a factory reset does, so nobody can read its data.",
+      "objectives": ["2.8", "2.8.e"],
+      "units": ["20.1.7"],
+      "reference": { "source": "certmaster", "section": "20.1.7", "title": "Locator Apps and Remote Wipe" }
+    },
+    {
+      "id": "c2-u20-f012",
+      "term": "Enterprise wipe",
+      "definition": "Removing only the company's accounts and files from an employee's phone, and leaving personal things as they are.",
+      "objectives": ["2.8", "2.8.e"],
+      "units": ["20.1.7"],
+      "reference": { "source": "certmaster", "section": "20.1.7", "title": "Locator Apps and Remote Wipe" }
+    },
+    {
+      "id": "c2-u20-f013",
+      "term": "Remote backup applications",
+      "definition": "Cloud services, such as iCloud, that automatically copy a phone's data and settings, ready to put on a new phone.",
+      "objectives": ["2.8", "2.8.f"],
+      "units": ["20.1.6"],
+      "reference": { "source": "certmaster", "section": "20.1.6", "title": "Mobile Data Security" }
+    },
+    {
+      "id": "c2-u20-f014",
+      "term": "Failed log-in attempts restrictions (mobile)",
+      "definition": "The phone setting that makes you wait longer after each wrong PIN, so a thief cannot keep guessing.",
+      "objectives": ["2.8", "2.8.g"],
+      "units": ["20.1.1"],
+      "reference": { "source": "certmaster", "section": "20.1.1", "title": "Screen Locks" }
+    },
+    {
+      "id": "c2-u20-f015",
+      "term": "Corporate-owned devices",
+      "definition": "Phones and tablets that the company buys and controls, whether or not employees may use them for personal things too.",
+      "objectives": ["2.8", "2.8.h"],
+      "units": ["20.1.3"],
+      "reference": { "source": "certmaster", "section": "20.1.3", "title": "Enterprise Mobility Management" }
+    },
+    {
+      "id": "c2-u20-f016",
+      "term": "Corporate Owned, Business Only (COBO)",
+      "definition": "The company buys the phone, and nobody may use it for personal things.",
+      "objectives": ["2.8", "2.8.h"],
+      "units": ["20.1.3"],
+      "reference": { "source": "certmaster", "section": "20.1.3", "title": "Enterprise Mobility Management" }
+    },
+    {
+      "id": "c2-u20-f017",
+      "term": "Corporate Owned, Personally Enabled (COPE)",
+      "definition": "The company picks and buys the phone, and lets you use it for private email and social media too.",
+      "objectives": ["2.8", "2.8.h"],
+      "units": ["20.1.3"],
+      "reference": { "source": "certmaster", "section": "20.1.3", "title": "Enterprise Mobility Management" }
+    },
+    {
+      "id": "c2-u20-f018",
+      "term": "Choose Your Own Device (CYOD)",
+      "definition": "You pick your work phone from a list of models that the company has approved.",
+      "objectives": ["2.8", "2.8.h"],
+      "units": ["20.1.3"],
+      "reference": { "source": "certmaster", "section": "20.1.3", "title": "Enterprise Mobility Management" }
+    },
+    {
+      "id": "c2-u20-f019",
+      "term": "Application fails to launch (fails to close/crashes)",
+      "definition": "A program on a phone will not open, or it freezes or quits. Force stop it, clear its cache (Android), restart the phone, then update or reinstall it.",
+      "objectives": ["3.2", "3.2.a", "3.2.b"],
+      "units": ["20.2.4"],
+      "reference": { "source": "certmaster", "section": "20.2.4", "title": "Troubleshoot App Issues" }
+    },
+    {
+      "id": "c2-u20-f020",
+      "term": "Application fails to update (mobile)",
+      "definition": "The store cannot put a program's newer version on a phone. Check the phone's OS version, its free storage, and the Internet connection.",
+      "objectives": ["3.2", "3.2.c"],
+      "units": ["20.2.4"],
+      "reference": { "source": "certmaster", "section": "20.2.4", "title": "Troubleshoot App Issues" }
+    },
+    {
+      "id": "c2-u20-f021",
+      "term": "Application fails to install (mobile)",
+      "definition": "A new program will not go on a phone. Check the Internet connection, free storage, OS version, and the account's payment method.",
+      "objectives": ["3.2", "3.2.d"],
+      "units": ["20.2.4"],
+      "reference": { "source": "certmaster", "section": "20.2.4", "title": "Troubleshoot App Issues" }
+    },
+    {
+      "id": "c2-u20-f022",
+      "term": "Slow to respond (mobile)",
+      "definition": "A phone that lags when you tap it: too many open programs, little free storage, heat, or a low battery.",
+      "objectives": ["3.2", "3.2.e"],
+      "units": ["20.2.3"],
+      "reference": { "source": "certmaster", "section": "20.2.3", "title": "Troubleshoot Device and OS Issues" }
+    },
+    {
+      "id": "c2-u20-f023",
+      "term": "Reboot (power cycle, soft reset)",
+      "definition": "Turning a phone off and on. It clears the memory, keeps your data, and is one of the first fixes to try for a slow or frozen phone.",
+      "objectives": ["3.2", "3.2.a", "3.2.b", "3.2.c", "3.2.d", "3.2.e", "3.2.f"],
+      "units": ["20.2.1", "20.2.3", "20.2.4"],
+      "reference": { "source": "certmaster", "section": "20.2.1", "title": "Mobile Device Troubleshooting Tools" }
+    },
+    {
+      "id": "c2-u20-f024",
+      "term": "OS fails to update (mobile)",
+      "definition": "A phone cannot move to its new version of iOS or Android. Check that it is still supported and has power, Wi-Fi, and free storage.",
+      "objectives": ["3.2", "3.2.f"],
+      "units": ["20.2.3"],
+      "reference": { "source": "certmaster", "section": "20.2.3", "title": "Troubleshoot Device and OS Issues" }
+    },
+    {
+      "id": "c2-u20-f025",
+      "term": "Battery life issues",
+      "definition": "A phone runs out of power too soon. Stop apps that work in the background, dim the screen, and limit location services.",
+      "objectives": ["3.2", "3.2.g"],
+      "units": ["20.2.1"],
+      "reference": { "source": "certmaster", "section": "20.2.1", "title": "Mobile Device Troubleshooting Tools" }
+    },
+    {
+      "id": "c2-u20-f026",
+      "term": "Random reboots (mobile)",
+      "definition": "A phone turns off and on by itself. Check for a weak battery or faulty hardware, heat, or one bad app.",
+      "objectives": ["3.2", "3.2.h"],
+      "units": ["20.2.3"],
+      "reference": { "source": "certmaster", "section": "20.2.3", "title": "Troubleshoot Device and OS Issues" }
+    },
+    {
+      "id": "c2-u20-f027",
+      "term": "Bluetooth (connectivity issue)",
+      "definition": "A phone cannot reach its wireless headset. Turn off airplane mode, move closer, or forget the headset and pair it again.",
+      "objectives": ["3.2", "3.2.i"],
+      "units": ["20.2.5"],
+      "reference": { "source": "certmaster", "section": "20.2.5", "title": "Troubleshoot Connectivity Issues" }
+    },
+    {
+      "id": "c2-u20-f028",
+      "term": "Wi-Fi (connectivity issue)",
+      "definition": "A phone cannot join a wireless network. Check airplane mode, move closer, or see whether the access point uses a band the phone lacks.",
+      "objectives": ["3.2", "3.2.i"],
+      "units": ["20.2.5"],
+      "reference": { "source": "certmaster", "section": "20.2.5", "title": "Troubleshoot Connectivity Issues" }
+    },
+    {
+      "id": "c2-u20-f029",
+      "term": "Near-field communication (NFC) (connectivity issue)",
+      "definition": "Tapping a phone to pay does not work. Unlock it, check that airplane mode is off, and hold it closer to the reader for longer.",
+      "objectives": ["3.2", "3.2.i"],
+      "units": ["20.2.5"],
+      "reference": { "source": "certmaster", "section": "20.2.5", "title": "Troubleshoot Connectivity Issues" }
+    },
+    {
+      "id": "c2-u20-f030",
+      "term": "Screen does not autorotate",
+      "definition": "You turn a phone sideways, and the picture does not follow. Look for a lock setting, a finger on the glass, or an app made for one position.",
+      "objectives": ["3.2", "3.2.j"],
+      "units": ["20.2.3"],
+      "reference": { "source": "certmaster", "section": "20.2.3", "title": "Troubleshoot Device and OS Issues" }
+    },
+    {
+      "id": "c2-u20-f031",
+      "term": "Application source/unofficial application stores",
+      "definition": "Where a phone's programs come from. Google Play and Apple's own shop are the safest, and other places may hand out malware or pirated copies.",
+      "objectives": ["3.3", "3.3.a"],
+      "units": ["20.3.2"],
+      "reference": { "source": "certmaster", "section": "20.3.2", "title": "Mobile App Source Security Concerns" }
+    },
+    {
+      "id": "c2-u20-f032",
+      "term": "Developer mode",
+      "definition": "A phone setting for people who write software. Leave it off otherwise: it can let in programs that nobody approved.",
+      "objectives": ["3.3", "3.3.a"],
+      "units": ["20.3.1"],
+      "reference": { "source": "certmaster", "section": "20.3.1", "title": "Root Access Security Concerns" }
+    },
+    {
+      "id": "c2-u20-f033",
+      "term": "Root access (Android)",
+      "definition": "Getting full administrator control of a non-Apple phone. It can turn off built-in protection, so MDM may block the phone.",
+      "objectives": ["3.3", "3.3.a"],
+      "units": ["20.3.1"],
+      "reference": { "source": "certmaster", "section": "20.3.1", "title": "Root Access Security Concerns" }
+    },
+    {
+      "id": "c2-u20-f034",
+      "term": "Jailbreak (iOS)",
+      "definition": "Removing Apple's limits on an iPhone, so it can run apps from outside the App Store. It leaves the phone less safe.",
+      "objectives": ["3.3", "3.3.a"],
+      "units": ["20.3.1"],
+      "reference": { "source": "certmaster", "section": "20.3.1", "title": "Root Access Security Concerns" }
+    },
+    {
+      "id": "c2-u20-f035",
+      "term": "Unauthorized/malicious application",
+      "definition": "A program on a work phone that the company never approved, or that does harm, such as sending files out in secret.",
+      "objectives": ["3.3", "3.3.a"],
+      "units": ["20.3.2", "20.3.3"],
+      "reference": { "source": "certmaster", "section": "20.3.2", "title": "Mobile App Source Security Concerns" }
+    },
+    {
+      "id": "c2-u20-f036",
+      "term": "Application spoofing (app spoofing)",
+      "definition": "Making a harmful program look like a popular one, with a similar name and fake reviews, so people install it.",
+      "objectives": ["3.3", "3.3.a"],
+      "units": ["20.3.2"],
+      "reference": { "source": "certmaster", "section": "20.3.2", "title": "Mobile App Source Security Concerns" }
+    },
+    {
+      "id": "c2-u20-f037",
+      "term": "High network traffic (mobile malware symptom)",
+      "definition": "A sign of infection: a phone sends far more data than its owner uses, such as stolen files or part of a DDoS attack.",
+      "objectives": ["3.3", "3.3.b"],
+      "units": ["20.3.3"],
+      "reference": { "source": "certmaster", "section": "20.3.3", "title": "Mobile Security Symptoms" }
+    },
+    {
+      "id": "c2-u20-f038",
+      "term": "Degraded response time (mobile malware symptom)",
+      "definition": "A sign of infection: a phone turns slow and its battery drains, because hidden work such as cryptomining never stops.",
+      "objectives": ["3.3", "3.3.b"],
+      "units": ["20.3.3"],
+      "reference": { "source": "certmaster", "section": "20.3.3", "title": "Mobile Security Symptoms" }
+    },
+    {
+      "id": "c2-u20-f039",
+      "term": "Data-usage limit notification",
+      "definition": "A message that a phone has used up its set amount of mobile Internet. If that surprises you, see which app used the most.",
+      "objectives": ["3.3", "3.3.b"],
+      "units": ["20.3.3"],
+      "reference": { "source": "certmaster", "section": "20.3.3", "title": "Mobile Security Symptoms" }
+    },
+    {
+      "id": "c2-u20-f040",
+      "term": "Limited internet connectivity (no internet connectivity)",
+      "definition": "A sign of infection: a phone's websites load slowly, not at all, or as fakes, because malware changed its DNS settings.",
+      "objectives": ["3.3", "3.3.b"],
+      "units": ["20.3.3"],
+      "reference": { "source": "certmaster", "section": "20.3.3", "title": "Mobile Security Symptoms" }
+    },
+    {
+      "id": "c2-u20-f041",
+      "term": "High number of ads (mobile malware symptom)",
+      "definition": "A sign of infection: marketing keeps filling a phone's screen, will not close, or knows too much about you.",
+      "objectives": ["3.3", "3.3.b"],
+      "units": ["20.3.3"],
+      "reference": { "source": "certmaster", "section": "20.3.3", "title": "Mobile Security Symptoms" }
+    },
+    {
+      "id": "c2-u20-f042",
+      "term": "Unexpected application behavior",
+      "definition": "A sign of malware: a phone's game asks to read your contacts, or a program turns on the camera by itself.",
+      "objectives": ["3.3", "3.3.b"],
+      "units": ["20.3.3"],
+      "reference": { "source": "certmaster", "section": "20.3.3", "title": "Mobile Security Symptoms" }
+    },
+    {
+      "id": "c2-u20-f043",
+      "term": "Leaked personal files/data",
+      "definition": "A sign that a phone or an account was broken into: private photos or documents turn up for sale or on a website.",
+      "objectives": ["3.3", "3.3.b"],
+      "units": ["20.3.3"],
+      "reference": { "source": "certmaster", "section": "20.3.3", "title": "Mobile Security Symptoms" }
+    }
+  ]
+}
