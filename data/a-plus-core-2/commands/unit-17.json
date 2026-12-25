@@ -227,9 +227,9 @@
       "system": "linux",
       "task": "At a comic book publisher, a directory anywhere in /srv/art on a Linux server gets DONE in its name once its comic is finished. Which command takes the list of sizes that du prints for /srv/art and, in one step, shows only the lines with DONE in capitals?",
       "accept": [
-        { "lines": ["du /srv/art | grep DONE"] }
+        { "lines": ["du /srv/art | grep DONE", "du /srv/art | grep \"DONE\""] }
       ],
-      "alsoWorks": ["du -h /srv/art | grep DONE", "du -k /srv/art | grep DONE", "du -m /srv/art | grep DONE", "du -a /srv/art | grep DONE", "du -ah /srv/art | grep DONE", "du -c /srv/art | grep DONE", "du /srv/art/* | grep DONE", "du /srv/art | grep -e DONE", "du /srv/art | grep -F DONE", "du /srv/art | grep -E DONE", "du /srv/art | grep --color DONE", "du /srv/art | fgrep DONE", "du /srv/art | egrep DONE", "du /srv/art | grep DONE | sort -n", "du /srv/art | grep DONE | more", "du /srv/art | grep DONE | less"],
+      "alsoWorks": ["du -h /srv/art | grep DONE", "du -k /srv/art | grep DONE", "du -m /srv/art | grep DONE", "du -a /srv/art | grep DONE", "du -ah /srv/art | grep DONE", "du -c /srv/art | grep DONE", "du /srv/art/* | grep DONE", "du /srv/art | grep -e DONE", "du /srv/art | grep -F DONE", "du /srv/art | grep -E DONE", "du /srv/art | grep --color DONE", "du /srv/art | fgrep DONE", "du /srv/art | egrep DONE", "du /srv/art | grep DONE | sort -n", "du /srv/art | grep DONE | more", "du /srv/art | grep DONE | less", "du /srv/art | grep 'DONE'", "du /srv/art|grep DONE", "du /srv/art|grep \"DONE\"", "du -h /srv/art | grep \"DONE\"", "du -k /srv/art | grep \"DONE\"", "du -m /srv/art | grep \"DONE\"", "du -a /srv/art | grep \"DONE\"", "du -ah /srv/art | grep \"DONE\"", "du -c /srv/art | grep \"DONE\"", "du /srv/art/* | grep \"DONE\"", "du /srv/art | grep -e \"DONE\"", "du /srv/art | grep -F \"DONE\"", "du /srv/art | grep -E \"DONE\"", "du /srv/art | grep --color \"DONE\"", "du /srv/art | fgrep \"DONE\"", "du /srv/art | egrep \"DONE\"", "du /srv/art | grep \"DONE\" | sort -n", "du /srv/art | grep \"DONE\" | more", "du /srv/art | grep \"DONE\" | less"],
       "versions": [
         {
           "id": "c2-u17-v009",
@@ -254,9 +254,9 @@
       "system": "linux",
       "task": "Three programs on a water plant's Linux server write to pump.log in the current directory, and each has its own style. Which command shows every line with the word leak, no matter which of its letters are capitals, just as the line stands in the log?",
       "accept": [
-        { "lines": ["grep -i leak pump.log", "cat pump.log | grep -i leak"] }
+        { "lines": ["grep -i leak pump.log", "cat pump.log | grep -i leak", "cat pump.log | grep -i \"leak\""] }
       ],
-      "alsoWorks": ["grep -i -e leak pump.log", "grep -iw leak pump.log", "grep -Ei leak pump.log", "grep -Fi leak pump.log", "grep -ih leak pump.log", "grep --color -i leak pump.log", "grep -i leak pump.log | more", "grep -i leak pump.log | less"],
+      "alsoWorks": ["grep -i -e leak pump.log", "grep -iw leak pump.log", "grep -Ei leak pump.log", "grep -Fi leak pump.log", "grep -ih leak pump.log", "grep --color -i leak pump.log", "grep -i leak pump.log | more", "grep -i leak pump.log | less", "cat pump.log | grep -i 'leak'", "cat pump.log|grep -i leak", "cat pump.log|grep -i \"leak\"", "grep -i \"leak\" pump.log | more", "grep -i \"leak\" pump.log | less"],
       "versions": [
         {
           "id": "c2-u17-v010",
@@ -900,6 +900,33 @@
         "title": "Network Management Commands",
         "quote": "",
         "find": "display each hop along the route"
+      }
+    },
+    {
+      "id": "c2-u17-c019",
+      "typedFormOf": ["c2-u17-q035"],
+      "system": "linux",
+      "task": "On a blood bank's Linux server, only the root account may read /etc/shadow, the file of password settings. Which command lets an administrator borrow that account's rights, without its password, and print the whole file in the terminal at once, exactly as it is?",
+      "accept": [
+        { "lines": ["sudo cat /etc/shadow"], "sections": ["17.1.3"] }
+      ],
+      "alsoWorks": ["sudo cat -u /etc/shadow", "sudo cat /etc/shadow | more", "sudo cat /etc/shadow | less", "cd /etc; sudo cat shadow", "cd /etc && sudo cat shadow", "sudo su -c \"cat /etc/shadow\"", "sudo su - -c \"cat /etc/shadow\"", "sudo grep \"\" /etc/shadow", "sudo grep ^ /etc/shadow", "sudo grep . /etc/shadow", "sudo grep : /etc/shadow", "sudo cp /etc/shadow /dev/stdout", "sudo curl file:///etc/shadow"],
+      "versions": [
+        {
+          "id": "c2-u17-v019",
+          "outputs": [
+            { "text": "[sudo] password for kim:\nroot:!:20410:0:99999:7:::\nbin:*:20410:0:99999:7:::\nkim:$y$j9T$Rk3vT8mQz1LxW\n  b5NcY7dHs$4GpV9eJuK2rXa\n  Z6tMfB8wQnL3yHc5DsR7kPv\n  1UgE9oT:20780:0:90:7:::" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.c"],
+      "units": ["17.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.8",
+        "title": "User Account Management",
+        "quote": "",
+        "find": "commands with superuser privileges"
       }
     }
   ]
