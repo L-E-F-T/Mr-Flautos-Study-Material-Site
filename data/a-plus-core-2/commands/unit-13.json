@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/command-pack.schema.json",
-  "pack": { "id": "unit-13", "title": "Unit 13.0 Managing Windows", "reviewed": false, "lastCommand": 19, "lastVersion": 19 },
+  "pack": { "id": "unit-13", "title": "Unit 13.0 Managing Windows", "reviewed": false, "lastCommand": 20, "lastVersion": 20 },
   "commands": [
     {
       "id": "c2-u13-c001",
@@ -31,6 +31,7 @@
     },
     {
       "id": "c2-u13-c002",
+      "help": false,
       "typedFormOf": ["c2-u13-q037"],
       "system": "windows",
       "task": "A town clerk needs to see which council meetings have minutes in E:\\Minutes, a folder on a USB drive. With a Windows PC's prompt still on drive C:, which command shows what the folder holds, in the usual order and with the usual details?",
@@ -112,6 +113,7 @@
     },
     {
       "id": "c2-u13-c005",
+      "help": false,
       "typedFormOf": ["c2-u13-q041"],
       "system": "windows",
       "task": "A radio station backs up its ads with a script that works only when it is started from inside the folder C:\\Radio\\Ads. At the C:\\> prompt of the station's Windows PC, which command goes into that folder, so that the script can be started next?",
@@ -138,6 +140,7 @@
     },
     {
       "id": "c2-u13-c006",
+      "help": false,
       "typedFormOf": ["c2-u13-q044"],
       "system": "windows",
       "task": "The prompt of a print shop's Windows PC is already many folders deep, and a technician does not want to type that long path again. Which command goes into Posters, a folder inside the current one?",
@@ -321,6 +324,7 @@
     },
     {
       "id": "c2-u13-c014",
+      "help": false,
       "typedFormOf": ["c2-u13-q062"],
       "system": "windows",
       "task": "A nurse finds a Windows PC on a hospital ward with someone still signed in and only a command prompt on the screen. Which command will show the name of the signed-in account, with its domain, and nothing else?",
@@ -373,6 +377,7 @@
     },
     {
       "id": "c2-u13-c016",
+      "help": false,
       "typedFormOf": ["c2-u13-q066"],
       "system": "windows",
       "task": "After a crash, Settings will not open on a swimming pool's Windows PC, though its drive passes every test. At an administrative prompt, which command will go through the protected Windows files right away and replace each damaged one with a good copy?",
@@ -475,6 +480,33 @@
         "title": "File Management Commands",
         "quote": "",
         "find": "To delete an empty directory"
+      }
+    },
+    {
+      "id": "c2-u13-c020",
+      "typedFormOf": ["c2-u13-q047"],
+      "system": "windows",
+      "task": "A drama club keeps a folder for each play in D:\\Plays, and some of those folders have nothing in them yet. On a Windows PC, which command uses the tool that Microsoft recommends over xcopy to duplicate all of D:\\Plays, every folder included, as E:\\Plays?",
+      "accept": [
+        { "lines": ["robocopy D:\\Plays E:\\Plays /e"] }
+      ],
+      "alsoWorks": ["robocopy D:\\Plays E:\\Plays /mir", "robocopy D:\\Plays E:\\Plays *.* /e", "robocopy D:\\Plays E:\\Plays /e /z", "robocopy D:\\Plays E:\\Plays /e /mt", "robocopy D:\\Plays E:\\Plays * /e", "robocopy D:\\Plays E:\\Plays /e /xj", "robocopy D:\\Plays E:\\Plays /e /mt:8"],
+      "versions": [
+        {
+          "id": "c2-u13-v020",
+          "outputs": [
+            { "text": "   Source : D:\\Plays\\\n     Dest : E:\\Plays\\\n\n          Total   Copied\n Dirs :      14       14\nFiles :      86       86" }
+          ]
+        }
+      ],
+      "objectives": ["1.5", "1.5.d"],
+      "units": ["13.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.2.3",
+        "title": "File Management Commands",
+        "quote": "",
+        "find": "Copies all subdirectories, including empty ones"
       }
     }
   ]

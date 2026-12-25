@@ -1,0 +1,906 @@
+{
+  "$schema": "../../../schemas/command-pack.schema.json",
+  "pack": { "id": "unit-17", "title": "Unit 17.0 Supporting Other OS", "reviewed": false, "lastCommand": 34, "lastVersion": 34 },
+  "commands": [
+    {
+      "id": "c2-u17-c001",
+      "typedFormOf": ["c2-u17-q003"],
+      "system": "linux",
+      "task": "A technician on a research ship with no internet needs usermod to change a user account on a Linux server. Which command opens the detailed pages that come with Linux and explain every option of usermod, not the short summary that usermod itself can print?",
+      "accept": [
+        { "lines": ["man usermod"] }
+      ],
+      "versions": [
+        {
+          "id": "c2-u17-v001",
+          "outputs": [
+            { "text": "USERMOD(8)\nNAME\n  usermod - modify a user\n  account\nSYNOPSIS\n  usermod [options] LOGIN\nOPTIONS\n  -L, --lock\n    Lock a user's\n    password." }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.f"],
+      "units": ["17.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.2",
+        "title": "Command Interface",
+        "quote": "",
+        "find": "use the man command to access"
+      }
+    },
+    {
+      "id": "c2-u17-c002",
+      "help": false,
+      "typedFormOf": ["c2-u17-q004"],
+      "system": "linux",
+      "task": "On a bakery's Linux PC, the name and price of a new cake must go into cakes.txt, the price list in the current directory. Which command opens it in the simple text editor, the one with no separate modes, and adds nothing to the editor's usual screen?",
+      "accept": [
+        { "lines": ["nano cakes.txt"] }
+      ],
+      "alsoWorks": ["nano -w cakes.txt", "nano +1 cakes.txt", "nano -m cakes.txt", "nano -i cakes.txt", "nano -B cakes.txt"],
+      "versions": [
+        {
+          "id": "c2-u17-v002",
+          "outputs": [
+            { "text": "GNU nano 7.2  cakes.txt\n\nCarrot cake   24.00\nCheesecake    28.50\nLemon cake    22.00\nPlum cake     19.50\n\n^G Help   ^O Write Out\n^X Exit   ^R Read File" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.g"],
+      "units": ["17.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.2",
+        "title": "Command Interface",
+        "quote": "",
+        "find": "file, use nano filepath"
+      }
+    },
+    {
+      "id": "c2-u17-c003",
+      "typedFormOf": ["c2-u17-q005"],
+      "system": "linux",
+      "task": "A hockey coach calls with many changes to roster.txt, the team list in the current directory of a Linux PC, and names each line by its number. Which command opens the list in the simple text editor with a number in front of every line from the start?",
+      "accept": [
+        { "lines": ["nano -l roster.txt"] }
+      ],
+      "alsoWorks": ["nano -l +1 roster.txt", "nano -lw roster.txt", "nano -lm roster.txt", "nano -lc roster.txt"],
+      "versions": [
+        {
+          "id": "c2-u17-v003",
+          "outputs": [
+            { "text": "GNU nano 7.2  roster.txt\n\n 1 Ivy Marsh   goalie\n 2 Sam Ortiz   defense\n 3 Kai Brandt  defense\n 4 Lea Moreau  forward\n 5 Tom Adeyi   forward\n\n^G Help   ^O Write Out\n^X Exit   ^R Read File" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.g"],
+      "units": ["17.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.2",
+        "title": "Command Interface",
+        "quote": "",
+        "find": "nano -l filepath to display"
+      }
+    },
+    {
+      "id": "c2-u17-c004",
+      "help": false,
+      "typedFormOf": ["c2-u17-q008"],
+      "system": "linux",
+      "task": "A technician has gone through many directories on an ice rink's Linux server and is about to delete some old files. Which command should the technician run first to see the full path of the directory that the terminal is in now?",
+      "accept": [
+        { "lines": ["pwd"] }
+      ],
+      "alsoWorks": ["pwd -P", "pwd -L"],
+      "versions": [
+        {
+          "id": "c2-u17-v004",
+          "outputs": [
+            { "text": "/srv/rink/tickets/2023" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.3",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "displays (\"prints\") the current working directory"
+      }
+    },
+    {
+      "id": "c2-u17-c005",
+      "help": false,
+      "typedFormOf": ["c2-u17-q010"],
+      "system": "linux",
+      "task": "On a bike shop's Linux PC, a new worker wants a quick look at the current directory. Which command shows just the names of the files and directories in it, with no sizes or dates, no hidden ones, and nothing from inside those directories?",
+      "accept": [
+        { "lines": ["ls"] }
+      ],
+      "alsoWorks": ["ls -1", "ls -C", "ls -x", "ls -m", "ls -r", "ls -t", "ls -S", "ls -X", "ls -v", "ls --color=auto", "ls --group-directories-first", "ls -d *", "ls | more", "ls | less"],
+      "versions": [
+        {
+          "id": "c2-u17-v005",
+          "outputs": [
+            { "text": "chains  locks  orders.txt" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.3",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "ls command lists directory contents"
+      }
+    },
+    {
+      "id": "c2-u17-c006",
+      "typedFormOf": ["c2-u17-q012"],
+      "system": "linux",
+      "task": "The upload program on a podcast's Linux server keeps a hidden file in /srv/podcast, and that file gets bigger every week. Which command shows the size and the date of every single thing in that directory, the hidden file too?",
+      "accept": [
+        { "lines": ["ls -la /srv/podcast"] }
+      ],
+      "alsoWorks": ["ls -lA /srv/podcast", "ls -lah /srv/podcast", "ls -lAh /srv/podcast", "ls -lat /srv/podcast", "ls -lart /srv/podcast", "ls -laS /srv/podcast", "ls -alF /srv/podcast", "find /srv/podcast -maxdepth 1 -ls", "ls -la /srv/podcast | more", "ls -la /srv/podcast | less"],
+      "versions": [
+        {
+          "id": "c2-u17-v006",
+          "outputs": [
+            { "text": "drwxr-xr-x 3 cora staff\n  4096 Dec 10 17:38 .\ndrwxr-xr-x 7 root root\n  4096 Nov 23 14:05 ..\n-rw-r--r-- 1 cora staff\n  91840 Dec 21 06:30 .log\n-rw-r--r-- 1 cora staff\n  2216 Dec 10 17:38 notes\ndrwxr-xr-x 2 cora staff\n  4096 Dec 18 08:51 shows" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.3",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "include -l for a detailed list"
+      }
+    },
+    {
+      "id": "c2-u17-c007",
+      "help": false,
+      "typedFormOf": ["c2-u17-q013"],
+      "system": "linux",
+      "task": "A summer camp's cook types the day's menu into lunch.txt, a short file in the current directory of a Linux PC, and a helper reads it out. Which command puts the whole menu on the screen all at once, exactly as it is in the file, without opening an editor?",
+      "accept": [
+        { "lines": ["cat lunch.txt"] }
+      ],
+      "alsoWorks": ["cat -u lunch.txt", "cat lunch.txt | more", "cat lunch.txt | less"],
+      "versions": [
+        {
+          "id": "c2-u17-v007",
+          "outputs": [
+            { "text": "Tomato soup\nGrilled cheese\nGreen salad\nWatermelon" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.f"],
+      "units": ["17.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.3",
+        "title": "Navigation Commands",
+        "quote": "",
+        "find": "cat command displays the contents"
+      }
+    },
+    {
+      "id": "c2-u17-c008",
+      "typedFormOf": ["c2-u17-q015"],
+      "system": "linux",
+      "task": "All year, a teacher at a language school saved forms in the wrong directories of a Linux server. Which command shows every file and every directory that belongs to the teacher's account, noor, in /srv/forms and in all the directories below it?",
+      "accept": [
+        { "lines": ["find /srv/forms -user noor"] }
+      ],
+      "alsoWorks": ["find /srv/forms -user noor -ls", "find /srv/forms -user noor -type f,d", "find /srv/forms -type f,d -user noor", "find /srv/forms -user noor | sort", "find /srv/forms -user noor | more", "find /srv/forms -user noor | less"],
+      "versions": [
+        {
+          "id": "c2-u17-v008",
+          "outputs": [
+            { "text": "/srv/forms/fees/nov.odt\n/srv/forms/visas\n/srv/forms/visas/list.odt\n/srv/forms/visas/new.odt\n/srv/forms/tests/oral.odt" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.4",
+        "title": "Search Commands",
+        "quote": "",
+        "find": "user (owner), and -perm (permissions)"
+      }
+    },
+    {
+      "id": "c2-u17-c009",
+      "typedFormOf": ["c2-u17-q017"],
+      "system": "linux",
+      "task": "At a comic book publisher, a directory anywhere in /srv/art on a Linux server gets DONE in its name once its comic is finished. Which command takes the list of sizes that du prints for /srv/art and, in one step, shows only the lines with DONE in capitals?",
+      "accept": [
+        { "lines": ["du /srv/art | grep DONE"] }
+      ],
+      "alsoWorks": ["du -h /srv/art | grep DONE", "du -k /srv/art | grep DONE", "du -m /srv/art | grep DONE", "du -a /srv/art | grep DONE", "du -ah /srv/art | grep DONE", "du -c /srv/art | grep DONE", "du /srv/art/* | grep DONE", "du /srv/art | grep -e DONE", "du /srv/art | grep -F DONE", "du /srv/art | grep -E DONE", "du /srv/art | grep --color DONE", "du /srv/art | fgrep DONE", "du /srv/art | egrep DONE", "du /srv/art | grep DONE | sort -n", "du /srv/art | grep DONE | more", "du /srv/art | grep DONE | less"],
+      "versions": [
+        {
+          "id": "c2-u17-v009",
+          "outputs": [
+            { "text": "21364  /srv/art/DONE-wolf\n9216  /srv/art/sf/DONE-jo\n12408  /srv/art/DONE-moon\n7864  /srv/art/DONE-pals" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.4",
+        "title": "Search Commands",
+        "quote": "",
+        "find": "pipe output from other commands"
+      }
+    },
+    {
+      "id": "c2-u17-c010",
+      "typedFormOf": ["c2-u17-q018"],
+      "system": "linux",
+      "task": "Three programs on a water plant's Linux server write to pump.log in the current directory, and each has its own style. Which command shows every line with the word leak, no matter which of its letters are capitals, just as the line stands in the log?",
+      "accept": [
+        { "lines": ["grep -i leak pump.log", "cat pump.log | grep -i leak"] }
+      ],
+      "alsoWorks": ["grep -i -e leak pump.log", "grep -iw leak pump.log", "grep -Ei leak pump.log", "grep -Fi leak pump.log", "grep -ih leak pump.log", "grep --color -i leak pump.log", "grep -i leak pump.log | more", "grep -i leak pump.log | less"],
+      "versions": [
+        {
+          "id": "c2-u17-v010",
+          "outputs": [
+            { "text": "06:14 leak at valve 3\n06:52 Pump 2: Leak found\n08:07 LEAK ALARM TANK 5\n08:31 leak at valve 9\n09:26 Pump 4: Leak found" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.4",
+        "title": "Search Commands",
+        "quote": "",
+        "find": "displays lines in the system log"
+      }
+    },
+    {
+      "id": "c2-u17-c011",
+      "typedFormOf": ["c2-u17-q019"],
+      "system": "linux",
+      "task": "A map maker wants to open old maps from /srv/maps, an empty directory on a Linux server, but they are on /dev/sdc1, a partition of another drive. Which command, run by a technician signed in to the root account, makes this work from now until the next restart?",
+      "accept": [
+        { "lines": ["mount /dev/sdc1 /srv/maps"] }
+      ],
+      "alsoWorks": ["mount -t auto /dev/sdc1 /srv/maps", "mount -t ext4 /dev/sdc1 /srv/maps", "mount -o ro /dev/sdc1 /srv/maps", "mount -o rw /dev/sdc1 /srv/maps", "mount -r /dev/sdc1 /srv/maps", "mount -v /dev/sdc1 /srv/maps"],
+      "versions": [
+        {
+          "id": "c2-u17-v011",
+          "outputs": [
+            { "text": "" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.b"],
+      "units": ["17.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.5",
+        "title": "Filesystem Management",
+        "quote": "",
+        "find": "mounts the filesystem on /dev/sda1"
+      }
+    },
+    {
+      "id": "c2-u17-c012",
+      "typedFormOf": ["c2-u17-q020"],
+      "system": "linux",
+      "task": "Files with lap times on a race track's Linux PC keep turning up damaged, so their partition, /dev/sdd1, is not mounted now. Which command should a technician signed in to the root account run to look for errors on it and repair them?",
+      "accept": [
+        { "lines": ["fsck /dev/sdd1"] }
+      ],
+      "alsoWorks": ["fsck -y /dev/sdd1", "fsck -a /dev/sdd1", "fsck -p /dev/sdd1", "fsck -f /dev/sdd1", "fsck -f -y /dev/sdd1", "fsck -V /dev/sdd1", "fsck -t ext4 /dev/sdd1", "fsck -r /dev/sdd1", "fsck -c /dev/sdd1", "fsck -v /dev/sdd1", "fsck -C /dev/sdd1", "fsck -M /dev/sdd1", "fsck -T /dev/sdd1", "fsck -l /dev/sdd1", "fsck -s /dev/sdd1", "fsck -f -p /dev/sdd1", "fsck -t ext4 -y /dev/sdd1", "fsck -t ext4 -f /dev/sdd1"],
+      "versions": [
+        {
+          "id": "c2-u17-v012",
+          "outputs": [
+            { "text": "/dev/sdd1 contains a file\n  system with errors,\n  check forced.\nPass 1: Checking inodes,\n  blocks, and sizes\nFree blocks count wrong\n  (64518, counted=64497).\nFix<y>? yes\n/dev/sdd1: ***** FILE\n  SYSTEM WAS MODIFIED\n  *****" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.b"],
+      "units": ["17.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.5",
+        "title": "Filesystem Management",
+        "quote": "",
+        "find": "This utility checks and repairs filesystems"
+      }
+    },
+    {
+      "id": "c2-u17-c013",
+      "typedFormOf": ["c2-u17-q023"],
+      "system": "linux",
+      "task": "On a choir's Linux PC, a directory named scores in the current directory holds a directory for each song. Which command puts a second, complete set of scores into the existing directory /srv/share for the singers, under the same name, and keeps the first one?",
+      "accept": [
+        { "lines": ["cp -r scores /srv/share", "cp -r scores /srv/share/scores"] }
+      ],
+      "alsoWorks": ["cp -a scores /srv/share", "cp -a scores /srv/share/scores", "cp -rp scores /srv/share", "cp -ri scores /srv/share", "cp -rn scores /srv/share", "cp -ru scores /srv/share", "cp -rT scores /srv/share/scores", "cp -r -t /srv/share scores"],
+      "versions": [
+        {
+          "id": "c2-u17-v013",
+          "outputs": [
+            { "text": "" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.6",
+        "title": "File Management Commands",
+        "quote": "",
+        "find": "(or --recursive) option is also used"
+      }
+    },
+    {
+      "id": "c2-u17-c014",
+      "help": false,
+      "typedFormOf": ["c2-u17-q025"],
+      "system": "linux",
+      "task": "At a flower shop, tulips.jpg was saved in the wrong place, the current directory of a Linux PC. Which one command puts the picture into /srv/prints, a directory that exists already, under the same name, and leaves no file behind in the wrong place?",
+      "accept": [
+        { "lines": ["mv tulips.jpg /srv/prints", "mv tulips.jpg /srv/prints/tulips.jpg"] }
+      ],
+      "alsoWorks": ["mv -i tulips.jpg /srv/prints", "mv -n tulips.jpg /srv/prints", "mv -u tulips.jpg /srv/prints", "mv -t /srv/prints tulips.jpg"],
+      "versions": [
+        {
+          "id": "c2-u17-v014",
+          "outputs": [
+            { "text": "" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.6",
+        "title": "File Management Commands",
+        "quote": "",
+        "find": "move files from one directory"
+      }
+    },
+    {
+      "id": "c2-u17-c015",
+      "help": false,
+      "typedFormOf": ["c2-u17-q026"],
+      "system": "linux",
+      "task": "After a party at a wedding hall, the guests' names and phone numbers must not stay on the hall's Linux PC, where they are in one file, guests.txt, in the current directory. Which command deletes this file, so that it is gone and not just in another place?",
+      "accept": [
+        { "lines": ["rm guests.txt"] }
+      ],
+      "alsoWorks": ["rm -i guests.txt"],
+      "versions": [
+        {
+          "id": "c2-u17-v015",
+          "outputs": [
+            { "text": "" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.6",
+        "title": "File Management Commands",
+        "quote": "",
+        "find": "be used to delete files"
+      }
+    },
+    {
+      "id": "c2-u17-c016",
+      "typedFormOf": ["c2-u17-q029"],
+      "system": "linux",
+      "task": "Hundreds of videos will arrive tonight at a science fair, and its Linux server has more than one drive to put them on. Which command shows a technician how full every mounted drive is and how much room each one has left?",
+      "accept": [
+        { "lines": ["df"] }
+      ],
+      "alsoWorks": ["df -h", "df -H", "df -k", "df -m", "df -BG", "df -a", "df -T", "df -hT", "df -l", "df -P", "df --total", "df -h --total", "df -h -x tmpfs", "df | more", "df | less"],
+      "versions": [
+        {
+          "id": "c2-u17-v016",
+          "outputs": [
+            { "text": "Filesystem   1K-blocks\n  Used Available Use%\n  Mounted on\n/dev/sda2    122521600\n  90418236 25873684 78%\n  /\n/dev/sdb1    479152840\n  141287304 313518336 32%\n  /srv/fair" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.f"],
+      "units": ["17.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.6",
+        "title": "File Management Commands",
+        "quote": "",
+        "find": "(\"disk free\") enables you to view"
+      }
+    },
+    {
+      "id": "c2-u17-c017",
+      "typedFormOf": ["c2-u17-q031"],
+      "system": "linux",
+      "task": "On an architect's Linux server, every client has a directory of plans in /srv/clients, and the office wants to know whose plans are the biggest. Which command shows how much space each of these directories takes up, with everything in it, and the total?",
+      "accept": [
+        { "lines": ["du /srv/clients"] }
+      ],
+      "alsoWorks": ["du -h /srv/clients", "du -k /srv/clients", "du -m /srv/clients", "du -c /srv/clients", "du -ch /srv/clients", "du -a /srv/clients", "du -ah /srv/clients", "du -d1 /srv/clients", "du -hd1 /srv/clients", "du -sc /srv/clients/*", "du -sch /srv/clients/*", "du /srv/clients | sort -n", "du -h /srv/clients | sort -h", "du /srv/clients | more", "du /srv/clients | less"],
+      "versions": [
+        {
+          "id": "c2-u17-v017",
+          "outputs": [
+            { "text": "18356  /srv/clients/hale\n40912  /srv/clients/ito\n7724  /srv/clients/moss\n26588  /srv/clients/vega\n93584  /srv/clients" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.f"],
+      "units": ["17.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.6",
+        "title": "File Management Commands",
+        "quote": "",
+        "find": "(\"disk usage\") displays how a device"
+      }
+    },
+    {
+      "id": "c2-u17-c018",
+      "typedFormOf": ["c2-u17-q032"],
+      "system": "linux",
+      "task": "A fire station's technician is away and has left the chief the root account's password and five jobs to do on a Linux PC. From the chief's own account, which command asks for that password once and then keeps the root account's rights for all five jobs?",
+      "accept": [
+        { "lines": ["su"] },
+        { "lines": ["su -"] }
+      ],
+      "alsoWorks": ["su -p", "su -m", "su -s /bin/bash", "su - -s /bin/bash"],
+      "versions": [
+        {
+          "id": "c2-u17-v018",
+          "outputs": [
+            { "text": "Password:\nroot@bay3:/home/chief#" },
+            { "text": "Password:\nroot@bay3:~#" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.c"],
+      "units": ["17.1.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.8",
+        "title": "User Account Management",
+        "quote": "",
+        "find": "To switch to the root account,"
+      }
+    },
+    {
+      "id": "c2-u17-c020",
+      "typedFormOf": ["c2-u17-q041"],
+      "system": "linux",
+      "task": "On a puppet theater's Linux PC, the script lights.sh in the current directory controls the stage lights. Which command, in octal notation, lets the script's owner read, change, and run it, and its group and all other users read and run it but not change it?",
+      "accept": [
+        { "lines": ["chmod 755 lights.sh"] }
+      ],
+      "alsoWorks": ["chmod -c 755 lights.sh", "chmod -f 755 lights.sh", "chmod -R 755 lights.sh"],
+      "versions": [
+        {
+          "id": "c2-u17-v020",
+          "outputs": [
+            { "text": "" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.9",
+        "title": "File Permissions Commands",
+        "quote": "",
+        "find": "expressed numerically using octal values"
+      }
+    },
+    {
+      "id": "c2-u17-c021",
+      "typedFormOf": ["c2-u17-q042"],
+      "system": "linux",
+      "task": "The owner of plan.txt, a file in the current directory of a robotics team's Linux PC, does not know what permissions the file has now. Which command lets the file's group change the file from now on and leaves every other permission as it is?",
+      "accept": [
+        { "lines": ["chmod g+w plan.txt"] }
+      ],
+      "alsoWorks": ["chmod -c g+w plan.txt", "chmod -R g+w plan.txt"],
+      "versions": [
+        {
+          "id": "c2-u17-v021",
+          "outputs": [
+            { "text": "" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.9",
+        "title": "File Permissions Commands",
+        "quote": "",
+        "find": "permissions using symbolic or octal notation"
+      }
+    },
+    {
+      "id": "c2-u17-c022",
+      "typedFormOf": ["c2-u17-q044"],
+      "system": "linux",
+      "task": "On an orchard's Linux server, trees.txt in the current directory still belongs to a worker who has left. A technician is signed in to the root account, so which command makes the file belong to the user omar instead, with no change to its group?",
+      "accept": [
+        { "lines": ["chown omar trees.txt"] }
+      ],
+      "alsoWorks": ["chown -c omar trees.txt"],
+      "versions": [
+        {
+          "id": "c2-u17-v022",
+          "outputs": [
+            { "text": "" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.9",
+        "title": "File Permissions Commands",
+        "quote": "",
+        "find": "Change the owner of a file:"
+      }
+    },
+    {
+      "id": "c2-u17-c023",
+      "typedFormOf": ["c2-u17-q047"],
+      "system": "linux",
+      "task": "A technician signed in to the root account of a chess tournament's Linux server must give results.csv in the current directory to the group judges. Which command does this with the tool that can also change a file's owner, but keeps its owner, whoever that is?",
+      "accept": [
+        { "lines": ["chown :judges results.csv"] }
+      ],
+      "alsoWorks": ["chown -c :judges results.csv"],
+      "versions": [
+        {
+          "id": "c2-u17-v023",
+          "outputs": [
+            { "text": "" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.a"],
+      "units": ["17.1.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.1.9",
+        "title": "File Permissions Commands",
+        "quote": "",
+        "find": "Change only the group (using"
+      }
+    },
+    {
+      "id": "c2-u17-c024",
+      "typedFormOf": ["c2-u17-q050"],
+      "system": "linux",
+      "task": "A planetarium needs the star map program stellarium on a PC with Linux Mint, a Debian-based Linux distribution. For a technician signed in to the root account, which command gets it from the repository and sets it up, with the tool preferred there today?",
+      "accept": [
+        { "lines": ["apt install stellarium"] }
+      ],
+      "alsoWorks": ["apt update && apt install stellarium", "apt update; apt install stellarium"],
+      "versions": [
+        {
+          "id": "c2-u17-v024",
+          "outputs": [
+            { "text": "Reading package lists...\n  Done\nBuilding dependency\n  tree... Done\nThe following NEW\n  packages will be\n  installed:\n  stellarium\n  stellarium-data\n0 upgraded, 2 newly\n  installed, 0 to remove\n  and 0 not upgraded." }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.d"],
+      "units": ["17.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.1",
+        "title": "Package Management Commands",
+        "quote": "",
+        "find": "Install new application: apt install PackageName"
+      }
+    },
+    {
+      "id": "c2-u17-c025",
+      "typedFormOf": ["c2-u17-q052"],
+      "system": "linux",
+      "task": "A train station's server with Rocky Linux, a Red Hat-based Linux distribution, goes back into service after a year in a storeroom. Which one command, run by a technician signed in to the root account, replaces every old program on it with the newest version?",
+      "accept": [
+        { "lines": ["dnf upgrade", "dnf update"] }
+      ],
+      "alsoWorks": ["dnf upgrade --refresh", "dnf update --refresh", "dnf upgrade --best", "dnf up", "dnf distro-sync"],
+      "versions": [
+        {
+          "id": "c2-u17-v025",
+          "outputs": [
+            { "text": "Dependencies resolved.\nUpgrading:\n bash\n   5.1.8-9.el9\n curl\n   7.76.1-31.el9\nTransaction Summary\nUpgrade  163 Packages\nTotal download size:\n  387 M\nComplete!" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.d"],
+      "units": ["17.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.1",
+        "title": "Package Management Commands",
+        "quote": "",
+        "find": "dnf update or dnf upgrade"
+      }
+    },
+    {
+      "id": "c2-u17-c026",
+      "typedFormOf": ["c2-u17-q053"],
+      "system": "linux",
+      "task": "At a teen center, everyone plays all day with the camera program, cheese, on a public PC with AlmaLinux, a Red Hat-based Linux distribution. Which command lets the manager, signed in to the root account, get rid of the whole program?",
+      "accept": [
+        { "lines": ["dnf remove cheese"] }
+      ],
+      "alsoWorks": ["dnf rm cheese", "dnf erase cheese", "dnf autoremove cheese", "dnf remove cheese.x86_64"],
+      "versions": [
+        {
+          "id": "c2-u17-v026",
+          "outputs": [
+            { "text": "Dependencies resolved.\nRemoving:\n cheese\n   3.38.0-6.el9  1.9 M\nTransaction Summary\nRemove  1 Package\nFreed space: 1.9 M\nComplete!" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.d"],
+      "units": ["17.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.1",
+        "title": "Package Management Commands",
+        "quote": "",
+        "find": "Remove an application: dnf remove PackageName"
+      }
+    },
+    {
+      "id": "c2-u17-c027",
+      "typedFormOf": ["c2-u17-q056"],
+      "system": "linux",
+      "task": "A power company will restart a Linux server tonight and compare its processes before and after. Which command prints one list of all the processes on the whole system, not only those of the current shell, and then ends by itself?",
+      "accept": [
+        { "lines": ["ps -e"] }
+      ],
+      "alsoWorks": ["ps aux", "ps -ef", "ps ax", "ps -ax", "ps -eF", "ps -el", "ps -eH", "ps -e --forest", "ps -ejH", "ps axjf", "ps auxf", "ps auxww", "ps -efww", "ps -eo pid,tty,time,cmd", "ps -eo pid,user,comm", "top -b -n 1"],
+      "versions": [
+        {
+          "id": "c2-u17-v027",
+          "outputs": [
+            { "text": "PID TTY  TIME     CMD\n  1 ?    00:00:09 systemd\n514 ?    00:00:01 auditd\n548 ?    00:00:04 chronyd\n602 ?    00:00:03 sshd\n633 ?    00:00:00 crond\n671 ?    00:00:46 mysqld\n705 ?    00:00:18 httpd\n892 tty1 00:00:00 bash\n937 tty1 00:00:00 ps" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.f"],
+      "units": ["17.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.2",
+        "title": "Process Monitoring Commands",
+        "quote": "",
+        "find": "Listing all processes on the system"
+      }
+    },
+    {
+      "id": "c2-u17-c028",
+      "help": false,
+      "typedFormOf": ["c2-u17-q057", "c2-u17-q058"],
+      "system": "linux",
+      "task": "A ferry line sells its tickets with a Linux server that is very slow for some seconds every few minutes. Which command keeps a list of its processes on the screen and refreshes it by itself, so that a technician can see which one takes the CPU at that moment?",
+      "accept": [
+        { "lines": ["top"] }
+      ],
+      "alsoWorks": ["top -d 1", "top -d 0.5", "top -o %CPU", "top -c", "top -i"],
+      "versions": [
+        {
+          "id": "c2-u17-v028",
+          "outputs": [
+            { "text": "top - 10:52:18 up 6 days,\n  4:27, 1 user,\n  load average: 1.86,\n  0.74, 0.52\n%Cpu(s): 91.3 us, 4.5 sy,\n  4.2 id\n  PID USER  %CPU COMMAND\n48213 root  88.7 gzip\n  817 nginx  5.3 nginx" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.f"],
+      "units": ["17.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.2",
+        "title": "Process Monitoring Commands",
+        "quote": "",
+        "find": "dynamic, real-time view of process statuses"
+      }
+    },
+    {
+      "id": "c2-u17-c029",
+      "typedFormOf": ["c2-u17-q060"],
+      "system": "linux",
+      "task": "Today nobody can sign in over SSH to a wildlife park's Linux server, so a technician sits down at the server itself. Which command tells whether the service sshd is active, inactive, or failed, without changing anything?",
+      "accept": [
+        { "lines": ["systemctl status sshd"] }
+      ],
+      "alsoWorks": ["systemctl is-active sshd", "systemctl is-failed sshd", "systemctl --no-pager status sshd", "systemctl status -l sshd", "systemctl status -n 50 sshd", "systemctl status sshd | grep Active", "systemctl show -p ActiveState sshd", "systemctl status sshd | more", "systemctl status sshd | less"],
+      "versions": [
+        {
+          "id": "c2-u17-v029",
+          "outputs": [
+            { "text": "sshd.service - OpenSSH\n  server daemon\n  Loaded: loaded\n    (/usr/lib/systemd/\n    system/sshd.service;\n    enabled)\n  Active: inactive (dead)\n    since Mon 2026-12-21\n    06:02:17 EST\n  Main PID: 871\n    (code=exited,\n    status=0/SUCCESS)" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.i"],
+      "units": ["17.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.2",
+        "title": "Process Monitoring Commands",
+        "quote": "",
+        "find": "Check the status of a service"
+      }
+    },
+    {
+      "id": "c2-u17-c030",
+      "typedFormOf": ["c2-u17-q063"],
+      "system": "linux",
+      "task": "A travel agency got a second router yesterday, and its Linux server has only the newer network tools. Which command will tell a technician the networks that the server knows, and which router it uses to reach all the others?",
+      "accept": [
+        { "lines": ["ip route show"] }
+      ],
+      "alsoWorks": ["ip -4 route show", "ip -c route show", "ip route show table main", "ip route show table all", "ip route show | more", "ip route show | less"],
+      "versions": [
+        {
+          "id": "c2-u17-v030",
+          "outputs": [
+            { "text": "default via 10.6.2.1\n  dev eno1 proto dhcp\n  src 10.6.2.8 metric 100\n10.6.2.0/24 dev eno1\n  proto kernel scope link\n  src 10.6.2.8 metric 100" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.e"],
+      "units": ["17.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.3",
+        "title": "Network Management Commands",
+        "quote": "",
+        "find": "Display the routing table"
+      }
+    },
+    {
+      "id": "c2-u17-c031",
+      "typedFormOf": ["c2-u17-q065"],
+      "system": "linux",
+      "task": "A quilt shop moved its online store, shop.quilt.example, to another server last night. Which command, run on a Linux PC, prints the answer that the PC's DNS server gives for this name now, with the IP address in it?",
+      "accept": [
+        { "lines": ["dig shop.quilt.example"] }
+      ],
+      "alsoWorks": ["dig +short shop.quilt.example", "dig -4 shop.quilt.example", "dig -q shop.quilt.example", "nslookup shop.quilt.example", "nslookup -type=a shop.quilt.example", "dig shop.quilt.example | more", "dig shop.quilt.example | less"],
+      "versions": [
+        {
+          "id": "c2-u17-v031",
+          "outputs": [
+            { "text": "; <<>> DiG 9.18.28 <<>>\n  shop.quilt.example\n;; Got answer:\n;; ANSWER SECTION:\nshop.quilt.example.  600\n  IN  A  203.0.113.47\n;; Query time: 19 msec\n;; SERVER: 10.18.0.3#53\n  (10.18.0.3) (UDP)" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.e"],
+      "units": ["17.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.3",
+        "title": "Network Management Commands",
+        "quote": "",
+        "find": "performs DNS lookups and displays the"
+      }
+    },
+    {
+      "id": "c2-u17-c032",
+      "typedFormOf": ["c2-u17-q067"],
+      "system": "linux",
+      "task": "A river rafting company has a new web service that reports the water level, and a technician wants to test it from a Linux server. Which command gets what the web address https://gauge.example sends back and prints it in the terminal?",
+      "accept": [
+        { "lines": ["curl https://gauge.example"] }
+      ],
+      "alsoWorks": ["curl -s https://gauge.example", "curl -sS https://gauge.example", "curl -L https://gauge.example", "curl -sL https://gauge.example", "curl -i https://gauge.example", "curl -v https://gauge.example", "curl -X GET https://gauge.example", "curl -o - https://gauge.example", "curl https://gauge.example | more", "curl https://gauge.example | less", "curl -sSL https://gauge.example", "curl -fsSL https://gauge.example", "curl -f https://gauge.example", "curl -k https://gauge.example", "curl -G https://gauge.example", "curl -4 https://gauge.example", "curl -D - https://gauge.example", "curl https://gauge.example | cat"],
+      "versions": [
+        {
+          "id": "c2-u17-v032",
+          "outputs": [
+            { "text": "{\n  \"gauge\": \"Fern Rapids\",\n  \"feet\": 4.7,\n  \"trend\": \"falling\"\n}" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.e"],
+      "units": ["17.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.3",
+        "title": "Network Management Commands",
+        "quote": "",
+        "find": "transferring data from or to a"
+      }
+    },
+    {
+      "id": "c2-u17-c033",
+      "typedFormOf": ["c2-u17-q069"],
+      "system": "linux",
+      "task": "A technician wants to label the three network ports on a skate park's Linux server with their IP addresses. The server has none of the older network tools, so which command lists all of its network interfaces at once, each with its address?",
+      "accept": [
+        { "lines": ["ip addr show"] }
+      ],
+      "alsoWorks": ["ip -4 addr show", "ip -br addr show", "ip -br -4 addr show", "ip -c addr show", "ip -o addr show", "ip -o -4 addr show"],
+      "versions": [
+        {
+          "id": "c2-u17-v033",
+          "outputs": [
+            { "text": "1: lo: <LOOPBACK,UP,\n  LOWER_UP>\n  inet 127.0.0.1/8\n2: enp1s0: <BROADCAST,\n  MULTICAST,UP,LOWER_UP>\n  inet 10.41.10.5/24\n3: enp2s0: <BROADCAST,\n  MULTICAST,UP,LOWER_UP>\n  inet 10.41.20.5/24\n4: enp3s0: <BROADCAST,\n  MULTICAST,UP,LOWER_UP>\n  inet 10.41.30.5/24" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.e"],
+      "units": ["17.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.3",
+        "title": "Network Management Commands",
+        "quote": "",
+        "find": "Display all network interfaces and their"
+      }
+    },
+    {
+      "id": "c2-u17-c034",
+      "typedFormOf": ["c2-u17-f020"],
+      "origin": { "kind": "teacher", "basedOn": "Blooket 17.0 Harder Q86" },
+      "system": "linux",
+      "task": "A city hall changed its internet provider on Monday. Which command, run on its Linux server, lists every router that files now pass on the way to backup.city.example, with each router's IP address and the time it takes to answer?",
+      "accept": [
+        { "lines": ["traceroute backup.city.example"] }
+      ],
+      "alsoWorks": ["traceroute -4 backup.city.example", "traceroute -I backup.city.example", "traceroute -T backup.city.example", "traceroute -q 1 backup.city.example", "traceroute -w 2 backup.city.example"],
+      "versions": [
+        {
+          "id": "c2-u17-v034",
+          "outputs": [
+            { "text": " 1  10.15.0.1 (10.15.0.1)\n    0.487 ms  0.452 ms\n    0.440 ms\n 2  10.80.2.1 (10.80.2.1)\n    2.931 ms  2.904 ms\n    2.896 ms\n 3  10.80.7.5 (10.80.7.5)\n    5.618 ms  5.583 ms\n    5.577 ms\n 4  backup.city.example\n    (192.0.2.9)  7.142 ms\n    7.109 ms  7.096 ms" }
+          ]
+        }
+      ],
+      "objectives": ["1.9", "1.9.e"],
+      "units": ["17.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "17.2.3",
+        "title": "Network Management Commands",
+        "quote": "",
+        "find": "display each hop along the route"
+      }
+    }
+  ]
+}

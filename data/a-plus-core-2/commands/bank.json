@@ -54,6 +54,21 @@
     },
     {
       "system": "windows",
+      "command": "robocopy",
+      "does": "Copies files and directories",
+      "syntax": "robocopy <source> <destination>",
+      "section": "13.2.3",
+      "switches": [
+        { "switch": "/xf", "does": "Excludes files by name or path" },
+        { "switch": "/xd", "does": "Excludes directories by name or path" },
+        { "switch": "/s", "does": "Copies subdirectories, except empty ones" },
+        { "switch": "/e", "does": "Copies all subdirectories, even empty ones" },
+        { "switch": "/l", "does": "Lists files and directories without copying" },
+        { "switch": "/mov", "does": "Moves files instead of copying them" }
+      ]
+    },
+    {
+      "system": "windows",
       "command": "chkdsk",
       "does": "Checks a drive for errors",
       "syntax": "chkdsk <drive>:",
@@ -144,6 +159,14 @@
     },
     {
       "system": "windows",
+      "command": "tracert",
+      "does": "Traces the path to a target",
+      "syntax": "tracert <IP or host>",
+      "section": "14.1.5",
+      "switches": []
+    },
+    {
+      "system": "windows",
       "command": "pathping",
       "does": "Pings each hop, showing packet loss",
       "syntax": "pathping <IP or host>",
@@ -221,6 +244,272 @@
         { "switch": "/p", "does": "Specifies the account's password" },
         { "switch": "/r", "does": "Shows computer and user policies" }
       ]
+    },
+    {
+      "system": "linux",
+      "command": "man",
+      "does": "Shows a command's detailed manual pages",
+      "syntax": "man <command>",
+      "section": "17.1.2",
+      "switches": []
+    },
+    {
+      "system": "linux",
+      "command": "nano",
+      "does": "Opens or creates files for editing",
+      "syntax": "nano <file>",
+      "section": "17.1.2",
+      "switches": [
+        { "switch": "-l", "does": "Displays line numbers" }
+      ]
+    },
+    {
+      "system": "linux",
+      "command": "pwd",
+      "does": "Displays the current working directory",
+      "section": "17.1.3",
+      "switches": []
+    },
+    {
+      "system": "linux",
+      "command": "ls",
+      "does": "Lists the contents of a directory",
+      "syntax": "ls <path>",
+      "section": "17.1.3",
+      "switches": [
+        { "switch": "-l", "does": "Shows a detailed list" },
+        { "switch": "-a", "does": "Shows all files, including hidden ones" }
+      ]
+    },
+    {
+      "system": "linux",
+      "command": "cat",
+      "does": "Displays the contents of files",
+      "syntax": "cat <file>",
+      "section": "17.1.3",
+      "switches": [
+        { "switch": "-n", "does": "Adds line numbers to the output" }
+      ]
+    },
+    {
+      "system": "linux",
+      "command": "find",
+      "does": "Searches a directory for matching files",
+      "syntax": "find <path> <expression>",
+      "section": "17.1.4",
+      "switches": [
+        { "switch": "-name", "does": "Matches files by name" },
+        { "switch": "-size", "does": "Matches files by size" },
+        { "switch": "-user", "does": "Matches files by owner" },
+        { "switch": "-perm", "does": "Matches files by permissions" },
+        { "switch": "-type", "does": "Matches by type, such as directories" }
+      ]
+    },
+    {
+      "system": "linux",
+      "command": "grep",
+      "does": "Searches file contents for matching lines",
+      "syntax": "grep <search string> <file>",
+      "section": "17.1.4",
+      "switches": [
+        { "switch": "-i", "does": "Ignores case (uppercase or lowercase)" }
+      ]
+    },
+    {
+      "system": "linux",
+      "command": "mount",
+      "does": "Attaches a filesystem to a directory",
+      "syntax": "mount <device> <directory>",
+      "section": "17.1.5",
+      "switches": []
+    },
+    {
+      "system": "linux",
+      "command": "fsck",
+      "does": "Checks and repairs a filesystem",
+      "syntax": "fsck <device>",
+      "section": "17.1.5",
+      "switches": []
+    },
+    {
+      "system": "linux",
+      "command": "cp",
+      "does": "Creates copies of files",
+      "syntax": "cp <source> <destination>",
+      "section": "17.1.6",
+      "switches": [
+        { "switch": "-v", "does": "Displays the files it copies" },
+        { "switch": "-r", "does": "Copies a directory and its contents" },
+        { "switch": "--recursive", "does": "Same as -r: copies directories" }
+      ]
+    },
+    {
+      "system": "linux",
+      "command": "mv",
+      "does": "Moves or renames files",
+      "syntax": "mv <source> <destination>",
+      "section": "17.1.6",
+      "switches": []
+    },
+    {
+      "system": "linux",
+      "command": "rm",
+      "does": "Deletes one or more files",
+      "syntax": "rm <path>",
+      "section": "17.1.6",
+      "switches": [
+        { "switch": "-r", "does": "Deletes a directory and its contents" }
+      ]
+    },
+    {
+      "system": "linux",
+      "command": "df",
+      "does": "Shows free and used disk space",
+      "section": "17.1.6",
+      "switches": []
+    },
+    {
+      "system": "linux",
+      "command": "du",
+      "does": "Shows sizes of directories and files",
+      "syntax": "du <path>",
+      "section": "17.1.6",
+      "switches": []
+    },
+    {
+      "system": "linux",
+      "command": "su",
+      "does": "Switches to another user's account",
+      "syntax": "su <username>",
+      "section": "17.1.8",
+      "switches": [
+        { "switch": "-", "does": "Switches to root with root's environment" }
+      ]
+    },
+    {
+      "system": "linux",
+      "command": "chmod",
+      "does": "Changes file and directory permissions",
+      "syntax": "chmod <permissions> <path>",
+      "section": "17.1.9",
+      "switches": [
+        { "switch": "0", "does": "Gives no permissions (octal)" },
+        { "switch": "4", "does": "Gives permission to read (octal)" },
+        { "switch": "2", "does": "Gives permission to write (octal)" },
+        { "switch": "1", "does": "Gives permission to execute (octal)" },
+        { "switch": "r", "does": "Stands for read: viewing the contents" },
+        { "switch": "w", "does": "Stands for write: changing the contents" },
+        { "switch": "x", "does": "Stands for execute: running a file" },
+        { "switch": "u", "does": "Stands for the owner" },
+        { "switch": "g", "does": "Stands for the group" },
+        { "switch": "o", "does": "Stands for all other users" },
+        { "switch": "+", "does": "Adds the permissions that follow" },
+        { "switch": "-v", "does": "Reports each file's new permissions" }
+      ]
+    },
+    {
+      "system": "linux",
+      "command": "chown",
+      "does": "Changes file and directory ownership",
+      "syntax": "chown <owner>:<group> <path>",
+      "section": "17.1.9",
+      "switches": [
+        { "switch": "-R", "does": "Includes a directory's contents (recursive)" }
+      ]
+    },
+    {
+      "system": "linux",
+      "command": "apt",
+      "does": "Manages packages in Debian-based distributions",
+      "syntax": "apt <action> <package if any>",
+      "section": "17.2.1",
+      "switches": [
+        { "switch": "update", "does": "Refreshes package information; installs nothing" },
+        { "switch": "upgrade", "does": "Upgrades all packages to newer versions" },
+        { "switch": "install", "does": "Installs a new application" }
+      ]
+    },
+    {
+      "system": "linux",
+      "command": "dnf",
+      "does": "Manages packages in Red Hat-based distributions",
+      "syntax": "dnf <action> <package if any>",
+      "section": "17.2.1",
+      "switches": [
+        { "switch": "check-update", "does": "Refreshes package information; installs nothing" },
+        { "switch": "update", "does": "Upgrades all packages to newer versions" },
+        { "switch": "upgrade", "does": "Same as update: upgrades all packages" },
+        { "switch": "install", "does": "Installs a new application" },
+        { "switch": "remove", "does": "Removes an application" }
+      ]
+    },
+    {
+      "system": "linux",
+      "command": "ps",
+      "does": "Shows the current shell's processes",
+      "section": "17.2.2",
+      "switches": [
+        { "switch": "-e", "does": "Shows all processes on the system" }
+      ]
+    },
+    {
+      "system": "linux",
+      "command": "top",
+      "does": "Shows running processes in real time",
+      "section": "17.2.2",
+      "switches": []
+    },
+    {
+      "system": "linux",
+      "command": "systemctl",
+      "does": "Controls and manages system services",
+      "syntax": "systemctl <action> <service>",
+      "section": "17.2.2",
+      "switches": [
+        { "switch": "start", "does": "Starts a service immediately" },
+        { "switch": "stop", "does": "Stops a running service" },
+        { "switch": "enable", "does": "Turns on automatic start at boot" },
+        { "switch": "disable", "does": "Turns off automatic start at boot" },
+        { "switch": "status", "does": "Shows if active, inactive, or failed" }
+      ]
+    },
+    {
+      "system": "linux",
+      "command": "ip",
+      "does": "Manages routes and interface configuration",
+      "section": "17.2.3",
+      "switches": [
+        { "switch": "addr", "does": "Works with interface addresses" },
+        { "switch": "link", "does": "Works with network interfaces" },
+        { "switch": "route", "does": "Works with the routing table" },
+        { "switch": "show", "does": "Displays addresses or the routing table" },
+        { "switch": "set", "does": "Changes a network interface's state" },
+        { "switch": "up", "does": "Brings up a network interface" }
+      ]
+    },
+    {
+      "system": "linux",
+      "command": "dig",
+      "does": "Queries DNS servers",
+      "syntax": "dig <host>",
+      "section": "17.2.3",
+      "switches": []
+    },
+    {
+      "system": "linux",
+      "command": "curl",
+      "does": "Transfers data to or from servers",
+      "syntax": "curl <URL>",
+      "section": "17.2.3",
+      "switches": []
+    },
+    {
+      "system": "linux",
+      "command": "traceroute",
+      "does": "Tracks the path a packet takes",
+      "syntax": "traceroute <IP or host>",
+      "section": "17.2.3",
+      "switches": []
     }
   ]
 }
