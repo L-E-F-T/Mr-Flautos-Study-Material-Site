@@ -1,0 +1,3441 @@
+{
+  "$schema": "../../../schemas/question-pack.schema.json",
+  "pack": { "id": "unit-19", "title": "Unit 19.0 Managing Security Settings", "reviewed": false },
+  "questions": [
+    {
+      "id": "c2-u19-q001",
+      "stem": "The exhibit shows the minimum password length for four accounts at a hardware store. Which account's minimum should a technician raise?",
+      "exhibit": { "type": "text", "text": "ACCOUNT        MINIMUM\nCashier        12\nBookkeeper     14\nStore manager  16\nAdministrator  12" },
+      "choices": [
+        { "id": "a", "text": "Cashier" },
+        { "id": "b", "text": "Bookkeeper" },
+        { "id": "c", "text": "Administrator" },
+        { "id": "d", "text": "Store manager" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.7", "2.7.b"],
+      "units": ["19.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.1.1",
+        "title": "Password Best Practices",
+        "quote": "",
+        "find": "Administrative accounts should have longer passwords"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 2048" }
+    },
+    {
+      "id": "c2-u19-q002",
+      "stem": "Thieves get every password from a small game website, and a day later they are in one player's email and shopping accounts. Which of the following habits would have kept them out of those accounts?",
+      "choices": [
+        { "id": "a", "text": "Never using a family name in a password" },
+        { "id": "b", "text": "Never using a password made only of letters" },
+        { "id": "c", "text": "Never using one password in two places" },
+        { "id": "d", "text": "Never using a password under 15 characters" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.7", "2.7.b"],
+      "units": ["19.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.1.1",
+        "title": "Password Best Practices",
+        "quote": "",
+        "find": "Set a unique password for each"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1095" }
+    },
+    {
+      "id": "c2-u19-q003",
+      "stem": "A company's password policy has a complexity rule, and it refuses an employee's choice of blue7kettle9road. Which of the following should the employee add?",
+      "choices": [
+        { "id": "a", "text": "A lowercase letter" },
+        { "id": "b", "text": "A number" },
+        { "id": "c", "text": "A symbol" },
+        { "id": "d", "text": "An uppercase letter" },
+        { "id": "e", "text": "Another word" }
+      ],
+      "answer": ["c", "d"],
+      "objectives": ["2.7", "2.7.b"],
+      "units": ["19.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.1.1",
+        "title": "Password Best Practices",
+        "quote": "",
+        "find": "a given mix of character types"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1097" }
+    },
+    {
+      "id": "c2-u19-q004",
+      "stem": "A lab PC accepts Rk!4wq as a new password but refuses purplemountainrivers. Which of the following BEST describes its password policy?",
+      "choices": [
+        { "id": "a", "text": "It has a 12-character minimum and a complexity rule" },
+        { "id": "b", "text": "It has a complexity rule and no 12-character minimum" },
+        { "id": "c", "text": "It has a 12-character minimum and no complexity rule" },
+        { "id": "d", "text": "It has no complexity rule and no 12-character minimum" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.7", "2.7.b"],
+      "units": ["19.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.1.1",
+        "title": "Password Best Practices",
+        "quote": "",
+        "find": "impose complexity requirements beyond minimum length"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 2019" }
+    },
+    {
+      "id": "c2-u19-q005",
+      "stem": "A thief reads a manager's password on a note and then signs in with it for five months before anybody notices. Which of the following password rules could have cut this short?",
+      "choices": [
+        { "id": "a", "text": "A complexity rule" },
+        { "id": "b", "text": "An expiration rule" },
+        { "id": "c", "text": "A minimum length rule" },
+        { "id": "d", "text": "A rule against personal facts" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.7", "2.7.b"],
+      "units": ["19.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.1.1",
+        "title": "Password Best Practices",
+        "quote": "",
+        "find": "change the password after a set"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 2047" }
+    },
+    {
+      "id": "c2-u19-q006",
+      "stem": "The log shown is from the PC of an employee who went to lunch at 12:00 and came back at 1:00. Which of the following should the employee have done before leaving?",
+      "exhibit": { "type": "text", "text": "08:02 sign-in\n10:15 desktop locked\n10:31 desktop unlocked\n12:24 file deleted" },
+      "choices": [
+        { "id": "a", "text": "Closed every open file" },
+        { "id": "b", "text": "Switched off the monitor" },
+        { "id": "c", "text": "Unplugged the network cable" },
+        { "id": "d", "text": "Pressed Windows logo key+L" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.7", "2.7.d"],
+      "units": ["19.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.1.3",
+        "title": "End User Best Practices",
+        "quote": "",
+        "find": "START+L locks the desktop"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1106" }
+    },
+    {
+      "id": "c2-u19-q007",
+      "stem": "After closing time, a manager checks four desks at a clinic against its clean desk policy. Which of the desks breaks the policy?",
+      "choices": [
+        { "id": "a", "text": "One with a tidy folder of patients' test results" },
+        { "id": "b", "text": "One with dirty coffee cups and blank envelopes" },
+        { "id": "c", "text": "One with a laptop held by a cable lock" },
+        { "id": "d", "text": "One with staff files locked in a drawer" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.7", "2.7.d"],
+      "units": ["19.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.1.3",
+        "title": "End User Best Practices",
+        "quote": "",
+        "find": "policy ensures that all such information"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1102" }
+    },
+    {
+      "id": "c2-u19-q008",
+      "stem": "A designer has a different password for each of 30 client websites and keeps them all in a spreadsheet. Which of the following is the BEST way to make this safer?",
+      "choices": [
+        { "id": "a", "text": "Choosing one long password for every website" },
+        { "id": "b", "text": "Moving the spreadsheet to a flash drive" },
+        { "id": "c", "text": "Moving the passwords to a password manager" },
+        { "id": "d", "text": "Printing the spreadsheet and deleting the file" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.7", "2.7.d"],
+      "units": ["19.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.1.3",
+        "title": "End User Best Practices",
+        "quote": "",
+        "find": "make it easy to store passwords"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1109" }
+    },
+    {
+      "id": "c2-u19-q009",
+      "stem": "A furniture store's manager lists four security problems with the PCs on the sales floor. Which of them would a screensaver lock BEST deal with?",
+      "choices": [
+        { "id": "a", "text": "Salespeople share one account on all of the PCs" },
+        { "id": "b", "text": "Salespeople use one password for every account" },
+        { "id": "c", "text": "Salespeople leave customers' papers next to the PCs" },
+        { "id": "d", "text": "Salespeople walk away from PCs that are signed in" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.7", "2.7.d"],
+      "units": ["19.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.1.3",
+        "title": "End User Best Practices",
+        "quote": "",
+        "find": "can configure screensavers that lock the"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C33" }
+    },
+    {
+      "id": "c2-u19-q010",
+      "stem": "The same Trojan deletes files in one shared folder when Kim opens it, but in 12 shared folders when Lee opens it. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "Lee's account has more permissions" },
+        { "id": "b", "text": "Lee's account has no timeout lock" },
+        { "id": "c", "text": "Lee's account has a later expiration date" },
+        { "id": "d", "text": "Lee's account has an older password" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.7", "2.7.e"],
+      "units": ["19.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.1.4",
+        "title": "Restrict User Permissions",
+        "quote": "",
+        "find": "Users should be given sufficient access"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B35" }
+    },
+    {
+      "id": "c2-u19-q011",
+      "stem": "A factory's PC runs an old program that works only under the default Administrator account. Which of the following should a technician do with that account?",
+      "choices": [
+        { "id": "a", "text": "Turn it off" },
+        { "id": "b", "text": "Give it a new password" },
+        { "id": "c", "text": "Give it an expiration date" },
+        { "id": "d", "text": "Share it with all technicians" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.7", "2.7.f"],
+      "units": ["19.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.1.5",
+        "title": "Change Default Administrator Account and Password",
+        "quote": "",
+        "find": "must never be left configured with"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1123" }
+    },
+    {
+      "id": "c2-u19-q012",
+      "stem": "Each technician at a hospital has an administrator account of their own. Which of the following events should set off an alert?",
+      "choices": [
+        { "id": "a", "text": "A doctor mistypes a password one time" },
+        { "id": "b", "text": "A PC locks after ten idle minutes" },
+        { "id": "c", "text": "Someone signs in with the default Administrator account" },
+        { "id": "d", "text": "A technician signs in with their own administrator account" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.7", "2.7.f"],
+      "units": ["19.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.1.5",
+        "title": "Change Default Administrator Account and Password",
+        "quote": "",
+        "find": "unusual event that generates an alert"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1125" }
+    },
+    {
+      "id": "c2-u19-q013",
+      "stem": "At a bank, each use of a PC's default Administrator account goes in a log. Which of the following employees can safely be put in charge of that log?",
+      "choices": [
+        { "id": "a", "text": "The administrator who signs in with it in emergencies" },
+        { "id": "b", "text": "The manager who signs in as a standard user" },
+        { "id": "c", "text": "The technician who does repairs with it" },
+        { "id": "d", "text": "The trainee who has it for one week" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.7", "2.7.f"],
+      "units": ["19.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.1.5",
+        "title": "Change Default Administrator Account and Password",
+        "quote": "",
+        "find": "must not be able to disable"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1127" }
+    },
+    {
+      "id": "c2-u19-q014",
+      "stem": "The exhibit shows the settings of an older PC in a campground's office. Which of the settings should a technician change to keep strangers from signing in?",
+      "exhibit": { "type": "text", "text": "Firewall:        On\nGuest account:   On\nPassword length: 4\nAutoRun:         Off\nTimeout lock:    5 min" },
+      "choices": [
+        { "id": "a", "text": "Password length" },
+        { "id": "b", "text": "Firewall" },
+        { "id": "c", "text": "AutoRun" },
+        { "id": "d", "text": "Guest account" },
+        { "id": "e", "text": "Timeout lock" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["2.7", "2.7.e", "2.7.b"],
+      "units": ["19.1.6", "19.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.1.6",
+        "title": "Disable Guest Account",
+        "quote": "",
+        "find": "guest account allows unauthenticated access to"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C74" }
+    },
+    {
+      "id": "c2-u19-q015",
+      "stem": "An office has strict password rules, but a stranger signed in to one of its older PCs without knowing or guessing any password. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "The default Administrator account was off" },
+        { "id": "b", "text": "The log-in times covered the whole day" },
+        { "id": "c", "text": "The passwords were set to expire" },
+        { "id": "d", "text": "The guest account was turned on" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.7", "2.7.e"],
+      "units": ["19.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.1.6",
+        "title": "Disable Guest Account",
+        "quote": "",
+        "find": "guest account allows unauthenticated access"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 19.0 Q1" }
+    },
+    {
+      "id": "c2-u19-q016",
+      "stem": "On the first of the month, Windows makes Ana choose a new password, but it turns Ben away, although both typed the right password. Which of the following BEST explains the difference?",
+      "choices": [
+        { "id": "a", "text": "Ana's password expired, and Ben's screen lock timed out" },
+        { "id": "b", "text": "Ana's account expired, and Ben's password expired" },
+        { "id": "c", "text": "Ana's password expired, and Ben's account expired" },
+        { "id": "d", "text": "Ana's account was locked out, and Ben's account expired" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.7", "2.7.e", "2.7.b"],
+      "units": ["19.1.7", "19.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.1.7",
+        "title": "Account Policies",
+        "quote": "",
+        "find": "expiration date and time on accounts"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 19.0 Harder Q27" }
+    },
+    {
+      "id": "c2-u19-q017",
+      "stem": "A bank wants rules that Windows enforces by itself, even when a worker forgets them. Which of the following are rules of this kind?",
+      "choices": [
+        { "id": "a", "text": "Locking an account after five wrong passwords" },
+        { "id": "b", "text": "Locking the desktop after ten idle minutes" },
+        { "id": "c", "text": "Locking the desktop before each break" },
+        { "id": "d", "text": "Refusing sign-ins after 7 PM" },
+        { "id": "e", "text": "Using a different password for each website" }
+      ],
+      "answer": ["a", "b", "d"],
+      "objectives": ["2.7", "2.7.e"],
+      "units": ["19.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.1.7",
+        "title": "Account Policies",
+        "quote": "",
+        "find": "enforcing requirements as controls"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1112" }
+    },
+    {
+      "id": "c2-u19-q018",
+      "stem": "A shop that was closed on weekends opens on a Saturday, and no cashier can sign in, although every password worked on Friday. Which of the following does a technician MOST likely have to change?",
+      "choices": [
+        { "id": "a", "text": "The accounts' expiration dates" },
+        { "id": "b", "text": "The limit on wrong passwords" },
+        { "id": "c", "text": "The accounts' log-in times" },
+        { "id": "d", "text": "The PCs' timeout lock" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.7", "2.7.e"],
+      "units": ["19.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.1.7",
+        "title": "Account Policies",
+        "quote": "",
+        "find": "night or during the weekend"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1115" }
+    },
+    {
+      "id": "c2-u19-q019",
+      "stem": "A company turns on a failed attempts lockout for its accounts. Which of the following does this make harder for an attacker?",
+      "choices": [
+        { "id": "a", "text": "Copying files from a PC that was left unlocked" },
+        { "id": "b", "text": "Reading the files on a drive taken from a PC" },
+        { "id": "c", "text": "Using a password that was written on a note" },
+        { "id": "d", "text": "Trying a list of common passwords at a PC" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.7", "2.7.e"],
+      "units": ["19.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.1.7",
+        "title": "Account Policies",
+        "quote": "",
+        "find": "using lists of possible passwords"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1121" }
+    },
+    {
+      "id": "c2-u19-q020",
+      "stem": "Accounts at an office have a failed attempts lockout of five tries. An employee types five wrong passwords and then the right one, so which of the following will MOST likely happen?",
+      "choices": [
+        { "id": "a", "text": "The password is refused until the account is unlocked" },
+        { "id": "b", "text": "The password is refused until the PC is restarted" },
+        { "id": "c", "text": "The password works and unlocks the account" },
+        { "id": "d", "text": "The password works, but it must then be changed" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.7", "2.7.e"],
+      "units": ["19.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.1.7",
+        "title": "Account Policies",
+        "quote": "",
+        "find": "account will be inaccessible until it"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 19.0 Q2" }
+    },
+    {
+      "id": "c2-u19-q021",
+      "stem": "A worker checks long paper forms against a list on the screen. Every few minutes the PC asks for the worker's password and then shows the same list again, so which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "A failed attempts lockout" },
+        { "id": "b", "text": "A limit on log-in times" },
+        { "id": "c", "text": "A password expiration rule" },
+        { "id": "d", "text": "A timeout lock" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.7", "2.7.e"],
+      "units": ["19.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.1.7",
+        "title": "Account Policies",
+        "quote": "",
+        "find": "desktop if the system detects no"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1122" }
+    },
+    {
+      "id": "c2-u19-q022",
+      "stem": "An office's PCs have a 10-minute timeout lock, and nobody there ever locks a PC by hand. Which of the following could a visitor do?",
+      "choices": [
+        { "id": "a", "text": "Use a PC right after its user walks away" },
+        { "id": "b", "text": "Use a PC an hour after its user walks away" },
+        { "id": "c", "text": "Use a PC that was left on all night" },
+        { "id": "d", "text": "Use a PC that sat idle through a 30-minute lunch" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.7", "2.7.e"],
+      "units": ["19.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.1.7",
+        "title": "Account Policies",
+        "quote": "",
+        "find": "must lock the computer manually when"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1105" }
+    },
+    {
+      "id": "c2-u19-q023",
+      "stem": "A museum hires extra guides each summer, and every fall someone forgets to turn off their accounts. Which of the following would BEST fix this?",
+      "choices": [
+        { "id": "a", "text": "An expiration date for each guide's password" },
+        { "id": "b", "text": "An expiration date for each guide's account" },
+        { "id": "c", "text": "Restricted log-in times for each guide's account" },
+        { "id": "d", "text": "A failed attempts lockout for each guide's account" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.7", "2.7.e"],
+      "units": ["19.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.1.7",
+        "title": "Account Policies",
+        "quote": "",
+        "find": "automatically disable the account so it"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B30" }
+    },
+    {
+      "id": "c2-u19-q024",
+      "stem": "The order clerks at a bakery work from 5 AM to noon. Which of the following would BEST reduce what a thief could do with a clerk's stolen password?",
+      "choices": [
+        { "id": "a", "text": "A timeout lock" },
+        { "id": "b", "text": "A longer minimum password length" },
+        { "id": "c", "text": "A failed attempts lockout" },
+        { "id": "d", "text": "A limit on log-in times" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.7", "2.7.e"],
+      "units": ["19.1.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.1.7",
+        "title": "Account Policies",
+        "quote": "",
+        "find": "used to prevent an account from"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A84" }
+    },
+    {
+      "id": "c2-u19-q025",
+      "stem": "On a workshop PC with a legacy version of Windows, a technician turns off AutoRun. Which of the following does this stop malware on a USB drive from doing?",
+      "choices": [
+        { "id": "a", "text": "Copying itself from the drive once it runs" },
+        { "id": "b", "text": "Deleting files on the drive once it runs" },
+        { "id": "c", "text": "Starting as soon as the drive is plugged in" },
+        { "id": "d", "text": "Starting when a user opens it on the drive" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.7", "2.7.g"],
+      "units": ["19.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.2.3",
+        "title": "AutoRun and AutoPlay",
+        "quote": "",
+        "find": "Windows would automatically run commands defined"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 19.0 Q20" }
+    },
+    {
+      "id": "c2-u19-q026",
+      "stem": "Antivirus software blocks a virus on the day that the virus was written, before any antivirus company has seen it. Which of the following is the MOST likely reason that it was blocked?",
+      "choices": [
+        { "id": "a", "text": "It has no rule in the firewall" },
+        { "id": "b", "text": "It was opened by a standard user" },
+        { "id": "c", "text": "It matches a definition on the PC" },
+        { "id": "d", "text": "It behaves the way that other viruses do" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["19.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.2.4",
+        "title": "Windows Defender Antivirus",
+        "quote": "",
+        "find": "spot (and block) virus-like behavior"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 19.0 Q36" }
+    },
+    {
+      "id": "c2-u19-q027",
+      "stem": "The exhibit shows when four PCs last got new antivirus definitions and last ran a full scan, and Real-time protection is on for all of them. Which of the PCs is MOST likely to miss a virus that was discovered on May 10?",
+      "exhibit": { "type": "text", "text": "PC  DEFINITIONS SCAN\n1   May 20      May 20\n2   May 20      Apr 2\n3   Apr 2       May 20\n4   May 12      May 12" },
+      "choices": [
+        { "id": "a", "text": "PC 1" },
+        { "id": "b", "text": "PC 2" },
+        { "id": "c", "text": "PC 3" },
+        { "id": "d", "text": "PC 4" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.a"],
+      "units": ["19.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.2.5",
+        "title": "Windows Defender Antivirus Updated Definitions",
+        "quote": "",
+        "find": "information about new viruses or malware"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 825" }
+    },
+    {
+      "id": "c2-u19-q028",
+      "stem": "To keep the PC that runs its live shows from restarting, a TV station turns off Windows Update. Which of the following does this MOST likely stop as well?",
+      "choices": [
+        { "id": "a", "text": "New definitions for Defender Antivirus" },
+        { "id": "b", "text": "Real-time protection in Defender Antivirus" },
+        { "id": "c", "text": "The encryption of new files by BitLocker" },
+        { "id": "d", "text": "The filtering of traffic by the firewall" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.a"],
+      "units": ["19.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.2.5",
+        "title": "Windows Defender Antivirus Updated Definitions",
+        "quote": "",
+        "find": "patches are delivered via Windows Update"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 846" }
+    },
+    {
+      "id": "c2-u19-q029",
+      "stem": "To run a program that Defender Antivirus blocks, a user turns off Real-time protection in Windows Security and then forgets about it. Which of the following will MOST likely be true a day later?",
+      "choices": [
+        { "id": "a", "text": "Defender Antivirus will be back on" },
+        { "id": "b", "text": "Defender Antivirus will still be off" },
+        { "id": "c", "text": "The firewall will have turned off too" },
+        { "id": "d", "text": "The program will be excluded from scans" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.a"],
+      "units": ["19.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.2.6",
+        "title": "Activating and Deactivating Windows Defender Antivirus",
+        "quote": "",
+        "find": "itself after a short period"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 820" }
+    },
+    {
+      "id": "c2-u19-q030",
+      "stem": "Scans by Defender Antivirus slowed down a video editor's PC, so a technician excluded the folder that holds the project files. Which of the following is now a risk?",
+      "choices": [
+        { "id": "a", "text": "A virus outside the project folder will go unnoticed" },
+        { "id": "b", "text": "The antivirus will stop getting new definitions" },
+        { "id": "c", "text": "A virus in the project folder will go unnoticed" },
+        { "id": "d", "text": "The antivirus will turn off after a short time" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.a"],
+      "units": ["19.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.2.6",
+        "title": "Activating and Deactivating Windows Defender Antivirus",
+        "quote": "",
+        "find": "data can be excluded from scanning"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 819" }
+    },
+    {
+      "id": "c2-u19-q031",
+      "stem": "A PC in a school library hosts a news page over HTTP, and a technician adds an inbound firewall rule to the PC that blocks TCP port 80. Which of the following will stop working?",
+      "choices": [
+        { "id": "a", "text": "Opening another school's news page on the PC" },
+        { "id": "b", "text": "Opening a Remote Desktop session to the PC" },
+        { "id": "c", "text": "Opening the PC's news page from other PCs" },
+        { "id": "d", "text": "Opening the PC's shared folders from other PCs" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.b"],
+      "units": ["19.2.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.2.8",
+        "title": "Windows Defender Firewall",
+        "quote": "",
+        "find": "prevents clients from connecting to the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 821" }
+    },
+    {
+      "id": "c2-u19-q032",
+      "stem": "A PC's firewall has Block as its default inbound policy and one inbound rule, which allows a printer-sharing program. Which of the following can other computers connect to?",
+      "choices": [
+        { "id": "a", "text": "All programs except the printer-sharing one" },
+        { "id": "b", "text": "All programs on the PC" },
+        { "id": "c", "text": "No program on the PC" },
+        { "id": "d", "text": "The printer-sharing program only" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.b"],
+      "units": ["19.2.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.2.8",
+        "title": "Windows Defender Firewall",
+        "quote": "",
+        "find": "Block stops traffic unless a specific"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 822" }
+    },
+    {
+      "id": "c2-u19-q033",
+      "stem": "The exhibit shows the inbound rules of a laptop's firewall. On an airport's Wi-Fi, the user turns on Block all connections, so how many of the three programs can another computer there still connect to?",
+      "exhibit": { "type": "text", "text": "INBOUND RULES\nPhoto sharing  Allow\nRemote help    Allow\nOld game       Block" },
+      "choices": [
+        { "id": "a", "text": "0" },
+        { "id": "b", "text": "1" },
+        { "id": "c", "text": "2" },
+        { "id": "d", "text": "3" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.b"],
+      "units": ["19.2.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.2.8",
+        "title": "Windows Defender Firewall",
+        "quote": "",
+        "find": "to stop inbound connections regardless of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 823" }
+    },
+    {
+      "id": "c2-u19-q034",
+      "stem": "The exhibit shows the firewall settings of a salesperson's laptop. Which of the following would leave the laptop without its firewall?",
+      "exhibit": { "type": "text", "text": "DEFENDER FIREWALL\nDomain:  On\nPrivate: Off\nPublic:  On" },
+      "choices": [
+        { "id": "a", "text": "Joining a home network that is set to Private" },
+        { "id": "b", "text": "Joining an airport network that is set to Public" },
+        { "id": "c", "text": "Joining any network that has no password" },
+        { "id": "d", "text": "Signing in to the company's domain at work" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.b"],
+      "units": ["19.2.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.2.8",
+        "title": "Windows Defender Firewall",
+        "quote": "",
+        "find": "firewall for a given network profile"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 19.2 slide 12" }
+    },
+    {
+      "id": "c2-u19-q035",
+      "stem": "A shop has a PC, a register, and a tablet on one network, and a technician turns on Windows Defender Firewall on the PC. Which of the following does the firewall now protect?",
+      "choices": [
+        { "id": "a", "text": "Only the router" },
+        { "id": "b", "text": "Only the PC" },
+        { "id": "c", "text": "Every PC that runs Windows" },
+        { "id": "d", "text": "Every device on the network" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["19.2.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.2.8",
+        "title": "Windows Defender Firewall",
+        "quote": "",
+        "find": "a personal/host firewall to filter inbound"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 19.0 Q42" }
+    },
+    {
+      "id": "c2-u19-q036",
+      "stem": "The owner of a laptop used the Encrypting File System (EFS) on a folder of contracts and set up no other protection. A thief connects the laptop's drive to another PC, so which of the following can the thief read?",
+      "choices": [
+        { "id": "a", "text": "All of the files on the drive" },
+        { "id": "b", "text": "Only the files in the contracts folder" },
+        { "id": "c", "text": "Only the files outside the contracts folder" },
+        { "id": "d", "text": "No files on the drive at all" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.2", "2.2.j"],
+      "units": ["19.2.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.2.10",
+        "title": "Encrypting File System",
+        "quote": "",
+        "find": "apply encryption to individual files or"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 19.0 Q12" }
+    },
+    {
+      "id": "c2-u19-q037",
+      "stem": "Two accountants share a PC, and both have Full control of everything in one folder, but one of them gets an Access Denied message for a single report. Which of the following did the other accountant MOST likely use on that report?",
+      "choices": [
+        { "id": "a", "text": "BitLocker To Go" },
+        { "id": "b", "text": "Encrypting File System (EFS)" },
+        { "id": "c", "text": "Permission inheritance" },
+        { "id": "d", "text": "User Account Control (UAC)" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.j"],
+      "units": ["19.2.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.2.10",
+        "title": "Encrypting File System",
+        "quote": "",
+        "find": "the one who encrypted the file"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 897" }
+    },
+    {
+      "id": "c2-u19-q038",
+      "stem": "On an office PC, a user encrypts the photos on a second drive with EFS and never backs up the encryption key. Which of the following would MOST likely make the photos impossible to open?",
+      "choices": [
+        { "id": "a", "text": "Adding a second user account" },
+        { "id": "b", "text": "Reinstalling Windows" },
+        { "id": "c", "text": "Turning off the firewall" },
+        { "id": "d", "text": "Turning on BitLocker" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.j"],
+      "units": ["19.2.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.2.10",
+        "title": "Encrypting File System",
+        "quote": "",
+        "find": "or if Windows is reinstalled"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 19.0 Harder Q53" }
+    },
+    {
+      "id": "c2-u19-q039",
+      "stem": "To encrypt one folder with EFS, a user opens the folder's Properties in File Explorer. Which of the following should the user select NEXT?",
+      "choices": [
+        { "id": "a", "text": "Advanced" },
+        { "id": "b", "text": "Previous Versions" },
+        { "id": "c", "text": "Security" },
+        { "id": "d", "text": "Sharing" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.j"],
+      "units": ["19.2.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.2.10",
+        "title": "Encrypting File System",
+        "quote": "",
+        "find": "property sheet and select the Advanced"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 19.0 Q52" }
+    },
+    {
+      "id": "c2-u19-q040",
+      "stem": "A technician must choose BitLocker or the Encrypting File System (EFS) for each of four jobs. Which of the jobs calls for EFS?",
+      "choices": [
+        { "id": "a", "text": "Encrypting every file on a laptop's drive" },
+        { "id": "b", "text": "Encrypting two folders and nothing else" },
+        { "id": "c", "text": "Encrypting the free space on a drive" },
+        { "id": "d", "text": "Encrypting the files of Windows itself" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.j"],
+      "units": ["19.2.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.2.10",
+        "title": "Encrypting File System",
+        "quote": "",
+        "find": "apply encryption to individual files or"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B41" }
+    },
+    {
+      "id": "c2-u19-q041",
+      "stem": "A payroll company uses data-at-rest encryption on its PCs. Which of the following does this protect?",
+      "choices": [
+        { "id": "a", "text": "A pay slip that is being sent by email" },
+        { "id": "b", "text": "A pay slip that is open on a clerk's screen" },
+        { "id": "c", "text": "A pay slip that is saved on an SSD" },
+        { "id": "d", "text": "A pay slip that is waiting in a printer tray" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.7", "2.7.a"],
+      "units": ["19.2.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.2.10",
+        "title": "Encrypting File System",
+        "quote": "",
+        "find": "HDDs, SSDs, and thumb drives"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1093" }
+    },
+    {
+      "id": "c2-u19-q042",
+      "stem": "On an office PC, NTFS permissions let only the accountant open a folder. Which of the following people could still read the folder's files unless the drive is encrypted?",
+      "choices": [
+        { "id": "a", "text": "A coworker who connects to the PC over the network" },
+        { "id": "b", "text": "A coworker who signs in at the PC's own keyboard" },
+        { "id": "c", "text": "A visitor who is given a standard account on the PC" },
+        { "id": "d", "text": "A visitor who starts the PC from a Linux USB stick" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.7", "2.7.a"],
+      "units": ["19.2.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.2.10",
+        "title": "Encrypting File System",
+        "quote": "",
+        "find": "exposed to a different OS"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 19.0 Q13" }
+    },
+    {
+      "id": "c2-u19-q043",
+      "stem": "Workers at a travel agency must use the Encrypting File System (EFS) on each file that holds a passport number, but they often forget. Which of the following would BEST solve this?",
+      "choices": [
+        { "id": "a", "text": "BitLocker on the drive of each PC" },
+        { "id": "b", "text": "BitLocker To Go for each worker" },
+        { "id": "c", "text": "Real-time protection on each PC" },
+        { "id": "d", "text": "Stricter permissions on each file" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.h"],
+      "units": ["19.2.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.2.12",
+        "title": "Windows BitLocker and BitLocker To Go",
+        "quote": "",
+        "find": "does not depend on the user"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 19.0 Q14" }
+    },
+    {
+      "id": "c2-u19-q044",
+      "stem": "A PC starts from an SSD and keeps its customer files on a second drive inside the case. Which of the following should a technician use to encrypt all of the second drive?",
+      "choices": [
+        { "id": "a", "text": "Access control list (ACL)" },
+        { "id": "b", "text": "BitLocker" },
+        { "id": "c", "text": "BitLocker To Go" },
+        { "id": "d", "text": "Trusted Platform Module (TPM)" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.h"],
+      "units": ["19.2.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.2.12",
+        "title": "Windows BitLocker and BitLocker To Go",
+        "quote": "",
+        "find": "can be used with any volumes"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 19.0 Q19" }
+    },
+    {
+      "id": "c2-u19-q045",
+      "stem": "A technician takes a drive out of a PC that protects it with BitLocker and a Trusted Platform Module (TPM). In which of the following places will the drive open without its recovery key?",
+      "choices": [
+        { "id": "a", "text": "In a new PC of the same model" },
+        { "id": "b", "text": "In a PC that the same user signs in to" },
+        { "id": "c", "text": "In a USB case on the user's laptop" },
+        { "id": "d", "text": "In the PC that it came from" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.h"],
+      "units": ["19.2.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.2.12",
+        "title": "Windows BitLocker and BitLocker To Go",
+        "quote": "",
+        "find": "tie the use of a fixed"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 19.0 Q18" }
+    },
+    {
+      "id": "c2-u19-q046",
+      "stem": "A PC's drive is protected with BitLocker and a Trusted Platform Module (TPM). Overnight, somebody tampers with the files that start Windows, so which of the following will MOST likely happen when the PC is turned on?",
+      "choices": [
+        { "id": "a", "text": "The drive will be erased" },
+        { "id": "b", "text": "The drive will unlock as usual" },
+        { "id": "c", "text": "The files will be repaired" },
+        { "id": "d", "text": "The drive will stay locked" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.h"],
+      "units": ["19.2.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.2.12",
+        "title": "Windows BitLocker and BitLocker To Go",
+        "quote": "",
+        "find": "if platform integrity checks succeed"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 888" }
+    },
+    {
+      "id": "c2-u19-q047",
+      "stem": "After its motherboard is replaced, a laptop cannot unlock its BitLocker drive, because the old TPM chip held the key. Which of the following should the technician type in?",
+      "choices": [
+        { "id": "a", "text": "The administrator's password" },
+        { "id": "b", "text": "The Windows product key" },
+        { "id": "c", "text": "The user's sign-in PIN" },
+        { "id": "d", "text": "The saved recovery key" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.2", "2.2.h"],
+      "units": ["19.2.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.2.12",
+        "title": "Windows BitLocker and BitLocker To Go",
+        "quote": "",
+        "find": "encrypted drive if the startup key"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 19.0 Q59" }
+    },
+    {
+      "id": "c2-u19-q048",
+      "stem": "A PC has no TPM chip, and Windows loads from its internal drive only while one certain USB drive is plugged in. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "The USB drive holds the PC's BitLocker key" },
+        { "id": "b", "text": "The USB drive holds the user's EFS files" },
+        { "id": "c", "text": "The USB drive holds the antivirus definitions" },
+        { "id": "d", "text": "The USB drive holds the PC's restore points" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.2", "2.2.h"],
+      "units": ["19.2.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.2.12",
+        "title": "Windows BitLocker and BitLocker To Go",
+        "quote": "",
+        "find": "smart card or a USB stick"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 19.0 Q60" }
+    },
+    {
+      "id": "c2-u19-q049",
+      "stem": "An employee copies a customer list from a laptop to a USB flash drive and then loses the flash drive. Which of the following would have kept the list private?",
+      "choices": [
+        { "id": "a", "text": "BitLocker on the laptop's internal drive" },
+        { "id": "b", "text": "BitLocker To Go on the flash drive" },
+        { "id": "c", "text": "A virus scan of the flash drive" },
+        { "id": "d", "text": "NTFS permissions on the flash drive" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.2", "2.2.i"],
+      "units": ["19.2.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.2.12",
+        "title": "Windows BitLocker and BitLocker To Go",
+        "quote": "",
+        "find": "in its BitLocker To Go form"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 19.0 Q15" }
+    },
+    {
+      "id": "c2-u19-q050",
+      "stem": "A clinic lets each nurse pick a web browser, but a technician must approve every download. Which of the following are good reasons to approve a download?",
+      "choices": [
+        { "id": "a", "text": "It already runs on the nurse's home PC" },
+        { "id": "b", "text": "It comes from the Microsoft Store" },
+        { "id": "c", "text": "It promises strong privacy controls" },
+        { "id": "d", "text": "Its digital signature names the browser's maker" },
+        { "id": "e", "text": "Its hash matches the one on the maker's website" }
+      ],
+      "answer": ["b", "d", "e"],
+      "objectives": ["2.11", "2.11.a"],
+      "units": ["19.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.3.1",
+        "title": "Browser Selection and Installation",
+        "quote": "",
+        "find": "The integrity of the installer should"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1277" }
+    },
+    {
+      "id": "c2-u19-q051",
+      "stem": "A browser's download page shows a hash of the installer next to the label SHA-256. Which of the following does the label tell a technician who wants to check the downloaded file?",
+      "choices": [
+        { "id": "a", "text": "Which function to run on the file" },
+        { "id": "b", "text": "How strongly the file is encrypted" },
+        { "id": "c", "text": "Which version of the browser it holds" },
+        { "id": "d", "text": "Who published the file" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.11", "2.11.a"],
+      "units": ["19.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.3.1",
+        "title": "Browser Selection and Installation",
+        "quote": "",
+        "find": "the same hash function must"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1279" }
+    },
+    {
+      "id": "c2-u19-q052",
+      "stem": "An office lets its staff install browsers only from trusted sources. Which of the following is the rule MOST likely meant to prevent?",
+      "choices": [
+        { "id": "a", "text": "Flaws that the browser's maker has not fixed" },
+        { "id": "b", "text": "History that the next user of the PC can read" },
+        { "id": "c", "text": "Passwords that a stranger reads on the Wi-Fi" },
+        { "id": "d", "text": "Searches that go to a site nobody chose" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.11", "2.11.a"],
+      "units": ["19.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.3.1",
+        "title": "Browser Selection and Installation",
+        "quote": "",
+        "find": "likely to expose the user to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1283" }
+    },
+    {
+      "id": "c2-u19-q053",
+      "stem": "A new PC comes with an extra browser from the PC's maker, and the antivirus software calls it a potentially unwanted program (PUP). Which of the following should a technician do while setting up the PC?",
+      "choices": [
+        { "id": "a", "text": "Keep the browser, because a PUP is not malware" },
+        { "id": "b", "text": "Keep the browser, because the PC's maker added it" },
+        { "id": "c", "text": "Reinstall Windows, because the PC is infected" },
+        { "id": "d", "text": "Uninstall the browser, because it is a privacy risk" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["19.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.3.1",
+        "title": "Browser Selection and Installation",
+        "quote": "",
+        "find": "such bloatware should be uninstalled as"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1324" }
+    },
+    {
+      "id": "c2-u19-q054",
+      "stem": "A browser's password manager signs a user in to every website but one, where it never fills in the form. Which of the following should the user do on that website?",
+      "choices": [
+        { "id": "a", "text": "Pick a shorter password and type it in" },
+        { "id": "b", "text": "Copy the saved password and paste it in" },
+        { "id": "c", "text": "Use the same password there as on another website" },
+        { "id": "d", "text": "Keep the password in a text file and copy it from there" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.11", "2.11.d"],
+      "units": ["19.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.3.3",
+        "title": "Browser Settings",
+        "quote": "",
+        "find": "allow you to copy and paste"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1291" }
+    },
+    {
+      "id": "c2-u19-q055",
+      "stem": "A thief learns the password of a user's browser account, which syncs the browser on two PCs. Besides that password, which of the following should the user change?",
+      "choices": [
+        { "id": "a", "text": "The administrator passwords of both PCs" },
+        { "id": "b", "text": "The password of the home Wi-Fi network" },
+        { "id": "c", "text": "The passwords saved for websites" },
+        { "id": "d", "text": "The PINs that unlock both PCs" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.11", "2.11.f"],
+      "units": ["19.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.3.3",
+        "title": "Browser Settings",
+        "quote": "",
+        "find": "passwords will be available on each"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 19.0 Q24" }
+    },
+    {
+      "id": "c2-u19-q056",
+      "stem": "A law office wants the AI assistant that is built into its browser turned off, so that it cannot read clients' documents. Where should a technician turn it off?",
+      "choices": [
+        { "id": "a", "text": "In Programs and Features" },
+        { "id": "b", "text": "In the browser's settings" },
+        { "id": "c", "text": "In the browser's list of extensions" },
+        { "id": "d", "text": "In Windows Defender Firewall" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.11", "2.11.g"],
+      "units": ["19.3.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.3.3",
+        "title": "Browser Settings",
+        "quote": "",
+        "find": "disabled based on preference can include"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Deck 19.3 slide 13" }
+    },
+    {
+      "id": "c2-u19-q057",
+      "stem": "After a user clicked Yes on a shopping site, a coupon button appeared beside the browser's address bar, and it stays there on every website. Which of the following did the user MOST likely install?",
+      "choices": [
+        { "id": "a", "text": "A plug-in" },
+        { "id": "b", "text": "A search provider" },
+        { "id": "c", "text": "A theme" },
+        { "id": "d", "text": "An extension" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.11", "2.11.c"],
+      "units": ["19.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.3.5",
+        "title": "Browser Extensions and Plug-ins",
+        "quote": "",
+        "find": "an extension might install a toolbar"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 19.0 Q30" }
+    },
+    {
+      "id": "c2-u19-q058",
+      "stem": "A stranger keeps getting text from a company's private web pages. Each of the pages was opened in the same employee's browser, so which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "A cookie that a store's website saved" },
+        { "id": "b", "text": "A plug-in that plays a video on a news page" },
+        { "id": "c", "text": "A pop-up window that an ad opened" },
+        { "id": "d", "text": "An extension that translates languages" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.11", "2.11.c"],
+      "units": ["19.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.3.5",
+        "title": "Browser Extensions and Plug-ins",
+        "quote": "",
+        "find": "they can run scripts to interact"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1282" }
+    },
+    {
+      "id": "c2-u19-q059",
+      "stem": "A teacher finds the same grammar extension in the browser's own store and on a free download site. Which of the following is the BEST reason to choose the store?",
+      "choices": [
+        { "id": "a", "text": "Its extensions ask for no permissions" },
+        { "id": "b", "text": "Its extensions go through a review" },
+        { "id": "c", "text": "Its extensions have never been harmful" },
+        { "id": "d", "text": "Its extensions keep the browser updated" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.11", "2.11.c"],
+      "units": ["19.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.3.5",
+        "title": "Browser Extensions and Plug-ins",
+        "quote": "",
+        "find": "subjected to a review process and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1323" }
+    },
+    {
+      "id": "c2-u19-q060",
+      "stem": "Ads have started to appear on every website that a user opens, even on the company's own pages. Which of the extensions shown is MOST likely the cause?",
+      "exhibit": { "type": "text", "text": "Dictionary\n browser's own store\n used every day\nPage Notes\n from the IT staff\n never used\nQuick Clock\n from a game forum\n used every day\nScreen Ruler\n came with the browser\n used last in May" },
+      "choices": [
+        { "id": "a", "text": "Dictionary" },
+        { "id": "b", "text": "Page Notes" },
+        { "id": "c", "text": "Quick Clock" },
+        { "id": "d", "text": "Screen Ruler" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.11", "2.11.c"],
+      "units": ["19.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.3.5",
+        "title": "Browser Extensions and Plug-ins",
+        "quote": "",
+        "find": "essential that only trusted extensions be"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 19.0 Q26" }
+    },
+    {
+      "id": "c2-u19-q061",
+      "stem": "An ad blocker hides the ads on every website that a user opens in Chrome, but Edge on the same PC still shows them all. Which of the following should a technician check in Edge FIRST?",
+      "choices": [
+        { "id": "a", "text": "Its saved passwords" },
+        { "id": "b", "text": "Its cached files" },
+        { "id": "c", "text": "Its extensions" },
+        { "id": "d", "text": "Its pop-up blocker" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.11", "2.11.c"],
+      "units": ["19.3.5", "19.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.3.5",
+        "title": "Browser Extensions and Plug-ins",
+        "quote": "",
+        "find": "extensions add or change a browser"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C18" }
+    },
+    {
+      "id": "c2-u19-q062",
+      "stem": "Attackers are using a flaw in a popular note-taking extension, and its maker has no fix yet. Which of the following PCs is the safest from this attack?",
+      "choices": [
+        { "id": "a", "text": "One where the browser has all of its updates" },
+        { "id": "b", "text": "One where the extension came from the browser's store" },
+        { "id": "c", "text": "One where the extension is installed but disabled" },
+        { "id": "d", "text": "One where the extension is on but was not used today" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.11", "2.11.g"],
+      "units": ["19.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.3.5",
+        "title": "Browser Extensions and Plug-ins",
+        "quote": "",
+        "find": "not actively using them and enable"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1321" }
+    },
+    {
+      "id": "c2-u19-q063",
+      "stem": "A recipe website says that a user's browser is out of date and offers an update to download. Which of the following should the user do?",
+      "choices": [
+        { "id": "a", "text": "Check for an update in the browser's own menu" },
+        { "id": "b", "text": "Clear the browsing data, and open the page again" },
+        { "id": "c", "text": "Download the offered update, and restart the browser" },
+        { "id": "d", "text": "Look for the update on a software download site" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.11", "2.11.b"],
+      "units": ["19.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.3.6",
+        "title": "Browser Patching",
+        "quote": "",
+        "find": "updated and patched using trusted sources"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1288" }
+    },
+    {
+      "id": "c2-u19-q064",
+      "stem": "Firefox on one PC is several versions old, although its update settings are the defaults. The user locks the PC each night with every tab still open, so which of the following would MOST likely bring Firefox up to date?",
+      "choices": [
+        { "id": "a", "text": "Clearing Firefox's cache" },
+        { "id": "b", "text": "Checking for Windows updates" },
+        { "id": "c", "text": "Restarting Firefox" },
+        { "id": "d", "text": "Signing in to Firefox" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.11", "2.11.b"],
+      "units": ["19.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.3.6",
+        "title": "Browser Patching",
+        "quote": "",
+        "find": "set to check for updates each"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1287" }
+    },
+    {
+      "id": "c2-u19-q065",
+      "stem": "A pet shop opens an online store at a new web address. Which of the following does a certificate authority (CA) do for the store?",
+      "choices": [
+        { "id": "a", "text": "It confirms the site's identity" },
+        { "id": "b", "text": "It keeps a copy of the site's pages" },
+        { "id": "c", "text": "It scans the site's pages for malware" },
+        { "id": "d", "text": "It turns the site's name into an IP address" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.11", "2.11.e"],
+      "units": ["19.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.3.7",
+        "title": "Secure Connections and Valid Certificates",
+        "quote": "",
+        "find": "a given domain is validated by"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 19.0 Q23" }
+    },
+    {
+      "id": "c2-u19-q066",
+      "stem": "Edge opens a company's internal website normally, but a third-party browser on the same PC shows a certificate warning for it. Which of the following should a technician do?",
+      "choices": [
+        { "id": "a", "text": "Add the company's root certificate to that browser" },
+        { "id": "b", "text": "Add the company's root certificate to Windows" },
+        { "id": "c", "text": "Renew the certificate of the internal website" },
+        { "id": "d", "text": "Turn off certificate warnings in that browser" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.11", "2.11.e"],
+      "units": ["19.3.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.3.7",
+        "title": "Secure Connections and Valid Certificates",
+        "quote": "",
+        "find": "internal CA root certificate is added"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1296" }
+    },
+    {
+      "id": "c2-u19-q067",
+      "stem": "A payroll website opens each pay stub in a new window, but nothing happens when one employee clicks on a pay stub. Which of the following browser settings is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "Private browsing" },
+        { "id": "b", "text": "Secure DNS" },
+        { "id": "c", "text": "The pop-up blocker" },
+        { "id": "d", "text": "The proxy server" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.11", "2.11.f"],
+      "units": ["19.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.3.8",
+        "title": "Browser Privacy Settings",
+        "quote": "",
+        "find": "a website from creating dialogs or"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1303" }
+    },
+    {
+      "id": "c2-u19-q068",
+      "stem": "A user's new ad blocker hides all but one of the ads on a newspaper's website. Which of the following is the MOST likely reason that this ad still shows?",
+      "choices": [
+        { "id": "a", "text": "It comes from a site with a valid certificate" },
+        { "id": "b", "text": "It comes from the same site as the articles" },
+        { "id": "c", "text": "It is a picture instead of a video" },
+        { "id": "d", "text": "It was already in the browser's cache" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.11", "2.11.f"],
+      "units": ["19.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.3.8",
+        "title": "Browser Privacy Settings",
+        "quote": "",
+        "find": "domains and IP addresses known to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1316" }
+    },
+    {
+      "id": "c2-u19-q069",
+      "stem": "In a browser with several extensions, one sports website opens as an empty page, although it opens normally on a coworker's PC. Which of the following changes for that website is MOST likely to fix this?",
+      "choices": [
+        { "id": "a", "text": "Allowing its ads" },
+        { "id": "b", "text": "Allowing its pop-ups" },
+        { "id": "c", "text": "Saving its password again" },
+        { "id": "d", "text": "Trusting its certificate" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.11", "2.11.f"],
+      "units": ["19.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.3.8",
+        "title": "Browser Privacy Settings",
+        "quote": "",
+        "find": "do not display any content while"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 19.0 Q22" }
+    },
+    {
+      "id": "c2-u19-q070",
+      "stem": "A technician sets up a new PC for a call center agent but forgets to enter the company's proxy server in its browser. The agent notices nothing, so which of the following has the company MOST likely lost?",
+      "choices": [
+        { "id": "a", "text": "Backups of the passwords that the agent saves" },
+        { "id": "b", "text": "Control over which websites the agent opens" },
+        { "id": "c", "text": "Encryption of the data that the agent sends" },
+        { "id": "d", "text": "Updates for the browser that the agent uses" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.11", "2.11.f"],
+      "units": ["19.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.3.8",
+        "title": "Browser Privacy Settings",
+        "quote": "",
+        "find": "can track web usage and use"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1318" }
+    },
+    {
+      "id": "c2-u19-q071",
+      "stem": "A traveler has used a normal browser window on a hotel lobby's PC for an hour. Which of the following would BEST keep other guests from seeing which websites the traveler opened?",
+      "choices": [
+        { "id": "a", "text": "Clearing the browsing data" },
+        { "id": "b", "text": "Closing every open tab" },
+        { "id": "c", "text": "Opening a private-browsing window" },
+        { "id": "d", "text": "Signing out of each website" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.11", "2.11.f"],
+      "units": ["19.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.3.8",
+        "title": "Browser Privacy Settings",
+        "quote": "",
+        "find": "best practice to clear the browsing"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1322" }
+    },
+    {
+      "id": "c2-u19-q072",
+      "stem": "A supplier's website asks one employee to sign in again each morning, while coworkers stay signed in for weeks. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "The employee blocks ads with an extension" },
+        { "id": "b", "text": "The employee saves passwords in the browser" },
+        { "id": "c", "text": "The employee syncs the browser with a laptop" },
+        { "id": "d", "text": "The employee works in private-browsing windows" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.11", "2.11.f"],
+      "units": ["19.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.3.8",
+        "title": "Browser Privacy Settings",
+        "quote": "",
+        "find": "browser so that no cookies, browsing"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 19.0 Q21" }
+    },
+    {
+      "id": "c2-u19-q073",
+      "stem": "A shop owner looks at a rival's website in a private-browsing window to keep the visit secret from the rival. Which of the following can the rival's website still record?",
+      "choices": [
+        { "id": "a", "text": "The files in the Downloads folder" },
+        { "id": "b", "text": "The IP address of the connection" },
+        { "id": "c", "text": "The name on the Windows account" },
+        { "id": "d", "text": "The other websites that are open" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.11", "2.11.f"],
+      "units": ["19.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.3.8",
+        "title": "Browser Privacy Settings",
+        "quote": "",
+        "find": "harvest data such as an IP"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1309" }
+    },
+    {
+      "id": "c2-u19-q074",
+      "stem": "A technician must check four files from a stranger's USB drive. In which of the files is a virus MOST likely to hide?",
+      "choices": [
+        { "id": "a", "text": "party.bmp" },
+        { "id": "b", "text": "party.csv" },
+        { "id": "c", "text": "party.scr" },
+        { "id": "d", "text": "party.wav" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.1",
+        "title": "Malware Vectors",
+        "quote": "",
+        "find": "executable code has extensions such as"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 19.0 Q35" }
+    },
+    {
+      "id": "c2-u19-q075",
+      "stem": "The malware on an infected PC loads before any part of Windows does. Where is it MOST likely hiding?",
+      "choices": [
+        { "id": "a", "text": "In the drive's boot sector" },
+        { "id": "b", "text": "In a scheduled task" },
+        { "id": "c", "text": "In the Startup folder" },
+        { "id": "d", "text": "In a background service" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.1",
+        "title": "Malware Vectors",
+        "quote": "",
+        "find": "hijack the bootloader process to load"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 965" }
+    },
+    {
+      "id": "c2-u19-q076",
+      "stem": "To get rid of a boot sector virus, a user deletes every file on an external drive, but the virus loads again when a PC starts with the drive attached. Which of the following BEST explains this?",
+      "choices": [
+        { "id": "a", "text": "The virus has the same name as one of Windows' own files" },
+        { "id": "b", "text": "The virus is in a part of the drive that holds no files" },
+        { "id": "c", "text": "The virus left the drive and now runs only in memory" },
+        { "id": "d", "text": "The virus went to the Recycle Bin with the other files" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.1",
+        "title": "Malware Vectors",
+        "quote": "",
+        "find": "boot sector code or partition table"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 966" }
+    },
+    {
+      "id": "c2-u19-q077",
+      "stem": "A free calendar program on one office PC turns out to be a Trojan. Which of the office's other PCs is MOST likely to have the same malware?",
+      "choices": [
+        { "id": "a", "text": "One that is on the same network switch" },
+        { "id": "b", "text": "One that is the same make and model" },
+        { "id": "c", "text": "One that has the same software installed" },
+        { "id": "d", "text": "One that shares a USB drive with it" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.1",
+        "title": "Malware Vectors",
+        "quote": "",
+        "find": "concealed within an installer package for"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 951" }
+    },
+    {
+      "id": "c2-u19-q078",
+      "stem": "A free game from an unknown website runs just as promised, so its user says that it cannot be a Trojan. Which of the following should a technician answer?",
+      "choices": [
+        { "id": "a", "text": "Wrong, because a Trojan can come in with a program that works" },
+        { "id": "b", "text": "Wrong, because a Trojan gets into a program after it is installed" },
+        { "id": "c", "text": "Right, because a Trojan replaces the program that it claims to be" },
+        { "id": "d", "text": "Right, because Windows will not start a program with a Trojan" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.1",
+        "title": "Malware Vectors",
+        "quote": "",
+        "find": "installed alongside the program and executed"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 950" }
+    },
+    {
+      "id": "c2-u19-q079",
+      "stem": "PowerShell on an office PC keeps starting harmful processes, but a scan of every file on the drive finds nothing. Which of the following is the MOST likely reason that the scan misses the malware?",
+      "choices": [
+        { "id": "a", "text": "The malware is an extension of the browser" },
+        { "id": "b", "text": "The malware starts from the Startup folder" },
+        { "id": "c", "text": "The malware uses the name of a Windows file" },
+        { "id": "d", "text": "The malware is a script that runs in memory" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.1",
+        "title": "Malware Vectors",
+        "quote": "",
+        "find": "create new malicious processes in memory"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 971" }
+    },
+    {
+      "id": "c2-u19-q080",
+      "stem": "A technician ends a Trojan's process in Task Manager, but the process is back each time the user signs in. Which of the following did the Trojan MOST likely do?",
+      "choices": [
+        { "id": "a", "text": "Copy itself into a restore point" },
+        { "id": "b", "text": "Take a name like a Windows file's" },
+        { "id": "c", "text": "Add itself to a startup location" },
+        { "id": "d", "text": "Block the antivirus software's updates" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.1",
+        "title": "Malware Vectors",
+        "quote": "",
+        "find": "add itself to startup locations so"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 19.0 Q97" }
+    },
+    {
+      "id": "c2-u19-q081",
+      "stem": "A user has changed nothing in a web browser for months. Which of the following would be a sign of spyware?",
+      "choices": [
+        { "id": "a", "text": "It opens on a different page than it did before" },
+        { "id": "b", "text": "It asks whether to store a new password" },
+        { "id": "c", "text": "It asks which folder to use for a download" },
+        { "id": "d", "text": "It has a newer version number than before" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.2",
+        "title": "Malware Payloads",
+        "quote": "",
+        "find": "opening arbitrary pages at startup, adding"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 959" }
+    },
+    {
+      "id": "c2-u19-q082",
+      "stem": "Spyware ran on a lawyer's laptop for a month. Which of the following did the attacker MOST likely get from it?",
+      "choices": [
+        { "id": "a", "text": "A fee for each ad that the laptop showed" },
+        { "id": "b", "text": "A way to send junk email from the laptop" },
+        { "id": "c", "text": "Digital coins from the laptop's processor" },
+        { "id": "d", "text": "Pictures of what was on the laptop's screen" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.2",
+        "title": "Malware Payloads",
+        "quote": "",
+        "find": "application activity, take screenshots, and activate"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 958" }
+    },
+    {
+      "id": "c2-u19-q083",
+      "stem": "Four employees signed in to the same PC on a day when a keylogger was running on it. Which of them could the attacker now pretend to be?",
+      "choices": [
+        { "id": "a", "text": "The one who used a fingerprint" },
+        { "id": "b", "text": "The one who used a password" },
+        { "id": "c", "text": "The one who used a USB security key" },
+        { "id": "d", "text": "The one who used facial recognition" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.2",
+        "title": "Malware Payloads",
+        "quote": "",
+        "find": "steal confidential information by recording keystrokes"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 19.0 Q45" }
+    },
+    {
+      "id": "c2-u19-q084",
+      "stem": "Passwords that are used on a library's front desk PC keep being stolen, even after a technician wipes the drive and installs Windows again. Which of the following should the technician check NEXT?",
+      "choices": [
+        { "id": "a", "text": "The PC's Startup folder" },
+        { "id": "b", "text": "The keyboard's USB plug" },
+        { "id": "c", "text": "The monitor's video cable" },
+        { "id": "d", "text": "The PC's running services" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.2",
+        "title": "Malware Payloads",
+        "quote": "",
+        "find": "inserted between the keyboard and the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 963" }
+    },
+    {
+      "id": "c2-u19-q085",
+      "stem": "A technician suspects that a rootkit on a PC is sending files to someone on the Internet. Which of the following should the technician trust MOST?",
+      "choices": [
+        { "id": "a", "text": "A list of connections from netstat" },
+        { "id": "b", "text": "A list of processes from Task Manager" },
+        { "id": "c", "text": "A log of events from Event Viewer" },
+        { "id": "d", "text": "A log of traffic from the router" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.2",
+        "title": "Malware Payloads",
+        "quote": "",
+        "find": "no longer reveal their presence"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 952" }
+    },
+    {
+      "id": "c2-u19-q086",
+      "stem": "Malware with full system rights has changed Windows' own files on a PC, and only a scan of the drive in another PC finds it. Which of the following kinds of malware is this MOST likely?",
+      "choices": [
+        { "id": "a", "text": "Rootkit" },
+        { "id": "b", "text": "Ransomware" },
+        { "id": "c", "text": "Adware" },
+        { "id": "d", "text": "Keylogger" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.2",
+        "title": "Malware Payloads",
+        "quote": "",
+        "find": "compromise system files and programming interfaces"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A26" }
+    },
+    {
+      "id": "c2-u19-q087",
+      "stem": "After a user installs a free weather program, offers for shoes and loans cover part of the desktop all day. Which of the following did the program MOST likely bring with it?",
+      "choices": [
+        { "id": "a", "text": "Adware" },
+        { "id": "b", "text": "Ransomware" },
+        { "id": "c", "text": "A keylogger" },
+        { "id": "d", "text": "A rootkit" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["19.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.2",
+        "title": "Malware Payloads",
+        "quote": "",
+        "find": "display unwanted and unsolicited advertisements on"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A62" }
+    },
+    {
+      "id": "c2-u19-q088",
+      "stem": "To stop a store's offers from sliding over the desktop, a receptionist turns off all such messages in Windows and then misses two meeting reminders. Which of the following should the receptionist have done instead?",
+      "choices": [
+        { "id": "a", "text": "Cleared the store's pages from the browser's cache" },
+        { "id": "b", "text": "Opened the store's website in a private window" },
+        { "id": "c", "text": "Turned off notifications from the store's website" },
+        { "id": "d", "text": "Turned on the pop-up blocker for the store's website" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["19.4.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.2",
+        "title": "Malware Payloads",
+        "quote": "",
+        "find": "manage what notifications are allowed and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1546" }
+    },
+    {
+      "id": "c2-u19-q089",
+      "stem": "A full-screen message on a user's PC demands $99 in gift cards to activate Windows again, but a technician who reads the drive on another computer can open every file. Which of the following will MOST likely fix the PC?",
+      "choices": [
+        { "id": "a", "text": "Buying the attacker's encryption key" },
+        { "id": "b", "text": "Removing the malware from the PC" },
+        { "id": "c", "text": "Replacing the PC's storage drive" },
+        { "id": "d", "text": "Restoring the files from a backup" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.3",
+        "title": "Ransomware and Cryptominers",
+        "quote": "",
+        "find": "attack is usually relatively simple to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 960" }
+    },
+    {
+      "id": "c2-u19-q090",
+      "stem": "A technician removes ransomware from a user's PC, but the user's documents still will not open. Which of the following BEST explains why?",
+      "choices": [
+        { "id": "a", "text": "The antivirus software put them in quarantine" },
+        { "id": "b", "text": "The attacker has moved them to another server" },
+        { "id": "c", "text": "Only the attacker has the encryption key" },
+        { "id": "d", "text": "The ransomware took away the user's permissions" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.3",
+        "title": "Ransomware and Cryptominers",
+        "quote": "",
+        "find": "without obtaining the private encryption key"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 962" }
+    },
+    {
+      "id": "c2-u19-q091",
+      "stem": "On Thursday night, a bakery copies its files to four places, and on Friday ransomware runs on its PC. Which of the copies is MOST likely still good?",
+      "choices": [
+        { "id": "a", "text": "The one on a network drive that the PC uses" },
+        { "id": "b", "text": "The one on a USB drive in a locked drawer" },
+        { "id": "c", "text": "The one on a USB drive left in the PC" },
+        { "id": "d", "text": "The one on the PC's second drive" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.3",
+        "title": "Ransomware and Cryptominers",
+        "quote": "",
+        "find": "on any fixed, removable, and network"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 19.0 Q34" }
+    },
+    {
+      "id": "c2-u19-q092",
+      "stem": "At 2 a.m., nobody is using any of the four PCs shown. Which of them MOST likely has a cryptominer?",
+      "exhibit": { "type": "text", "text": "Percent in use, 2 a.m.\n       Ana Ben Kim Lee\nCPU      3   5   4  97\nMemory  91  33  35  38\nDisk     2   4  98   1\nNetwork  1  94   2   3" },
+      "choices": [
+        { "id": "a", "text": "Ana's PC" },
+        { "id": "b", "text": "Ben's PC" },
+        { "id": "c", "text": "Kim's PC" },
+        { "id": "d", "text": "Lee's PC" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.3",
+        "title": "Ransomware and Cryptominers",
+        "quote": "",
+        "find": "it takes enormous computing resources to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 970" }
+    },
+    {
+      "id": "c2-u19-q093",
+      "stem": "Four users call the help desk. Which of the following calls MOST likely describes ransomware?",
+      "choices": [
+        { "id": "a", "text": "\"My fan is loud all day, and every program is slow.\"" },
+        { "id": "b", "text": "\"My home page changed, and I have two new toolbars.\"" },
+        { "id": "c", "text": "\"My screen fills with ads, even with no browser open.\"" },
+        { "id": "d", "text": "\"My files will not open, and a note asks for money.\"" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.3",
+        "title": "Ransomware and Cryptominers",
+        "quote": "",
+        "find": "unable to access the files without"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C27" }
+    },
+    {
+      "id": "c2-u19-q094",
+      "stem": "A PC often freezes, but a malware scan finds nothing, and a technician can find no other cause. Which of the following should the technician do NEXT?",
+      "choices": [
+        { "id": "a", "text": "Close the ticket, and return the PC to its user" },
+        { "id": "b", "text": "Keep the PC off the network, and watch it closely" },
+        { "id": "c", "text": "Replace the drive, and restore the user's files" },
+        { "id": "d", "text": "Turn off the antivirus software, and restart the PC" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["19.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.4",
+        "title": "Troubleshoot PC Security Symptoms",
+        "quote": "",
+        "find": "consider quarantining the system or at"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1515" }
+    },
+    {
+      "id": "c2-u19-q095",
+      "stem": "Each of four PCs shows one possible sign of malware. Which of the signs is MOST likely to have a cause other than malware?",
+      "choices": [
+        { "id": "a", "text": "Files that nobody touched have new names" },
+        { "id": "b", "text": "Files that nobody touched have new sizes" },
+        { "id": "c", "text": "New programs have names close to Windows' own" },
+        { "id": "d", "text": "The PC can no longer reach the network" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["19.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.4",
+        "title": "Troubleshoot PC Security Symptoms",
+        "quote": "",
+        "find": "a wide variety of other causes"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1516" }
+    },
+    {
+      "id": "c2-u19-q096",
+      "stem": "A technician reinstalls a PC's antivirus program, but it stops again within an hour, and now the firewall and Task Manager stop too. Which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The drive has too little free space for them" },
+        { "id": "b", "text": "The user's account has too few rights for them" },
+        { "id": "c", "text": "Malware on the PC is shutting them down" },
+        { "id": "d", "text": "Windows is missing an update that they need" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["19.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.4",
+        "title": "Troubleshoot PC Security Symptoms",
+        "quote": "",
+        "find": "key indicators of malware infection is"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 19.0 Q32" }
+    },
+    {
+      "id": "c2-u19-q097",
+      "stem": "A PC opens websites without trouble, but every Windows update has failed for a month. Which of the following would be the BEST reason to suspect malware?",
+      "choices": [
+        { "id": "a", "text": "The drive is almost out of free space" },
+        { "id": "b", "text": "The PC is often turned off during an update" },
+        { "id": "c", "text": "The version of Windows is no longer supported" },
+        { "id": "d", "text": "Its paid antivirus program has stopped updating" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["19.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.4",
+        "title": "Troubleshoot PC Security Symptoms",
+        "quote": "",
+        "find": "OS updates and virus definition"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1540" }
+    },
+    {
+      "id": "c2-u19-q098",
+      "stem": "An employee says five things about an office PC. Which of them should make a technician suspect malware?",
+      "choices": [
+        { "id": "a", "text": "\"Each Windows update ends with an error.\"" },
+        { "id": "b", "text": "\"I have to restart it after some updates.\"" },
+        { "id": "c", "text": "\"The lock screen shows a new photo every day.\"" },
+        { "id": "d", "text": "\"My searches keep opening the wrong sites.\"" },
+        { "id": "e", "text": "\"It locks itself when I leave it for a while.\"" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["19.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.4",
+        "title": "Troubleshoot PC Security Symptoms",
+        "quote": "",
+        "find": "You might notice that OS updates"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1560" }
+    },
+    {
+      "id": "c2-u19-q099",
+      "stem": "A technician looks at the programs that are running on a Windows PC. Which of the following names MOST likely belongs to malware?",
+      "choices": [
+        { "id": "a", "text": "explorer.exe" },
+        { "id": "b", "text": "scvhost.exe" },
+        { "id": "c", "text": "svchost.exe" },
+        { "id": "d", "text": "taskmgr.exe" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["19.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.4",
+        "title": "Troubleshoot PC Security Symptoms",
+        "quote": "",
+        "find": "as scvhost.exe or ta5kmgr.exe"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1534" }
+    },
+    {
+      "id": "c2-u19-q100",
+      "stem": "On Friday, a technician compares the sizes of a florist's files with their sizes on Monday, as shown. The florist has changed only the budget since then, so which files should make the technician suspect malware?",
+      "exhibit": { "type": "text", "text": "File      Mon     Fri\nbudget  40 KB   44 KB\nletter  18 KB   31 KB\nlogo    95 KB   95 KB\nmenu    22 KB   22 KB\nprices  27 KB   58 KB" },
+      "choices": [
+        { "id": "a", "text": "budget" },
+        { "id": "b", "text": "letter" },
+        { "id": "c", "text": "logo" },
+        { "id": "d", "text": "menu" },
+        { "id": "e", "text": "prices" }
+      ],
+      "answer": ["b", "e"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["19.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.4",
+        "title": "Troubleshoot PC Security Symptoms",
+        "quote": "",
+        "find": "date stamps and file sizes that"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1533" }
+    },
+    {
+      "id": "c2-u19-q101",
+      "stem": "A technician reads four reports from users. Which of the reports is MOST likely a sign of malware?",
+      "choices": [
+        { "id": "a", "text": "Windows asks before a program is installed" },
+        { "id": "b", "text": "Programs open while nobody is touching the PC" },
+        { "id": "c", "text": "The PC restarts after it installs its updates" },
+        { "id": "d", "text": "The screen locks while nobody is using the PC" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["19.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.4",
+        "title": "Troubleshoot PC Security Symptoms",
+        "quote": "",
+        "find": "good reason to suspect malware infection"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B54" }
+    },
+    {
+      "id": "c2-u19-q102",
+      "stem": "The alert shown opens on a user's PC, but the company's antivirus software has another name and shows no warning of its own. Which of the following should the technician do NEXT?",
+      "exhibit": { "type": "text", "text": "PC SHIELD 2026\n14 VIRUSES FOUND!\nChoose REMOVE now or\nlose all your files." },
+      "choices": [
+        { "id": "a", "text": "Choose REMOVE, and then restart the PC" },
+        { "id": "b", "text": "Close the alert, and give the PC back to the user" },
+        { "id": "c", "text": "Run a full scan with the company's program" },
+        { "id": "d", "text": "Create a restore point for the PC" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["19.4.4", "19.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.4",
+        "title": "Troubleshoot PC Security Symptoms",
+        "quote": "",
+        "find": "run an anti-virus or anti-malware scanner"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B34" }
+    },
+    {
+      "id": "c2-u19-q103",
+      "stem": "Half of the invoices in a florist's own folder suddenly bring up an Access Denied message. Their permissions have changed, but nobody at the shop changed them, so which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "A malware infection" },
+        { "id": "b", "text": "An expired password" },
+        { "id": "c", "text": "An inbound firewall rule" },
+        { "id": "d", "text": "A nearly full drive" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["19.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.4",
+        "title": "Troubleshoot PC Security Symptoms",
+        "quote": "",
+        "find": "Files with changed permissions attributes, resulting"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C49" }
+    },
+    {
+      "id": "c2-u19-q104",
+      "stem": "A message that looks like one from Windows offers a user a repair tool, which is really malware. If the PC is fully updated, at which point does the malware MOST likely get onto it?",
+      "choices": [
+        { "id": "a", "text": "When the message appears on the screen" },
+        { "id": "b", "text": "When the user reads the message" },
+        { "id": "c", "text": "When the user approves the installation" },
+        { "id": "d", "text": "When the PC is restarted" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["19.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.5",
+        "title": "Desktop Alerts and Notifications",
+        "quote": "",
+        "find": "install the product and confirm the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1517" }
+    },
+    {
+      "id": "c2-u19-q105",
+      "stem": "A message at the corner of the desktop tells a user that the PC's antivirus has expired, but the antivirus itself shows that it is on and up to date. Which of the following MOST likely sent the message?",
+      "choices": [
+        { "id": "a", "text": "A website, after the user allowed notifications" },
+        { "id": "b", "text": "The antivirus, after the user ran a scan" },
+        { "id": "c", "text": "The firewall, after the user opened a program" },
+        { "id": "d", "text": "Windows Update, after the user delayed a restart" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["19.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.5",
+        "title": "Desktop Alerts and Notifications",
+        "quote": "",
+        "find": "allows a website to send messages"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1528" }
+    },
+    {
+      "id": "c2-u19-q106",
+      "stem": "A coworker asks a technician why so many Trojans look like antivirus software. Which of the following is the BEST answer?",
+      "choices": [
+        { "id": "a", "text": "Browsers never block antivirus software" },
+        { "id": "b", "text": "Virus scans skip other antivirus software" },
+        { "id": "c", "text": "Windows installs antivirus software without asking" },
+        { "id": "d", "text": "Worried users quickly install antivirus software" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["19.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.5",
+        "title": "Desktop Alerts and Notifications",
+        "quote": "",
+        "find": "be designed to trick or frighten"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1527" }
+    },
+    {
+      "id": "c2-u19-q107",
+      "stem": "Windows Security is the only security program on a school's PCs. Which of the following messages on a classroom PC is MOST likely a false alert?",
+      "choices": [
+        { "id": "a", "text": "Windows Security: Scan finished. No threats." },
+        { "id": "b", "text": "Windows Security: Threats found. See details." },
+        { "id": "c", "text": "Microsoft Support: Threats found. See details." },
+        { "id": "d", "text": "Windows Update: Restart needed. Pick a time." }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["19.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.5",
+        "title": "Desktop Alerts and Notifications",
+        "quote": "",
+        "find": "False alert anti-virus is a particularly"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1525" }
+    },
+    {
+      "id": "c2-u19-q108",
+      "stem": "After paying for a cleanup program that a pop-up offered, a user shows a technician its report: 19 viruses found and removed. Which of the following is the BEST reason to doubt the report?",
+      "choices": [
+        { "id": "a", "text": "A program that is bought online cannot remove viruses" },
+        { "id": "b", "text": "The program that made it may be malware itself" },
+        { "id": "c", "text": "Windows had already removed all 19 viruses" },
+        { "id": "d", "text": "Viruses cannot be removed while Windows is running" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["19.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.5",
+        "title": "Desktop Alerts and Notifications",
+        "quote": "",
+        "find": "popular way to disguise a Trojan"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1514" }
+    },
+    {
+      "id": "c2-u19-q109",
+      "stem": "Four people phone a user, and each asks the user to open a remote desktop tool. Which of the calls is MOST likely a scam?",
+      "choices": [
+        { "id": "a", "text": "The company's help desk, about a ticket that the user opened" },
+        { "id": "b", "text": "Microsoft support, about a virus that it found on the PC" },
+        { "id": "c", "text": "The PC's maker, about a repair that the user booked" },
+        { "id": "d", "text": "The Internet provider, about a fault that the user reported" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["19.4.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.5",
+        "title": "Desktop Alerts and Notifications",
+        "quote": "",
+        "find": "asking them to enable a remote"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1512" }
+    },
+    {
+      "id": "c2-u19-q110",
+      "stem": "A school with no cloud systems wants software that its own technicians can run and that takes a PC off the network by itself when malware starts on it. Which of the following fits BEST?",
+      "choices": [
+        { "id": "a", "text": "Extended detection and response (XDR)" },
+        { "id": "b", "text": "Endpoint detection and response (EDR)" },
+        { "id": "c", "text": "Managed detection and response (MDR)" },
+        { "id": "d", "text": "User Account Control (UAC)" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["19.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.6",
+        "title": "Endpoint Monitoring Solutions",
+        "quote": "",
+        "find": "provide automated response solutions for each"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 979" }
+    },
+    {
+      "id": "c2-u19-q111",
+      "stem": "Every laptop and PC at a design company has endpoint detection and response (EDR). Which of the following would extended detection and response (XDR) MOST likely notice that EDR would miss?",
+      "choices": [
+        { "id": "a", "text": "A stranger who signs in to the cloud storage" },
+        { "id": "b", "text": "A Trojan that starts on a laptop at night" },
+        { "id": "c", "text": "A virus that arrives on a USB drive" },
+        { "id": "d", "text": "An employee who runs malware on a PC" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["19.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.6",
+        "title": "Endpoint Monitoring Solutions",
+        "quote": "",
+        "find": "endpoints to cloud"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 980" }
+    },
+    {
+      "id": "c2-u19-q112",
+      "stem": "A 30-person company has software that sends alerts about every PC, but nobody on its staff has time to watch for them or act on them. Which of the following would BEST solve this?",
+      "choices": [
+        { "id": "a", "text": "Antiphishing training for all employees" },
+        { "id": "b", "text": "Managed detection and response (MDR)" },
+        { "id": "c", "text": "An email security gateway" },
+        { "id": "d", "text": "Extended detection and response (XDR)" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["19.4.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.6",
+        "title": "Endpoint Monitoring Solutions",
+        "quote": "",
+        "find": "outsourced to a third-party managed security"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 19.0 Harder Q118" }
+    },
+    {
+      "id": "c2-u19-q113",
+      "stem": "A help desk's guide explains how to clear a browser's cache. Which of the following complaints would these steps MOST likely fix?",
+      "choices": [
+        { "id": "a", "text": "Web pages load slowly or look broken" },
+        { "id": "b", "text": "Ads keep opening while the browser is closed" },
+        { "id": "c", "text": "A website's certificate has expired" },
+        { "id": "d", "text": "The home page changed by itself" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.11", "2.11.f"],
+      "units": ["19.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.7",
+        "title": "Troubleshoot Browser Symptoms",
+        "quote": "",
+        "find": "you may want to clear the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1306" }
+    },
+    {
+      "id": "c2-u19-q114",
+      "stem": "A PC that used to start in one minute now needs ten. Which of the following answers from its user is the BEST reason to scan it for malware right away?",
+      "choices": [
+        { "id": "a", "text": "\"My browser has toolbars that I never added.\"" },
+        { "id": "b", "text": "\"I let nine programs open with Windows.\"" },
+        { "id": "c", "text": "\"Its drive has been full since summer.\"" },
+        { "id": "d", "text": "\"It is still installing a large update.\"" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.4", "3.4.a", "3.4.b"],
+      "units": ["19.4.7", "19.4.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.7",
+        "title": "Troubleshoot Browser Symptoms",
+        "quote": "",
+        "find": "installation of additional toolbars, a sudden"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1513" }
+    },
+    {
+      "id": "c2-u19-q115",
+      "stem": "Four users at a travel agency complain about pop-up ads. Which of their PCs MOST likely has malware?",
+      "choices": [
+        { "id": "a", "text": "One that shows them only in an old browser" },
+        { "id": "b", "text": "One that shows them with its pop-up blocker off" },
+        { "id": "c", "text": "One that shows them with no browser open" },
+        { "id": "d", "text": "One that shows them on a site that its user allowed" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["19.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.7",
+        "title": "Troubleshoot Browser Symptoms",
+        "quote": "",
+        "find": "spawn pop-ups without the user opening"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1543" }
+    },
+    {
+      "id": "c2-u19-q116",
+      "stem": "Two PCs in an office run the same search on the same website, but on one of them the top results always lead to stores that nobody knows. Which of the following would MOST likely fix this?",
+      "choices": [
+        { "id": "a", "text": "Turning on the pop-up blocker" },
+        { "id": "b", "text": "Restarting the office's router" },
+        { "id": "c", "text": "Reporting it to the website" },
+        { "id": "d", "text": "Scanning that PC for malware" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["19.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.7",
+        "title": "Troubleshoot Browser Symptoms",
+        "quote": "",
+        "find": "searches returning results that are different"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1563" }
+    },
+    {
+      "id": "c2-u19-q117",
+      "stem": "Malware on two PCs keeps sending their browsers to pages that nobody asked for: PC 1 lands on a page of phone offers, and PC 2 lands on a copy of the company's sign-in page. Which of the following is MOST likely true?",
+      "choices": [
+        { "id": "a", "text": "PC 1 has adware, and PC 2 has spyware" },
+        { "id": "b", "text": "PC 1 has spyware, and PC 2 has adware" },
+        { "id": "c", "text": "Both PCs have adware" },
+        { "id": "d", "text": "Both PCs have spyware" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["19.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.7",
+        "title": "Troubleshoot Browser Symptoms",
+        "quote": "",
+        "find": "but spyware may exploit it"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1558" }
+    },
+    {
+      "id": "c2-u19-q118",
+      "stem": "A technician looks at the certificates of five websites that a school uses. Which of the following will MOST likely bring up a warning in a browser?",
+      "choices": [
+        { "id": "a", "text": "One that only the website's owner signed" },
+        { "id": "b", "text": "One that a trusted certificate authority issued yesterday" },
+        { "id": "c", "text": "One that has been revoked" },
+        { "id": "d", "text": "One that names a different website" },
+        { "id": "e", "text": "One that will expire in two weeks" }
+      ],
+      "answer": ["a", "c", "d"],
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["19.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.7",
+        "title": "Troubleshoot Browser Symptoms",
+        "quote": "",
+        "find": "self-signed or issued by a CA"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1549" }
+    },
+    {
+      "id": "c2-u19-q119",
+      "stem": "A bakery's website worked for everyone on Sunday, but since Monday each visitor's browser has blocked it with a certificate warning. Nobody has changed the site, so which of the following is the MOST likely cause?",
+      "choices": [
+        { "id": "a", "text": "The certificate is for another website" },
+        { "id": "b", "text": "The certificate has expired" },
+        { "id": "c", "text": "The visitors' PCs have malware" },
+        { "id": "d", "text": "The visitors' browsers are out of date" }
+      ],
+      "answer": ["b"],
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["19.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.7",
+        "title": "Troubleshoot Browser Symptoms",
+        "quote": "",
+        "find": "expired or is listed as revoked"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1299" }
+    },
+    {
+      "id": "c2-u19-q120",
+      "stem": "A browser blocks a supplier's order page and shows an alert icon where the padlock belongs. Which of the following should a technician study to find out whether the supplier made a mistake or the page is a fake?",
+      "choices": [
+        { "id": "a", "text": "The logo and the wording of the page" },
+        { "id": "b", "text": "The cookies that the website has saved" },
+        { "id": "c", "text": "The web address and the certificate's details" },
+        { "id": "d", "text": "The date of the browser's last update" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["19.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.7",
+        "title": "Troubleshoot Browser Symptoms",
+        "quote": "",
+        "find": "Analyze the certificate information and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 19.0 Q29" }
+    },
+    {
+      "id": "c2-u19-q121",
+      "stem": "A user's browser shows a certificate warning for the website of the user's bank. Which of the following would BEST show that the trouble is on the PC rather than at the bank?",
+      "choices": [
+        { "id": "a", "text": "The PC gets warnings for other well-known sites too" },
+        { "id": "b", "text": "A coworker's PC gets the same warning for the bank" },
+        { "id": "c", "text": "The warning returns when the page is reloaded" },
+        { "id": "d", "text": "The bank's certificate expired last night" }
+      ],
+      "answer": ["a"],
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["19.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.7",
+        "title": "Troubleshoot Browser Symptoms",
+        "quote": "",
+        "find": "indicate that the site is misconfigured"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1554" }
+    },
+    {
+      "id": "c2-u19-q122",
+      "stem": "Malware on a user's PC gives the browser a fake certificate for a web shop, and the browser accepts it. Which of the following are true while the user shops?",
+      "choices": [
+        { "id": "a", "text": "The shop's server now has the malware too" },
+        { "id": "b", "text": "The orders still reach the real shop" },
+        { "id": "c", "text": "The malware can read what the user types" },
+        { "id": "d", "text": "Encryption hides the card number from the malware" },
+        { "id": "e", "text": "The connection looks secure to the user" }
+      ],
+      "answer": ["b", "c", "e"],
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["19.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.7",
+        "title": "Troubleshoot Browser Symptoms",
+        "quote": "",
+        "find": "can intercept and modify all the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1552" }
+    },
+    {
+      "id": "c2-u19-q123",
+      "stem": "A user's browser crashes many times a day, so a technician tries one change at a time and writes down the results, as shown. Which of the following is MOST likely the cause?",
+      "exhibit": { "type": "text", "text": "TEST            CRASH?\nCache cleared   yes\nExtensions off  no\nExtensions on   yes\nOther browser   no" },
+      "choices": [
+        { "id": "a", "text": "The files in the cache" },
+        { "id": "b", "text": "The websites that the user opens" },
+        { "id": "c", "text": "The PC's copy of Windows" },
+        { "id": "d", "text": "One of the extensions" }
+      ],
+      "answer": ["d"],
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["19.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.7",
+        "title": "Troubleshoot Browser Symptoms",
+        "quote": "",
+        "find": "disable any add-ons or plug-ins"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1325" }
+    },
+    {
+      "id": "c2-u19-q124",
+      "stem": "Every PC in an office gets a certificate warning for one website, and a technician writes the notes shown. Which of the following would stop the warnings?",
+      "exhibit": { "type": "text", "text": "Site: tickets.example\nCertificate for:\n tickets.example\nValid to: 06/30/2026\nToday:    07/02/2026" },
+      "choices": [
+        { "id": "a", "text": "A new certificate on each PC" },
+        { "id": "b", "text": "A firewall rule for the website" },
+        { "id": "c", "text": "A new certificate for the website" },
+        { "id": "d", "text": "A malware scan of each PC" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["19.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.7",
+        "title": "Troubleshoot Browser Symptoms",
+        "quote": "",
+        "find": "certificate has expired or is listed"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B29" }
+    },
+    {
+      "id": "c2-u19-q125",
+      "stem": "Since last week, a music school's PC has been slow to start, its browser has closed by itself many times, and pop-ups have covered the screen. Which of the following is the MOST likely cause of all three?",
+      "choices": [
+        { "id": "a", "text": "A nearly full drive" },
+        { "id": "b", "text": "An old web browser" },
+        { "id": "c", "text": "A malware infection" },
+        { "id": "d", "text": "A pop-up blocker that is off" }
+      ],
+      "answer": ["c"],
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["19.4.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.7",
+        "title": "Troubleshoot Browser Symptoms",
+        "quote": "",
+        "find": "different from other computers, slow performance"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B46" }
+    },
+    {
+      "id": "c2-u19-q126",
+      "stem": "A shop is removing malware from four PCs, and the exhibit shows the last step that was finished on each one. Which PC is closest to going back to its user?",
+      "exhibit": { "type": "text", "text": "PC  LAST STEP DONE\n1   System Restore off\n2   New restore point\n3   Weekly scan set up\n4   Antivirus updated" },
+      "choices": [
+        { "id": "a", "text": "PC 1" },
+        { "id": "b", "text": "PC 2" },
+        { "id": "c", "text": "PC 3" },
+        { "id": "d", "text": "PC 4" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.6"],
+      "units": ["19.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.8",
+        "title": "Best Practices for Malware Removal",
+        "quote": "",
+        "find": "create a restore point in Windows"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 19.0 Q46" }
+    },
+    {
+      "id": "c2-u19-q127",
+      "stem": "A technician takes a slow PC off the network, turns off System Restore, and scans the PC all morning, and then learns that the only problem was a full drive. Which of the malware removal steps, done properly, would have saved all this work?",
+      "choices": [
+        { "id": "a", "text": "Updating the anti-malware software" },
+        { "id": "b", "text": "Scheduling scans and updates" },
+        { "id": "c", "text": "Investigating and verifying the symptoms" },
+        { "id": "d", "text": "Educating the end user" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.6", "2.6.a"],
+      "units": ["19.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.8",
+        "title": "Best Practices for Malware Removal",
+        "quote": "",
+        "find": "Investigate and verify malware symptoms"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1049" }
+    },
+    {
+      "id": "c2-u19-q128",
+      "stem": "On a flower shop's PC, several files have new names, and Windows Update has stopped working. Which of the following would BEST tell a technician whether a certain Trojan is to blame?",
+      "choices": [
+        { "id": "a", "text": "How many PCs the Trojan has infected" },
+        { "id": "b", "text": "How the Trojan usually gets onto a PC" },
+        { "id": "c", "text": "Which tools can remove the Trojan" },
+        { "id": "d", "text": "Which symptoms the Trojan usually causes" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.6", "2.6.a"],
+      "units": ["19.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.8",
+        "title": "Best Practices for Malware Removal",
+        "quote": "",
+        "find": "used to verify the symptoms that"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 19.0 Q41" }
+    },
+    {
+      "id": "c2-u19-q129",
+      "stem": "A help desk's form for cleaning an infected PC has one line for each of the ten steps. On which of the following lines should a technician write \"Started the PC from recovery media and deleted two files\"?",
+      "choices": [
+        { "id": "a", "text": "Quarantine infected systems" },
+        { "id": "b", "text": "Scan and removal techniques" },
+        { "id": "c", "text": "Reimage/reinstall" },
+        { "id": "d", "text": "Enable System Restore" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.6", "2.6.f"],
+      "units": ["19.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.8",
+        "title": "Best Practices for Malware Removal",
+        "quote": "",
+        "find": "Scan and removal techniques"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1073" }
+    },
+    {
+      "id": "c2-u19-q130",
+      "stem": "The notes list what a technician has done so far to an infected PC. Which of the following steps comes NEXT?",
+      "exhibit": { "type": "text", "text": "Checked symptoms\nTook PC off network\nSystem Restore off\nUpdated antivirus\nRemoved the malware\nScanned: PC is clean" },
+      "choices": [
+        { "id": "a", "text": "Schedule scans and updates" },
+        { "id": "b", "text": "Educate the end user" },
+        { "id": "c", "text": "Enable System Restore" },
+        { "id": "d", "text": "Return the PC to its user" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.6", "2.6.h"],
+      "units": ["19.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.8",
+        "title": "Best Practices for Malware Removal",
+        "quote": "",
+        "find": "Schedule scans and run updates"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B63" }
+    },
+    {
+      "id": "c2-u19-q131",
+      "stem": "A technician has removed the malware from a PC and set up updates and a scan for every night. Which of the following should the technician do NEXT?",
+      "choices": [
+        { "id": "a", "text": "Educate the end user" },
+        { "id": "b", "text": "Enable System Restore" },
+        { "id": "c", "text": "Quarantine the PC" },
+        { "id": "d", "text": "Reimage the PC" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.6", "2.6.i"],
+      "units": ["19.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.8",
+        "title": "Best Practices for Malware Removal",
+        "quote": "",
+        "find": "Enable System Restore and create"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1082" }
+    },
+    {
+      "id": "c2-u19-q132",
+      "stem": "The exhibit shows a technician's note to the user of an infected PC. At which of the following points in the malware removal steps does this note belong?",
+      "exhibit": { "type": "text", "text": "Hi Jo,\nThe malware came in\nwith the free fonts.\nNext time, get fonts\nonly from the maker's\nown website." },
+      "choices": [
+        { "id": "a", "text": "Before the PC is quarantined" },
+        { "id": "b", "text": "Between the quarantine and the scan" },
+        { "id": "c", "text": "Right after the malware is removed" },
+        { "id": "d", "text": "After a new restore point is made" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.6", "2.6.j"],
+      "units": ["19.4.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.8",
+        "title": "Best Practices for Malware Removal",
+        "quote": "",
+        "find": "Educate the end user"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1085" }
+    },
+    {
+      "id": "c2-u19-q133",
+      "stem": "Malware has been found on a PC at a dentist's office, and the office's administrator wants to sign in to the PC and look around. Which of the following should be done FIRST?",
+      "choices": [
+        { "id": "a", "text": "Disable System Restore" },
+        { "id": "b", "text": "Update the PC's anti-malware software" },
+        { "id": "c", "text": "Quarantine the PC" },
+        { "id": "d", "text": "Create a restore point" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.6", "2.6.b"],
+      "units": ["19.4.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.10",
+        "title": "Infected Systems Quarantine",
+        "quote": "",
+        "find": "do not allow users with administrative"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1062" }
+    },
+    {
+      "id": "c2-u19-q134",
+      "stem": "To quarantine a laptop that has a worm, a technician unplugs its network cable. An hour later the worm is on two more PCs in the office, so which of the following did the technician MOST likely forget?",
+      "choices": [
+        { "id": "a", "text": "To turn off the laptop's Wi-Fi" },
+        { "id": "b", "text": "To turn on the laptop's firewall" },
+        { "id": "c", "text": "To turn off the laptop's System Restore" },
+        { "id": "d", "text": "To update the laptop's antivirus software" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.6", "2.6.b"],
+      "units": ["19.4.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.10",
+        "title": "Infected Systems Quarantine",
+        "quote": "",
+        "find": "able to communicate on the main"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1055" }
+    },
+    {
+      "id": "c2-u19-q135",
+      "stem": "A PC in quarantine has to download the tools that will remove its malware. Which of the following is the BEST way to give it a connection?",
+      "choices": [
+        { "id": "a", "text": "Over the main network, for only a few minutes" },
+        { "id": "b", "text": "Over the main network, with Windows in Safe Mode" },
+        { "id": "c", "text": "Over a cable to another PC in the office" },
+        { "id": "d", "text": "Over a segment kept apart from the main network" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.6", "2.6.b"],
+      "units": ["19.4.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.10",
+        "title": "Infected Systems Quarantine",
+        "quote": "",
+        "find": "physically or logically secure segment"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1063" }
+    },
+    {
+      "id": "c2-u19-q136",
+      "stem": "A technician finds a virus on an office PC and wants to keep it on that one PC. Which of the following would put other devices at risk?",
+      "choices": [
+        { "id": "a", "text": "Leaving the PC's network cable in" },
+        { "id": "b", "text": "Moving the PC to a sandbox" },
+        { "id": "c", "text": "Copying the PC's files to the office's server" },
+        { "id": "d", "text": "Turning off the PC's System Restore" },
+        { "id": "e", "text": "Lending out a USB drive that was used in the PC" }
+      ],
+      "answer": ["a", "c", "e"],
+      "objectives": ["2.6", "2.6.b"],
+      "units": ["19.4.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.10",
+        "title": "Infected Systems Quarantine",
+        "quote": "",
+        "find": "infected files on any removable media"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1056" }
+    },
+    {
+      "id": "c2-u19-q137",
+      "stem": "On a PC with a Trojan, a trainee wants to leave System Restore on during the scan, in case the scan deletes something that Windows needs. Which of the following is the BEST reason to turn it off?",
+      "choices": [
+        { "id": "a", "text": "Its restore points may hold the malware" },
+        { "id": "b", "text": "Its restore points hold only the user's files" },
+        { "id": "c", "text": "Its restore points are kept on the main network" },
+        { "id": "d", "text": "Its restore points turn off on-access scanning" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.6", "2.6.c"],
+      "units": ["19.4.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.10",
+        "title": "Infected Systems Quarantine",
+        "quote": "",
+        "find": "the possibility that the backups are"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 19.0 Q44" }
+    },
+    {
+      "id": "c2-u19-q138",
+      "stem": "A technician removed a Trojan from a PC on March 10. On March 25, its user fixes a printer problem by taking Windows back to March 5, and the Trojan is there again, so which of the malware removal steps was MOST likely skipped?",
+      "choices": [
+        { "id": "a", "text": "Quarantining the infected PC" },
+        { "id": "b", "text": "Scheduling scans and updates" },
+        { "id": "c", "text": "Educating the end user" },
+        { "id": "d", "text": "Disabling System Restore" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.6", "2.6.c"],
+      "units": ["19.4.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.10",
+        "title": "Infected Systems Quarantine",
+        "quote": "",
+        "find": "backups are infected too"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1069" }
+    },
+    {
+      "id": "c2-u19-q139",
+      "stem": "System Restore is already off on an infected PC, and a technician is about to remove the malware. Which of the following should also be turned off until the PC is clean?",
+      "choices": [
+        { "id": "a", "text": "The program that checks each file as it opens" },
+        { "id": "b", "text": "The program that backs up files every night" },
+        { "id": "c", "text": "The program that blocks unwanted connections" },
+        { "id": "d", "text": "The program that updates the virus definitions" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.6", "2.6.c"],
+      "units": ["19.4.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.10",
+        "title": "Infected Systems Quarantine",
+        "quote": "",
+        "find": "System Restore and other automated"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1070" }
+    },
+    {
+      "id": "c2-u19-q140",
+      "stem": "Malware was on an architect's PC for weeks, and the only copies of some drawings are in backups from those weeks. Which of the following should a technician do with these backups?",
+      "choices": [
+        { "id": "a", "text": "Open a few of them to see whether they look right" },
+        { "id": "b", "text": "Restore them while Windows is in Safe Mode" },
+        { "id": "c", "text": "Check them with antivirus software before using them" },
+        { "id": "d", "text": "Restore them right after a new restore point is made" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.6", "2.6.c"],
+      "units": ["19.4.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.10",
+        "title": "Infected Systems Quarantine",
+        "quote": "",
+        "find": "try to use antivirus software to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1066" }
+    },
+    {
+      "id": "c2-u19-q141",
+      "stem": "A technician takes an infected PC off the network at noon and starts to remove the malware at 12:30. Which of the following should be done in between?",
+      "choices": [
+        { "id": "a", "text": "Schedule a daily scan" },
+        { "id": "b", "text": "Create a restore point" },
+        { "id": "c", "text": "Educate the user" },
+        { "id": "d", "text": "Disable System Restore" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.6", "2.6.c"],
+      "units": ["19.4.10"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.10",
+        "title": "Infected Systems Quarantine",
+        "quote": "",
+        "find": "the next step is to disable"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C65" }
+    },
+    {
+      "id": "c2-u19-q142",
+      "stem": "A shop owner finds four security programs in a store, one each against viruses, Trojans, spyware, and ransomware, and wants to buy all four. Which of the following should a technician advise?",
+      "choices": [
+        { "id": "a", "text": "Buy all four, because antivirus software stops only viruses" },
+        { "id": "b", "text": "Buy one current antivirus program, because it covers all four" },
+        { "id": "c", "text": "Buy none, because Windows updates remove all four" },
+        { "id": "d", "text": "Buy none, because a software firewall blocks all four" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["19.4.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.11",
+        "title": "Malware Removal Tools and Methods",
+        "quote": "",
+        "find": "antivirus product protects against a broad"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 982" }
+    },
+    {
+      "id": "c2-u19-q143",
+      "stem": "An antivirus report says \"Worm found, file quarantined,\" so a trainee wants to skip the quarantine of the PC. Which of the following should a technician tell the trainee?",
+      "choices": [
+        { "id": "a", "text": "Skip it, because the report shows that the PC is off the network" },
+        { "id": "b", "text": "Skip it, because a quarantined file has been erased" },
+        { "id": "c", "text": "Do it, because a quarantined file can still be opened" },
+        { "id": "d", "text": "Do it, because the report is about the file only" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.6", "2.6.b"],
+      "units": ["19.4.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.11",
+        "title": "Malware Removal Tools and Methods",
+        "quote": "",
+        "find": "the antivirus software blocks any attempt"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1051" }
+    },
+    {
+      "id": "c2-u19-q144",
+      "stem": "A PC shows clear signs of malware, but a scan finds nothing. Which of the following would give another scan a better chance of finding it?",
+      "choices": [
+        { "id": "a", "text": "Updating the antivirus software" },
+        { "id": "b", "text": "Running the same antivirus software at night" },
+        { "id": "c", "text": "Making a restore point before the scan" },
+        { "id": "d", "text": "Using a different company's antivirus software" },
+        { "id": "e", "text": "Clearing the browser's cache before the scan" }
+      ],
+      "answer": ["a", "d"],
+      "objectives": ["2.6", "2.6.d"],
+      "units": ["19.4.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.11",
+        "title": "Malware Removal Tools and Methods",
+        "quote": "",
+        "find": "to use a different suite"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1077" }
+    },
+    {
+      "id": "c2-u19-q145",
+      "stem": "An infected PC is in quarantine on a separate network segment, and its System Restore is off. When a technician opens the antivirus software to run a scan, the window in the exhibit appears, so which of the following should the technician choose?",
+      "exhibit": { "type": "text", "text": "VIRUS DEFINITIONS\nLast update:\n  214 days ago\n\n[Scan now] [Update]" },
+      "choices": [
+        { "id": "a", "text": "Scan now, because updates wait until the PC is clean" },
+        { "id": "b", "text": "Scan now, because old definitions still find new malware" },
+        { "id": "c", "text": "Update, because the scan may miss newer malware" },
+        { "id": "d", "text": "Update, because the update removes the malware by itself" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.6", "2.6.e"],
+      "units": ["19.4.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.11",
+        "title": "Malware Removal Tools and Methods",
+        "quote": "",
+        "find": "antivirus software is fully updated before"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1079" }
+    },
+    {
+      "id": "c2-u19-q146",
+      "stem": "The malware on a PC blocks every update of its antivirus software. Which of the following would let a technician scan the PC with the newest virus definitions?",
+      "choices": [
+        { "id": "a", "text": "Connecting its disk to another PC that is up to date" },
+        { "id": "b", "text": "Going back to a restore point from last week" },
+        { "id": "c", "text": "Turning off on-access scanning during the update" },
+        { "id": "d", "text": "Scheduling the scan for a time when nobody uses the PC" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.6", "2.6.f"],
+      "units": ["19.4.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.11",
+        "title": "Malware Removal Tools and Methods",
+        "quote": "",
+        "find": "remove the disk and scan it"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 19.0 Harder Q142" }
+    },
+    {
+      "id": "c2-u19-q147",
+      "stem": "Two scans leave parts of a Trojan on a PC: a process that keeps running and an entry that starts it with Windows. Which of the following tools could a technician use to remove these parts by hand?",
+      "choices": [
+        { "id": "a", "text": "Command Prompt" },
+        { "id": "b", "text": "Disk Cleanup" },
+        { "id": "c", "text": "Registry Editor" },
+        { "id": "d", "text": "System Information" },
+        { "id": "e", "text": "Task Manager" }
+      ],
+      "answer": ["a", "c", "e"],
+      "objectives": ["2.6", "2.6.f"],
+      "units": ["19.4.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.11",
+        "title": "Malware Removal Tools and Methods",
+        "quote": "",
+        "find": "Use Task Manager to terminate suspicious"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 976" }
+    },
+    {
+      "id": "c2-u19-q148",
+      "stem": "On an infected PC, every antivirus scan closes by itself within seconds, but in Safe Mode the same scan runs to the end. Which of the following BEST explains the difference?",
+      "choices": [
+        { "id": "a", "text": "Safe Mode updates the antivirus software" },
+        { "id": "b", "text": "Safe Mode erases the malware as Windows starts" },
+        { "id": "c", "text": "Safe Mode turns off System Restore" },
+        { "id": "d", "text": "Safe Mode starts Windows without the malware" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.6", "2.6.f"],
+      "units": ["19.4.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.11",
+        "title": "Malware Removal Tools and Methods",
+        "quote": "",
+        "find": "boot into Safe Mode, hopefully preventing"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 19.0 Q43" }
+    },
+    {
+      "id": "c2-u19-q149",
+      "stem": "A technician has a USB drive that starts a PC in a recovery environment, where malware can be removed from a command prompt. For which of the following infected PCs is the drive MOST useful?",
+      "choices": [
+        { "id": "a", "text": "One whose antivirus software needs an update" },
+        { "id": "b", "text": "One that restarts itself even in Safe Mode" },
+        { "id": "c", "text": "One whose antivirus software runs only in Safe Mode" },
+        { "id": "d", "text": "One that is slow during its weekly scan" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.6", "2.6.f"],
+      "units": ["19.4.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.11",
+        "title": "Malware Removal Tools and Methods",
+        "quote": "",
+        "find": "using the product disc or recovery"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 981" }
+    },
+    {
+      "id": "c2-u19-q150",
+      "stem": "On a PC in quarantine, malware covers the whole screen as soon as Windows starts, and a technician cannot get past it to run a scan. Which of the following should the technician do NEXT?",
+      "choices": [
+        { "id": "a", "text": "Change the user's password" },
+        { "id": "b", "text": "Put the PC back on the network" },
+        { "id": "c", "text": "Turn on Secure Boot in UEFI" },
+        { "id": "d", "text": "Start the PC in Safe Mode" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.6", "2.6.f"],
+      "units": ["19.4.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.11",
+        "title": "Malware Removal Tools and Methods",
+        "quote": "",
+        "find": "boot into Safe Mode, hopefully preventing"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C22" }
+    },
+    {
+      "id": "c2-u19-q151",
+      "stem": "Scans with two updated antivirus programs, in Safe Mode and from recovery media, have failed to remove the malware from a PC. Which of the following is the BEST choice now?",
+      "choices": [
+        { "id": "a", "text": "Reformat the drive, and reinstall Windows" },
+        { "id": "b", "text": "Turn on System Restore, and make a restore point" },
+        { "id": "c", "text": "Schedule a daily scan, and give the PC back" },
+        { "id": "d", "text": "End the quarantine, and watch the PC for a week" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.4", "2.4.c", "2.6", "2.6.g"],
+      "units": ["19.4.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.11",
+        "title": "Malware Removal Tools and Methods",
+        "quote": "",
+        "find": "This involves reformatting the disk"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 986" }
+    },
+    {
+      "id": "c2-u19-q152",
+      "stem": "Malware that got onto a PC on June 3 was found on June 20, and a technician had to reformat the drive and reinstall Windows. From which of the following should the user's files be restored?",
+      "choices": [
+        { "id": "a", "text": "An offline backup from June 1" },
+        { "id": "b", "text": "A restore point from June 10" },
+        { "id": "c", "text": "A File History copy from June 19" },
+        { "id": "d", "text": "An antivirus quarantine from June 20" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.6", "2.6.g"],
+      "units": ["19.4.11"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.11",
+        "title": "Malware Removal Tools and Methods",
+        "quote": "",
+        "find": "restoring data files from a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 988" }
+    },
+    {
+      "id": "c2-u19-q153",
+      "stem": "A technician cleans a Trojan off a PC, but a week later it is back, although the user has opened no files or links. The PC has an open port that nobody can explain, so which of the following should have been checked during the cleanup?",
+      "choices": [
+        { "id": "a", "text": "The schedule of the antivirus scans" },
+        { "id": "b", "text": "The date of the newest restore point" },
+        { "id": "c", "text": "The extensions of the browser" },
+        { "id": "d", "text": "The rules of the software firewall" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["19.4.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.12",
+        "title": "Malware Infection Prevention",
+        "quote": "",
+        "find": "An unauthorized port could potentially facilitate"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1091" }
+    },
+    {
+      "id": "c2-u19-q154",
+      "stem": "The exhibit shows a company's plan for security-awareness training. Which of the lines should the company change?",
+      "exhibit": { "type": "text", "text": "TRAINING PLAN\n1 Office staff: yes\n2 Executives:   no\n3 IT staff:     no\n4 Customers:    no\n5 New hires:    yes" },
+      "choices": [
+        { "id": "a", "text": "Line 1" },
+        { "id": "b", "text": "Line 2" },
+        { "id": "c", "text": "Line 3" },
+        { "id": "d", "text": "Line 4" },
+        { "id": "e", "text": "Line 5" }
+      ],
+      "answer": ["b", "c"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["19.4.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.12",
+        "title": "Malware Infection Prevention",
+        "quote": "",
+        "find": "users, technical staff, and executives"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1089" }
+    },
+    {
+      "id": "c2-u19-q155",
+      "stem": "An employee passed a security-awareness course three years ago. Which of the following is the BEST reason to take another one this year?",
+      "choices": [
+        { "id": "a", "text": "The company's PCs have been replaced since then" },
+        { "id": "b", "text": "The employee's password has changed since then" },
+        { "id": "c", "text": "New kinds of threats have appeared since then" },
+        { "id": "d", "text": "The antivirus software has been updated since then" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["19.4.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.12",
+        "title": "Malware Infection Prevention",
+        "quote": "",
+        "find": "with changing threat types"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 985" }
+    },
+    {
+      "id": "c2-u19-q156",
+      "stem": "An employee of Lakeco gets the message shown. Which of the following are signs of phishing?",
+      "exhibit": { "type": "text", "text": "From: Ana Ruiz\n ana@lakeco.example\nReply-To:\n ana@mail-7q.example\nSubject: Staff photos\n\nAdd your photo within\n20 minutes, or your\naccount is closed:\nwww.lakeco.example\n(opens x71.example)" },
+      "choices": [
+        { "id": "a", "text": "An answer would go to a different address" },
+        { "id": "b", "text": "The message has no attachment" },
+        { "id": "c", "text": "The message gives only 20 minutes to act" },
+        { "id": "d", "text": "The link opens a different site than it shows" },
+        { "id": "e", "text": "The message has only a few lines" }
+      ],
+      "answer": ["a", "c", "d"],
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["19.4.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.12",
+        "title": "Malware Infection Prevention",
+        "quote": "",
+        "find": "inconsistent sender and reply to addresses"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1092" }
+    },
+    {
+      "id": "c2-u19-q157",
+      "stem": "A PC has been in quarantine since malware was found on it. Which of the following is the BEST proof that the PC can go back on the network?",
+      "choices": [
+        { "id": "a", "text": "Its user can sign in again" },
+        { "id": "b", "text": "Its antivirus software is up to date" },
+        { "id": "c", "text": "Its symptoms have been gone for a day" },
+        { "id": "d", "text": "Its latest antivirus scan finds nothing" }
+      ],
+      "answer": ["d"],
+      "objectives": ["2.6", "2.6.b"],
+      "units": ["19.4.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.12",
+        "title": "Malware Infection Prevention",
+        "quote": "",
+        "find": "As a final step, complete another"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1064" }
+    },
+    {
+      "id": "c2-u19-q158",
+      "stem": "A user wants to turn off on-access scanning, because a full scan runs every night anyway. Which of the following would the PC lose?",
+      "choices": [
+        { "id": "a", "text": "The check of each file before it opens" },
+        { "id": "b", "text": "The check of files that nobody opens" },
+        { "id": "c", "text": "The updates that the full scan needs" },
+        { "id": "d", "text": "The list of what past scans found" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.6", "2.6.h"],
+      "units": ["19.4.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.12",
+        "title": "Malware Infection Prevention",
+        "quote": "",
+        "find": "scans the file before allowing or"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1088" }
+    },
+    {
+      "id": "c2-u19-q159",
+      "stem": "A clinic's front desk PCs are turned on at 7:30 AM, used from 8:00 AM to 6:00 PM, and turned off at 9:00 PM. Which of the following is the BEST time for their weekly full scan?",
+      "choices": [
+        { "id": "a", "text": "8:00 AM" },
+        { "id": "b", "text": "1:00 PM" },
+        { "id": "c", "text": "7:00 PM" },
+        { "id": "d", "text": "11:00 PM" }
+      ],
+      "answer": ["c"],
+      "objectives": ["2.6", "2.6.h"],
+      "units": ["19.4.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.12",
+        "title": "Malware Infection Prevention",
+        "quote": "",
+        "find": "when the computer is otherwise unused"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 19.0 Q38" }
+    },
+    {
+      "id": "c2-u19-q160",
+      "stem": "After malware is removed from a PC, its owner wants System Restore left off for good, so that no restore point can bring the malware back. Which of the following is the BEST answer for the owner?",
+      "choices": [
+        { "id": "a", "text": "Turn it on, because it scans each restore point that it makes" },
+        { "id": "b", "text": "Turn it on, because new restore points come from a clean PC" },
+        { "id": "c", "text": "Leave it off, because scheduled scans do the same job" },
+        { "id": "d", "text": "Leave it off, because new restore points copy the old ones" }
+      ],
+      "answer": ["b"],
+      "objectives": ["2.6", "2.6.i"],
+      "units": ["19.4.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.12",
+        "title": "Malware Infection Prevention",
+        "quote": "",
+        "find": "Create a fresh restore point or"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1084" }
+    },
+    {
+      "id": "c2-u19-q161",
+      "stem": "Malware has been removed from a PC, which now has the settings shown. Which of the following should a technician do before the user gets the PC back?",
+      "exhibit": { "type": "text", "text": "System Restore  off\nRestore points  none\nFirewall        off\nAutoRun         off\nOn-access scan  on" },
+      "choices": [
+        { "id": "a", "text": "Turn on System Restore" },
+        { "id": "b", "text": "Turn off the on-access scan" },
+        { "id": "c", "text": "Create a restore point" },
+        { "id": "d", "text": "Turn on AutoRun" },
+        { "id": "e", "text": "Turn on the firewall" }
+      ],
+      "answer": ["a", "c", "e"],
+      "objectives": ["2.6", "2.6.i"],
+      "units": ["19.4.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.12",
+        "title": "Malware Infection Prevention",
+        "quote": "",
+        "find": "you should re-enable them as part"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1081" }
+    },
+    {
+      "id": "c2-u19-q162",
+      "stem": "Since May, a technician has removed malware from one PC three times and followed every removal step up to the new restore point. Each time, the malware had come with a free game, so which of the following would BEST keep it from happening again?",
+      "choices": [
+        { "id": "a", "text": "Showing the user how to pick safe software" },
+        { "id": "b", "text": "Showing the user how to start a scan" },
+        { "id": "c", "text": "Deleting the PC's old restore points" },
+        { "id": "d", "text": "Scanning the PC from recovery media" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.6", "2.6.j"],
+      "units": ["19.4.12"],
+      "reference": {
+        "source": "certmaster",
+        "section": "19.4.12",
+        "title": "Malware Infection Prevention",
+        "quote": "",
+        "find": "follow-up action is effective user training"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 19.0 Q42" }
+    }
+  ]
+}

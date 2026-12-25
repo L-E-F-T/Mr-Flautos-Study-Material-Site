@@ -1,0 +1,590 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-19", "title": "Unit 19.0 Managing Security Settings", "reviewed": false },
+  "flashcards": [
+    {
+      "id": "c2-u19-f001",
+      "term": "Defender Antivirus (Windows Defender Antivirus)",
+      "definition": "Windows' own scanner for malware, part of every edition. If you turn off its Real-time protection, it comes back on by itself soon after.",
+      "objectives": ["2.2", "2.2.a"],
+      "units": ["19.2.4", "19.2.6"],
+      "reference": { "source": "certmaster", "section": "19.2.4", "title": "Windows Defender Antivirus" }
+    },
+    {
+      "id": "c2-u19-f002",
+      "term": "Update definitions (antivirus definitions, signatures)",
+      "definition": "Getting the newest patterns of known malware, always before a scan. Defender gets them along with the patches for Windows.",
+      "objectives": ["2.2", "2.2.a", "2.6", "2.6.e"],
+      "units": ["19.2.5", "19.4.11"],
+      "reference": { "source": "certmaster", "section": "19.2.5", "title": "Windows Defender Antivirus Updated Definitions" }
+    },
+    {
+      "id": "c2-u19-f003",
+      "term": "Port security (firewall rule)",
+      "definition": "A Windows Defender Firewall setting that blocks or allows traffic by its TCP or UDP number, such as 80 for plain web pages.",
+      "objectives": ["2.2", "2.2.b"],
+      "units": ["19.2.8"],
+      "reference": { "source": "certmaster", "section": "19.2.8", "title": "Windows Defender Firewall" }
+    },
+    {
+      "id": "c2-u19-f004",
+      "term": "BitLocker To Go",
+      "definition": "The Windows feature that encrypts a removable drive, such as a USB flash drive, so nobody can read it if it is lost.",
+      "objectives": ["2.2", "2.2.i"],
+      "units": ["19.2.12"],
+      "reference": { "source": "certmaster", "section": "19.2.12", "title": "Windows BitLocker and BitLocker To Go" }
+    },
+    {
+      "id": "c2-u19-f005",
+      "term": "Encrypting File System (EFS)",
+      "definition": "The NTFS feature that scrambles only the documents or folders you pick, so that other users of the PC cannot open them.",
+      "objectives": ["2.2", "2.2.j"],
+      "units": ["19.2.10"],
+      "reference": { "source": "certmaster", "section": "19.2.10", "title": "Encrypting File System" }
+    },
+    {
+      "id": "c2-u19-f006",
+      "term": "Malware",
+      "definition": "Any software that harms a computer or its owner, such as a virus, a Trojan, or spyware.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.1"],
+      "reference": { "source": "certmaster", "section": "19.4.1", "title": "Malware Vectors" }
+    },
+    {
+      "id": "c2-u19-f007",
+      "term": "Trojan",
+      "definition": "Malware hidden in the installer of a program that looks legitimate, so the user installs it without knowing.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.1", "19.4.2"],
+      "reference": { "source": "certmaster", "section": "19.4.1", "title": "Malware Vectors" }
+    },
+    {
+      "id": "c2-u19-f008",
+      "term": "Rootkit",
+      "definition": "Malware that runs with the highest privileges, so it can hide itself from tools such as Task Manager.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.2"],
+      "reference": { "source": "certmaster", "section": "19.4.2", "title": "Malware Payloads" }
+    },
+    {
+      "id": "c2-u19-f009",
+      "term": "Virus",
+      "definition": "Malware inside a program file. It runs, and can spread to other files, each time someone opens that program.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.1"],
+      "reference": { "source": "certmaster", "section": "19.4.1", "title": "Malware Vectors" }
+    },
+    {
+      "id": "c2-u19-f010",
+      "term": "Spyware",
+      "definition": "Malware that watches the user. It can take screenshots, turn on the camera or microphone, and change the browser's settings.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.2"],
+      "reference": { "source": "certmaster", "section": "19.4.2", "title": "Malware Payloads" }
+    },
+    {
+      "id": "c2-u19-f011",
+      "term": "Ransomware",
+      "definition": "Malware that encrypts your files or blocks your PC, then demands money. A clean, recent backup is the way to get the files back.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.3"],
+      "reference": { "source": "certmaster", "section": "19.4.3", "title": "Ransomware and Cryptominers" }
+    },
+    {
+      "id": "c2-u19-f012",
+      "term": "Keylogger",
+      "definition": "Malware, or a small USB device, that records what someone types, to steal passwords and card numbers.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.2"],
+      "reference": { "source": "certmaster", "section": "19.4.2", "title": "Malware Payloads" }
+    },
+    {
+      "id": "c2-u19-f013",
+      "term": "Boot sector virus",
+      "definition": "Malware in the startup code or partition table of a disk, so it can load before Windows does.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.1"],
+      "reference": { "source": "certmaster", "section": "19.4.1", "title": "Malware Vectors" }
+    },
+    {
+      "id": "c2-u19-f014",
+      "term": "Cryptominer (cryptojacking)",
+      "definition": "Malware that secretly uses a PC's processor to earn digital coins for someone else, which makes the PC slow.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.3"],
+      "reference": { "source": "certmaster", "section": "19.4.3", "title": "Ransomware and Cryptominers" }
+    },
+    {
+      "id": "c2-u19-f015",
+      "term": "Stalkerware",
+      "definition": "Software that secretly tracks one person's habits and location. Even a legal monitoring program can be misused this way.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.2"],
+      "reference": { "source": "certmaster", "section": "19.4.2", "title": "Malware Payloads" }
+    },
+    {
+      "id": "c2-u19-f016",
+      "term": "Fileless malware",
+      "definition": "Harmful code that runs in memory, through a tool such as PowerShell, and leaves no infected program on the disk to scan.",
+      "objectives": ["2.4", "2.4.a"],
+      "units": ["19.4.1"],
+      "reference": { "source": "certmaster", "section": "19.4.1", "title": "Malware Vectors" }
+    },
+    {
+      "id": "c2-u19-f017",
+      "term": "Adware",
+      "definition": "Software that keeps showing pop-ups and other marketing nobody asked for, or sends the browser to pages that sell things.",
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["19.4.2"],
+      "reference": { "source": "certmaster", "section": "19.4.2", "title": "Malware Payloads" }
+    },
+    {
+      "id": "c2-u19-f018",
+      "term": "Potentially unwanted program (PUP)",
+      "definition": "Software that often comes bundled with another download. It is not clearly malicious, but it can slow the PC or risk your privacy.",
+      "objectives": ["2.4", "2.4.b"],
+      "units": ["19.3.1", "19.4.2"],
+      "reference": { "source": "certmaster", "section": "19.3.1", "title": "Browser Selection and Installation" }
+    },
+    {
+      "id": "c2-u19-f019",
+      "term": "Recovery console (Windows Recovery Environment, WinRE)",
+      "definition": "Repair tools and a command prompt that start outside the infected system, such as from the product disc, so you can remove malware.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["19.4.11"],
+      "reference": { "source": "certmaster", "section": "19.4.11", "title": "Malware Removal Tools and Methods" }
+    },
+    {
+      "id": "c2-u19-f020",
+      "term": "Endpoint detection and response (EDR)",
+      "definition": "A tool that watches all of a company's workstations, alerts the security team to a threat, and can act by itself.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["19.4.6"],
+      "reference": { "source": "certmaster", "section": "19.4.6", "title": "Endpoint Monitoring Solutions" }
+    },
+    {
+      "id": "c2-u19-f021",
+      "term": "Managed detection and response (MDR)",
+      "definition": "Threat monitoring that an outside security company runs for you.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["19.4.6"],
+      "reference": { "source": "certmaster", "section": "19.4.6", "title": "Endpoint Monitoring Solutions" }
+    },
+    {
+      "id": "c2-u19-f022",
+      "term": "Extended detection and response (XDR)",
+      "definition": "Threat monitoring that covers cloud systems and applications as well as workstations.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["19.4.6"],
+      "reference": { "source": "certmaster", "section": "19.4.6", "title": "Endpoint Monitoring Solutions" }
+    },
+    {
+      "id": "c2-u19-f023",
+      "term": "Antivirus (anti-malware)",
+      "definition": "Software that finds harmful programs by their known patterns or by how they behave, then cleans, blocks, or deletes them.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["19.2.4", "19.4.11"],
+      "reference": { "source": "certmaster", "section": "19.2.4", "title": "Windows Defender Antivirus" }
+    },
+    {
+      "id": "c2-u19-f024",
+      "term": "Email security gateway",
+      "definition": "A system that scans every message a company sends or receives, to stop harmful ones before they reach an inbox.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["19.4.12"],
+      "reference": { "source": "certmaster", "section": "19.4.12", "title": "Malware Infection Prevention" }
+    },
+    {
+      "id": "c2-u19-f025",
+      "term": "Software firewalls (host or personal firewall)",
+      "definition": "Programs that each filter the network traffic of one PC. After an infection, look for rules that the malware changed.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["19.2.8", "19.4.12"],
+      "reference": { "source": "certmaster", "section": "19.2.8", "title": "Windows Defender Firewall" }
+    },
+    {
+      "id": "c2-u19-f026",
+      "term": "User education regarding common threats",
+      "definition": "Teaching everyone at a company to spot phishing, harmful websites, and other tricks. It is also the last step of malware removal.",
+      "objectives": ["2.4", "2.4.c", "2.6", "2.6.j"],
+      "units": ["19.4.12"],
+      "reference": { "source": "certmaster", "section": "19.4.12", "title": "Malware Infection Prevention" }
+    },
+    {
+      "id": "c2-u19-f027",
+      "term": "Antiphishing training",
+      "definition": "Lessons in how to spot a fake message: a reply address that does not match, a disguised link, or false urgency.",
+      "objectives": ["2.4", "2.4.c"],
+      "units": ["19.4.12"],
+      "reference": { "source": "certmaster", "section": "19.4.12", "title": "Malware Infection Prevention" }
+    },
+    {
+      "id": "c2-u19-f028",
+      "term": "OS reinstallation (reimage/reinstall)",
+      "definition": "Reformatting the disk, then putting Windows, the programs, and clean copies of the data back. Do it when malware cannot be removed.",
+      "objectives": ["2.4", "2.4.c", "2.6", "2.6.g"],
+      "units": ["19.4.11"],
+      "reference": { "source": "certmaster", "section": "19.4.11", "title": "Malware Removal Tools and Methods" }
+    },
+    {
+      "id": "c2-u19-f029",
+      "term": "Quarantine infected system",
+      "definition": "Taking a PC off the network as soon as you find malware on it, so nothing can spread to other computers.",
+      "objectives": ["2.6", "2.6.b"],
+      "units": ["19.4.10"],
+      "reference": { "source": "certmaster", "section": "19.4.10", "title": "Infected Systems Quarantine" }
+    },
+    {
+      "id": "c2-u19-f030",
+      "term": "Disable System Restore (malware removal step)",
+      "definition": "What to do right after quarantine: stop Windows from keeping older copies of its files and settings, because malware may be in them too.",
+      "objectives": ["2.6", "2.6.c"],
+      "units": ["19.4.10"],
+      "reference": { "source": "certmaster", "section": "19.4.10", "title": "Infected Systems Quarantine" }
+    },
+    {
+      "id": "c2-u19-f031",
+      "term": "Schedule scans and run updates",
+      "definition": "The step after the malware is gone: have the antivirus check the PC at set times and get new definitions by itself.",
+      "objectives": ["2.6", "2.6.h"],
+      "units": ["19.4.12"],
+      "reference": { "source": "certmaster", "section": "19.4.12", "title": "Malware Infection Prevention" }
+    },
+    {
+      "id": "c2-u19-f032",
+      "term": "Enable System Restore and create a restore point (malware removal step)",
+      "definition": "What to do once a PC is clean: let Windows keep older copies of its files and settings again, and make a fresh one right away.",
+      "objectives": ["2.6", "2.6.i"],
+      "units": ["19.4.12"],
+      "reference": { "source": "certmaster", "section": "19.4.12", "title": "Malware Infection Prevention" }
+    },
+    {
+      "id": "c2-u19-f033",
+      "term": "Data-at-rest encryption",
+      "definition": "Scrambling what is stored on a drive, so a thief who takes the drive cannot read it. BitLocker and EFS do this.",
+      "objectives": ["2.7", "2.7.a"],
+      "units": ["19.2.10", "19.2.12"],
+      "reference": { "source": "certmaster", "section": "19.2.10", "title": "Encrypting File System" }
+    },
+    {
+      "id": "c2-u19-f034",
+      "term": "Full disk encryption (FDE)",
+      "definition": "Scrambling everything on a drive, temporary files too, so nobody has to choose which files to protect. BitLocker does this.",
+      "objectives": ["2.2", "2.2.h", "2.7", "2.7.a"],
+      "units": ["19.2.12"],
+      "reference": { "source": "certmaster", "section": "19.2.12", "title": "Windows BitLocker and BitLocker To Go" }
+    },
+    {
+      "id": "c2-u19-f035",
+      "term": "Length (password)",
+      "definition": "How many characters a password has. Each one you add makes it much harder to crack.",
+      "objectives": ["2.7", "2.7.b"],
+      "units": ["19.1.1"],
+      "reference": { "source": "certmaster", "section": "19.1.1", "title": "Password Best Practices" }
+    },
+    {
+      "id": "c2-u19-f036",
+      "term": "Complexity (password character types)",
+      "definition": "The rule that a password must mix several kinds: uppercase letters, lowercase letters, numbers, and symbols.",
+      "objectives": ["2.7", "2.7.b"],
+      "units": ["19.1.1"],
+      "reference": { "source": "certmaster", "section": "19.1.1", "title": "Password Best Practices" }
+    },
+    {
+      "id": "c2-u19-f037",
+      "term": "Uniqueness (password)",
+      "definition": "Using a different password for every account, so that a thief who learns one cannot open the others.",
+      "objectives": ["2.7", "2.7.b"],
+      "units": ["19.1.1", "19.3.3"],
+      "reference": { "source": "certmaster", "section": "19.1.1", "title": "Password Best Practices" }
+    },
+    {
+      "id": "c2-u19-f038",
+      "term": "Expiration (password)",
+      "definition": "The rule that makes a user pick a new password after a set time.",
+      "objectives": ["2.7", "2.7.b"],
+      "units": ["19.1.1"],
+      "reference": { "source": "certmaster", "section": "19.1.1", "title": "Password Best Practices" }
+    },
+    {
+      "id": "c2-u19-f039",
+      "term": "Log off when not in use",
+      "definition": "Ending your session, or at least locking the PC, each time you walk away, so nobody can get into it while you are gone.",
+      "objectives": ["2.7", "2.7.d"],
+      "units": ["19.1.3"],
+      "reference": { "source": "certmaster", "section": "19.1.3", "title": "End User Best Practices" }
+    },
+    {
+      "id": "c2-u19-f040",
+      "term": "Secure/protect critical hardware (e.g., laptops)",
+      "definition": "Guarding portable computers against theft: tie one to a desk with a cable, and keep it in sight when you are out.",
+      "objectives": ["2.7", "2.7.d"],
+      "units": ["19.1.3"],
+      "reference": { "source": "certmaster", "section": "19.1.3", "title": "End User Best Practices" }
+    },
+    {
+      "id": "c2-u19-f041",
+      "term": "Secure personally identifiable information (PII) and passwords (clean desk policy)",
+      "definition": "Keeping papers with names, addresses, or logins out of sight, and never typing such details into an unprotected file.",
+      "objectives": ["2.7", "2.7.d"],
+      "units": ["19.1.3"],
+      "reference": { "source": "certmaster", "section": "19.1.3", "title": "End User Best Practices" }
+    },
+    {
+      "id": "c2-u19-f042",
+      "term": "Restrict log-in times",
+      "definition": "The account rule that allows sign-in only during set hours, so nobody can get in at night or on weekends.",
+      "objectives": ["2.7", "2.7.e"],
+      "units": ["19.1.7"],
+      "reference": { "source": "certmaster", "section": "19.1.7", "title": "Account Policies" }
+    },
+    {
+      "id": "c2-u19-f043",
+      "term": "Failed attempts lockout",
+      "definition": "The rule that blocks an account after too many wrong passwords, so a thief cannot keep guessing.",
+      "objectives": ["2.7", "2.7.e"],
+      "units": ["19.1.7"],
+      "reference": { "source": "certmaster", "section": "19.1.7", "title": "Account Policies" }
+    },
+    {
+      "id": "c2-u19-f044",
+      "term": "Timeout/screen lock (screensaver lock)",
+      "definition": "A setting that makes an idle PC or phone ask for its password or PIN again, in case someone else gets to it.",
+      "objectives": ["2.7", "2.7.e", "2.7.d"],
+      "units": ["19.1.7", "19.1.3"],
+      "reference": { "source": "certmaster", "section": "19.1.7", "title": "Account Policies" }
+    },
+    {
+      "id": "c2-u19-f045",
+      "term": "Account expiration dates",
+      "definition": "A setting that stops a login from working after a chosen day, such as the last day of a temporary worker.",
+      "objectives": ["2.7", "2.7.e"],
+      "units": ["19.1.7"],
+      "reference": { "source": "certmaster", "section": "19.1.7", "title": "Account Policies" }
+    },
+    {
+      "id": "c2-u19-f046",
+      "term": "Change default administrator's user account/password",
+      "definition": "What to do with the built-in login that has no limits: turn it off, or replace the credentials it came with and tell very few people.",
+      "objectives": ["2.7", "2.7.f"],
+      "units": ["19.1.5"],
+      "reference": { "source": "certmaster", "section": "19.1.5", "title": "Change Default Administrator Account and Password" }
+    },
+    {
+      "id": "c2-u19-f047",
+      "term": "AutoRun",
+      "definition": "The feature that let older versions of Windows start a program from a disc or USB drive by itself. Turn it off: it could start malware.",
+      "objectives": ["2.7", "2.7.g"],
+      "units": ["19.2.3"],
+      "reference": { "source": "certmaster", "section": "19.2.3", "title": "AutoRun and AutoPlay" }
+    },
+    {
+      "id": "c2-u19-f048",
+      "term": "Disable unused services",
+      "definition": "Turning off background programs that nobody needs, such as an FTP server or Bluetooth, so attackers have fewer ways in.",
+      "objectives": ["2.7", "2.7.h"],
+      "units": ["19.1.8"],
+      "reference": { "source": "certmaster", "section": "19.1.8", "title": "Unused Services" }
+    },
+    {
+      "id": "c2-u19-f049",
+      "term": "Trusted sources (software downloads)",
+      "definition": "Places where you can check who published a program, such as an app store, the browser's own add-on store, or the vendor's website.",
+      "objectives": ["2.11", "2.11.a", "2.11.c"],
+      "units": ["19.3.1", "19.2.2", "19.3.5"],
+      "reference": { "source": "certmaster", "section": "19.3.1", "title": "Browser Selection and Installation" }
+    },
+    {
+      "id": "c2-u19-f050",
+      "term": "Hashing",
+      "definition": "Turning a file into a short code. If your download's code matches the one its developer posted, nobody has changed the file.",
+      "objectives": ["2.11", "2.11.a"],
+      "units": ["19.3.1"],
+      "reference": { "source": "certmaster", "section": "19.3.1", "title": "Browser Selection and Installation" }
+    },
+    {
+      "id": "c2-u19-f051",
+      "term": "Untrusted sources (software downloads)",
+      "definition": "Websites that cannot prove who published a program. What you get there may bring adware or spyware.",
+      "objectives": ["2.11", "2.11.a", "2.11.c"],
+      "units": ["19.3.1", "19.3.5"],
+      "reference": { "source": "certmaster", "section": "19.3.1", "title": "Browser Selection and Installation" }
+    },
+    {
+      "id": "c2-u19-f052",
+      "term": "Browser patching",
+      "definition": "Installing the vendor's newest fixes for Edge, Chrome, Firefox, or Safari, to close known security holes.",
+      "objectives": ["2.11", "2.11.b"],
+      "units": ["19.3.6"],
+      "reference": { "source": "certmaster", "section": "19.3.6", "title": "Browser Patching" }
+    },
+    {
+      "id": "c2-u19-f053",
+      "term": "Extensions (browser)",
+      "definition": "Add-ons that give the browser a new feature, such as a toolbar. Add only ones you trust: some can read the pages you open.",
+      "objectives": ["2.11", "2.11.c", "2.11.g"],
+      "units": ["19.3.5"],
+      "reference": { "source": "certmaster", "section": "19.3.5", "title": "Browser Extensions and Plug-ins" }
+    },
+    {
+      "id": "c2-u19-f054",
+      "term": "Plug-ins (browser)",
+      "definition": "Old add-ons that play one kind of content inside a web page, such as Flash video.",
+      "objectives": ["2.11", "2.11.c", "2.11.g"],
+      "units": ["19.3.5"],
+      "reference": { "source": "certmaster", "section": "19.3.5", "title": "Browser Extensions and Plug-ins" }
+    },
+    {
+      "id": "c2-u19-f055",
+      "term": "Password managers",
+      "definition": "An app or browser feature that makes up a strong, different login for every site, stores them all, and fills them in for you.",
+      "objectives": ["2.11", "2.11.d", "2.7", "2.7.d"],
+      "units": ["19.3.3", "19.1.3"],
+      "reference": { "source": "certmaster", "section": "19.3.3", "title": "Browser Settings" }
+    },
+    {
+      "id": "c2-u19-f056",
+      "term": "Valid certificates (secure connections/sites)",
+      "definition": "Digital proof, signed by an authority the browser trusts, that a website owns its web address. With it, HTTPS encrypts what you send.",
+      "objectives": ["2.11", "2.11.e"],
+      "units": ["19.3.7"],
+      "reference": { "source": "certmaster", "section": "19.3.7", "title": "Secure Connections and Valid Certificates" }
+    },
+    {
+      "id": "c2-u19-f057",
+      "term": "Pop-up blocker",
+      "definition": "The browser setting that stops a website from opening new windows, such as fake virus warnings.",
+      "objectives": ["2.11", "2.11.f"],
+      "units": ["19.3.8"],
+      "reference": { "source": "certmaster", "section": "19.3.8", "title": "Browser Privacy Settings" }
+    },
+    {
+      "id": "c2-u19-f058",
+      "term": "Clearing browsing data (clearing cache)",
+      "definition": "Deleting the history, saved page files, and form text the browser keeps. Do it on a public PC, or when a page loads wrong or slowly.",
+      "objectives": ["2.11", "2.11.f"],
+      "units": ["19.3.8", "19.4.7"],
+      "reference": { "source": "certmaster", "section": "19.3.8", "title": "Browser Privacy Settings" }
+    },
+    {
+      "id": "c2-u19-f059",
+      "term": "Private-browsing mode",
+      "definition": "A browser window that leaves no history, cookies, or passwords on the PC after you close it. Websites can still see your IP address.",
+      "objectives": ["2.11", "2.11.f"],
+      "units": ["19.3.8"],
+      "reference": { "source": "certmaster", "section": "19.3.8", "title": "Browser Privacy Settings" }
+    },
+    {
+      "id": "c2-u19-f060",
+      "term": "Sign-in/browser data synchronization",
+      "definition": "Logging in to Chrome, Edge, or Firefox so that your bookmarks, history, and saved passwords are the same on all your devices.",
+      "objectives": ["2.11", "2.11.f"],
+      "units": ["19.3.3"],
+      "reference": { "source": "certmaster", "section": "19.3.3", "title": "Browser Settings" }
+    },
+    {
+      "id": "c2-u19-f061",
+      "term": "Ad blockers",
+      "definition": "An extension that hides the marketing built into a web page. Some sites show you nothing until you make an exception for them.",
+      "objectives": ["2.11", "2.11.f"],
+      "units": ["19.3.8"],
+      "reference": { "source": "certmaster", "section": "19.3.8", "title": "Browser Privacy Settings" }
+    },
+    {
+      "id": "c2-u19-f062",
+      "term": "Secure DNS",
+      "definition": "The browser setting that protects the lookups of website names, so an attacker cannot change one to send you to a fake site.",
+      "objectives": ["2.11", "2.11.f"],
+      "units": ["19.3.8"],
+      "reference": { "source": "certmaster", "section": "19.3.8", "title": "Browser Privacy Settings" }
+    },
+    {
+      "id": "c2-u19-f063",
+      "term": "Browser feature management (enable/disable)",
+      "definition": "Turning extensions, plug-ins, and extras such as an AI assistant on or off, so that only what you use is running.",
+      "objectives": ["2.11", "2.11.g"],
+      "units": ["19.3.5", "19.3.3"],
+      "reference": { "source": "certmaster", "section": "19.3.5", "title": "Browser Extensions and Plug-ins" }
+    },
+    {
+      "id": "c2-u19-f064",
+      "term": "Unable to access the network (PC malware symptom)",
+      "definition": "A sign of infection when no other cause turns up: websites and shared folders cannot be reached, or are very slow.",
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["19.4.4"],
+      "reference": { "source": "certmaster", "section": "19.4.4", "title": "Troubleshoot PC Security Symptoms" }
+    },
+    {
+      "id": "c2-u19-f065",
+      "term": "Unwanted notifications within the OS (desktop alerts)",
+      "definition": "Messages that a website sends to your screen because someone once allowed it. Take back the permission of sites you do not trust.",
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["19.4.5", "19.4.2"],
+      "reference": { "source": "certmaster", "section": "19.4.5", "title": "Desktop Alerts and Notifications" }
+    },
+    {
+      "id": "c2-u19-f066",
+      "term": "False alerts regarding antivirus protection (fake security warnings)",
+      "definition": "A message that says your device is infected, made up to scare you into installing a Trojan.",
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["19.4.5"],
+      "reference": { "source": "certmaster", "section": "19.4.5", "title": "Desktop Alerts and Notifications" }
+    },
+    {
+      "id": "c2-u19-f067",
+      "term": "Altered system or personal files",
+      "definition": "A sign of malware: documents or parts of Windows that are missing, renamed, or changed in date or size, though the user did nothing.",
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["19.4.4"],
+      "reference": { "source": "certmaster", "section": "19.4.4", "title": "Troubleshoot PC Security Symptoms" }
+    },
+    {
+      "id": "c2-u19-f068",
+      "term": "Inability to access files (PC malware symptom)",
+      "definition": "A sign of infection: documents you opened yesterday now give an error that says you do not have permission to open them.",
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["19.4.4"],
+      "reference": { "source": "certmaster", "section": "19.4.4", "title": "Troubleshoot PC Security Symptoms" }
+    },
+    {
+      "id": "c2-u19-f069",
+      "term": "OS updates failures (PC malware symptom)",
+      "definition": "A sign of infection: Windows can no longer get its patches, and the antivirus stops getting new definitions.",
+      "objectives": ["3.4", "3.4.a"],
+      "units": ["19.4.4"],
+      "reference": { "source": "certmaster", "section": "19.4.4", "title": "Troubleshoot PC Security Symptoms" }
+    },
+    {
+      "id": "c2-u19-f070",
+      "term": "Random/frequent pop-ups",
+      "definition": "New windows that keep opening, even when no browser is open. They point to adware, spyware, or another infection.",
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["19.4.7"],
+      "reference": { "source": "certmaster", "section": "19.4.7", "title": "Troubleshoot Browser Symptoms" }
+    },
+    {
+      "id": "c2-u19-f071",
+      "term": "Certificate warnings",
+      "definition": "The browser's message that a website's proof of identity is expired, made for another name, or not signed by anyone it trusts.",
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["19.4.7"],
+      "reference": { "source": "certmaster", "section": "19.4.7", "title": "Troubleshoot Browser Symptoms" }
+    },
+    {
+      "id": "c2-u19-f072",
+      "term": "Redirection (browser)",
+      "definition": "Asking for one website and landing on another, often a copy that steals your login. It is a sign of malware.",
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["19.4.7"],
+      "reference": { "source": "certmaster", "section": "19.4.7", "title": "Troubleshoot Browser Symptoms" }
+    },
+    {
+      "id": "c2-u19-f073",
+      "term": "Degraded browser performance",
+      "definition": "Slow pages and crashes. Clear the cache and cookies, turn off add-ons, or reinstall the program, and check for malware.",
+      "objectives": ["3.4", "3.4.b"],
+      "units": ["19.4.7"],
+      "reference": { "source": "certmaster", "section": "19.4.7", "title": "Troubleshoot Browser Symptoms" }
+    }
+  ]
+}
