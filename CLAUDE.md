@@ -43,16 +43,16 @@ These are his. Every chat and every helper keeps them, and every brief passes th
 
 Every push to `main` runs the content check and redeploys the site students use. Other branches do not deploy.
 
-**In Git,** stage and commit by path, only your own files, never `git add -A` or `git add .`. Never force-push or amend a pushed commit. Never stash, reset, restore, clean, or switch branches in this folder to tidy up: a changed file you did not make is another chat's, or his.
+**In Git,** stage and commit by path, only your own files, never `git add -A` or `git add .`. Never force-push or amend a pushed commit. Never stash, reset, restore, clean, or switch branches in this folder: a changed file you did not make is another chat's, or his.
 
-- **Finished content** goes to `main` once it passes every check, on his standing word. Nobody is asked again.
-- **Site code** goes to `main` only on his word in that chat.
+- **Finished content** goes to `main` once it passes every check, on his standing word, with the notes and counts its job writes (the handoff's step 11). Nobody is asked again.
+- **Site code and everything else that is not content** (`tools/`, `schemas/`, the kit, the rule files, and the docs) goes to `main` only on his word in that chat.
 - **A change to the Command line matcher** (`assets/js/lib/command-match.js`) or its test lines (`tools/command-cases.json`) is run through the content check on port 8081 (the real packs) and port 8091 (the example pack), pushed alone, and its GitHub run is watched.
 - **A day apart.** New exports are pushed at least a day before the code that imports them. GitHub Pages lets a browser keep a script for 10 minutes, and a new script that imports a name an old cached script does not export leaves the page on Loading. A switch that turns something on for students goes out at least a day after the last code push it needs.
 
 ## Content
 
-- Every unit of all four exams is written and live (the content plan was finished on 2026-12-31). The units and their counts are in `docs/PLAN.md` section 6.
+- Every unit that is on its exam is written and live, for all four exams (the content plan was finished on 2026-12-31). The units and their counts are in `docs/PLAN.md` section 6.
 - **Flashcards cover only what is testable** (Mr. Flauto, 2026-11-14: "The flashcards should really only focus what is testable. I dont want to confuse students."). The rule is rule 6 of `docs/CONTENT-HANDOFF.md`, with the guide's flashcard section. Any chat that edits the handoff, the guide, or the kit's briefs keeps it whole.
 - The first-pass placeholder packs were deleted on 2026-11-10. Never reuse a `ph-` id: decks and tests saved on students' devices may still point at one.
 
@@ -64,7 +64,7 @@ Every push to `main` runs the content check and redeploys the site students use.
 
 ## Command line tool
 
-A third tool, for Network+ (since 2026-11-20) and A+ Core 2 (since 2026-12-30): a typed command drill with an exam-style terminal, help at the prompt, and no limit on tries. One line for each exam switches it on, `commandUnits` in `data/exams.json`. Taking an exam's line out hides it there again.
+A third tool, for Network+ (since 2026-11-20) and A+ Core 2 (since 2026-12-30): a typed command drill with an exam-style terminal, help at the prompt, and no limit on tries. One line for each exam switches it on, `commandUnits` in `data/exams.json`, on Mr. Flauto's word. Taking an exam's line out hides it there again.
 
 - The plan is `docs/COMMAND-LINE-PLAN.md`. The build is over. **Read its section 14 before you change the tool:** where it stands, the rules for a change, and what waits on Mr. Flauto. Section 15 is the exam-style terminal, and section 16 is A+ Core 2. How it was built, push by push, is in `docs/archive/COMMAND-LINE-PLAN-HISTORY.md`, and the proofs are in `docs/archive/COMMAND-LINE-CHECKLISTS.md`.
 - A chat that changes the tool uses ports 8081 to 8085 and 8091 to 8095 only. It never starts, stops, or opens port 8080, and its content check is http://localhost:8081/tools/validate.html.

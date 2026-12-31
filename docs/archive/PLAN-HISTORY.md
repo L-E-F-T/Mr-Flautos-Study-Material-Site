@@ -1,6 +1,6 @@
 # The site plan: history
 
-Moved from `docs/PLAN.md` on 2026-12-31, word for word. The plan keeps what stands today, and each unit's counts are in its section 6. The notes a content chat reads are in `docs/CONTENT-NOTES.md`.
+Moved from `docs/PLAN.md` on 2026-12-31, word for word. The last part is from the handoff. The plan keeps what stands today, and each unit's counts are in its section 6. The notes a content chat reads are in `docs/CONTENT-NOTES.md`.
 
 ## Section 2: the Content row, as it stood on 2026-12-31
 
@@ -32,3 +32,7 @@ winget install --id Python.Python.3.12 -e
 | GitHub Desktop (optional) | A point-and-click way to commit and push: `winget install --id GitHub.GitHubDesktop -e` |
 
 Also worth doing: apply for **GitHub Education as a teacher** (free private repositories; the published Pages site is public either way).
+
+## The handoff: one chat, no stops
+
+Mr. Flauto, 2026-11-21, on the Security+ run, when one chat was to write two units (from the Security+ part of `docs/CONTENT-HANDOFF.md`): "I want it to be passed without intervention so when I check in those 2 units are added using the hand off." The rule it set, that a job chat never stops to ask him, is in the handoff's "How a job runs".

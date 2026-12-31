@@ -45,7 +45,19 @@ The site prepares students for the real CompTIA exam. **Each unit's questions ar
 
 **What reviews flag most** (do not repeat these): <<THREE TO FIVE REAL EXAMPLES FROM SAVED FINDINGS: copy too close to the source, giveaways, weak wrong answers>>
 
-**Rows of Mr. Flauto's workbook** (when your share is rows instead of slots, about 70 of them): sort as you write. Check each row's fact against the objective's bullets and detail lines before you draft it, and against the facts the exam's packs already ask. Give every row an outcome in `<<DISPOSITION FILE, for example SP\work\disp-2.1.tsv>>`: drafted, already asked (by which question), `not on objectives`, another unit's (which), or no reading. Skip none. Give each row you draft a slot id of its own (like `q07`), and name it with its row in your disposition file: the chat adds those slots to `spec.json` before it runs `assemble.ps1`.
+**Rows of Mr. Flauto's workbook** (when your share is rows instead of slots, about 70 of them): sort as you write. Check each row's fact against the objective's bullets and detail lines before you draft it, and against the facts the exam's packs already ask. Give every row one line in `<<DISPOSITION FILE, for example SP\work\disp-2.1.tsv>>`, and leave none out. Its first line is the header, with a tab between columns: `row`, `item`, `disposition`, `ref`, `section`, `bullet`, `tier`, `note`. Keep that order: the scripts read columns by place. `disposition` is one of these seven words, spelled just so. Any other word settles the row for good, and no error shows.
+
+| `disposition` | When | `ref` |
+|---|---|---|
+| `new` | you drafted it | the slot id you gave it (like `q07`) |
+| `asked` | a published question already asks it | that question's id, first in the cell |
+| `same-row` | it repeats another row | that row's number, or the id of the question that covers both |
+| `skip` | it is not to be asked | the reason: `not on objectives` for a fact under no bullet or detail line |
+| `other-unit` | another unit's reading answers it | that unit or lesson |
+| `not-settled` | the reading does not settle its key | empty: say why in `note` |
+| `no-reading` | no section answers it | empty: say what is missing in `note` |
+
+`note` holds the fact in a few words, and the reason where there is one. The chat adds the slots of your `new` rows to `spec.json` before it runs `assemble.ps1`.
 
 Save your drafts to disk after about every 10 questions.
 
