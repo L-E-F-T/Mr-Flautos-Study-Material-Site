@@ -446,27 +446,6 @@
       "origin": { "kind": "messer-variation", "basedOn": "Messer C85" }
     },
     {
-      "id": "s-u08-q022",
-      "stem": "On a customer lookup form, a user types a quote followed by OR 4=4, and the page lists every customer in the order table. Which of the following attacks BEST describes this?",
-      "choices": [
-        { "id": "a", "text": "Buffer overflow" },
-        { "id": "b", "text": "Race condition" },
-        { "id": "c", "text": "SQL injection" },
-        { "id": "d", "text": "Cross-site scripting" }
-      ],
-      "answer": ["c"],
-      "objectives": ["2.3", "2.3.c"],
-      "units": ["8.2.3"],
-      "reference": {
-        "source": "certmaster",
-        "section": "8.2.3",
-        "title": "Web Application Attacks",
-        "quote": "",
-        "find": "logical statement 1=1 is always true"
-      },
-      "origin": { "kind": "messer-variation", "basedOn": "Messer A82" }
-    },
-    {
       "id": "s-u08-q023",
       "stem": "An IPS recorded the alert shown in the exhibit. Based on the output shown, which of the following attacks BEST describes this traffic?",
       "exhibit": { "type": "text", "text": "IPS alert: web-app-attack\nSrc: 172.16.8.14\nDst: 10.20.5.31:80\nURL parameter:\nuser=' or 3=3#\nQuery run:\nSELECT * FROM members\nWHERE name='' or 3=3#" },
@@ -1379,6 +1358,28 @@
         "find": "can lead to delays in remediation"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster All Q685" }
+    },
+    {
+      "id": "s-u08-q066",
+      "stem": "A dentist's website puts any text typed on the page shown into a database query without checking it. Which of the following will the page MOST likely do when it gets this entry?",
+      "exhibit": { "type": "text", "text": "FIND MY RECORD\nPatient name:\n' or 7=7#\n[Search]" },
+      "choices": [
+        { "id": "a", "text": "Show the records of all the patients" },
+        { "id": "b", "text": "Reply that no such record was found" },
+        { "id": "c", "text": "Run a script in other patients' browsers" },
+        { "id": "d", "text": "Send a request to another company's server" }
+      ],
+      "answer": ["a"],
+      "objectives": ["2.3", "2.3.c"],
+      "units": ["8.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "8.2.3",
+        "title": "Web Application Attacks",
+        "quote": "",
+        "find": "return the records for all users"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A82" }
     }
   ]
 }
