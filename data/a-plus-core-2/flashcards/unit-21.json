@@ -1,0 +1,478 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-21", "title": "Unit 21.0 Using Data Security", "reviewed": false },
+  "flashcards": [
+    {
+      "id": "c2-u21-f001",
+      "term": "Full backup",
+      "definition": "Copies every selected file, changed or not. It takes the most time and space, but a restore needs only this one job.",
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["21.1.2"],
+      "reference": { "source": "certmaster", "section": "21.1.2", "title": "Backup Methods" }
+    },
+    {
+      "id": "c2-u21-f002",
+      "term": "Incremental backup",
+      "definition": "Copies only what changed since the previous job. It is the quickest and smallest, but a restore needs the whole chain of jobs.",
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["21.1.2"],
+      "reference": { "source": "certmaster", "section": "21.1.2", "title": "Backup Methods" }
+    },
+    {
+      "id": "c2-u21-f003",
+      "term": "Differential backup",
+      "definition": "Copies everything changed since the last full job. A restore never needs more than two jobs.",
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["21.1.2"],
+      "reference": { "source": "certmaster", "section": "21.1.2", "title": "Backup Methods" }
+    },
+    {
+      "id": "c2-u21-f004",
+      "term": "Synthetic full backup",
+      "definition": "A new complete copy put together from the last complete one and the incremental jobs after it, without reading the computer again.",
+      "objectives": ["4.3", "4.3.a"],
+      "units": ["21.1.2"],
+      "reference": { "source": "certmaster", "section": "21.1.2", "title": "Backup Methods" }
+    },
+    {
+      "id": "c2-u21-f005",
+      "term": "Backup rotation schemes",
+      "definition": "Plans for reusing tapes or disks once the copies saved on them no longer have to be kept.",
+      "objectives": ["4.3", "4.3.d"],
+      "units": ["21.1.4"],
+      "reference": { "source": "certmaster", "section": "21.1.4", "title": "Backup Media Requirements" }
+    },
+    {
+      "id": "c2-u21-f006",
+      "term": "Grandfather-father-son (GFS)",
+      "definition": "A plan with three sets of tapes: daily ones are reused each week, weekly ones each month, and monthly ones each year.",
+      "objectives": ["4.3", "4.3.d"],
+      "units": ["21.1.4"],
+      "reference": { "source": "certmaster", "section": "21.1.4", "title": "Backup Media Requirements" }
+    },
+    {
+      "id": "c2-u21-f007",
+      "term": "Onsite backup storage",
+      "definition": "Keeping copies of data in the same building as the computers, where one fire or flood can destroy both.",
+      "objectives": ["4.3", "4.3.d"],
+      "units": ["21.1.4"],
+      "reference": { "source": "certmaster", "section": "21.1.4", "title": "Backup Media Requirements" }
+    },
+    {
+      "id": "c2-u21-f008",
+      "term": "Offsite backup storage",
+      "definition": "Keeping copies of data in another building or in the cloud, so a fire or flood at work cannot destroy them too.",
+      "objectives": ["4.3", "4.3.d"],
+      "units": ["21.1.4"],
+      "reference": { "source": "certmaster", "section": "21.1.4", "title": "Backup Media Requirements" }
+    },
+    {
+      "id": "c2-u21-f009",
+      "term": "3-2-1 backup rule",
+      "definition": "Keep three copies of your data, counting the original, on two kinds of media, with one copy in another building.",
+      "objectives": ["4.3", "4.3.d"],
+      "units": ["21.1.4"],
+      "reference": { "source": "certmaster", "section": "21.1.4", "title": "Backup Media Requirements" }
+    },
+    {
+      "id": "c2-u21-f010",
+      "term": "Backup testing (frequency)",
+      "definition": "Restoring some saved files to a spare folder or a virtual machine, every week or month and after any change to the plan, to prove that a restore works.",
+      "objectives": ["4.3", "4.3.c"],
+      "units": ["21.1.5"],
+      "reference": { "source": "certmaster", "section": "21.1.5", "title": "Backup Testing and Recovery Best Practices" }
+    },
+    {
+      "id": "c2-u21-f011",
+      "term": "In-place/overwrite recovery",
+      "definition": "Restoring data to its original computer and folder, so it replaces what is there now. Best for a small problem, such as one corrupted file.",
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["21.1.5"],
+      "reference": { "source": "certmaster", "section": "21.1.5", "title": "Backup Testing and Recovery Best Practices" }
+    },
+    {
+      "id": "c2-u21-f012",
+      "term": "Alternative location recovery",
+      "definition": "Restoring data to another computer or to the cloud. Best when the original hardware is destroyed or cannot be used.",
+      "objectives": ["4.3", "4.3.b"],
+      "units": ["21.1.5"],
+      "reference": { "source": "certmaster", "section": "21.1.5", "title": "Backup Testing and Recovery Best Practices" }
+    },
+    {
+      "id": "c2-u21-f013",
+      "term": "Regulated data",
+      "definition": "Information that must be collected, used, and stored the way a law or an industry rule says, such as health records and card numbers.",
+      "objectives": ["4.6", "4.6.d"],
+      "units": ["21.2.1"],
+      "reference": { "source": "certmaster", "section": "21.2.1", "title": "Regulated Data Classification" }
+    },
+    {
+      "id": "c2-u21-f014",
+      "term": "Personally identifiable information (PII)",
+      "definition": "Anything that can show who someone is or how to reach them, such as a name, birth date, email address, or fingerprint.",
+      "objectives": ["4.6", "4.6.d"],
+      "units": ["21.2.1"],
+      "reference": { "source": "certmaster", "section": "21.2.1", "title": "Regulated Data Classification" }
+    },
+    {
+      "id": "c2-u21-f015",
+      "term": "Personal government-issued information",
+      "definition": "Numbers and papers that a state or a nation gives you, such as a Social Security number, a passport, or a driver's license.",
+      "objectives": ["4.6", "4.6.d"],
+      "units": ["21.2.1"],
+      "reference": { "source": "certmaster", "section": "21.2.1", "title": "Regulated Data Classification" }
+    },
+    {
+      "id": "c2-u21-f016",
+      "term": "Healthcare data (protected health information)",
+      "definition": "Medical and insurance records, plus the results of hospital and lab tests.",
+      "objectives": ["4.6", "4.6.d"],
+      "units": ["21.2.1"],
+      "reference": { "source": "certmaster", "section": "21.2.1", "title": "Regulated Data Classification" }
+    },
+    {
+      "id": "c2-u21-f017",
+      "term": "Credit card payment information",
+      "definition": "The buyer's name, account number, and expiration date. PCI DSS, an industry standard and not a law, says how a store must protect them.",
+      "objectives": ["4.6", "4.6.d"],
+      "units": ["21.2.1"],
+      "reference": { "source": "certmaster", "section": "21.2.1", "title": "Regulated Data Classification" }
+    },
+    {
+      "id": "c2-u21-f018",
+      "term": "Data retention requirements",
+      "definition": "Rules on how long information must be kept, and on the longest time before it has to be destroyed.",
+      "objectives": ["4.6", "4.6.d"],
+      "units": ["21.2.1"],
+      "reference": { "source": "certmaster", "section": "21.2.1", "title": "Regulated Data Classification" }
+    },
+    {
+      "id": "c2-u21-f019",
+      "term": "Regulatory and business compliance requirements",
+      "definition": "The laws and company policies that everyone who handles data must follow. Splash screens remind people of them.",
+      "objectives": ["4.6", "4.6.f"],
+      "units": ["21.2.1"],
+      "reference": { "source": "certmaster", "section": "21.2.1", "title": "Regulated Data Classification" }
+    },
+    {
+      "id": "c2-u21-f020",
+      "term": "Data loss prevention (DLP)",
+      "definition": "Policies and software that find a company's sensitive files, watch them, and block anyone from sending or copying them out.",
+      "objectives": ["2.1", "2.1.c"],
+      "units": ["21.2.1"],
+      "reference": { "source": "certmaster", "section": "21.2.1", "title": "Regulated Data Classification" }
+    },
+    {
+      "id": "c2-u21-f021",
+      "term": "Prohibited content/activity",
+      "definition": "Anything a company does not let people keep or do on its computers, such as pirated movies, obscene images, or installing software without a license.",
+      "objectives": ["4.6"],
+      "units": ["21.2.2"],
+      "reference": { "source": "certmaster", "section": "21.2.2", "title": "Prohibited Content and Licensing Issues" }
+    },
+    {
+      "id": "c2-u21-f022",
+      "term": "End-user license agreement (EULA)",
+      "definition": "The terms you accept when you install a program, which say how you may use it.",
+      "objectives": ["4.6", "4.6.b"],
+      "units": ["21.2.2"],
+      "reference": { "source": "certmaster", "section": "21.2.2", "title": "Prohibited Content and Licensing Issues" }
+    },
+    {
+      "id": "c2-u21-f023",
+      "term": "Digital rights management (DRM)",
+      "definition": "Copy protection on music and video that you buy online, so it plays only on a limited number of approved devices.",
+      "objectives": ["4.6", "4.6.b"],
+      "units": ["21.2.2"],
+      "reference": { "source": "certmaster", "section": "21.2.2", "title": "Prohibited Content and Licensing Issues" }
+    },
+    {
+      "id": "c2-u21-f024",
+      "term": "Valid licenses",
+      "definition": "What a company must have for every program it uses: the right kind, not expired, and enough of them for its devices or users.",
+      "objectives": ["4.6", "4.6.b"],
+      "units": ["21.2.2"],
+      "reference": { "source": "certmaster", "section": "21.2.2", "title": "Prohibited Content and Licensing Issues" }
+    },
+    {
+      "id": "c2-u21-f025",
+      "term": "Perpetual license agreement",
+      "definition": "Pay once and use the program for good: it never expires and has no subscription or renewal fee.",
+      "objectives": ["4.6", "4.6.b"],
+      "units": ["21.2.2"],
+      "reference": { "source": "certmaster", "section": "21.2.2", "title": "Prohibited Content and Licensing Issues" }
+    },
+    {
+      "id": "c2-u21-f026",
+      "term": "Personal-use license",
+      "definition": "Lets you run a program for yourself, such as at home. A company may not run it for its business.",
+      "objectives": ["4.6", "4.6.b"],
+      "units": ["21.2.2"],
+      "reference": { "source": "certmaster", "section": "21.2.2", "title": "Prohibited Content and Licensing Issues" }
+    },
+    {
+      "id": "c2-u21-f027",
+      "term": "Corporate-use license",
+      "definition": "Lets a company put a program on an agreed number of computers, for many employees at the same time.",
+      "objectives": ["4.6", "4.6.b"],
+      "units": ["21.2.2"],
+      "reference": { "source": "certmaster", "section": "21.2.2", "title": "Prohibited Content and Licensing Issues" }
+    },
+    {
+      "id": "c2-u21-f028",
+      "term": "Open-source license",
+      "definition": "Lets anyone run, change, and share a program and see its code, usually for free.",
+      "objectives": ["4.6", "4.6.b"],
+      "units": ["21.2.2"],
+      "reference": { "source": "certmaster", "section": "21.2.2", "title": "Prohibited Content and Licensing Issues" }
+    },
+    {
+      "id": "c2-u21-f029",
+      "term": "Non-disclosure agreement (NDA)",
+      "definition": "A legal contract that makes whoever is given sensitive information keep it secret.",
+      "objectives": ["4.6", "4.6.c"],
+      "units": ["21.2.2"],
+      "reference": { "source": "certmaster", "section": "21.2.2", "title": "Prohibited Content and Licensing Issues" }
+    },
+    {
+      "id": "c2-u21-f030",
+      "term": "Mutual non-disclosure agreement (MNDA)",
+      "definition": "A legal contract in which two organizations working together each promise to protect the other's secrets.",
+      "objectives": ["4.6", "4.6.c"],
+      "units": ["21.2.2"],
+      "reference": { "source": "certmaster", "section": "21.2.2", "title": "Prohibited Content and Licensing Issues" }
+    },
+    {
+      "id": "c2-u21-f031",
+      "term": "Incident response",
+      "definition": "The planned way to deal with a security problem, such as a breach: tell the right people, protect the evidence, and record every step.",
+      "objectives": ["4.6", "4.6.a"],
+      "units": ["21.2.3", "21.2.4"],
+      "reference": { "source": "certmaster", "section": "21.2.3", "title": "Incident Response" }
+    },
+    {
+      "id": "c2-u21-f032",
+      "term": "Informing management/law enforcement as necessary",
+      "definition": "Telling the response team at once about a security problem. If there is no team, the business owner usually decides whether to call the police.",
+      "objectives": ["4.6", "4.6.a"],
+      "units": ["21.2.3"],
+      "reference": { "source": "certmaster", "section": "21.2.3", "title": "Incident Response" }
+    },
+    {
+      "id": "c2-u21-f033",
+      "term": "Chain of custody",
+      "definition": "The form that tracks who collected a piece of evidence, who handled it, and where it was kept. Everyone who touches it signs.",
+      "objectives": ["4.6", "4.6.a"],
+      "units": ["21.2.4"],
+      "reference": { "source": "certmaster", "section": "21.2.4", "title": "Data Integrity and Preservation" }
+    },
+    {
+      "id": "c2-u21-f034",
+      "term": "Copy of drive (data integrity and preservation)",
+      "definition": "An exact image of a disk that may hold evidence, made through a write blocker and checked with a hash to prove that nothing changed.",
+      "objectives": ["4.6", "4.6.a"],
+      "units": ["21.2.4"],
+      "reference": { "source": "certmaster", "section": "21.2.4", "title": "Data Integrity and Preservation" }
+    },
+    {
+      "id": "c2-u21-f035",
+      "term": "Incident documentation",
+      "definition": "Photos, video, and notes of the scene and of every action taken while the evidence is found, collected, and handled.",
+      "objectives": ["4.6", "4.6.a"],
+      "units": ["21.2.4"],
+      "reference": { "source": "certmaster", "section": "21.2.4", "title": "Data Integrity and Preservation" }
+    },
+    {
+      "id": "c2-u21-f036",
+      "term": "Order of volatility",
+      "definition": "Collect first the evidence that disappears soonest: CPU cache, then RAM, then swap space, then disks, and backup media last.",
+      "objectives": ["4.6", "4.6.a"],
+      "units": ["21.2.4"],
+      "reference": { "source": "certmaster", "section": "21.2.4", "title": "Data Integrity and Preservation" }
+    },
+    {
+      "id": "c2-u21-f037",
+      "term": "Erasing/wiping",
+      "definition": "Software that writes zeros or random data over every part of a hard disk. It is slow, and it is not reliable on an SSD.",
+      "objectives": ["2.9", "2.9.b"],
+      "units": ["21.2.5"],
+      "reference": { "source": "certmaster", "section": "21.2.5", "title": "Data Destruction Methods" }
+    },
+    {
+      "id": "c2-u21-f038",
+      "term": "Low-level formatting",
+      "definition": "Using the drive maker's own tool to reset a disk to its factory condition, often with a secure erase built in.",
+      "objectives": ["2.9", "2.9.b"],
+      "units": ["21.2.5"],
+      "reference": { "source": "certmaster", "section": "21.2.5", "title": "Data Destruction Methods" }
+    },
+    {
+      "id": "c2-u21-f039",
+      "term": "Standard formatting",
+      "definition": "How an OS gets a disk ready for use. The quick kind only removes the references to old files, so special tools can still recover the data.",
+      "objectives": ["2.9", "2.9.b"],
+      "units": ["21.2.5"],
+      "reference": { "source": "certmaster", "section": "21.2.5", "title": "Data Destruction Methods" }
+    },
+    {
+      "id": "c2-u21-f040",
+      "term": "Recycling or repurposing best practices",
+      "definition": "What to do with a disk that will be used again: clear off all the old data first, even if it stays in the same company.",
+      "objectives": ["2.9", "2.9.b"],
+      "units": ["21.2.5"],
+      "reference": { "source": "certmaster", "section": "21.2.5", "title": "Data Destruction Methods" }
+    },
+    {
+      "id": "c2-u21-f041",
+      "term": "Physical destruction of hard drives",
+      "definition": "Ruining a disk that nobody will use again, such as with a drill, a shredder, or high heat.",
+      "objectives": ["2.9", "2.9.a"],
+      "units": ["21.2.6"],
+      "reference": { "source": "certmaster", "section": "21.2.6", "title": "Disposal and Recycling Outsourcing Concepts" }
+    },
+    {
+      "id": "c2-u21-f042",
+      "term": "Drilling",
+      "definition": "Making holes through a drive's platters. It is not enough for the most secret data, because the pieces left over could still be read.",
+      "objectives": ["2.9", "2.9.a"],
+      "units": ["21.2.6"],
+      "reference": { "source": "certmaster", "section": "21.2.6", "title": "Disposal and Recycling Outsourcing Concepts" }
+    },
+    {
+      "id": "c2-u21-f043",
+      "term": "Shredding",
+      "definition": "Grinding a whole drive into little pieces in a machine, the way an office gets rid of paper.",
+      "objectives": ["2.9", "2.9.a"],
+      "units": ["21.2.6"],
+      "reference": { "source": "certmaster", "section": "21.2.6", "title": "Disposal and Recycling Outsourcing Concepts" }
+    },
+    {
+      "id": "c2-u21-f044",
+      "term": "Incineration",
+      "definition": "Melting a drive with high heat in a furnace made for the job.",
+      "objectives": ["2.9", "2.9.a"],
+      "units": ["21.2.6"],
+      "reference": { "source": "certmaster", "section": "21.2.6", "title": "Disposal and Recycling Outsourcing Concepts" }
+    },
+    {
+      "id": "c2-u21-f045",
+      "term": "Degaussing",
+      "definition": "Ruining the data on a magnetic hard disk with a powerful electromagnet. It does not work on SSDs or optical discs.",
+      "objectives": ["2.9", "2.9.a"],
+      "units": ["21.2.6"],
+      "reference": { "source": "certmaster", "section": "21.2.6", "title": "Disposal and Recycling Outsourcing Concepts" }
+    },
+    {
+      "id": "c2-u21-f046",
+      "term": "Third-party vendor (data destruction)",
+      "definition": "An outside company that you pay to destroy or recycle old drives for you, and that gives you a written record of it.",
+      "objectives": ["2.9", "2.9.c"],
+      "units": ["21.2.6"],
+      "reference": { "source": "certmaster", "section": "21.2.6", "title": "Disposal and Recycling Outsourcing Concepts" }
+    },
+    {
+      "id": "c2-u21-f047",
+      "term": "Certification of destruction/recycling",
+      "definition": "The disposal company's written record: each drive's make, model, and serial number, plus when and how it was handled.",
+      "objectives": ["2.9", "2.9.c"],
+      "units": ["21.2.6"],
+      "reference": { "source": "certmaster", "section": "21.2.6", "title": "Disposal and Recycling Outsourcing Concepts" }
+    },
+    {
+      "id": "c2-u21-f048",
+      "term": "Regulatory and environmental requirements",
+      "definition": "Laws on getting rid of old drives: how strictly their data must be destroyed, and how to dispose of e-waste that holds hazardous materials.",
+      "objectives": ["2.9", "2.9.d"],
+      "units": ["21.2.6"],
+      "reference": { "source": "certmaster", "section": "21.2.6", "title": "Disposal and Recycling Outsourcing Concepts" }
+    },
+    {
+      "id": "c2-u21-f049",
+      "term": "Application integration (AI)",
+      "definition": "Building AI into software that people already use, through an install option, a browser extension, a plug-in, or an API.",
+      "objectives": ["4.10", "4.10.a"],
+      "units": ["21.3.1"],
+      "reference": { "source": "certmaster", "section": "21.3.1", "title": "Application Integration" }
+    },
+    {
+      "id": "c2-u21-f050",
+      "term": "Appropriate use (AI policy)",
+      "definition": "The rules on what employees may and may not do with AI tools at work.",
+      "objectives": ["4.10", "4.10.b"],
+      "units": ["21.3.2"],
+      "reference": { "source": "certmaster", "section": "21.3.2", "title": "Policy" }
+    },
+    {
+      "id": "c2-u21-f051",
+      "term": "Plagiarism (AI policy)",
+      "definition": "Handing in work that an AI wrote as if you had written it yourself.",
+      "objectives": ["4.10", "4.10.b"],
+      "units": ["21.3.2"],
+      "reference": { "source": "certmaster", "section": "21.3.2", "title": "Policy" }
+    },
+    {
+      "id": "c2-u21-f052",
+      "term": "Bias (AI)",
+      "definition": "Unfair results from an AI that favors one group or pattern, because its training data or its design was one-sided.",
+      "objectives": ["4.10", "4.10.c"],
+      "units": ["21.3.3"],
+      "reference": { "source": "certmaster", "section": "21.3.3", "title": "Limitations" }
+    },
+    {
+      "id": "c2-u21-f053",
+      "term": "Hallucinations (AI)",
+      "definition": "Wrong or completely made-up answers that an AI gives as if they were facts.",
+      "objectives": ["4.10", "4.10.c"],
+      "units": ["21.3.3"],
+      "reference": { "source": "certmaster", "section": "21.3.3", "title": "Limitations" }
+    },
+    {
+      "id": "c2-u21-f054",
+      "term": "Accuracy (AI)",
+      "definition": "How correct an AI's output is. Messy, flawed, or too little training data lowers it, so check the output yourself.",
+      "objectives": ["4.10", "4.10.c"],
+      "units": ["21.3.3"],
+      "reference": { "source": "certmaster", "section": "21.3.3", "title": "Limitations" }
+    },
+    {
+      "id": "c2-u21-f055",
+      "term": "Private AI",
+      "definition": "A model that one organization keeps for its own people. It can also be trained on the company's own files, so access must be controlled.",
+      "objectives": ["4.10", "4.10.d"],
+      "units": ["21.3.4"],
+      "reference": { "source": "certmaster", "section": "21.3.4", "title": "Private vs. Public" }
+    },
+    {
+      "id": "c2-u21-f056",
+      "term": "Public AI",
+      "definition": "A model that anyone can use through a website or an API. It is trained on Internet data and also on what its users type.",
+      "objectives": ["4.10", "4.10.d"],
+      "units": ["21.3.4"],
+      "reference": { "source": "certmaster", "section": "21.3.4", "title": "Private vs. Public" }
+    },
+    {
+      "id": "c2-u21-f057",
+      "term": "Data security (AI)",
+      "definition": "Guarding the sensitive files that a company's own AI was trained on, by controlling who can use that AI.",
+      "objectives": ["4.10", "4.10.d"],
+      "units": ["21.3.4"],
+      "reference": { "source": "certmaster", "section": "21.3.4", "title": "Private vs. Public" }
+    },
+    {
+      "id": "c2-u21-f058",
+      "term": "Data source (AI)",
+      "definition": "What an AI is trained on: the Internet and what users type for a public one. A private one can use a company's own files too.",
+      "objectives": ["4.10", "4.10.d"],
+      "units": ["21.3.4"],
+      "reference": { "source": "certmaster", "section": "21.3.4", "title": "Private vs. Public" }
+    },
+    {
+      "id": "c2-u21-f059",
+      "term": "Data privacy (AI)",
+      "definition": "Protecting the personal details that people type into an AI, which may be stored, used for training, and leaked later.",
+      "objectives": ["4.10", "4.10.d"],
+      "units": ["21.3.4"],
+      "reference": { "source": "certmaster", "section": "21.3.4", "title": "Private vs. Public" }
+    }
+  ]
+}
