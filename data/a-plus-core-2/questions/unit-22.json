@@ -2400,6 +2400,134 @@
         "find": "loop code construct that does not"
       },
       "origin": { "kind": "teacher", "basedOn": "Blooket 22.0 Harder Q163" }
+    },
+    {
+      "id": "c2-u22-q114",
+      "stem": "A hospital's X-ray server will get an update, and the change request has a space for the responsible staff. Which of the following people belong in that space?",
+      "choices": [
+        { "id": "a", "text": "The doctors who look at the X-rays" },
+        { "id": "b", "text": "The employee who is in charge of the server" },
+        { "id": "c", "text": "The technician who will install the update" },
+        { "id": "d", "text": "The nurse who asked for the update" },
+        { "id": "e", "text": "The salesperson who sold the server" }
+      ],
+      "answer": ["b", "c"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["22.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.1",
+        "title": "Change Requests",
+        "quote": "",
+        "find": "responsible employee who will implement"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 22.1.1 (staff named in a change request)" }
+    },
+    {
+      "id": "c2-u22-q115",
+      "stem": "A change to a library's main server goes wrong, so the IT team puts the old settings back. In which of the following cases does the team also need its backup plan?",
+      "choices": [
+        { "id": "a", "text": "The change erased part of the list of borrowed books" },
+        { "id": "b", "text": "The change made the server too slow to use" },
+        { "id": "c", "text": "The change locked the staff out of the server" },
+        { "id": "d", "text": "The change stopped the printing of late notices" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["22.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.4",
+        "title": "Implementation and Acceptance",
+        "quote": "",
+        "find": "system and data backup that can"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 22.0 Harder Q43" }
+    },
+    {
+      "id": "c2-u22-q116",
+      "stem": "A network update could take a hospital's patient monitors offline, and the one control in the plan does not lower the risk to a level that the hospital accepts. Which of the following should the team do NEXT?",
+      "choices": [
+        { "id": "a", "text": "Stop listing the risk in the change request" },
+        { "id": "b", "text": "Have a coworker check the finished work" },
+        { "id": "c", "text": "Add another control to the plan" },
+        { "id": "d", "text": "Make the change, since the plan has a control" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.2",
+        "title": "Risk Analysis",
+        "quote": "",
+        "find": "mitigate the risk to an acceptable"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 22.0 Harder Q41" }
+    },
+    {
+      "id": "c2-u22-q117",
+      "stem": "An auditor wants proof that a company has not put a video editing program on too many PCs. Which of the following pairs of details in the program's asset record would give the proof?",
+      "choices": [
+        { "id": "a", "text": "The PCs that have it and the version on each PC" },
+        { "id": "b", "text": "The date of purchase and the support contract" },
+        { "id": "c", "text": "The limit in its license and the date of purchase" },
+        { "id": "d", "text": "The PCs that have it and the limit in its license" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["22.1.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.6",
+        "title": "Warranty and Licensing",
+        "quote": "",
+        "find": "record the licensing details with device/user"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 22.1.6 (license details in an asset record)" }
+    },
+    {
+      "id": "c2-u22-q118",
+      "stem": "A technician has four batch files for a company's Windows PCs, and the exhibit shows the main command in each of them. Which of the files installs an update?",
+      "exhibit": { "type": "text", "text": "1 net use S: \\\\FS1\\HR\n2 robocopy C:\\HR E:\\HR\n3 wusa.exe E:\\HR.msu\n4 shutdown /r" },
+      "choices": [
+        { "id": "a", "text": "File 1" },
+        { "id": "b", "text": "File 2" },
+        { "id": "c", "text": "File 3" },
+        { "id": "d", "text": "File 4" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.8", "4.8.b"],
+      "units": ["22.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.3.8",
+        "title": "Use Cases for Scripting",
+        "quote": "",
+        "find": "wusa.exe process can be called"
+      },
+      "origin": { "kind": "original", "basedOn": "Reading 22.3.8 (a script that installs an update)" }
+    },
+    {
+      "id": "c2-u22-q119",
+      "stem": "A company is going to move its email to a new server. During which of the following steps is the email MOST likely to be down for a while?",
+      "choices": [
+        { "id": "a", "text": "The end-user acceptance" },
+        { "id": "b", "text": "The implementation" },
+        { "id": "c", "text": "The risk analysis" },
+        { "id": "d", "text": "The sandbox testing" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.4",
+        "title": "Implementation and Acceptance",
+        "quote": "",
+        "find": "before bringing the system or service"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 22.0 Harder Q20" }
     }
   ]
 }
