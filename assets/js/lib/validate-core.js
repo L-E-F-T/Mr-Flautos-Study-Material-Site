@@ -12,7 +12,7 @@ import {
   MATCHER_VERSION, SYSTEMS, VERDICTS, buildContext, cleanLine, givenTargets, isCommandLine, matchSpec, plainFormProblems,
   promptFor, readLine, specFromItem, systemName, wordsFor,
 } from './command-match.js';
-import { drawWeight, exhibitText, helpOff, isExtra, outputText, partnerIds, partnerQuestions, quotePartner } from './command-items.js';
+import { drawWeight, exhibitText, helpOff, isExtra, outputText, partnerIds, partnerQuestions } from './command-items.js';
 import { bankEntries, bankPath, loadCommandBank, toolOf, unlistedSwitches, usedSwitches } from './command-bank.js';
 import { UNLOCK_PATH, lockedFileProblems, lockedPath, unlockProblems } from './locked-format.js';
 
@@ -258,8 +258,7 @@ function validateExam(exam, content, { error, warn, commandPacks = [], commandsE
   }
 
   // Placeholder packs ("pack": { "placeholder": true }) are first-pass test content that will be
-  // deleted. They still have to load without errors, but they do not count as written content
-  // and nobody should spend time polishing them (so no "add a quote" warnings).
+  // deleted. They still have to load without errors, but they do not count as written content.
   const placeholderPaths = new Set(
     [...content.questionPacks, ...content.flashcardPacks].filter(isPlaceholderPack).map((pack) => pack.path),
   );
@@ -276,7 +275,7 @@ function validateExam(exam, content, { error, warn, commandPacks = [], commandsE
     else for (const tag of item.units) if (!unitIds.has(tag)) error(where, `Unknown unit/lesson/section "${tag}".`);
     if (item.status !== undefined && !ITEM_STATUSES.includes(item.status)) error(where, `status must be one of ${ITEM_STATUSES.join(', ')}.`);
   };
-  const checkReference = (where, ref, { required, wantQuote = required }) => {
+  const checkReference = (where, ref, { required }) => {
     if (!ref) {
       if (required) error(where, 'Needs a "reference" (textbook section to read).');
       return;
@@ -284,7 +283,7 @@ function validateExam(exam, content, { error, warn, commandPacks = [], commandsE
     if (!nonEmptyString(ref.source) || !sources[ref.source]) error(where, `reference.source "${ref.source}" is not one of: ${Object.keys(sources).join(', ')}.`);
     if (!nonEmptyString(ref.section)) error(where, 'reference.section is required (e.g. "3.2.4").');
     else if (!unitIds.has(ref.section)) error(where, `reference.section "${ref.section}" is not in units.json.`);
-    if (wantQuote && !nonEmptyString(ref.quote)) warn(where, 'reference.quote is empty: add the line from the book that answers this.');
+    // A quote is optional, so an empty one is no warning. One that is there keeps to the limit.
     if (nonEmptyString(ref.quote) && wordCount(ref.quote) > MAX_QUOTE_WORDS) {
       warn(where, `reference.quote is ${wordCount(ref.quote)} words. Keep quotes to the one or two sentences that answer the question (${MAX_QUOTE_WORDS} words max).`);
     }
@@ -389,7 +388,7 @@ function validateExam(exam, content, { error, warn, commandPacks = [], commandsE
     if (answer.length === 1 && choices.length !== 4) warn(where, `Single-answer questions on the exam have 4 choices; this one has ${choices.length}.`);
 
     checkTags(where, q);
-    checkReference(where, q.reference, { required: true, wantQuote: !isPlaceholderItem(q) });
+    checkReference(where, q.reference, { required: true });
 
     const origin = q.origin || {};
     if (q.origin === undefined) warn(where, 'origin is missing (where the question idea came from).');
@@ -455,7 +454,6 @@ function validateExam(exam, content, { error, warn, commandPacks = [], commandsE
       privateItems: [...flashcards, ...questions].filter((item) => item._visibility === 'private').length,
       placeholderItems: [...flashcards, ...questions].filter(isPlaceholderItem).length,
       placeholderPacks: placeholderPaths.size,
-      quotesMissing: questions.filter((q) => !isPlaceholderItem(q) && !(q.reference && nonEmptyString(q.reference.quote))).length,
       multiAnswer: questions.filter((q) => Array.isArray(q.answer) && q.answer.length > 1).length,
     },
     coverage: {
@@ -467,7 +465,7 @@ function validateExam(exam, content, { error, warn, commandPacks = [], commandsE
   };
 }
 
-/* ---------- Command line: command packs (docs/COMMAND-LINE-PLAN.md, Appendix I and section 14) ---------- */
+/* ---------- Command line: command packs (docs/COMMAND-LINE-PLAN.md, Appendix I) ---------- */
 
 const COMMAND_FIELDS = ['id', 'status', 'help', 'typedFormOf', 'origin', 'system', 'task', 'accept', 'alsoWorks', 'versions', 'objectives', 'units', 'reference'];
 // commandsFromPacks stamps these on each command. They are not fields of a pack.
@@ -546,9 +544,10 @@ function checkOutputText(where, what, text, { system, lines, givenLow, error, wa
 
 /**
  * The command checks of one live exam: Appendix I of docs/COMMAND-LINE-PLAN.md, read for the
- * frozen shape (schemas/command-pack.schema.json), with the changes in its section 14. Returns
- * what the Command line panel and formatReport show, or null for an exam with no commandUnits
- * and no command pack. Commands are read through command-items.js, as the page reads them.
+ * frozen shape (schemas/command-pack.schema.json), with the changes in
+ * docs/archive/COMMAND-LINE-PLAN-HISTORY.md. Returns what the Command line panel and formatReport
+ * show, or null for an exam with no commandUnits and no command pack. Commands are read through
+ * command-items.js, as the page reads them.
  */
 function checkCommandLine(env) {
   const {
@@ -883,9 +882,8 @@ function checkCommandLine(env) {
       else firstAnswers.set(key, label);
     }
 
-    // C11, second half: the reference as for a question. No quote is asked for in a placeholder pack,
-    // or when a partner question cites the same section (its quote is the one shown).
-    checkReference(where, command.reference, { required: true, wantQuote: !placeholder && !quotePartner(command, questionById) });
+    // C11, second half: the reference as for a question.
+    checkReference(where, command.reference, { required: true });
 
     // C18: no command is tagged to a unit that commandUnits leaves out.
     if (units) {
@@ -1501,7 +1499,7 @@ export function formatReport(report) {
   if (report.locked) lines.push(`Locked packs (class password): ${report.locked.length ? report.locked.join(', ') : 'none'}`);
   for (const exam of report.exams) {
     const s = exam.stats;
-    lines.push(`${exam.name} (${exam.code}): ${s.questions} questions (${s.multiAnswer} choose-two+), ${s.flashcards} flashcards, ${s.drafts} drafts, ${s.privateItems} lab-only, ${s.quotesMissing} questions missing a quote`);
+    lines.push(`${exam.name} (${exam.code}): ${s.questions} questions (${s.multiAnswer} choose-two+), ${s.flashcards} flashcards, ${s.drafts} drafts, ${s.privateItems} lab-only`);
     if (s.placeholderItems) lines.push(`  PLACEHOLDER TEST CONTENT: ${s.placeholderItems} of those items in ${s.placeholderPacks} pack(s) are first-pass and must be replaced before students use the site.`);
     const empty = exam.coverage.byObjective.filter((row) => row.questions === 0).map((row) => row.id);
     if (empty.length) lines.push(`  Objectives with no questions yet: ${empty.sort(naturalCompare).join(', ')}`);

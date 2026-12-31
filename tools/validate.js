@@ -70,7 +70,6 @@ function render(report) {
         stat(s.multiAnswer, 'multi-answer'),
         stat(s.flashcards, 'flashcards'),
         stat(s.drafts, 'drafts'),
-        stat(s.quotesMissing, 'missing a quote'),
         stat(s.privateItems, 'lab-only'),
         s.placeholderItems ? stat(s.placeholderItems, 'placeholder') : null,
       ),
@@ -118,7 +117,7 @@ function stat(n, label) {
   return h('div', { class: 'stat' }, h('div', { class: 'n' }, String(n)), h('div', { class: 'l' }, label));
 }
 
-/* ---------- Command line (docs/COMMAND-LINE-PLAN.md section 14) ---------- */
+/* ---------- Command line (docs/COMMAND-LINE-PLAN.md section 15) ---------- */
 
 const FIELD_STYLE = { width: '100%' };
 const LINES_STYLE = {
