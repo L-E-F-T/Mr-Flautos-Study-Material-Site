@@ -21,7 +21,8 @@
  *              command of the system reads Not recognized. A help line the command stores
  *              (whoami /?) is its answer.
  *   3 read     the line the way its system does (readLine). On Linux, a command with a row in
- *              LINUX_ROWS is read the way the tool reads its options, so they may sit anywhere.
+ *              LINUX_ROWS is read the way the tool reads its options, so they may sit anywhere. A
+ *              line with a pipe is read one command at a time, each as it is read alone (pipeParts).
  *   4 compare  stored lines are read the same way; equal keys mean accepted; the first group wins.
  *   5 free     Not counted: an alsoWorks line; a line that does the job and adds something the task
  *              did not ask (freeForm); or on a router or switch a short form of each word.
@@ -32,7 +33,7 @@
  */
 
 /** tools/command-cases.json carries the same number. Change the two together. */
-export const MATCHER_VERSION = 6;
+export const MATCHER_VERSION = 7;
 
 export const SYSTEMS = ['windows', 'linux', 'router', 'switch'];
 
@@ -243,24 +244,25 @@ const WINDOWS_TOOLS = {
 // The Linux commands of matcher 6, read by linuxToolReading, from each command's manual page. values: the
 // letters that take a value, kinds: the kind of a value the task may give, and long: the long options with the letter each one is. operands: the
 // kind of each word that is no option; the last kind is used again. same: two letters of one meaning.
-const RECURSIVE = { '--recursive': 'R', '--verbose': 'v' };
+const RECURSIVE = { '--recursive': 'R', '--verbose': 'v', '--changes': 'c' };
 const YES = { '--yes': 'y', '--assume-yes': 'y', '--assumeyes': 'y' };
+const GREP = { values: 'ABCefm', long: { '--ignore-case': 'i', '--recursive': 'r', '--line-number': 'n', '--invert-match': 'v', '--count': 'c',
+  '--files-with-matches': 'l', '--word-regexp': 'w', '--extended-regexp': 'E' }, operands: ['word', 'path'] };
 const LINUX_TOOLS = {
   'ls': { values: 'ITw', long: { '--all': 'a', '--almost-all': 'A', '--human-readable': 'h', '--recursive': 'R', '--reverse': 'r', '--inode': 'i' }, operands: ['path'] },
   'cd': { values: '', operands: ['path'] },
-  'mv': { values: 'tS', long: { '--force': 'f', '--interactive': 'i', '--no-clobber': 'n', '--verbose': 'v' }, operands: ['path'] },
+  'mv': { values: 'tS', long: { '--force': 'f', '--interactive': 'i', '--no-clobber': 'n', '--verbose': 'v', '--target-directory': 't' }, operands: ['path'] },
   'cp': { values: 'tS', long: { '--recursive': 'r', '--archive': 'a', '--force': 'f', '--interactive': 'i', '--verbose': 'v' }, same: { 'R': 'r' }, operands: ['path'] },
   'rm': { values: '', long: { '--recursive': 'r', '--force': 'f', '--dir': 'd', '--verbose': 'v' }, same: { 'R': 'r' }, operands: ['path'] },
   'mkdir': { values: 'm', long: { '--parents': 'p', '--verbose': 'v' }, operands: ['path'] },
   'rmdir': { values: '', long: { '--parents': 'p', '--verbose': 'v' }, operands: ['path'] },
   'chmod': { values: '', long: RECURSIVE, operands: ['mode', 'path'] },
   'chown': { values: '', long: RECURSIVE, operands: ['user', 'path'] },
-  'grep': { values: 'ABCefm', long: { '--ignore-case': 'i', '--recursive': 'r', '--line-number': 'n', '--invert-match': 'v', '--count': 'c',
-    '--files-with-matches': 'l', '--word-regexp': 'w', '--extended-regexp': 'E' }, operands: ['word', 'path'] },
+  'grep': GREP, 'egrep': GREP, 'fgrep': GREP,
   'fsck': { values: 't', operands: ['path'] },
-  'mount': { values: 'toLU', long: { '--all': 'a', '--types': 't', '--options': 'o' }, operands: ['path'] },
+  'mount': { values: 'toLU', long: { '--all': 'a', '--types': 't', '--options': 'o', '--read-only': 'r' }, operands: ['path'] },
   'umount': { values: 't', operands: ['path'] },
-  'su': { values: 'csgG', long: { '--login': 'l', '--command': 'c' }, operands: ['user', 'word'] },
+  'su': { values: 'csgG', long: { '--login': 'l', '--command': 'c', '--preserve-environment': 'p' }, operands: ['user', 'word'] },
   'apt': { values: 'cot', long: YES, operands: ['word'] },
   'apt-get': { values: 'cot', long: YES, operands: ['word'] },
   'dnf': { values: 'cx', long: YES, operands: ['word'] },
@@ -271,8 +273,14 @@ const LINUX_TOOLS = {
   'top': { values: 'dnpuU', kinds: { 'u': 'user', 'U': 'user' }, operands: ['word'] },
   'du': { values: 'dBt', long: { '--all': 'a', '--human-readable': 'h', '--summarize': 's', '--total': 'c', '--max-depth': 'd' }, operands: ['path'] },
   'df': { values: 'Btx', long: { '--all': 'a', '--human-readable': 'h', '--inodes': 'i', '--print-type': 'T' }, operands: ['path'] },
-  'nano': { values: 'orsTY', operands: ['path'] },
+  'nano': { values: 'orsTY', long: { '--linenumbers': 'l' }, operands: ['path'] },
 };
+// systemctl's options that take the next word as their value (systemctl(1)).
+const SYSTEMCTL_VALUE_OPTION = /^-[HMnopPst]$/;
+// The Windows commands whose line is read one command at a time when it has a pipe (matcher 7): the ones run
+// with a pipe on this PC, with findstr, find, and more after it. Any other line with a pipe is compared as typed.
+const WINDOWS_PIPED = ['ipconfig', 'netstat'];
+
 // The kinds of values matcher 6 reads, beside the address and host name kinds of targetOf.
 const NEW_KINDS = ['path', 'drive', 'share', 'user', 'url', 'host'];
 
@@ -912,8 +920,12 @@ function linuxValue(kind, typed) {
   return word(typed);
 }
 
+// A text grep -i searches for: its capitals do not matter, but a letter after a backslash keeps its case
+// (\W is not \w).
+function foldPattern(v) { return v.replace(/\\?[^\\]/g, function (c) { return c.length > 1 ? c : c.toLowerCase(); }); }
+
 // The words after a command of LINUX_TOOLS, read with getopt's rules, or null to read them as typed:
-// a quote left open, or a line that goes on into another command (a pipe).
+// a quote left open, or a line that goes on into another command. readLine has cut a line at its pipes.
 function linuxToolReading(name, rest) {
   const tool = LINUX_TOOLS[name];
   const words = /[|<>;&]/.test(rest.join(' ')) ? null : shellWords(rest.join(' '));
@@ -936,7 +948,8 @@ function linuxToolReading(name, rest) {
     else if (w.charAt(1) === '-') {
       const eq = w.indexOf('=');
       const long = eq > 0 ? w.substring(0, eq) : w;
-      if (!own(tool.long || {}, long)) units.push([sw(w)]);
+      if (name === 'curl' && w === '--url' && next !== null) { operands.push(next); i++; }   // --url in front of the address (curl(1))
+      else if (!own(tool.long || {}, long)) units.push([sw(w)]);
       else {
         const letter = tool.long[long];
         if (eq > 0) add(letter, w.substring(eq + 1));
@@ -948,6 +961,11 @@ function linuxToolReading(name, rest) {
       for (const unit of read.units) add(unit[0].v.charAt(1), unit[0].v.length > 2 ? unit[0].v.substring(3) : null);
       if (read.used) i++;
     }
+  }
+  if (tool === GREP && units.some(function (u) { return u[0].v === '-i'; })) {
+    // The text is the first word that is no option, or the value of -e. With -e or -f the first word is a file.
+    if (operands.length && !units.some(function (u) { return /^-(e |f |-regexp|-file(=|$))/.test(u[0].v); })) operands[0] = foldPattern(operands[0]);
+    for (const u of units) if (u[0].v.substring(0, 3) === '-e ') u[0] = sw('-e ' + foldPattern(u[0].v.substring(3)));
   }
   if (name === 'su' && operands.length === 1 && operands[0] === 'root') operands.shift();                                  // su is su root
   if ((name === 'ls' || name === 'du') && operands.length === 1 && operands[0] === '.') operands.pop();   // the default
@@ -1003,6 +1021,20 @@ function sudoReading(rest) {
   return unitTokens(units).concat(rest.slice(i).map(word));
 }
 
+// The words after systemctl, as typed, but a service by its full name is the service: sshd.service is sshd
+// (systemctl(1): a name with no suffix gets .service). The job (status), any other suffix, a path, a pattern,
+// and the value of an option stay as typed.
+function systemctlReading(rest) {
+  let job = false;
+  return rest.map(function (w, i) {
+    if (isMarked(w, '-')) return sw(w);
+    if (i > 0 && SYSTEMCTL_VALUE_OPTION.test(rest[i - 1])) return plain(w, false);
+    const service = job ? /^([^\/*?\[\]]+)\.service$/.exec(w) : null;
+    job = true;
+    return service ? word(service[1]) : plain(w, false);
+  });
+}
+
 // One row of rules for each Linux command whose words are read the way getopt reads them. A row
 // takes the words after the command and returns their tokens, or null to read the line as typed.
 const LINUX_ROWS = {
@@ -1013,6 +1045,7 @@ const LINUX_ROWS = {
   'find': findReading,
   'ps': psReading,
   'sudo': sudoReading,
+  'systemctl': systemctlReading,
   'ping': function (rest) {
     return getoptReading(rest, function (w, next) { return letterUnits(w, next, PING_VALUE_LETTERS); }, function (w) { return [plain(w, false)]; });
   },
@@ -1034,6 +1067,88 @@ const LINUX_ROWS = {
   },
 };
 
+// The commands of a line with a pipe, or null: no pipe, a quote left open, nothing on one side of a pipe, or
+// another mark of the shell (< > ; & and, on Windows, ^). A pipe in quotes or after a backslash is no pipe.
+function pipeParts(text, system) {
+  const linux = system === 'linux';
+  const out = [];
+  let cur = '';
+  let open = '';
+  for (let i = 0; i < text.length; i++) {
+    const c = text.charAt(i);
+    if (linux && c === '\\' && open !== "'") { cur += c + text.charAt(i + 1); i++; continue; }
+    if (open) { if (c === open) open = ''; }
+    else if (c === '"' || (linux && c === "'")) open = c;
+    else if ('<>;&'.indexOf(c) >= 0 || (!linux && c === '^')) return null;
+    else if (c === '|') { out.push(cur); cur = ''; continue; }
+    cur += c;
+  }
+  out.push(cur);
+  if (open || out.length < 2) return null;
+  const parts = out.map(function (p) { return p.replace(/^ +| +$/g, ''); });
+  return parts.indexOf('') >= 0 ? null : parts;
+}
+
+// The words after a Linux command, as tokens.
+function linuxTokens(name, rest) {
+  let row = null;
+  if (own(LINUX_TOOLS, name)) row = linuxToolReading(name, rest);
+  else if (own(LINUX_ROWS, name)) row = LINUX_ROWS[name](rest);
+  return row || rest.map(function (token) { return token.charAt(0) === '-' && token.length > 1 ? sw(token) : plain(token, false); });
+}
+
+// A Windows command after a pipe: its name and switches in any case, as cmd and findstr take them (run on this
+// PC). findstr's text loses its double quotes, and its capitals count unless /i stands before it. find
+// refuses a text with no quotes, so there, and after every other command, the words stay as typed.
+function pipedWindowsTokens(part) {
+  const words = part.split(' ');
+  const name = words[0].toLowerCase().replace(/\.exe$/, '');
+  const read = name === 'findstr' ? cmdWords(words.slice(1).join(' '), false) : null;
+  let anyCase = false;
+  return [word(name)].concat((read || words.slice(1)).map(function (w) {
+    if (isMarked(w, '/-')) {
+      // The text after /c: keeps its capitals too, and a switch with a space in it was typed in quotes.
+      const colon = w.indexOf(':') > 0 ? w.indexOf(':') : w.length;
+      const body = w.substring(1, colon).toLowerCase();
+      if (body === 'i') anyCase = true;
+      return sw(quoted('-' + body + (anyCase ? w.substring(colon).toLowerCase() : w.substring(colon))));
+    }
+    return word(anyCase && read ? w.toLowerCase() : w);
+  }));
+}
+
+// A part of a Linux line that is not the line without a pipe: a * in quotes is no pattern of the shell (a text
+// for grep may hold one), cat and grep take no slash after a file, and .//srv is no /srv.
+function keepsAsTyped(name, part) {
+  if (/(^|[ "'])\.\/\//.test(part)) return true;
+  if (name === 'cat' || LINUX_TOOLS[name] === GREP) return /\/["']?( |$)/.test(part);
+  return own(LINUX_TOOLS, name) && /"[^"]*[*?\[][^"]*"|'[^']*[*?\[][^']*'|\\[*?\[]/.test(part);
+}
+
+const PIPE = '\n';   // no cleaned line holds one
+function pipeAt(toks) { return toks.map(function (t) { return t.k === 's' ? t.v : ''; }).indexOf(PIPE); }
+
+// A line with a pipe, one command at a time: the first as it is read alone, and after each pipe a command with
+// its name in the case typed. null for a line that is read whole.
+function pipedReading(text, system, asRoot) {
+  const parts = system === 'linux' || system === 'windows' ? pipeParts(text, system) : null;
+  if (!parts) return null;
+  const out = readLine(parts[0], system, asRoot);
+  if (system === 'windows' && WINDOWS_PIPED.indexOf(out.name) < 0) return null;
+  if (system === 'linux' && keepsAsTyped(out.name, parts[0])) return null;
+  for (const part of parts.slice(1)) {
+    const words = part.split(' ');
+    const bare = system === 'linux' ? shellWords(words[0]) : null;   // the name may stand in quotes
+    const name = bare && bare.length === 1 ? bare[0] : words[0];
+    if (system === 'linux' && keepsAsTyped(name, part)) return null;
+    out.toks = out.toks.concat([sw(PIPE)], system === 'windows' ? pipedWindowsTokens(part) : [word(name)].concat(linuxTokens(name, words.slice(1))));
+  }
+  // A folder or another value of matcher 6 typed wrong still uses a try here. A file name (pump.log) never did.
+  for (const t of out.toks) if (NEW_KINDS.indexOf(t.kind) >= 0 && !targetOf(t.v)) t.piped = true;
+  out.key = keyOfToks(out.toks);
+  return out;
+}
+
 /**
  * Step 3. Reads a cleaned line the way its system does.
  * Returns { system, first, name, toks, key }: first is the command word as typed (what a
@@ -1044,6 +1159,8 @@ const LINUX_ROWS = {
 export function readLine(text, system, asRoot) {
   const out = { system: system, first: '', name: '', toks: [], key: '' };
   if (typeof text !== 'string' || text === '') return out;
+  const piped = pipedReading(text, system, asRoot);
+  if (piped) return piped;
   let parts = text.split(' ');
   let toks;
   if (system === 'windows') {
@@ -1075,12 +1192,8 @@ export function readLine(text, system, asRoot) {
     else out.first = typedFirst;
     const rest = parts.slice(1);
     toks = [word(parts[0])];
-    let row = null;
-    if (own(LINUX_TOOLS, parts[0])) row = linuxToolReading(parts[0], rest);
-    else if (own(LINUX_ROWS, parts[0])) row = LINUX_ROWS[parts[0]](rest);
     if (root && asRoot) toks.push(sw('(sudo)'));
-    if (row) toks = toks.concat(row);
-    else for (const token of rest) toks.push(token.charAt(0) === '-' && token.length > 1 ? sw(token) : plain(token, false));
+    toks = toks.concat(linuxTokens(parts[0], rest));
   } else {
     // Router and switch: any case. sh, sho, and show are show, and config t is configure
     // terminal (DEVICE_SHORT, CONFIGURE_MIN). Every other word as typed.
@@ -1176,7 +1289,7 @@ export function givenTargets(task, lines, system) {
 }
 
 function isGiven(tok, given) {
-  if (tok.k === 's') return false;
+  if (tok.k === 's' || tok.piped) return false;
   const body = (tok.v.charAt(0) === '@' ? tok.v.substring(1) : tok.v).toLowerCase();
   for (const g of given) if (String(g).toLowerCase() === body) return true;
   return false;
@@ -1253,6 +1366,9 @@ function keyOfToks(toks) {
 function freeForm(typed, S, system) {
   let T = typed.toks;
   const name = typed.name;
+  // After a pipe stand another command's switches, so they stay.
+  const cut = pipeAt(T);
+  if (cut > 0) return freeForm({ name: name, toks: T.slice(0, cut) }, pipeAt(S) > 0 ? S.slice(0, pipeAt(S)) : S, system).concat(T.slice(cut));
   if (S[0].v !== name || !own(FREE_SWITCHES[system] || {}, name)) return T;
   const free = FREE_SWITCHES[system][name];
   const held = S.map(function (t) { return t.v; });
@@ -1284,9 +1400,10 @@ function freeForm(typed, S, system) {
 // A typed line without the slash at the end of a folder with a period in its name (/etc/init.d/). It may as
 // well be a file, which takes no slash, so a command that works on files keeps it.
 function withoutFolderSlash(typed) {
-  const files = ['cat', 'nano', 'grep', 'copy', 'cp', 'mv', 'rm'].indexOf(typed.name) >= 0 && !typed.toks.some(function (t) { return t.v === '-r'; });
+  const last = pipeAt(typed.toks) > 0 ? pipeAt(typed.toks) : typed.toks.length;   // the first command only
+  const files = ['cat', 'nano', 'grep', 'copy', 'cp', 'mv', 'rm'].indexOf(typed.name) >= 0 && !typed.toks.slice(0, last).some(function (t) { return t.v === '-r'; });
   if (files) return typed;
-  return { name: typed.name, toks: typed.toks.map(function (t) { return t.kind === 'path' && FILE_FIRST.test(t.v) ? value('path', t.v.substring(0, t.v.length - 1)) : t; }) };
+  return { name: typed.name, toks: typed.toks.map(function (t, i) { return i < last && t.kind === 'path' && FILE_FIRST.test(t.v) ? value('path', t.v.substring(0, t.v.length - 1)) : t; }) };
 }
 
 // Step 5, a line a real system would run that the tool does not hold (Not counted, no try):
