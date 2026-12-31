@@ -1,5 +1,5 @@
 /**
- * Command line tool: the command bank (docs/COMMAND-LINE-PLAN.md section 14). One file per exam,
+ * Command line tool: the command bank (docs/COMMAND-LINE-PLAN.md section 15). One file per exam,
  * <dataPath>/commands/bank.json, beside the command packs but not listed in their manifest: for
  * each system, every command the drill covers, what it does, every switch the reading teaches for
  * it, and a syntax line for a command that takes an address or a name. The command screen shows

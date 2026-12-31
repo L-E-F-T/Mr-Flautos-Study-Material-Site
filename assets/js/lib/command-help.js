@@ -74,7 +74,7 @@ function only(kind) {
 /**
  * What a help line prints, from the bank's entries (bankEntries in command-bank.js) and the
  * matcher's result for the line. off: help is off on this command (docs/COMMAND-LINE-PLAN.md
- * section 15, push 3). Gives { kind, rows, count }, or null when the result is not help. Each row
+ * section 15, point 4). Gives { kind, rows, count }, or null when the result is not help. Each row
  * is { head, words }: a command or switch, and its words.
  *   list          every entry of the system, in file order (count: the commands)
  *   command       the entry of the command asked about: first its syntax line (or its name) with

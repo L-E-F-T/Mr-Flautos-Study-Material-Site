@@ -1,5 +1,5 @@
 /**
- * Command line tool: the drill's own rules (docs/COMMAND-LINE-PLAN.md sections 4, 7, 14, and 15):
+ * Command line tool: the drill's own rules (docs/COMMAND-LINE-PLAN.md sections 4, 7, and 15):
  * which commands the page can show, the weighted draw, the version pick, and grading a saved
  * answer again when the page loads. No page code: no DOM, no fetch, and no saved data. The page
  * (assets/js/pages/commands.js) calls it, and the draw can be tried from the browser console.
