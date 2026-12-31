@@ -2062,6 +2062,27 @@
         "find": "does not require any client configuration"
       },
       "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 463" }
+    },
+    {
+      "id": "c2-u13-q098",
+      "stem": "At a recording studio, two laptops can ping each other through the router, but not when a technician joins them directly with one cable. Which of the following static IP settings would explain this?",
+      "choices": [
+        { "id": "a", "text": "10.0.7.15 and 10.0.8.16, mask 255.255.0.0" },
+        { "id": "b", "text": "10.0.7.15 and 10.0.8.16, mask 255.255.255.0" },
+        { "id": "c", "text": "10.0.7.15 and 10.0.7.215, mask 255.255.0.0" },
+        { "id": "d", "text": "10.0.7.15 and 10.0.7.215, mask 255.255.255.0" }
+      ],
+      "answer": ["b"],
+      "objectives": ["1.7", "1.7.c"],
+      "units": ["13.3.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "13.3.2",
+        "title": "IP Addressing Schemes",
+        "quote": "",
+        "find": "on different networks require a router"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 433" }
     }
   ]
 }
