@@ -20,7 +20,7 @@ Start the preview server named `study-site-fixture` (`.claude/launch.json`). It 
 
 ## Files
 
-- `*/exams.json` is a copy of `data/exams.json` with its `$schema` line pointing three folders up. Four copies keep the `commandUnits` it gives Network+. The copy in `preview/` never has the field. Only the copy in `ready/` also gives the A+ Core 2 exam the field, `["13.0", "14.0", "15.0", "17.0"]`. When `data/exams.json` changes, make the five copies again.
+- `*/exams.json` is a copy of `data/exams.json` with its `$schema` line pointing three folders up. Four copies keep the `commandUnits` it gives Network+ and A+ Core 2 (`["13.0", "14.0", "15.0", "17.0"]`). The copy in `preview/` never has the field. When `data/exams.json` changes, make the five copies again.
 - `ready/network-plus/commands/unit-99.json` is the example pack: the frozen shape (`schemas/command-pack.schema.json`) in use. No real unit is 99.
   - `n-u99-c001`, Windows. Right lines: `ipconfig`, `ipconfig /all`. `alsoWorks`: `ipconfig /allcompartments`, a real Windows line it does not accept, which reads Not counted (the rule that the list starts empty is for real packs). Two versions. The first prints the exhibit of question `n-u04-q054` for `ipconfig` and asks that question.
   - `n-u99-c002`, Router. Right line: `show arp`. One version. Its partner is a flashcard, so it has an `origin`.
