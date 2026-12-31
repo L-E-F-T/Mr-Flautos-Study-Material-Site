@@ -1,12 +1,12 @@
 # CompTIA Cert Prep
 
-A study site for Mr. Flauto's CompTIA classes: build-your-own **flashcard decks** and **practice tests** filtered by textbook unit/lesson or by exam objective, with instant feedback that points to the exact CertMaster reading section. Network+ also has **Command line**, a typed command drill: the student types the command a task asks for, and a right one prints its output.
+A study site for Mr. Flauto's CompTIA classes: build-your-own **flashcard decks** and **practice tests** filtered by textbook unit/lesson or by exam objective, with instant feedback that points to the exact CertMaster reading section. A+ Core 2 and Network+ also have **Command line**, a typed command drill: the student types the command a task asks for, and a right one prints its output.
 
 Live now: **A+ Core 1 (220-1201)**, **A+ Core 2 (220-1202)**, **Network+ (N10-009)**, and **Security+ (SY0-701)**. Planned: Security+ SY0-801.
 
 It works on phones and computers, in light or dark mode (the sun/moon button in the header).
 
-Content so far: all of A+ Core 1, Units 2.0 to 10.0 (679 questions, 429 flashcards); Unit 1.0 is not on the exam. Network+: all of it, Units 1.0 to 14.0 (2109 questions, 714 flashcards, and 75 Command line commands, 25 of them extra, with a command bank, 18 of them with help off). Security+: all of it, Units 1.0 to 16.0 (1170 questions, 767 flashcards), flagged for Mr. Flauto's revision. A+ Core 2: Units 11.0 to 20.0 (1203 questions, 550 flashcards); its other units say "Coming soon".
+Content so far: all of A+ Core 1, Units 2.0 to 10.0 (679 questions, 429 flashcards); Unit 1.0 is not on the exam. Network+: all of it, Units 1.0 to 14.0 (2109 questions, 714 flashcards, and 75 Command line commands, 25 of them extra, with a command bank, 18 of them with help off). Security+: all of it, Units 1.0 to 16.0 (1170 questions, 767 flashcards), flagged for Mr. Flauto's revision. A+ Core 2: Units 11.0 to 20.0 (1203 questions, 550 flashcards, and 77 Command line commands with a command bank, 19 of them with help off); its other units say "Coming soon".
 
 ## Test it on this computer
 
@@ -36,7 +36,7 @@ Teacher pages while the server runs:
 | `assets/js/lib/` | Shared code: content loading, taxonomy trees, saved progress, light/dark toggle, validator rules, the command matcher |
 | `assets/js/theme-init.js` | Tiny script that sets light or dark before the page draws |
 | `data/exams.json` | Every exam and its status |
-| `data/a-plus-core-1/`, `data/network-plus/` | Each exam's objectives, units, and question and flashcard packs (Network+ also has `commands/`: the Command line packs and the command bank) |
+| `data/a-plus-core-1/`, `data/network-plus/` | Each exam's objectives, units, and question and flashcard packs (A+ Core 2 and Network+ also have `commands/`: the Command line packs and the command bank) |
 | `schemas/` | Format definitions (VS Code uses them to flag mistakes as you type) |
 | `tools/` | Local server, content check (browser + command line) |
 | `docs/PLAN.md` | The plan: site layout, how it is built, sign-in and scoreboard design, roadmap, tools to install |

@@ -1583,7 +1583,7 @@ Unit 20.0 keyed nothing to these (what they say about real products is general k
 
 ### Command line
 
-The Command line tool's commands for A+ Core 2 (objectives 1.5 and 1.9), which Mr. Flauto asked for on 2026-12-24. The list started from the published questions whose key is a command, a switch, or a ping, and then took the cards of the tools that no question types. The tool stays hidden on this exam (no `commandUnits`) until its switch, every pack is `"reviewed": false`, no command has a follow-up, and a version has its command's number.
+The Command line tool's commands for A+ Core 2 (objectives 1.5 and 1.9), which Mr. Flauto asked for on 2026-12-24. The list started from the published questions whose key is a command, a switch, or a ping, and then took the cards of the tools that no question types. The tool was switched on for this exam on 2026-12-30 (`commandUnits` in `data/exams.json`), so its commands and help words are fixed from then on (rule 8 of the handoff). Every pack is `"reviewed": false`, no command has a follow-up, and a version has its command's number.
 
 | Command | Lines, by answer group | Typed form of | Cites |
 |---|---|---|---|

@@ -597,9 +597,11 @@ Section 14's rules for a build chat hold, with these changes. The pushes run in 
 
 **It is true.** Objective 1.5 of 220-1202 is "Given a scenario, use the appropriate Microsoft command-line tools", and 1.9 lists the Linux commands. In his keyed pools the right answer is a command on 5.1 percent of the Core 2 rows (Network+: 2.8), and 8 of the 15 performance-based items in Messer's Core 2 exams are command tasks.
 
-**Built on 2026-12-24, and hidden.** Matcher 6 (section 6, Appendix H), the content rules and the kit for both exams, and a fake Core 2 pack on port 8091 (`tools/test-data/README.md`). The pages needed no change: they are built from the data, and each exam's drill is saved apart. Students see nothing: `a-plus-core-2` has no `commandUnits` and no command pack.
+**Switched on for students on 2026-12-30**, on that word, with 77 commands from Units 13.0, 14.0, 15.0, and 17.0, 19 of them with help off, and help words for 48 commands (`docs/CONTENT-NOTES.md`, A+ Core 2, "Command line").
 
-**Next, on that word:**
+**Built on 2026-12-24, hidden until the switch.** Matcher 6 (section 6, Appendix H), the content rules and the kit for both exams, and a fake Core 2 pack on port 8091 (`tools/test-data/README.md`). The pages needed no change: they are built from the data, and each exam's drill is saved apart. Until the switch students saw nothing: `a-plus-core-2` had no `commandUnits`.
+
+**The steps, on that word (all done):**
 
 1. A Command line pass and a Command bank pass for Units 13.0, 14.0, 15.0, and 17.0, whose lessons list 1.5 or 1.9, then help off on a quarter (`docs/CONTENT-HANDOFF.md`), all pushed hidden. Anyone can look with `commands.html?exam=a-plus-core-2&drafts=1`.
 2. The switch, one line on `a-plus-core-2` in `data/exams.json`, as the same chat's last push: the steps are in the handoff, "The A+ Core 2 switch".
