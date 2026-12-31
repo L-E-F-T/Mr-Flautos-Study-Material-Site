@@ -19,7 +19,7 @@ Other port: `serve.cmd -Port 5500`. Nothing needs to be installed: the server is
 Teacher pages while the server runs:
 
 - **Content check:** http://localhost:8080/tools/validate.html (errors, warnings, and coverage by objective and lesson)
-- **Quote helper:** http://localhost:8080/tools/quotes.html (add the line from the reading to each question; Chrome or Edge saves straight into the file)
+- **Quote helper:** http://localhost:8080/tools/quotes.html (optional: adds a line from the reading to a question; Chrome or Edge saves straight into the file)
 - **Draft preview:** add `?drafts=1` to any page URL to see questions and commands marked `"status": "draft"`
 - **Command line preview:** http://localhost:8080/commands.html?exam=network-plus&drafts=1 (with `?drafts=1` the tool also opens for an exam whose `commandUnits` in `data/exams.json` is not set yet)
 - **Test data:** the preview server `study-site-fixture` (`.claude/launch.json`) serves ports 8091 to 8095, each with the fake Command line data of one folder of `tools/test-data` (its README lists the ports)
@@ -36,15 +36,15 @@ Teacher pages while the server runs:
 | `assets/js/lib/` | Shared code: content loading, taxonomy trees, saved progress, light/dark toggle, validator rules, the command matcher |
 | `assets/js/theme-init.js` | Tiny script that sets light or dark before the page draws |
 | `data/exams.json` | Every exam and its status |
-| `data/a-plus-core-1/`, `data/network-plus/` | Each exam's objectives, units, and question and flashcard packs (A+ Core 2 and Network+ also have `commands/`: the Command line packs and the command bank) |
+| `data/a-plus-core-1/`, `data/a-plus-core-2/`, `data/network-plus/`, `data/security-plus/` | Each exam's objectives, units, and question and flashcard packs (A+ Core 2 and Network+ also have `commands/`: the Command line packs and the command bank) |
 | `schemas/` | Format definitions (VS Code uses them to flag mistakes as you type) |
 | `tools/` | Local server, content check (browser + command line) |
-| `docs/PLAN.md` | The plan: site layout, how it is built, sign-in and scoreboard design, roadmap, tools to install |
+| `docs/PLAN.md` | The plan: site layout, how it is built, sign-in and scoreboard design, roadmap, tools on this PC |
 | `docs/CONTENT-GUIDE.md` | The contract for whoever writes content: file format and rules |
-| `docs/CONTENT-HANDOFF.md` | The prompt to paste into a new Claude Code chat, one chat per unit |
+| `docs/CONTENT-HANDOFF.md` | The rules and steps of a content chat. The coordinator's briefs start those chats; pasting it into a new Claude Code chat still works |
 | `docs/CONTENT-NOTES.md` | Notes passed from one unit's chat to the next: source items another unit answers, reading problems, open questions |
 | `docs/content-kit/` | Scripts and agent briefs the content chats use (they write only to the chat's scratchpad) |
-| `docs/archive/` | Finished history: the Command line build's checklists and push notes, and older content notes |
+| `docs/archive/` | Finished history: the Command line build's checklists and push notes, the site plan's old content log, and older content notes |
 | `CLAUDE.md` | Short notes Claude reads at the start of every chat in this folder |
 | `.github/workflows/pages.yml` | Checks content, then publishes to GitHub Pages |
 

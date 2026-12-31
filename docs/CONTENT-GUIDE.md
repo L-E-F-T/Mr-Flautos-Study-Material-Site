@@ -1,6 +1,6 @@
 # Content guide
 
-This is the contract between the website and whoever writes the questions, flashcards, and commands. The website is built in one chat; **content is written in a separate chat** and dropped into `data/`. Everything here is enforced or reported by the content check (`tools/validate.html`; the same check runs on GitHub before every deploy).
+This is the contract between the website and whoever writes the questions, flashcards, and commands. The website is built in one chat; **content is written in chats of its own** (`docs/CONTENT-HANDOFF.md`) and goes into `data/`. Everything here is enforced or reported by the content check (`tools/validate.html`; the same check runs on GitHub before every deploy).
 
 ## Where content lives
 
@@ -53,13 +53,13 @@ What that means for whoever writes content:
 - Write whole lessons at a time where you can, so a lesson goes from Coming soon to complete rather than showing one or two questions.
 - The content check lists coverage by objective and by lesson, so it shows exactly which topics still say Coming soon.
 
-## Adding another exam (Core 2, Network+, Security+)
+## Adding another exam
 
-The other exams are already listed in `data/exams.json` with `"status": "planned"`, so each shows on the home page as Coming soon. To build one:
+All four exams were built this way, and all are live since December 2026. An exam to come is listed in `data/exams.json` with `"status": "planned"` and shows on the home page as Coming soon. To build one:
 
-1. Make its folder, for example `data/a-plus-core-2/`, with the same layout as `data/a-plus-core-1/`.
+1. Make its folder, for example `data/security-plus-801/`, with the same layout as `data/a-plus-core-1/`.
 2. Write `objectives.json` from CompTIA's official exam objectives PDF for that exam code, word for word: domains with their weights, objectives, and bullets. Bullet ids (`1.1.a`, `1.1.b`, …) are assigned in the order CompTIA prints them. Use `data/a-plus-core-1/objectives.json` as the model and `schemas/objectives.schema.json` for the format. The Core 1 file was transcribed twice, independently, and the two copies compared; do the same. Keep every nested line, at any depth, in `details`: test A in "Which terms get a card" reads them. Network+'s objectives document is CertMaster's `B.1.3 Exam Objectives for CompTIA Network+ N10-009` (CompTIA's own PDF is not in Mr. Flauto's folders): take its wording, but never the outline number it prints on every line ("4.1 -", "4.1.1 -") or its Lesson Index column; nest the members it prints beside their list's heading (3.4's record types, its zone types Forward and Reverse, and 3.2's SNMP versions v2c and v3); and take the weights from `B.1.2 Exam Details`.
-3. Write `units.json` from the courseware Mr. Flauto teaches from: units, lessons, and the reading sections that exist, with the section numbers and titles exactly as printed on the pages (a file name can differ). Each lesson's `objectives` are those in its "Exam Objectives Covered" box, plus, for Network+, every objective whose B.1.3 Lesson Index names the lesson (Mr. Flauto, 2026-11-14). Leave out the course introduction and each unit's "Additional Resources" lesson: they have no reading. A lesson whose sections are not printed yet has `"sections": []` (Network+ Units 8.0 to 14.0, for now). Only A+ Core 1's Unit 1.0 is `notOnExam`. Model: `data/a-plus-core-1/units.json`.
+3. Write `units.json` from the courseware Mr. Flauto teaches from: units, lessons, and the reading sections that exist, with the section numbers and titles exactly as printed on the pages (a file name can differ). Each lesson's `objectives` are those in its "Exam Objectives Covered" box, plus, for Network+, every objective whose B.1.3 Lesson Index names the lesson (Mr. Flauto, 2026-11-14). Leave out the course introduction and each unit's "Additional Resources" lesson: they have no reading. A lesson whose sections are not printed yet has `"sections": []`. Only A+ Core 1's Unit 1.0 is `notOnExam`. Model: `data/a-plus-core-1/units.json`.
 4. Add an empty `questions/manifest.json` and `flashcards/manifest.json` (`{ "$schema": "../../../schemas/manifest.schema.json", "packs": [] }`). A `commands/manifest.json` comes with the exam's first command pack. The Command line tool also needs `commandUnits` on the exam in `data/exams.json`, which only a website chat adds.
 5. In `data/exams.json`, give the exam a `dataPath`, a `sources` entry keyed `certmaster` that names the courseware (the kit writes every `reference.source` as `certmaster`), and `facts` with only what the exam details print, and change `status` to `"live"`. The content check only checks live exams, so do this as soon as the two outline files are in, then run the check.
 6. Add packs unit by unit. Until an exam has its first pack, its home card still says Coming soon.
@@ -112,15 +112,15 @@ A pack file looks like this:
 | `answer` | Choice ids. One id = single answer. Two or more = the site shows "Choose two." / "Choose three." automatically, so never write "(Select TWO.)" in the stem. |
 | `objectives` | The objective (`3.4`) plus the best-fitting bullet (`3.4.c`). Bullet ids are listed in `objectives.json`. If no bullet fits, tag the objective alone (the site lists it under "General"); if the question tests two bullets equally, tag both. Never borrow a bullet that does not fit. A+ Core 1's Unit 1 (troubleshooting methodology) has no exam objective, so it may be left empty. Network+ tests the methodology as objective 5.1. |
 | `units` | The reading section that answers it (`3.2.6`): the one that teaches the key, not one that only names the topic or teaches a distractor. The site rolls it up to lesson 3.2 and unit 3.0 for filtering. Only sections of the pack's own unit: a section of an unwritten unit would make its lesson show one stray item instead of "Coming soon". |
-| `reference` | Always required. `section` must exist in `units.json`. The site shows **Reading 3.2.6** RAID 0 and RAID 1, followed by the quote. |
-| `reference.quote` | The one or two sentences from the reading that answer the question, word for word, 40 words max. |
-| `reference.find` | Helper for the teacher only: a short phrase to Ctrl+F in that section's PDF to locate the quote. Never shown to students. Take it from the sentence that gives the key (for a worked answer, the sentence of its rule), on one line of the reading and inside that sentence: Ctrl+F does not find a phrase that crosses a page break, a word hyphenated across two lines, or a table's columns (in a table, stay inside one cell). |
-| `origin` | Where the idea came from: `certmaster-variation`, `messer-variation` (A+ Core 1's practice exams), `practice-exam-variation` (Network+'s practice exam book), `original`, or `teacher`. `basedOn` names the item ("CertMaster 3.0 Q41", "CertMaster All Q679", "XLS row 4713", "Messer B44", "Practice Tests 1 Q33"), numbered as in "Numbering source items" below. |
+| `reference` | Always required. `section` must exist in `units.json`. The site shows **Reading 3.2.6** RAID 0 and RAID 1, followed by the quote if there is one. |
+| `reference.quote` | Optional, and none is planned: leave it empty ("Quotes from the book"). One that is there is one or two sentences from the reading, word for word, 40 words max. |
+| `reference.find` | Helper for the teacher only: a short phrase to Ctrl+F in that section's PDF to locate the sentence that answers the question. Never shown to students. Take it from the sentence that gives the key (for a worked answer, the sentence of its rule), on one line of the reading and inside that sentence: Ctrl+F does not find a phrase that crosses a page break, a word hyphenated across two lines, or a table's columns (in a table, stay inside one cell). |
+| `origin` | Where the idea came from: `certmaster-variation`, `messer-variation` (the Professor Messer practice exams: A+ Core 1, A+ Core 2, and Security+), `practice-exam-variation` (Network+'s practice exam book), `original`, or `teacher`. `basedOn` names the item ("CertMaster 3.0 Q41", "CertMaster All Q679", "XLS row 4713", "Messer B44", "Practice Tests 1 Q33"), numbered as in "Numbering source items" below. |
 | `status` | Leave out (published) or `"draft"` to hide it from students. Preview drafts with `?drafts=1` on the URL. |
 
 The site shuffles choices for every student (turn off per question with `"shuffleChoices": false`), but a student can switch shuffling off, so spread the keys evenly across a, b, c, and d within each lesson and within the pack (the kit's `assemble.ps1` does this). Where the choices have a natural order (sizes, voltages, RAID levels), keep that order and let the key fall where it falls. The site keeps it too when the choices are the same words around one number each (PC 1 to PC 4, Cat 5e to Cat 7).
 
-What students see with a question: right or wrong immediately, the reading reference and quote, and at the end of a test a list of every question they missed with a button to retry those.
+What students see with a question: right or wrong immediately, the reading reference, and at the end of a test a list of every question they missed with a button to retry those.
 
 ## A flashcard
 
@@ -155,6 +155,8 @@ Check every card against this before it goes in:
 
 - **The front passes "Which terms get a card"**, written the way the exam writes it: the words of the objective, bullet, or detail, with the reading's other name in parentheses if it has one ("110-120 VAC input (low-line voltage)"), and an acronym with its expansion ("SATA (Serial Advanced Technology Attachment)"). A bare measurement or detail from the reading (an RPM figure, a wattage) is not a term.
 - **The back is useful on its own.** It says what the thing is or does in one plain line a student could say out loud, without needing the reading open.
+- **The back is short** (Mr. Flauto, 2026-12-22: "Shorter"). One plain line, about 125 characters on average and never over 250. Say what the thing is or does and the fact that tells it apart, and cut the rest. **Keep every detail the exam objectives list for the term, even if the back runs longer than the average.** Look at new cards at 320 and 360 px, and shorten and check again any back that spills. This holds for new cards and for cards a job has to change anyway: never change a published card only for its length.
+- **The back is in our own words.** Never copy a definition from the CertMaster website or its glossary. The glossary's own wording is a job of its own, and it goes only behind the class link.
 - **The back stays on what is testable.** It gives what the term is or does and the fact that tells it apart from the other terms in its bullet. A number, part, menu path, brand or product name, file format, or command syntax the reading adds belongs on the back only when it is that telling fact or a practice exam item turns on it.
 - **It works both ways.** Cover the back: could a prepared student say it? Cover the front: does the back point to exactly one term?
 - **The back never names its term.** Not the term, its spelled-out name, or the command it defines: in Definition first mode the back is the question, so that back gives the answer away. Where a section gives a protocol only by its name and port, the back is "The protocol that uses well-known port 22."
@@ -165,7 +167,7 @@ Check every card against this before it goes in:
 
 ## A command (the Command line tool)
 
-Command line is the third study tool, for Network+, and for A+ Core 2 once its commands are written (`docs/COMMAND-LINE-PLAN.md` section 16): one exam-style task at a time, above a prompt for the system the task names (Windows, Linux, Router, Switch). The student types the command. A right line prints example output, then the reading. A wrong command, or the right command with wrong details, adds a try; there is no limit, and the results count the tries each command took. A slip that is not a recall mistake (a wrong address, path, drive, share, or user name the task gave, a misspelled command name) costs nothing, and so does help: `help` lists the commands the tool covers on the task's system, and a command's own help (`ipconfig /?`, `show ?`) its switches ("The command bank"), except on a command with help off, where it prints Help off ("Help off"). An exam has the tool only when its entry in `data/exams.json` has `commandUnits`, which only a website chat sets. The build plan is `docs/COMMAND-LINE-PLAN.md`.
+Command line is the third study tool, for Network+ and A+ Core 2: one exam-style task at a time, above a prompt for the system the task names (Windows, Linux, Router, Switch). The student types the command. A right line prints example output, then the reading. A wrong command, or the right command with wrong details, adds a try; there is no limit, and the results count the tries each command took. A slip that is not a recall mistake (a wrong address, path, drive, share, or user name the task gave, a misspelled command name) costs nothing, and so does help: `help` lists the commands the tool covers on the task's system, and a command's own help (`ipconfig /?`, `show ?`) its switches ("The command bank"), except on a command with help off, where it prints Help off ("Help off"). An exam has the tool only when its entry in `data/exams.json` has `commandUnits`, which only a website chat sets. The tool's plan is `docs/COMMAND-LINE-PLAN.md`.
 
 A command pack (`data/network-plus/commands/unit-04.json`) looks like this:
 
@@ -208,7 +210,7 @@ A command pack (`data/network-plus/commands/unit-04.json`) looks like this:
 | `accept` | One to three answer groups, each `{ "lines": [...] }`, with `sections` when a section other than the reference teaches the group's lines ("The accepted lines"). |
 | `alsoWorks` | Optional: lines a real system would run for this job that the reading does not teach ("Lines that work but are not taught"). |
 | `versions` | One to three. Each has an id of its own (`n-u04-v001`, never reused), one output for each answer group in the order of `accept`, and at most one `followUp`. An output is `{ "text": "..." }`, which may be empty, or `{ "exhibitOf": "<question id>" }`, which prints the exhibit of the version's own follow-up ("Output", "The follow-up question", "Output versions"). |
-| `objectives`, `units`, `reference` | As for a question, with the quote rule 5 of "Quotes from the book" gives. A command is listed under the unit its `units` roll up to; once the exam has `commandUnits`, that unit must be one it names. |
+| `objectives`, `units`, `reference` | As for a question. A command is listed under the unit its `units` roll up to; once the exam has `commandUnits`, that unit must be one it names. |
 | `status` | Leave out (published) or `"draft"` to hide it from students. Preview drafts with `?drafts=1`. |
 | `help` | Leave out (help is on), or `false` to turn help off on the command ("Help off"). It goes on the line under `id`. |
 
@@ -216,7 +218,7 @@ No weight is stored. The draw works it out from the source of the partner questi
 
 ### Which lines may be asked
 
-- **The launch set:** every command line that a published question or command flashcard of the exam asks, each tied to that item by `typedFormOf`, and any command Mr. Flauto names. A line found only on a card's back is not one. The list is in the exam's part of `docs/CONTENT-NOTES.md`, under "Command line". For A+ Core 2 the exam's first pass writes it there from the published questions whose key is a command.
+- **The launch set:** every command line that a published question or command flashcard of the exam asks, each tied to that item by `typedFormOf`, and any command Mr. Flauto names. A line found only on a card's back is not one. The list is in the exam's part of `docs/CONTENT-NOTES.md`, under "Command line".
 - **The extra set:** a line the reading teaches in a written unit (a unit of the exam whose question pack is published) that a CertMaster pool item or a practice exam item asks and no published question or card asks. It is written only when Mr. Flauto asks for it, in a pack of its own marked `"set": "extra"`, and students choose whether to include it.
 - **Never:** a line that no source item asks, however clearly the reading teaches it.
 
@@ -273,7 +275,7 @@ A command may have two or three versions. Each has one output for every answer g
 
 - **The blind command check.** An agent that has not seen the accepted lines, the outputs, or the paired question reads only each task, its system, and the command sections of every written unit. It lists every line it would run, with the section and words that teach each one. Every line is run through the tool's own matcher: the try-a-line box in the Command line panel of the content check. A taught line the item refuses is added, or the task is narrowed. A line that works but is not taught goes in `alsoWorks` (above). An accepted line that no section teaches is removed.
 - **The other checks** are the output and style review, the blind key check of every follow-up against the output it will be shown with, the content check, and `check-copy.ps1`.
-- **Three rounds at most.** An item still flagged then is dropped, not argued.
+- **Two rounds at most.** The second checks only what changed. An item it still flags is dropped, not argued.
 
 ### The command bank
 
@@ -323,7 +325,7 @@ On some exam items, `help` does nothing, so the tool turns help off on some comm
 
 - **Which commands.** The easiest: the ones students really should not need help on. Help off changes nothing else: the task, the lines, the outputs, and the follow-up stay as they are.
 - **How many.** About a quarter of the exam's commands. The content check counts them on its `Command line:` line (`29 commands (0 extra), ..., 7 help off`) and gives no warning on the share, so the content chat keeps it. A help-off pass (`docs/CONTENT-HANDOFF.md`) marks the commands already published, and each later Command line pass marks the easiest of its unit's new commands, so the share stays about a quarter.
-- **Where it goes.** `"help": false` on the line under the command's `id`, where `assemble.ps1` writes it. A rebuild of the unit keeps it on a command that keeps its id, as it keeps a quote. The content check refuses any other value. To turn help back on, take the line out.
+- **Where it goes.** `"help": false` on the line under the command's `id`, where `assemble.ps1` writes it. A rebuild of the unit keeps it on a command that keeps its id. The content check refuses any other value. To turn help back on, take the line out.
 
 ## Where questions come from (the rule)
 
@@ -333,9 +335,13 @@ From Mr. Flauto's own unit-review rules:
 
 - **The exam decides what is written and how much.** Each unit's questions are weighted by the CompTIA objectives and by evidence of what the exam asks (the objective's verb, the exam's keyed practice exam, the troubleshooting items in Domain 5 that depend on the unit). How often the CertMaster pool or Mr. Flauto's materials repeat a fact does not set its weight.
 - **Questions read like the exam:** short scenarios ending in "Which of the following BEST…" or "MOST likely…", with real distractors from the same unit.
-- Every question is modeled on a CertMaster pool item or a practice-exam item (`origin.basedOn`), never invented from nothing. Mr. Flauto's study-guide and review-deck items (`teacher`) are used only to cover an exam-weighted fact that no pool or practice-exam item covers, and his keys are checked against the reading like any other source.
-- **Each exam's keyed practice exam.** A+ Core 1: the Professor Messer practice exams. Network+: the book *CompTIA Network+ Practice Tests, Exam N10-009* (third edition), which has the same role Messer has for A+ Core 1 (Mr. Flauto, 2026-11-14): the closest stand-in for the exam, and a source questions are modeled on alongside the CertMaster pool. Neither book is a source of truth. The CertMaster reading keys every answer, a book's key included, and every question cites only the reading. Students never see where a question came from.
-- **Questions per fact, by tier** (Mr. Flauto, 2026-11-26). The pool and the practice exam often test the same fact several times. A tier 1 fact gets up to three questions, a tier 2 fact up to two, and a tier 3 fact one when a bullet or detail line names it or the exam evidence keys it (`docs/content-kit/brief-weight.md`, "Reconcile"). Each question after a fact's first is modeled on its own unused source item and makes a student reason differently: a different scenario or symptom, or a different direction (definition to use, cause to fix, choose or rule out). The same fact in the same scenario is one question, and no two questions share a stem frame or a set of choices, so a short random test does not ask the same thing twice.
+- Every question is modeled on a CertMaster pool item or a practice-exam item (`origin.basedOn`), never invented from nothing. The one exception is an `original` question, for an exam-weighted fact that no usable item covers (`docs/CONTENT-HANDOFF.md`, rule 9). Mr. Flauto's study-guide and review-deck items (`teacher`) are used only to cover an exam-weighted fact that no pool or practice-exam item covers, and his keys are checked against the reading like any other source.
+- **Each exam's keyed practice exam.** A+ Core 1, A+ Core 2, and Security+: the Professor Messer practice exams for each. Network+: the book *CompTIA Network+ Practice Tests, Exam N10-009* (third edition), which has the same role Messer has for A+ Core 1 (Mr. Flauto, 2026-11-14): the closest stand-in for the exam, and a source questions are modeled on alongside the CertMaster pool. Neither book is a source of truth. The CertMaster reading keys every answer, a book's key included, and every question cites only the reading. Students never see where a question came from.
+- **How many questions a fact gets, by tier** (Mr. Flauto, 2026-11-26). The pool and the practice exam often test the same fact several times. Exam evidence sets the tier (`docs/content-kit/brief-weight.md`, "Reconcile"):
+  - **Tier 1:** up to three questions for each distinct fact. **Tier 2:** up to two. **Tier 3:** one, when a bullet or detail line names the fact or the exam evidence keys it, and it has a usable item (or, by rule 9 of the handoff, from the reading). A fact under no bullet or detail line that the evidence does not key is cut.
+  - **Each question after a fact's first** is modeled on its own unused source item and needs another inference: applying the fact instead of defining it, telling it from a different near concept, an exception, an order of steps, a calculation, or writing a command instead of reading one. A definition and then its term, or the same scenario with the nouns changed, is not enough: the reviewer marks it "restatement: same as <id>".
+  - No two questions share a stem frame or a set of choices, so a short random test does not ask the same thing twice. Leave an extra slot empty rather than fill it otherwise.
+  - A fact another pack already asks gets no new slot unless the scenario makes a student reason differently.
 - **A typed command is not a second question.** A command line that a published question or a command flashcard already asks may also be asked once by typing, in the Command line tool ("A command"). The typed command is the same fact in a second form, not a second question, and it names its question or card in `typedFormOf`. No question or card is the partner of two commands.
 - If the reading contradicts itself or is plainly wrong on a point, no question is keyed to that point until Mr. Flauto settles it.
 - Mr. Flauto's workbook gives every pool item CertMaster's key and explanation (the old pool export had no key). Every key is still checked against the reading. When the book and the reading disagree, the reading wins.
@@ -357,18 +363,17 @@ From Mr. Flauto's own unit-review rules:
 
 ## Quotes from the book
 
-Each question shows a short quote from the reading under the section name. Rules:
+A quote is optional, and none is planned (2026-12-31): no item has one. A writer cites the section and gives a good `reference.find`, and leaves `reference.quote` empty. Students see "Reading 3.2.6 RAID 0 and RAID 1", and the content check gives no warning for an empty quote. If Mr. Flauto adds one, it shows under the section name, and these rules hold:
 
 1. The sentence (or two) that actually answers the question, copied exactly.
 2. 40 words max. The check warns above that.
-3. The teacher adds quotes from his own copy of the reading. The fastest way is the **quote helper** at `http://localhost:8080/tools/quotes.html` (Chrome or Edge, with `serve.cmd` running):
+3. Mr. Flauto adds it, from his own copy of the reading. The fastest way is the **quote helper** at `http://localhost:8080/tools/quotes.html` (Chrome or Edge, with `serve.cmd` running):
    - Open a pack (for example `data/a-plus-core-1/questions/unit-03.json`) and, once, click **Choose readings folder** and pick the exam's reading folder in OneDrive `Documents`: `CompTIAA+\Book\bySubunit` or `CompTIANet+\Book\bySubunit`.
    - For each question it shows the stem, the correct answer, the reading section, and the `find` phrase. Click **Open 3.2.6 PDF**, press Ctrl+F, paste the phrase, then copy the sentence into the box. The word count turns red over 40.
    - **Save changes** writes straight back into the pack file.
 
    By hand instead: open the section PDF (for example `Book\bySubunit\3.2.6 RAID 0 and RAID 1.pdf`), search the `find` phrase, and paste the sentence into `"quote"`.
-4. Until a quote is added, students still see "Reading 3.2.6 RAID 0 and RAID 1", and the content check counts questions still missing a quote.
-5. A command shows the quote of the question it is the typed form of when both cite the same section, so a fact is quoted once. Only a command with no such question needs a quote of its own. Add it by hand for now: the quote helper opens only question packs.
+4. A command shows the quote of the question it is the typed form of when both cite the same section, so a fact is quoted once. A command with no such question can have a quote of its own, added by hand: the quote helper opens only question packs.
 
 ## Lab-only packs
 
@@ -378,7 +383,7 @@ For content that should never be on the public internet (for example, items reus
 
 1. New packs arrive with `"pack": { "reviewed": false }` (the check shows a warning).
 2. Read each question in the site itself: `http://localhost:8080/practice.html?drafts=1`.
-3. Fix or delete anything wrong, add quotes, then set `"reviewed": true`.
+3. Fix or delete anything wrong, then set `"reviewed": true`.
 4. Run the content check (`http://localhost:8080/tools/validate.html`). Zero errors and no placeholder notice means it is safe to share with students.
 
 ## Marking something as placeholder yourself

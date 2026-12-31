@@ -1,6 +1,6 @@
 # Writing brief: <<EXAM>> Unit <<UNIT>> commands (the Command line tool)
 
-The content chat fills in every `<<...>>` and gives this to the writing agent for one unit. It is binding. It is for a Command line pass (`docs/CONTENT-HANDOFF.md`, "A Command line pass"), not for questions or flashcards.
+The content chat fills in every `<<...>>` and gives this to the writing agent for one unit. It is binding. It is for a Command line pass (`docs/CONTENT-HANDOFF.md`, "A Command line pass"), not for questions or flashcards. Work only from the files named here: never open anything in the teacher's OneDrive or under `private/`.
 
 `SP` = `<<SCRATCHPAD>>`
 
@@ -59,7 +59,7 @@ A version with a follow-up has `"followUp": { "question": "<id>" }`. The output 
 
 ## Tags and the reference
 
-As for a question (the guide, "A question"): `objectives` the CompTIA objective and its best bullet (Network+ `5.5`, `5.5.a`; A+ Core 2 `1.5`, `1.5.d`); `units` and `reference.section` the section of Unit <<UNIT>> that teaches the command (the item's row says which); `reference.title` copied exactly from `units.json`; `reference.quote` empty (Mr. Flauto adds quotes); `reference.find` three to six words from one line of `SP\text\<section>.raw.txt`, inside the sentence that teaches the command. A group whose lines another section teaches names it in `sections` (the item's row says which). <<KNOWN READING PROBLEMS: key nothing to these>>
+As for a question (the guide, "A question"): `objectives` the CompTIA objective and its best bullet (Network+ `5.5`, `5.5.a`; A+ Core 2 `1.5`, `1.5.d`); `units` and `reference.section` the section of Unit <<UNIT>> that teaches the command (the item's row says which); `reference.title` copied exactly from `units.json`; `reference.quote` empty; `reference.find` three to six words from one line of `SP\text\<section>.raw.txt`, inside the sentence that teaches the command. A group whose lines another section teaches names it in `sections` (the item's row says which). <<KNOWN READING PROBLEMS: key nothing to these>>
 
 ## Command JSON
 

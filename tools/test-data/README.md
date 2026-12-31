@@ -1,6 +1,6 @@
 # Test data for the fixture server
 
-Fake data for testing the Command line tool (`docs/COMMAND-LINE-PLAN.md`) before it has content and before it is switched on. It is not content. It is never published: the deploy copies only the root pages, `assets/`, and `data/`, and the content check on GitHub never reads this folder.
+Fake data for testing the Command line tool (`docs/COMMAND-LINE-PLAN.md`) without touching the real packs: ready, with no content, with a broken file, and with the tool switched off. It is not content. It is never published: the deploy copies only the root pages, `assets/`, and `data/`, and the content check on GitHub never reads this folder.
 
 ## Ports
 
@@ -12,7 +12,7 @@ Start the preview server named `study-site-fixture` (`.claude/launch.json`). It 
 | 8092 | `soon/` | The field. A commands manifest with no packs. | Coming soon |
 | 8093 | `broken/` | The field. A commands manifest that is not valid JSON. | A manifest that cannot be read |
 | 8094 | `preview/` | No field. A commands manifest that lists the example pack and the extra pack. | Nothing without `?drafts=1`, the tool with it |
-| 8095 | `rehearsal/` | The field, and nothing else. Real command packs show through. | The launch look, before the switch |
+| 8095 | `rehearsal/` | The field, and nothing else. Real command packs show through. | The real command packs, on a test port |
 
 - Ports 8080 to 8085 never serve anything from here. `tools/serve.ps1` refuses test data on any port outside 8091 to 8095.
 - An answer that came from here carries the header `X-Test-Data` with the folder's name, and the server's log names the folder under that request.
@@ -49,11 +49,11 @@ Start the preview server named `study-site-fixture` (`.claude/launch.json`). It 
 
 ## Unlock (exact-wording packs behind the class password)
 
-Fake data for the Unlock control (`assets/js/lib/unlock.js`, the format in `assets/js/lib/locked-format.js`), on port 8091 only.
+Fake data for the locked packs (`assets/js/lib/unlock.js`, the format in `assets/js/lib/locked-format.js`), on port 8091 only.
 
 - `ready/unlock.json` and `ready/network-plus/locked.json` are the encrypted test pack, written by `node tools/encrypt-exact.mjs --source tools/test-data/exact-source --data tools/test-data/ready`. Run that again after changing the source. On every other port the real `data/unlock.json` answers.
-- `exact-source/` holds the plain test pack the script reads: `network-plus/questions/unit-99-exact.json` (6 questions, `n-u99-q001` to `n-u99-q006`, each with a TEST explanation: 2 tagged to objective 2.3 and Unit 2.0, which have no published questions; 2 to 1.1 and Unit 4.0; `n-u99-q005` to three units (2.0, 4.0, 5.0); `n-u99-q006` to no objective, so it joins tests by unit only) and `network-plus/flashcards/unit-99-exact-cards.json` (4 cards: `n-u99-f001` and `n-u99-f002` are cards of their own; `n-u99-f003` and `n-u99-f004` stand in for the published cards `n-u08-f001` and `n-u04-f001` through `"replaces"`, the second with a definition of exactly 250 characters, the most allowed). Both are marked `"placeholder": true`, so the Test content banner shows when unlocked.
+- `exact-source/` holds the plain test pack the script reads: `network-plus/questions/unit-99-exact.json` (6 questions, `n-u99-q001` to `n-u99-q006`, each with a TEST explanation: 2 tagged to objective 2.3 and Unit 2.0; 2 to 1.1 and Unit 4.0; `n-u99-q005` to three units (2.0, 4.0, 5.0); `n-u99-q006` to no objective, so it joins tests by unit only) and `network-plus/flashcards/unit-99-exact-cards.json` (4 cards: `n-u99-f001` and `n-u99-f002` are cards of their own; `n-u99-f003` and `n-u99-f004` stand in for the published cards `n-u08-f001` and `n-u04-f001` through `"replaces"`, the second with a definition of exactly 250 characters, the most allowed). Both are marked `"placeholder": true`, so the Test content banner shows when unlocked.
 - `exact-source/password.txt` is the fake class password, and `exact-source/unlock-link.txt` the fake unlock link the script writes beside it. Both open only this test pack.
-- Locked, port 8091 shows the real Network+ counts and an Unlock control in the footer of its flashcards and practice pages. Unlocked: 5 more questions by objective and 6 by unit, 2 more cards, objective 2.3 and Unit 2.0 no longer Coming soon. The two stand-ins add no card: `n-u08-f001` and `n-u04-f001` show their TEST definitions, and keep their own term, tags, and reading.
+- Locked, port 8091 shows the real Network+ counts, and nothing on the page says there is more: no Unlock control shows on any page (`SHOW_CONTROL` in `assets/js/lib/unlock.js` is off since 2026-12-18), and the class link is the only way in. Opened with the fake link: 5 more questions by objective and 6 by unit, and 2 more cards. The two stand-ins add no card: `n-u08-f001` and `n-u04-f001` show their TEST definitions, and keep their own term, tags, and reading.
 - The command `n-u98-c004` and the locked question `n-u99-q001` name one source item, `TEST EXACT SOURCE 1`. That passes, because an exact-wording question uses up no source (`node tools/encrypt-exact.mjs --check` with the two folders above: 0 errors). Two public items with one source are an error.
 - The cookie's name carries the port (`certprep-unlock-8091`), so an unlock on a test port never reaches port 8080.
