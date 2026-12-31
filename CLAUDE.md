@@ -31,7 +31,7 @@ If the app's own check (auto mode) blocks a step, do not get that step done anot
 
 These are his. Every chat and every helper keeps them, and every brief passes them on. If a job seems to need one broken, stop and say so: only he can lift one.
 
-1. **Never open graded work.** The never-open list in `docs/CONTENT-HANDOFF.md` decides: folders named Tests, Assignments, Assignments (Reading), or Projects, anything with Take Home or Test Topics in its name, any `_Old Versions` folder, any folder with Ciphers in its name, and the graded files in a course's `claude` folder. Some exams add folders of their own (its "Each exam"): for Security+, Reading Assignments, Guided Notes, and the whole `claude` folder; for A+ Core 2, Guided Notes and the whole `claude` folder.
+1. **Never open graded work.** The never-open list in `docs/CONTENT-HANDOFF.md` decides: folders named Tests, Assignments, Assignments (Reading), Reading Assignments, Projects, or Guided Notes, anything with Take Home or Test Topics in its name, any `_Old Versions` folder, any folder with Ciphers in its name, and every course's `claude` folder, whole.
 2. **In his XLS files, read the Questions sheet only.**
 3. **Never print, paste, or commit anything from `private/exact-wording/`.** It holds the password, the link, and the plain questions.
 4. **Never clear or seed saved data on port 8080.** His own decks, tests, and history are there.

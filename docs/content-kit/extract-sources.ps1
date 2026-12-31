@@ -80,7 +80,7 @@ if (-not $Exam) { throw 'extract-sources.ps1 needs -Exam a-plus-core-1, -Exam a-
 $presets = @{
   'a-plus-core-1' = @{ CourseDir = 'CompTIAA+\Core 1'; ModulesDir = '..\Book\bySubunit'; PoolDir = 'Certmaster Questions'
     MesserBook = 'professor-messer-a-plus-220-1201-core-1-practice-exams-v112.pdf'; PracticeBook = ''
-    ExamCode = '220-1201'; ExamDetails = 'A+Core1ExamDetails.pdf'; NumberAll = $false }
+    ExamCode = '220-1201'; ExamDetails = 'A+ Core 1 Exam Details.pdf'; NumberAll = $false }
   'a-plus-core-2' = @{ CourseDir = 'CompTIAA+\Core 2'; ModulesDir = '..\Book\bySubunit'; PoolDir = 'Certmaster Questions'
     MesserBook = 'professor-messer-a-plus-220-1202-core-2-practice-exams-v111.pdf'; PracticeBook = ''
     ExamCode = '220-1202'; ExamDetails = 'CompTIA A+ 220-1202 Exam Objectives.pdf'; NumberAll = $false
