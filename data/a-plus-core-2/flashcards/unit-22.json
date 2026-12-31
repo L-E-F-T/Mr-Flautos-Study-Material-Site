@@ -1,0 +1,558 @@
+{
+  "$schema": "../../../schemas/flashcard-pack.schema.json",
+  "pack": { "id": "unit-22", "title": "Unit 22.0 Implementing Operational Procedures", "reviewed": false },
+  "flashcards": [
+    {
+      "id": "c2-u22-f001",
+      "term": "Asset management",
+      "definition": "Keeping track of all the equipment a company owns: what each item is, who uses it, and what it cost.",
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["22.1.5"],
+      "reference": { "source": "certmaster", "section": "22.1.5", "title": "Asset Management" }
+    },
+    {
+      "id": "c2-u22-f002",
+      "term": "Inventory lists",
+      "definition": "A simple table, such as a spreadsheet, of a company's equipment: each item's name, model, ID, maker, hardware, dates, and cost.",
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["22.1.5"],
+      "reference": { "source": "certmaster", "section": "22.1.5", "title": "Asset Management" }
+    },
+    {
+      "id": "c2-u22-f003",
+      "term": "Configuration management database (CMDB)",
+      "definition": "The system that many companies use instead of a spreadsheet to track their hardware, software, licenses, and each item's life cycle.",
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["22.1.5"],
+      "reference": { "source": "certmaster", "section": "22.1.5", "title": "Asset Management" }
+    },
+    {
+      "id": "c2-u22-f004",
+      "term": "Asset tags and IDs",
+      "definition": "The sticker on a device with a number that no other device has, so you can find its record and work on the right one.",
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["22.1.5"],
+      "reference": { "source": "certmaster", "section": "22.1.5", "title": "Asset Management" }
+    },
+    {
+      "id": "c2-u22-f005",
+      "term": "Procurement life cycle",
+      "definition": "All the stages of a device that a company buys, from the purchase and delivery to its disposal.",
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["22.1.5"],
+      "reference": { "source": "certmaster", "section": "22.1.5", "title": "Asset Management" }
+    },
+    {
+      "id": "c2-u22-f006",
+      "term": "Warranty and licensing (asset records)",
+      "definition": "Facts kept on file for each item: whether its maker still covers it, and how many users or devices may run its software.",
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["22.1.5", "22.1.6"],
+      "reference": { "source": "certmaster", "section": "22.1.5", "title": "Asset Management" }
+    },
+    {
+      "id": "c2-u22-f007",
+      "term": "Rollback plan",
+      "definition": "The steps that undo a change that went wrong and return the system to its original setup.",
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["22.1.4"],
+      "reference": { "source": "certmaster", "section": "22.1.4", "title": "Implementation and Acceptance" }
+    },
+    {
+      "id": "c2-u22-f008",
+      "term": "Backup plan (change management)",
+      "definition": "Having a copy of the system and its data ready, so you can restore it if an error happens during the work.",
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["22.1.4"],
+      "reference": { "source": "certmaster", "section": "22.1.4", "title": "Implementation and Acceptance" }
+    },
+    {
+      "id": "c2-u22-f009",
+      "term": "Sandbox testing",
+      "definition": "Trying a change on a separate system that nobody depends on, so a mistake does no harm.",
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["22.1.1"],
+      "reference": { "source": "certmaster", "section": "22.1.1", "title": "Change Requests" }
+    },
+    {
+      "id": "c2-u22-f010",
+      "term": "Change management",
+      "definition": "Policies and steps that lower the risk that an update or a new setup causes downtime.",
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.1"],
+      "reference": { "source": "certmaster", "section": "22.1.1", "title": "Change Requests" }
+    },
+    {
+      "id": "c2-u22-f011",
+      "term": "Request forms (request for change, RFC)",
+      "definition": "The document that explains why something should be altered and how, sent in for approval.",
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.1"],
+      "reference": { "source": "certmaster", "section": "22.1.1", "title": "Change Requests" }
+    },
+    {
+      "id": "c2-u22-f012",
+      "term": "Purpose of the change",
+      "definition": "The business reason for doing the work: why it is needed, and what the company gains from it.",
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.1"],
+      "reference": { "source": "certmaster", "section": "22.1.1", "title": "Change Requests" }
+    },
+    {
+      "id": "c2-u22-f013",
+      "term": "Scope of the change",
+      "definition": "How many devices, users, or customers the work will affect. It can also give the cost, the time, and how success is judged.",
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.1"],
+      "reference": { "source": "certmaster", "section": "22.1.1", "title": "Change Requests" }
+    },
+    {
+      "id": "c2-u22-f014",
+      "term": "Standard change",
+      "definition": "Routine work with little impact. Once it is set up, it can be repeated without the full process each time.",
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.1"],
+      "reference": { "source": "certmaster", "section": "22.1.1", "title": "Change Requests" }
+    },
+    {
+      "id": "c2-u22-f015",
+      "term": "Normal change",
+      "definition": "One-time work that goes through the full process and needs approval before it starts.",
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.1"],
+      "reference": { "source": "certmaster", "section": "22.1.1", "title": "Change Requests" }
+    },
+    {
+      "id": "c2-u22-f016",
+      "term": "Emergency change",
+      "definition": "Urgent work with a high impact, such as ending a major outage. It gets a faster process and approval.",
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.1"],
+      "reference": { "source": "certmaster", "section": "22.1.1", "title": "Change Requests" }
+    },
+    {
+      "id": "c2-u22-f017",
+      "term": "Change freeze",
+      "definition": "A temporary stop that a company puts on all alterations to its systems.",
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.1"],
+      "reference": { "source": "certmaster", "section": "22.1.1", "title": "Change Requests" }
+    },
+    {
+      "id": "c2-u22-f018",
+      "term": "Risk analysis",
+      "definition": "Listing what could go wrong if a change is made, or if it is not made, and then finding ways to make it safer.",
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.2", "22.1.1"],
+      "reference": { "source": "certmaster", "section": "22.1.2", "title": "Risk Analysis" }
+    },
+    {
+      "id": "c2-u22-f019",
+      "term": "Change board approvals (change advisory board, CAB)",
+      "definition": "A group of managers, technicians, and people the work affects. It weighs the benefits and risks of a major request and says yes or no.",
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.3"],
+      "reference": { "source": "certmaster", "section": "22.1.3", "title": "Change Board Approvals" }
+    },
+    {
+      "id": "c2-u22-f020",
+      "term": "Implementation (change management)",
+      "definition": "The stage where the approved work is actually carried out on the system.",
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.4"],
+      "reference": { "source": "certmaster", "section": "22.1.4", "title": "Implementation and Acceptance" }
+    },
+    {
+      "id": "c2-u22-f021",
+      "term": "Peer review",
+      "definition": "A coworker checks that the change was made correctly, to catch a skipped step or a typo before the system goes back online.",
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.4"],
+      "reference": { "source": "certmaster", "section": "22.1.4", "title": "Implementation and Acceptance" }
+    },
+    {
+      "id": "c2-u22-f022",
+      "term": "End-user acceptance",
+      "definition": "The customer confirms that the change works and caused no new problems, sometimes by signing for it.",
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.4"],
+      "reference": { "source": "certmaster", "section": "22.1.4", "title": "Implementation and Acceptance" }
+    },
+    {
+      "id": "c2-u22-f023",
+      "term": "Electrostatic discharge (ESD)",
+      "definition": "A built-up charge jumps to a computer part, such as when you touch it. It can ruin a chip at once or make it fail months later.",
+      "objectives": ["4.4", "4.4.a"],
+      "units": ["22.2.5"],
+      "reference": { "source": "certmaster", "section": "22.2.5", "title": "Electrostatic Discharge Mitigation" }
+    },
+    {
+      "id": "c2-u22-f024",
+      "term": "Electrostatic discharge (ESD) straps",
+      "definition": "Bands worn against the skin of the wrist or ankle and connected to ground, so any charge drains away as you work.",
+      "objectives": ["4.4", "4.4.a"],
+      "units": ["22.2.5"],
+      "reference": { "source": "certmaster", "section": "22.2.5", "title": "Electrostatic Discharge Mitigation" }
+    },
+    {
+      "id": "c2-u22-f025",
+      "term": "ESD mats",
+      "definition": "Pads where you lay out sensitive parts while you work, so a charge does not harm them.",
+      "objectives": ["4.4", "4.4.b"],
+      "units": ["22.2.5"],
+      "reference": { "source": "certmaster", "section": "22.2.5", "title": "Electrostatic Discharge Mitigation" }
+    },
+    {
+      "id": "c2-u22-f026",
+      "term": "Equipment grounding",
+      "definition": "Giving stray electricity a safe path to earth, through the power plug or a wire on the rack, so a fault does not shock anyone.",
+      "objectives": ["4.4", "4.4.c"],
+      "units": ["22.2.2"],
+      "reference": { "source": "certmaster", "section": "22.2.2", "title": "Electrical Safety" }
+    },
+    {
+      "id": "c2-u22-f027",
+      "term": "Proper component handling and storage",
+      "definition": "Touch unpainted metal on the case first, hold cards by their edges, and keep parts in antistatic packaging until you need them.",
+      "objectives": ["4.4", "4.4.d"],
+      "units": ["22.2.5"],
+      "reference": { "source": "certmaster", "section": "22.2.5", "title": "Electrostatic Discharge Mitigation" }
+    },
+    {
+      "id": "c2-u22-f028",
+      "term": "Cable management",
+      "definition": "Bundling and securing cords with ties or trays, and keeping them out of walkways so nobody trips.",
+      "objectives": ["4.4", "4.4.e"],
+      "units": ["22.2.3"],
+      "reference": { "source": "certmaster", "section": "22.2.3", "title": "Other Safety Hazard Mitigations" }
+    },
+    {
+      "id": "c2-u22-f029",
+      "term": "Antistatic bags",
+      "definition": "Shiny gray packaging with a conductive coating that protects parts in shipping and storage.",
+      "objectives": ["4.4", "4.4.f"],
+      "units": ["22.2.5"],
+      "reference": { "source": "certmaster", "section": "22.2.5", "title": "Electrostatic Discharge Mitigation" }
+    },
+    {
+      "id": "c2-u22-f030",
+      "term": "Health and safety laws",
+      "definition": "Rules that keep a workplace free from hazards, such as OSHA's rules in the United States.",
+      "objectives": ["4.4", "4.4.g"],
+      "units": ["22.2.1"],
+      "reference": { "source": "certmaster", "section": "22.2.1", "title": "Compliance with Regulations" }
+    },
+    {
+      "id": "c2-u22-f031",
+      "term": "Building codes",
+      "definition": "Rules that make sure an office's electrical systems and fire prevention are intact and safe.",
+      "objectives": ["4.4", "4.4.g"],
+      "units": ["22.2.1"],
+      "reference": { "source": "certmaster", "section": "22.2.1", "title": "Compliance with Regulations" }
+    },
+    {
+      "id": "c2-u22-f032",
+      "term": "Environmental regulations",
+      "definition": "Rules on how to get rid of waste correctly, such as old batteries, toner, and electronics.",
+      "objectives": ["4.4", "4.4.g"],
+      "units": ["22.2.1", "22.2.7"],
+      "reference": { "source": "certmaster", "section": "22.2.1", "title": "Compliance with Regulations" }
+    },
+    {
+      "id": "c2-u22-f033",
+      "term": "Disconnect power before repairing PC",
+      "definition": "Pull the plug, take out any battery, and drain the charge that is left, and only then open the case.",
+      "objectives": ["4.4", "4.4.h"],
+      "units": ["22.2.2"],
+      "reference": { "source": "certmaster", "section": "22.2.2", "title": "Electrical Safety" }
+    },
+    {
+      "id": "c2-u22-f034",
+      "term": "Lifting techniques",
+      "definition": "Bend your knees, keep your back straight, get a firm grip, and rise with your legs. Get help or a cart if the load is too heavy.",
+      "objectives": ["4.4", "4.4.h"],
+      "units": ["22.2.3"],
+      "reference": { "source": "certmaster", "section": "22.2.3", "title": "Other Safety Hazard Mitigations" }
+    },
+    {
+      "id": "c2-u22-f035",
+      "term": "Fire safety (electrical fires)",
+      "definition": "When equipment burns, use a carbon dioxide extinguisher, never water or foam, and turn off the power.",
+      "objectives": ["4.4", "4.4.h"],
+      "units": ["22.2.2"],
+      "reference": { "source": "certmaster", "section": "22.2.2", "title": "Electrical Safety" }
+    },
+    {
+      "id": "c2-u22-f036",
+      "term": "Safety goggles",
+      "definition": "Eye protection for work with broken or leaking batteries, toner, or dust.",
+      "objectives": ["4.4", "4.4.h"],
+      "units": ["22.2.3"],
+      "reference": { "source": "certmaster", "section": "22.2.3", "title": "Other Safety Hazard Mitigations" }
+    },
+    {
+      "id": "c2-u22-f037",
+      "term": "Air filter mask",
+      "definition": "Worn over the mouth and nose, so you do not breathe in dust or toner.",
+      "objectives": ["4.4", "4.4.h"],
+      "units": ["22.2.3"],
+      "reference": { "source": "certmaster", "section": "22.2.3", "title": "Other Safety Hazard Mitigations" }
+    },
+    {
+      "id": "c2-u22-f038",
+      "term": "Carbon dioxide (CO2) extinguisher",
+      "definition": "The best tool for putting out burning electrical equipment, because it uses a gas and not water or foam.",
+      "objectives": ["4.4", "4.4.h"],
+      "units": ["22.2.2"],
+      "reference": { "source": "certmaster", "section": "22.2.2", "title": "Electrical Safety" }
+    },
+    {
+      "id": "c2-u22-f039",
+      "term": "Material safety data sheet (MSDS)",
+      "definition": "The supplier's document on a hazardous product: ingredients, health risks, first aid, spills, and how to handle it and dispose of it.",
+      "objectives": ["4.5", "4.5.a"],
+      "units": ["22.2.7"],
+      "reference": { "source": "certmaster", "section": "22.2.7", "title": "Materials Handling and Responsible Disposal" }
+    },
+    {
+      "id": "c2-u22-f040",
+      "term": "Proper battery disposal",
+      "definition": "Wear gloves and goggles if it is swollen or leaking, and take it to an approved recycling facility, never the trash.",
+      "objectives": ["4.5", "4.5.a"],
+      "units": ["22.2.7"],
+      "reference": { "source": "certmaster", "section": "22.2.7", "title": "Materials Handling and Responsible Disposal" }
+    },
+    {
+      "id": "c2-u22-f041",
+      "term": "Proper toner disposal",
+      "definition": "Recycle used cartridges. Collect loose powder with an approved vacuum, and seal it in strong plastic.",
+      "objectives": ["4.5", "4.5.a"],
+      "units": ["22.2.7"],
+      "reference": { "source": "certmaster", "section": "22.2.7", "title": "Materials Handling and Responsible Disposal" }
+    },
+    {
+      "id": "c2-u22-f042",
+      "term": "Proper disposal of other devices and assets",
+      "definition": "Old computers, phones, and screens hold toxic metals. Donate them, or take them to an approved recycling facility.",
+      "objectives": ["4.5", "4.5.a"],
+      "units": ["22.2.7"],
+      "reference": { "source": "certmaster", "section": "22.2.7", "title": "Materials Handling and Responsible Disposal" }
+    },
+    {
+      "id": "c2-u22-f043",
+      "term": "Humidity-level awareness",
+      "definition": "Keeping the moisture in a room near 50%. Too much lets water form on parts, and too little lets static build up.",
+      "objectives": ["4.5", "4.5.b"],
+      "units": ["22.2.4"],
+      "reference": { "source": "certmaster", "section": "22.2.4", "title": "Environmental Impacts" }
+    },
+    {
+      "id": "c2-u22-f044",
+      "term": "Proper ventilation",
+      "definition": "Leaving space around a computer, so its fans can pull in cool air and push the warm air out. Too much heat makes it unreliable.",
+      "objectives": ["4.5", "4.5.b"],
+      "units": ["22.2.4"],
+      "reference": { "source": "certmaster", "section": "22.2.4", "title": "Environmental Impacts" }
+    },
+    {
+      "id": "c2-u22-f045",
+      "term": "Location/equipment placement",
+      "definition": "Choosing where computers go: near power, with cool air, and away from sunlight, radiators, damp, and dust.",
+      "objectives": ["4.5", "4.5.b"],
+      "units": ["22.2.2", "22.2.4"],
+      "reference": { "source": "certmaster", "section": "22.2.2", "title": "Electrical Safety" }
+    },
+    {
+      "id": "c2-u22-f046",
+      "term": "Dust cleanup",
+      "definition": "Removing the dirt that blocks a PC's vents, fans, and heat sinks and makes it run hot.",
+      "objectives": ["4.5", "4.5.b"],
+      "units": ["22.2.4"],
+      "reference": { "source": "certmaster", "section": "22.2.4", "title": "Environmental Impacts" }
+    },
+    {
+      "id": "c2-u22-f047",
+      "term": "Compressed air (dust cleanup)",
+      "definition": "Blows dirt out of spots that are hard to reach. Never use it on spilled toner in an office, because it spreads the powder.",
+      "objectives": ["4.5", "4.5.b"],
+      "units": ["22.2.4"],
+      "reference": { "source": "certmaster", "section": "22.2.4", "title": "Environmental Impacts" }
+    },
+    {
+      "id": "c2-u22-f048",
+      "term": "Vacuums (dust cleanup)",
+      "definition": "Suck dirt out of a PC. A household model makes too much static, and spilled toner needs one labeled toner-safe.",
+      "objectives": ["4.5", "4.5.b"],
+      "units": ["22.2.4"],
+      "reference": { "source": "certmaster", "section": "22.2.4", "title": "Environmental Impacts" }
+    },
+    {
+      "id": "c2-u22-f049",
+      "term": "Power surges",
+      "definition": "Brief jumps in voltage, from lightning or big machines, that can crash or damage a computer.",
+      "objectives": ["4.5", "4.5.c"],
+      "units": ["22.2.6"],
+      "reference": { "source": "certmaster", "section": "22.2.6", "title": "Building Power Issues and Mitigations" }
+    },
+    {
+      "id": "c2-u22-f050",
+      "term": "Brownouts (under-voltage events)",
+      "definition": "The building's electricity drops too low but does not go out, such as when a large motor starts. It can turn a computer off.",
+      "objectives": ["4.5", "4.5.c"],
+      "units": ["22.2.6"],
+      "reference": { "source": "certmaster", "section": "22.2.6", "title": "Building Power Issues and Mitigations" }
+    },
+    {
+      "id": "c2-u22-f051",
+      "term": "Blackouts (power failures)",
+      "definition": "The electricity goes out completely, so a computer turns off at once and open files can be corrupted.",
+      "objectives": ["4.5", "4.5.c"],
+      "units": ["22.2.6"],
+      "reference": { "source": "certmaster", "section": "22.2.6", "title": "Building Power Issues and Mitigations" }
+    },
+    {
+      "id": "c2-u22-f052",
+      "term": "Uninterruptible power supply (UPS)",
+      "definition": "A battery unit that keeps equipment on for a few minutes when the electricity goes out, so you can save files and shut down.",
+      "objectives": ["4.5", "4.5.c"],
+      "units": ["22.2.6"],
+      "reference": { "source": "certmaster", "section": "22.2.6", "title": "Building Power Issues and Mitigations" }
+    },
+    {
+      "id": "c2-u22-f053",
+      "term": "Surge suppressor",
+      "definition": "A low-cost adapter or power strip that soaks up a jump in voltage before it reaches your equipment. It has no battery.",
+      "objectives": ["4.5", "4.5.c"],
+      "units": ["22.2.6"],
+      "reference": { "source": "certmaster", "section": "22.2.6", "title": "Building Power Issues and Mitigations" }
+    },
+    {
+      "id": "c2-u22-f054",
+      "term": ".bat (batch file)",
+      "definition": "A text file of commands for CMD, the basic Windows command interpreter.",
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["22.3.5"],
+      "reference": { "source": "certmaster", "section": "22.3.5", "title": "Windows Scripts" }
+    },
+    {
+      "id": "c2-u22-f055",
+      "term": ".ps1 (PowerShell script)",
+      "definition": "A file of cmdlets, commands that can change most parts of Windows and Active Directory.",
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["22.3.5"],
+      "reference": { "source": "certmaster", "section": "22.3.5", "title": "Windows Scripts" }
+    },
+    {
+      "id": "c2-u22-f056",
+      "term": ".vbs (VBScript)",
+      "definition": "A file in an older Microsoft language. By default, its output shows in a pop-up box. Today, PowerShell is normally used instead.",
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["22.3.5"],
+      "reference": { "source": "certmaster", "section": "22.3.5", "title": "Windows Scripts" }
+    },
+    {
+      "id": "c2-u22-f057",
+      "term": ".sh (shell script)",
+      "definition": "A text file of commands for Bash or another command interpreter in Linux.",
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["22.3.1"],
+      "reference": { "source": "certmaster", "section": "22.3.1", "title": "Shell Scripts" }
+    },
+    {
+      "id": "c2-u22-f058",
+      "term": ".js (JavaScript)",
+      "definition": "A file in the language that makes web pages interactive. Browsers run it.",
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["22.3.6"],
+      "reference": { "source": "certmaster", "section": "22.3.6", "title": "JavaScript and Python" }
+    },
+    {
+      "id": "c2-u22-f059",
+      "term": ".py (Python script)",
+      "definition": "A file in a language for both automation and full apps. It runs on Windows, Linux, and macOS.",
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["22.3.6", "22.3.8"],
+      "reference": { "source": "certmaster", "section": "22.3.6", "title": "JavaScript and Python" }
+    },
+    {
+      "id": "c2-u22-f060",
+      "term": "Basic automation (scripting)",
+      "definition": "Having a script do a series of tasks that someone would otherwise do by hand.",
+      "objectives": ["4.8", "4.8.b"],
+      "units": ["22.3.8"],
+      "reference": { "source": "certmaster", "section": "22.3.8", "title": "Use Cases for Scripting" }
+    },
+    {
+      "id": "c2-u22-f061",
+      "term": "Restarting machines (scripting)",
+      "definition": "A job for a script: turning computers off and on again, which many installs and updates still need.",
+      "objectives": ["4.8", "4.8.b"],
+      "units": ["22.3.8"],
+      "reference": { "source": "certmaster", "section": "22.3.8", "title": "Use Cases for Scripting" }
+    },
+    {
+      "id": "c2-u22-f062",
+      "term": "Remapping network drives (scripting)",
+      "definition": "A job for a script: connecting a letter such as L: to a shared folder again, with net use or a PowerShell cmdlet.",
+      "objectives": ["4.8", "4.8.b"],
+      "units": ["22.3.8"],
+      "reference": { "source": "certmaster", "section": "22.3.8", "title": "Use Cases for Scripting" }
+    },
+    {
+      "id": "c2-u22-f063",
+      "term": "Installation of applications (scripting)",
+      "definition": "A job for a script: running a program's setup file in silent mode, so nobody has to click through it.",
+      "objectives": ["4.8", "4.8.b"],
+      "units": ["22.3.8"],
+      "reference": { "source": "certmaster", "section": "22.3.8", "title": "Use Cases for Scripting" }
+    },
+    {
+      "id": "c2-u22-f064",
+      "term": "Automated backups (scripting)",
+      "definition": "A job for a script: copying files at a set time, such as every night, with robocopy and Task Scheduler in Windows.",
+      "objectives": ["4.8", "4.8.b"],
+      "units": ["22.3.8"],
+      "reference": { "source": "certmaster", "section": "22.3.8", "title": "Use Cases for Scripting" }
+    },
+    {
+      "id": "c2-u22-f065",
+      "term": "Gathering of information/data (scripting)",
+      "definition": "A job for a script: collecting facts about a system, such as its network adapters or its logs, and saving them to a file.",
+      "objectives": ["4.8", "4.8.b"],
+      "units": ["22.3.8"],
+      "reference": { "source": "certmaster", "section": "22.3.8", "title": "Use Cases for Scripting" }
+    },
+    {
+      "id": "c2-u22-f066",
+      "term": "Initiating updates (scripting)",
+      "definition": "A job for a script: telling Windows or Linux to install its newest patches.",
+      "objectives": ["4.8", "4.8.b"],
+      "units": ["22.3.8"],
+      "reference": { "source": "certmaster", "section": "22.3.8", "title": "Use Cases for Scripting" }
+    },
+    {
+      "id": "c2-u22-f067",
+      "term": "Unintentionally introducing malware (scripting)",
+      "definition": "A risk of scripts: an attacker may have changed the code. Limit who can edit it. Then scan it, and run it with few privileges.",
+      "objectives": ["4.8", "4.8.c"],
+      "units": ["22.3.9"],
+      "reference": { "source": "certmaster", "section": "22.3.9", "title": "Scripting Best Practices and Considerations" }
+    },
+    {
+      "id": "c2-u22-f068",
+      "term": "Inadvertently changing system settings (scripting)",
+      "definition": "A risk of scripts: one may alter a firewall rule by mistake and lock out remote access. Test it on a spare PC first.",
+      "objectives": ["4.8", "4.8.c"],
+      "units": ["22.3.9"],
+      "reference": { "source": "certmaster", "section": "22.3.9", "title": "Scripting Best Practices and Considerations" }
+    },
+    {
+      "id": "c2-u22-f069",
+      "term": "Browser or system crashes due to mishandling of resources",
+      "definition": "A risk of scripts: an endless loop hangs, a log file fills the disk, or a bad call to another program makes it stop working.",
+      "objectives": ["4.8", "4.8.c"],
+      "units": ["22.3.9"],
+      "reference": { "source": "certmaster", "section": "22.3.9", "title": "Scripting Best Practices and Considerations" }
+    }
+  ]
+}

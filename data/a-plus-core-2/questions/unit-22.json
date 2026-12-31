@@ -1,0 +1,2405 @@
+{
+  "$schema": "../../../schemas/question-pack.schema.json",
+  "pack": { "id": "unit-22", "title": "Unit 22.0 Implementing Operational Procedures", "reviewed": false },
+  "questions": [
+    {
+      "id": "c2-u22-q001",
+      "stem": "A city's IT team wants to do sandbox testing of an update to its parking payment system. Where should the team try the update?",
+      "choices": [
+        { "id": "a", "text": "On a copy of the system that no driver can reach" },
+        { "id": "b", "text": "On the live system, right after a full backup" },
+        { "id": "c", "text": "On the machines of one garage that agrees to help" },
+        { "id": "d", "text": "On the live system, late on a Sunday night" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["22.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.1",
+        "title": "Change Requests",
+        "quote": "",
+        "find": "sandbox or non-production testing environment"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1637" }
+    },
+    {
+      "id": "c2-u22-q002",
+      "stem": "A technician finds a wrong setting on a warehouse's router, corrects it, has a coworker check the work, and hears from the warehouse staff that their scanners are fine again. Which step of formal change management did the technician skip?",
+      "choices": [
+        { "id": "a", "text": "The request for the change" },
+        { "id": "b", "text": "The implementation of the change" },
+        { "id": "c", "text": "The peer review of the change" },
+        { "id": "d", "text": "The end-user acceptance of the change" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.1",
+        "title": "Change Requests",
+        "quote": "",
+        "find": "generated when a fault needs to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 22.0 Q9" }
+    },
+    {
+      "id": "c2-u22-q003",
+      "stem": "A technician is filling in the purpose of the change on a request for a new file server at a print shop. Which of the following belongs in that part?",
+      "choices": [
+        { "id": "a", "text": "It will be set up by the night technician" },
+        { "id": "b", "text": "It will be twice as fast as the old one" },
+        { "id": "c", "text": "It will be installed on Sunday at 7 a.m." },
+        { "id": "d", "text": "It will be used by 14 PCs and two printers" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.1",
+        "title": "Change Requests",
+        "quote": "",
+        "find": "business case for making the change"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1643" }
+    },
+    {
+      "id": "c2-u22-q004",
+      "stem": "Before sending in a change request for new label printers, a technician makes four edits to it. Which of the edits makes the scope of the change larger?",
+      "choices": [
+        { "id": "a", "text": "Adding the name of the technician on duty" },
+        { "id": "b", "text": "Adding a start time of 9 p.m. on Friday" },
+        { "id": "c", "text": "Adding the reason that the old printers failed" },
+        { "id": "d", "text": "Adding the 12 printers of the night shift" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.1",
+        "title": "Change Requests",
+        "quote": "",
+        "find": "the number of devices, users, or"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1645" }
+    },
+    {
+      "id": "c2-u22-q005",
+      "stem": "Two managers cannot agree on whether last month's change to the email system was a success. Which part of the change request should have told them how to judge it?",
+      "choices": [
+        { "id": "a", "text": "The type of change" },
+        { "id": "b", "text": "The effects of the change" },
+        { "id": "c", "text": "The scope of the change" },
+        { "id": "d", "text": "The purpose of the change" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.1",
+        "title": "Change Requests",
+        "quote": "",
+        "find": "by which the success or failure"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1639" }
+    },
+    {
+      "id": "c2-u22-q006",
+      "stem": "A change request says that a pharmacy's new registers will take three hours to install. Which of the following will tell the manager whether the work falls within opening hours?",
+      "choices": [
+        { "id": "a", "text": "The risk analysis" },
+        { "id": "b", "text": "The implementation schedule" },
+        { "id": "c", "text": "The scope of the change" },
+        { "id": "d", "text": "The type of change" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.1",
+        "title": "Change Requests",
+        "quote": "",
+        "find": "When will this change be incorporated"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1650" }
+    },
+    {
+      "id": "c2-u22-q007",
+      "stem": "A technician will replace the server that holds a hotel's guest list. Based on the notes shown, which system should the change request name as indirectly affected?",
+      "exhibit": { "type": "text", "text": "GUEST LIST SERVER\n to be replaced\nDOOR LOCKS\n read the guest list\nCAMERAS\n save to own drive\nLOBBY MUSIC\n plays from a phone" },
+      "choices": [
+        { "id": "a", "text": "The door locks" },
+        { "id": "b", "text": "The cameras" },
+        { "id": "c", "text": "The guest list server" },
+        { "id": "d", "text": "The lobby music" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.1",
+        "title": "Change Requests",
+        "quote": "",
+        "find": "systems are directly or indirectly affected"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1651" }
+    },
+    {
+      "id": "c2-u22-q008",
+      "stem": "Every Friday night, a school's IT team restarts the same print server while nobody is using it, with steps that were set up once. Which type of change is this?",
+      "choices": [
+        { "id": "a", "text": "Standard" },
+        { "id": "b", "text": "Reactive" },
+        { "id": "c", "text": "Emergency" },
+        { "id": "d", "text": "Normal" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.1",
+        "title": "Change Requests",
+        "quote": "",
+        "find": "may require the change management"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 22.0 Harder Q36" }
+    },
+    {
+      "id": "c2-u22-q009",
+      "stem": "To skip the change board, a team marks the replacement of an office's only file server as a standard change. Which of the following BEST explains why this is a normal change instead?",
+      "choices": [
+        { "id": "a", "text": "It affects only one office" },
+        { "id": "b", "text": "It can be finished in a day" },
+        { "id": "c", "text": "It is planned for a weekend" },
+        { "id": "d", "text": "It is done only one time" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.1",
+        "title": "Change Requests",
+        "quote": "",
+        "find": "One-time change that triggers the full"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 22.0 Harder Q7" }
+    },
+    {
+      "id": "c2-u22-q010",
+      "stem": "A change board gets four requests on the same morning. Which of them is an emergency change?",
+      "choices": [
+        { "id": "a", "text": "Restarting the print server, as on every Friday" },
+        { "id": "b", "text": "Fixing the payment server, which has just gone down" },
+        { "id": "c", "text": "Adding a printer to the front office" },
+        { "id": "d", "text": "Moving all email to a new server next month" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.1",
+        "title": "Change Requests",
+        "quote": "",
+        "find": "but urgent change request requiring an"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 22.0 Harder Q35" }
+    },
+    {
+      "id": "c2-u22-q011",
+      "stem": "A tax office has a change freeze from April 1 to April 15, and on April 3 a technician has a tested update that is ready for the tax program. When should the update go in?",
+      "choices": [
+        { "id": "a", "text": "On April 3, after the office closes" },
+        { "id": "b", "text": "In the first maintenance window after April 3" },
+        { "id": "c", "text": "After April 15" },
+        { "id": "d", "text": "On April 3, as a standard change" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.1",
+        "title": "Change Requests",
+        "quote": "",
+        "find": "a change freeze, where the company"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 22.0 Harder Q10" }
+    },
+    {
+      "id": "c2-u22-q012",
+      "stem": "A clinic allows changes only in its maintenance window, every Sunday from 1:00 AM to 4:00 AM, and a change has to be finished before the window ends. Based on the exhibit, which change may the clinic make?",
+      "exhibit": { "type": "text", "text": "CHANGE START  HOURS\n1      SUN 3AM  2\n2      SUN 1AM  5\n3      SUN 1AM  2\n4      MON 1AM  2" },
+      "choices": [
+        { "id": "a", "text": "Change 1" },
+        { "id": "b", "text": "Change 2" },
+        { "id": "c", "text": "Change 3" },
+        { "id": "d", "text": "Change 4" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.1",
+        "title": "Change Requests",
+        "quote": "",
+        "find": "conducted during a normal maintenance window"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 22.0 Q9" }
+    },
+    {
+      "id": "c2-u22-q013",
+      "stem": "A manager turns down a request to replace a server that crashed twice this month and says, \"Every change is a risk.\" Which of the following is the BEST answer to the manager?",
+      "choices": [
+        { "id": "a", "text": "A rollback plan takes the place of a risk analysis" },
+        { "id": "b", "text": "Making no change is a risk as well" },
+        { "id": "c", "text": "Only a major change needs a risk analysis" },
+        { "id": "d", "text": "A change that the board approves has no risk" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.1",
+        "title": "Change Requests",
+        "quote": "",
+        "find": "might be incurred through not performing"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C84" }
+    },
+    {
+      "id": "c2-u22-q014",
+      "stem": "While making a change that was approved for one router, a technician finds a second router that needs the same new settings. Why should the technician leave the second router alone for now?",
+      "choices": [
+        { "id": "a", "text": "It is outside the scope of the change" },
+        { "id": "b", "text": "It can be changed only in an emergency" },
+        { "id": "c", "text": "Its settings can be changed only by its vendor" },
+        { "id": "d", "text": "It would make the work a standard change" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.1",
+        "title": "Change Requests",
+        "quote": "",
+        "find": "Scope of the change— This is"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer B55" }
+    },
+    {
+      "id": "c2-u22-q015",
+      "stem": "A risk analysis for moving a bank's servers to another room lists every service that the move might interrupt. Which of the following should the analysis also look for?",
+      "choices": [
+        { "id": "a", "text": "Injuries that the work could cause" },
+        { "id": "b", "text": "Mistakes that a coworker finds afterward" },
+        { "id": "c", "text": "Complaints that users send in afterward" },
+        { "id": "d", "text": "Savings that the move will bring" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.2",
+        "title": "Risk Analysis",
+        "quote": "",
+        "find": "Is there a risk of injury"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1657" }
+    },
+    {
+      "id": "c2-u22-q016",
+      "stem": "While planning a change, a team finds that the technician who works on a rack's power wiring could get an electric shock. Which of the following is a control for that risk?",
+      "choices": [
+        { "id": "a", "text": "A backup of every server in the rack" },
+        { "id": "b", "text": "An observer who is there during the work" },
+        { "id": "c", "text": "A colleague who reviews the finished work" },
+        { "id": "d", "text": "A customer who signs for the finished work" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.2",
+        "title": "Risk Analysis",
+        "quote": "",
+        "find": "having a safety observer present during"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1656" }
+    },
+    {
+      "id": "c2-u22-q017",
+      "stem": "A technician is preparing a major change that will move a hospital to a new phone system. Which of the following must wait until the change advisory board (CAB) has approved the change?",
+      "choices": [
+        { "id": "a", "text": "Counting the phones that need to be moved" },
+        { "id": "b", "text": "Choosing the night when the work will start" },
+        { "id": "c", "text": "Naming the technician who will do the work" },
+        { "id": "d", "text": "Switching the phones over to the new service" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.3",
+        "title": "Change Board Approvals",
+        "quote": "",
+        "find": "must go through an approval process"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1658" }
+    },
+    {
+      "id": "c2-u22-q018",
+      "stem": "A user asks for a minor change to one PC, and the company's change advisory board (CAB) will not meet until next month. Which of the following is the BEST way for a technician to go ahead?",
+      "choices": [
+        { "id": "a", "text": "Make the change now, and tell the board later" },
+        { "id": "b", "text": "Let the user who wants the change approve it" },
+        { "id": "c", "text": "Ask the department manager to approve it" },
+        { "id": "d", "text": "Hold the change until the board can approve it" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.3",
+        "title": "Change Board Approvals",
+        "quote": "",
+        "find": "might be granted by a supervisor"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1649" }
+    },
+    {
+      "id": "c2-u22-q019",
+      "stem": "A change advisory board (CAB) is meeting about a plan to put tablets in all of a company's delivery trucks. Which of the following questions is it the board's job to answer?",
+      "choices": [
+        { "id": "a", "text": "Is the gain worth the cost and the risk?" },
+        { "id": "b", "text": "Are the drivers happy with the finished work?" },
+        { "id": "c", "text": "Did the technician skip any of the steps?" },
+        { "id": "d", "text": "Which asset ID goes on each of the tablets?" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.3",
+        "title": "Change Board Approvals",
+        "quote": "",
+        "find": "technical merits and risks of the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1662" }
+    },
+    {
+      "id": "c2-u22-q020",
+      "stem": "After a change to a server fails, a team finds that it has a full copy of the old server on a drive but no instructions for putting the old setup back. Which of the following did the team forget to write?",
+      "choices": [
+        { "id": "a", "text": "A backup plan" },
+        { "id": "b", "text": "A risk analysis" },
+        { "id": "c", "text": "A change request" },
+        { "id": "d", "text": "A rollback plan" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["22.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.4",
+        "title": "Implementation and Acceptance",
+        "quote": "",
+        "find": "a rollback plan to reverse the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1633" }
+    },
+    {
+      "id": "c2-u22-q021",
+      "stem": "A school will move its bell program from version 4 to version 5, and a technician writes the rollback plan shown in case the change fails. Which step has to be corrected?",
+      "exhibit": { "type": "text", "text": "ROLLBACK PLAN\n1 Stop the program\n2 Remove version 5\n3 Install version 6\n4 Load the old times" },
+      "choices": [
+        { "id": "a", "text": "Step 1" },
+        { "id": "b", "text": "Step 2" },
+        { "id": "c", "text": "Step 3" },
+        { "id": "d", "text": "Step 4" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["22.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.4",
+        "title": "Implementation and Acceptance",
+        "quote": "",
+        "find": "restore the system to the original"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1635" }
+    },
+    {
+      "id": "c2-u22-q022",
+      "stem": "An update to a store's registers passed every check on Sunday, but on Monday the registers add the wrong tax for a reason that nobody can find. Which of the following is the BEST way to get them right again today?",
+      "choices": [
+        { "id": "a", "text": "Start a risk analysis of Sunday's update" },
+        { "id": "b", "text": "Bring back the old setup with the rollback plan" },
+        { "id": "c", "text": "Send in a change request for a newer update" },
+        { "id": "d", "text": "Ask the cashiers for their end-user acceptance" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.2", "4.2.a"],
+      "units": ["22.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.4",
+        "title": "Implementation and Acceptance",
+        "quote": "",
+        "find": "plan to reverse the change"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A22" }
+    },
+    {
+      "id": "c2-u22-q023",
+      "stem": "A technician has installed a new program on a flower shop's PC. Who should sign the last line of the form shown?",
+      "exhibit": { "type": "text", "text": "CHANGE 118\nApproval:\n __________________\nPeer review:\n __________________\nEnd-user acceptance:\n __________________" },
+      "choices": [
+        { "id": "a", "text": "The florist who works with the program" },
+        { "id": "b", "text": "The coworker who checked the program's settings" },
+        { "id": "c", "text": "The change board member who approved the work" },
+        { "id": "d", "text": "The technician who installed the program" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.4",
+        "title": "Implementation and Acceptance",
+        "quote": "",
+        "find": "a signature from the customer or"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1665" }
+    },
+    {
+      "id": "c2-u22-q024",
+      "stem": "A technician typed new settings into 12 routers by hand at night, and one typing mistake left an office offline in the morning. Which of the following would MOST likely have caught the mistake in time?",
+      "choices": [
+        { "id": "a", "text": "A risk analysis" },
+        { "id": "b", "text": "An inventory list" },
+        { "id": "c", "text": "A change freeze" },
+        { "id": "d", "text": "A peer review" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.4",
+        "title": "Implementation and Acceptance",
+        "quote": "",
+        "find": "process allows mistakes to be caught"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 22.0 Harder Q24" }
+    },
+    {
+      "id": "c2-u22-q025",
+      "stem": "A trainee writes the change plan shown. Which of the following should be done with step 3?",
+      "exhibit": { "type": "text", "text": "CHANGE PLAN\n1 Request\n2 Approval\n3 End-user acceptance\n4 Implementation\n5 Peer review" },
+      "choices": [
+        { "id": "a", "text": "Take it out of the plan" },
+        { "id": "b", "text": "Do it together with step 2" },
+        { "id": "c", "text": "Move it to the end of the plan" },
+        { "id": "d", "text": "Move it to the start of the plan" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.2", "4.2.b"],
+      "units": ["22.1.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.4",
+        "title": "Implementation and Acceptance",
+        "quote": "",
+        "find": "receive end-user acceptance that the change"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 22.0 Harder Q26" }
+    },
+    {
+      "id": "c2-u22-q026",
+      "stem": "A company decides to begin asset management. Which of the following problems is this MOST likely to solve?",
+      "choices": [
+        { "id": "a", "text": "Each new laptop is set up in a different way" },
+        { "id": "b", "text": "No one can say how many projectors there are" },
+        { "id": "c", "text": "Two technicians often start work on one ticket" },
+        { "id": "d", "text": "An update that no one approved stopped the phones" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["22.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.5",
+        "title": "Asset Management",
+        "quote": "",
+        "find": "Accurate tracking of what physical"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 22.0 Q2" }
+    },
+    {
+      "id": "c2-u22-q027",
+      "stem": "A manager wants to know which of 400 PCs have a certain drawing program and when each of them is due to be replaced. Which of the following holds both kinds of information?",
+      "choices": [
+        { "id": "a", "text": "The asset tags on the company's PCs" },
+        { "id": "b", "text": "The invoices for the company's PCs" },
+        { "id": "c", "text": "The configuration management database (CMDB)" },
+        { "id": "d", "text": "The knowledge base at the help desk" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["22.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.5",
+        "title": "Asset Management",
+        "quote": "",
+        "find": "software and license information in addition"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1597" }
+    },
+    {
+      "id": "c2-u22-q028",
+      "stem": "The record shown lists important years for one of a company's printers. Which years mark the start and the end of its procurement life cycle?",
+      "exhibit": { "type": "text", "text": "PRINTER PR-31\n2019 model first sold\n2021 bought, delivered\n2022 first repair\n2024 warranty ends\n2026 recycled" },
+      "choices": [
+        { "id": "a", "text": "2019 and 2024" },
+        { "id": "b", "text": "2019 and 2026" },
+        { "id": "c", "text": "2021 and 2024" },
+        { "id": "d", "text": "2021 and 2026" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["22.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.5",
+        "title": "Asset Management",
+        "quote": "",
+        "find": "from purchase completion and delivery of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1604" }
+    },
+    {
+      "id": "c2-u22-q029",
+      "stem": "A technician replaces the cracked bottom cover of a laptop, and the laptop's asset tag is still on the old cover. Which of the following should the technician do?",
+      "choices": [
+        { "id": "a", "text": "Write the user's name on the new cover" },
+        { "id": "b", "text": "Leave the new cover without a tag" },
+        { "id": "c", "text": "Put a tag with the same asset ID on the new cover" },
+        { "id": "d", "text": "Put a tag with a new asset ID on the new cover" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["22.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.5",
+        "title": "Asset Management",
+        "quote": "",
+        "find": "attached to the system as an"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A70" }
+    },
+    {
+      "id": "c2-u22-q030",
+      "stem": "A company sold 15 old printers in June, but in December it is still paying a repair company to look after all 15. Which step was MOST likely skipped in June?",
+      "choices": [
+        { "id": "a", "text": "Printing new asset tags" },
+        { "id": "b", "text": "Renewing the warranties" },
+        { "id": "c", "text": "Getting end-user acceptance" },
+        { "id": "d", "text": "Updating the inventory list" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["22.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.5",
+        "title": "Asset Management",
+        "quote": "",
+        "find": "eventual disposal of the"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 22.0 Harder Q47" }
+    },
+    {
+      "id": "c2-u22-q031",
+      "stem": "All four PCs in the exhibit break down in June 2026. Which PC's repair will the company have to pay for on its own?",
+      "exhibit": { "type": "text", "text": "PC BOUGHT    WARRANTY\n1  Mar 2026  1 year\n2  Jan 2024  3 years\n3  Nov 2025  2 years\n4  Feb 2023  3 years" },
+      "choices": [
+        { "id": "a", "text": "PC 1" },
+        { "id": "b", "text": "PC 2" },
+        { "id": "c", "text": "PC 3" },
+        { "id": "d", "text": "PC 4" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["22.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.5",
+        "title": "Asset Management",
+        "quote": "",
+        "find": "used to verify warranty coverage on"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 22.0 Harder Q33" }
+    },
+    {
+      "id": "c2-u22-q032",
+      "stem": "A scan finds a dangerous virus on one laptop, and a technician opens the laptop's asset record. Which detail in the record helps the technician warn the right person right away?",
+      "choices": [
+        { "id": "a", "text": "The asset ID" },
+        { "id": "b", "text": "The assigned user" },
+        { "id": "c", "text": "The manufacturer" },
+        { "id": "d", "text": "The system name" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["22.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.5",
+        "title": "Asset Management",
+        "quote": "",
+        "find": "beneficial to list the assigned user"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 22.0 Harder Q45" }
+    },
+    {
+      "id": "c2-u22-q033",
+      "stem": "A flood ruins 12 laptops, and a manager opens the inventory list to fill in the insurance claim. Which of the following details will the manager need MOST?",
+      "choices": [
+        { "id": "a", "text": "The system name of each laptop" },
+        { "id": "b", "text": "The asset ID of each laptop" },
+        { "id": "c", "text": "The specifications of each laptop" },
+        { "id": "d", "text": "The cost of each laptop" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.1", "4.1.b"],
+      "units": ["22.1.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.1.5",
+        "title": "Asset Management",
+        "quote": "",
+        "find": "information is helpful for business insurance"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 22.0 Harder Q30" }
+    },
+    {
+      "id": "c2-u22-q034",
+      "stem": "An inspector writes down four problems at a print shop. Which of them is a failure of the employer rather than of an employee?",
+      "choices": [
+        { "id": "a", "text": "A cracked outlet was seen but never reported" },
+        { "id": "b", "text": "A fire extinguisher was used as a doorstop" },
+        { "id": "c", "text": "A drill was used against its instructions" },
+        { "id": "d", "text": "A reported hazard was left unrepaired" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.4", "4.4.g"],
+      "units": ["22.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.1",
+        "title": "Compliance with Regulations",
+        "quote": "",
+        "find": "employers are responsible for providing a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1720" }
+    },
+    {
+      "id": "c2-u22-q035",
+      "stem": "A company wants more outlets for the 30 PCs in its new office. Which of the following tells it how the wiring must be done to be safe?",
+      "choices": [
+        { "id": "a", "text": "Environmental regulations" },
+        { "id": "b", "text": "A material safety data sheet (MSDS)" },
+        { "id": "c", "text": "Building codes" },
+        { "id": "d", "text": "The ratings of its surge suppressors" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.4", "4.4.g"],
+      "units": ["22.2.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.1",
+        "title": "Compliance with Regulations",
+        "quote": "",
+        "find": "Ensuring that fire prevention and electrical"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 22.0 Q102" }
+    },
+    {
+      "id": "c2-u22-q036",
+      "stem": "The fuse in an old projector blows again and again, so its owner puts in one with a far higher rating. Which of the following should worry the owner MOST now?",
+      "choices": [
+        { "id": "a", "text": "The new fuse could blow even more easily" },
+        { "id": "b", "text": "The lights could dim each time the projector starts" },
+        { "id": "c", "text": "The projector could lose its connection to ground" },
+        { "id": "d", "text": "Too much current could pass through the projector" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.4", "4.4.c"],
+      "units": ["22.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.2",
+        "title": "Electrical Safety",
+        "quote": "",
+        "find": "allow too much current to pass"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 2050" }
+    },
+    {
+      "id": "c2-u22-q037",
+      "stem": "A worn wire puts current on the metal frame of a post office's copier, but people who lean on the copier feel nothing. Which of the following MOST likely protects them?",
+      "choices": [
+        { "id": "a", "text": "The surge suppressor on its outlet" },
+        { "id": "b", "text": "The capacitors in its power supply" },
+        { "id": "c", "text": "The battery backup behind it" },
+        { "id": "d", "text": "The ground in its power plug" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.4", "4.4.c"],
+      "units": ["22.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.2",
+        "title": "Electrical Safety",
+        "quote": "",
+        "find": "the ground provides a path of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1715" }
+    },
+    {
+      "id": "c2-u22-q038",
+      "stem": "Every outlet in a new network room is grounded, and the new devices will be plugged in tomorrow. Which of the following still needs a ground connection of its own?",
+      "choices": [
+        { "id": "a", "text": "The laser printer" },
+        { "id": "b", "text": "The desktop PC" },
+        { "id": "c", "text": "The server rack" },
+        { "id": "d", "text": "The photocopier" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.4", "4.4.c"],
+      "units": ["22.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.2",
+        "title": "Electrical Safety",
+        "quote": "",
+        "find": "network equipment must also be grounded"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1714" }
+    },
+    {
+      "id": "c2-u22-q039",
+      "stem": "The ground prong has snapped off the plug of a hotel's front desk PC, but the PC still starts. Which of the following should a technician do?",
+      "choices": [
+        { "id": "a", "text": "Swap in a cord with three prongs" },
+        { "id": "b", "text": "Swap in a cord with two prongs" },
+        { "id": "c", "text": "Plug the old cord into a surge suppressor" },
+        { "id": "d", "text": "Leave the old cord in place" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.4", "4.4.c"],
+      "units": ["22.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.2",
+        "title": "Electrical Safety",
+        "quote": "",
+        "find": "Do not disconnect the ground wire"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1719" }
+    },
+    {
+      "id": "c2-u22-q040",
+      "stem": "A PC has been unplugged for an hour, and a trainee wants to find a burned part inside its power supply. Which of the following should a supervisor say?",
+      "choices": [
+        { "id": "a", "text": "\"Leave it closed, because it may still hold a charge.\"" },
+        { "id": "b", "text": "\"Open it, because its fan has stopped turning.\"" },
+        { "id": "c", "text": "\"Open it, because an hour without power is enough.\"" },
+        { "id": "d", "text": "\"Leave it closed, because static could erase its settings.\"" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.4", "4.4.c"],
+      "units": ["22.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.2",
+        "title": "Electrical Safety",
+        "quote": "",
+        "find": "can persist for hours after the"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 22.0 Harder Q53" }
+    },
+    {
+      "id": "c2-u22-q041",
+      "stem": "A team had to take the ground wire off a server rack so that the rack could be moved. Which of the following should be done before the servers are used again?",
+      "choices": [
+        { "id": "a", "text": "Tape down the loose end of the wire" },
+        { "id": "b", "text": "Put an electrostatic discharge (ESD) mat under the rack" },
+        { "id": "c", "text": "Plug the servers into a surge suppressor" },
+        { "id": "d", "text": "Have an electrician reconnect the wire" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.4", "4.4.c"],
+      "units": ["22.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.2",
+        "title": "Electrical Safety",
+        "quote": "",
+        "find": "is replaced by a professional electrician"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A6" }
+    },
+    {
+      "id": "c2-u22-q042",
+      "stem": "A technician has four jobs to do on a user's desktop PC. Before which of them must the PC's power be disconnected?",
+      "choices": [
+        { "id": "a", "text": "Updating its network driver" },
+        { "id": "b", "text": "Replacing its network card" },
+        { "id": "c", "text": "Replacing its USB keyboard" },
+        { "id": "d", "text": "Changing its power plan" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.4", "4.4.h"],
+      "units": ["22.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.2",
+        "title": "Electrical Safety",
+        "quote": "",
+        "find": "the power must be disconnected"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1729" }
+    },
+    {
+      "id": "c2-u22-q043",
+      "stem": "A technician has unplugged a laptop and taken out its battery. Which of the following should the technician do NEXT to drain the charge that is left in its circuits?",
+      "choices": [
+        { "id": "a", "text": "Touch bare metal on its case" },
+        { "id": "b", "text": "Connect it to a surge suppressor" },
+        { "id": "c", "text": "Set it on an ESD mat" },
+        { "id": "d", "text": "Hold down its power button" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.4", "4.4.h"],
+      "units": ["22.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.2",
+        "title": "Electrical Safety",
+        "quote": "",
+        "find": "circuits are drained of any residual"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1711" }
+    },
+    {
+      "id": "c2-u22-q044",
+      "stem": "A technician lifts a stack of paper off a power cord behind a photo lab's desk and finds that the cord is hot. Which of the following is the MOST likely cause of the heat?",
+      "choices": [
+        { "id": "a", "text": "The cord carries more current than its rating" },
+        { "id": "b", "text": "The cord is plugged into an ungrounded outlet" },
+        { "id": "c", "text": "The air around the cord is too dry" },
+        { "id": "d", "text": "The voltage in the building has dropped" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.4", "4.4.h"],
+      "units": ["22.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.2",
+        "title": "Electrical Safety",
+        "quote": "",
+        "find": "the cable will heat up"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1734" }
+    },
+    {
+      "id": "c2-u22-q045",
+      "stem": "A small fire in a server rack is put out with a dry powder extinguisher. The next day, other servers in the rack start to fail, so which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "The fire left a static charge in the rack" },
+        { "id": "b", "text": "The powder damaged their parts" },
+        { "id": "c", "text": "The extinguisher drained the rack's UPS" },
+        { "id": "d", "text": "The powder raised the humidity in the rack" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.4", "4.4.h"],
+      "units": ["22.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.2",
+        "title": "Electrical Safety",
+        "quote": "",
+        "find": "though these can damage electronic"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1733" }
+    },
+    {
+      "id": "c2-u22-q046",
+      "stem": "A power strip under a desk with two new PCs is on fire, and it is still plugged in. Which of the following types of extinguisher is the BEST choice?",
+      "choices": [
+        { "id": "a", "text": "Water" },
+        { "id": "b", "text": "Foam" },
+        { "id": "c", "text": "Carbon dioxide (CO2)" },
+        { "id": "d", "text": "Dry powder" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.4", "4.4.h"],
+      "units": ["22.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.2",
+        "title": "Electrical Safety",
+        "quote": "",
+        "find": "best type to use is a"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A12" }
+    },
+    {
+      "id": "c2-u22-q047",
+      "stem": "A small office has four places for its only server. Which one is BEST?",
+      "choices": [
+        { "id": "a", "text": "A locked closet with an air vent" },
+        { "id": "b", "text": "A shelf beside the sunny front window" },
+        { "id": "c", "text": "A sealed cabinet in the back office" },
+        { "id": "d", "text": "A counter in the public waiting room" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.5", "4.5.b"],
+      "units": ["22.2.2"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.2",
+        "title": "Electrical Safety",
+        "quote": "",
+        "find": "location should have ample"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 22.0 Harder Q81" }
+    },
+    {
+      "id": "c2-u22-q048",
+      "stem": "A technician checks five cables in a new call center, where none of them can take another route. Based on the exhibit, which of the cables still have to be made safe?",
+      "exhibit": { "type": "text", "text": "1 Tied along a wall\n2 Loose, by a user's\n  feet\n3 Across a hall, under\n  a cord protector\n4 Above the ceiling\n5 Across a hall, with\n  no cover" },
+      "choices": [
+        { "id": "a", "text": "Cable 1" },
+        { "id": "b", "text": "Cable 2" },
+        { "id": "c", "text": "Cable 3" },
+        { "id": "d", "text": "Cable 4" },
+        { "id": "e", "text": "Cable 5" }
+      ],
+      "answer": ["b", "e"],
+      "objectives": ["4.4", "4.4.e"],
+      "units": ["22.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.3",
+        "title": "Other Safety Hazard Mitigations",
+        "quote": "",
+        "find": "use a cord protector to cover"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1722" }
+    },
+    {
+      "id": "c2-u22-q049",
+      "stem": "A store moves a register to the middle of its sales floor, and a network cable has to reach it. Which of the following is the BEST path for the cable?",
+      "choices": [
+        { "id": "a", "text": "Down a pole from the ceiling" },
+        { "id": "b", "text": "Across the floor, under a rug" },
+        { "id": "c", "text": "Across the floor, with a warning sign beside it" },
+        { "id": "d", "text": "Across the floor, under a cord protector" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.4", "4.4.e"],
+      "units": ["22.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.3",
+        "title": "Other Safety Hazard Mitigations",
+        "quote": "",
+        "find": "Do not run cabling across walkways"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 22.0 Harder Q59" }
+    },
+    {
+      "id": "c2-u22-q050",
+      "stem": "The exhibit shows how a worker moves a heavy box of paper from the floor to a low shelf. Which of the steps is MOST likely to hurt the worker's back?",
+      "exhibit": { "type": "text", "text": "1 Bend both knees\n2 Take a firm grip\n3 Push up with the\n  legs, back straight\n4 Bend at the waist to\n  set the box down" },
+      "choices": [
+        { "id": "a", "text": "Step 1" },
+        { "id": "b", "text": "Step 2" },
+        { "id": "c", "text": "Step 3" },
+        { "id": "d", "text": "Step 4" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.4", "4.4.h"],
+      "units": ["22.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.3",
+        "title": "Other Safety Hazard Mitigations",
+        "quote": "",
+        "find": "keep your chin up and bend"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1731" }
+    },
+    {
+      "id": "c2-u22-q051",
+      "stem": "A technician who is alone has to take a server chassis from a workbench to the server room, but the safety handbook calls it a load for two people. Which of the following is the BEST way to do this?",
+      "choices": [
+        { "id": "a", "text": "Carrying it a few steps at a time, with rests" },
+        { "id": "b", "text": "Carrying it with a straight back and bent knees" },
+        { "id": "c", "text": "Rolling it on a cart with straps around it" },
+        { "id": "d", "text": "Rolling it on a cart with loose parts on top" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.4", "4.4.h"],
+      "units": ["22.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.3",
+        "title": "Other Safety Hazard Mitigations",
+        "quote": "",
+        "find": "the equipment is tightly secured during"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 2049" }
+    },
+    {
+      "id": "c2-u22-q052",
+      "stem": "The exhibit lists four cleanup jobs and what the technician on each job is wearing. On which job is a technician MOST likely to get burned?",
+      "exhibit": { "type": "text", "text": "1 Toner spill: mask,\n  gloves, goggles\n2 Leaking battery:\n  mask, wrist strap\n3 Dust in a PC: mask,\n  goggles\n4 Leaking battery:\n  gloves, goggles" },
+      "choices": [
+        { "id": "a", "text": "Job 1" },
+        { "id": "b", "text": "Job 2" },
+        { "id": "c", "text": "Job 3" },
+        { "id": "d", "text": "Job 4" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.4", "4.4.h"],
+      "units": ["22.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.3",
+        "title": "Other Safety Hazard Mitigations",
+        "quote": "",
+        "find": "any risk of burns from corrosive"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1736" }
+    },
+    {
+      "id": "c2-u22-q053",
+      "stem": "A repair shop is out of air filter masks until Friday. Which of the following jobs should wait until then?",
+      "choices": [
+        { "id": "a", "text": "Adding memory to a laptop" },
+        { "id": "b", "text": "Blowing dust out of PCs with compressed air" },
+        { "id": "c", "text": "Checking outlets with a voltage tester" },
+        { "id": "d", "text": "Cleaning loose toner out of a printer" },
+        { "id": "e", "text": "Moving a server on a cart" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["4.4", "4.4.h"],
+      "units": ["22.2.3"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.3",
+        "title": "Other Safety Hazard Mitigations",
+        "quote": "",
+        "find": "compressed air canister, working around toner"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1737" }
+    },
+    {
+      "id": "c2-u22-q054",
+      "stem": "A technician wearing a mask and goggles blows the dust out of a PC with compressed air, right at a nurse's desk in a busy clinic. Which of the following should the technician have done differently?",
+      "choices": [
+        { "id": "a", "text": "Taken the PC to a controlled work area" },
+        { "id": "b", "text": "Cleaned the PC with a household vacuum" },
+        { "id": "c", "text": "Wiped the PC's parts with a toner cloth" },
+        { "id": "d", "text": "Kept the PC turned on during the cleaning" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.5", "4.5.b"],
+      "units": ["22.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.4",
+        "title": "Environmental Impacts",
+        "quote": "",
+        "find": "within a controlled work area"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1757" }
+    },
+    {
+      "id": "c2-u22-q055",
+      "stem": "Toner has spilled on the floor of a copy room, and a coworker brings a PC vacuum that has no toner-safe label. Which of the following is the BEST reason to clean up with something else?",
+      "choices": [
+        { "id": "a", "text": "Toner could burn through the vacuum's bag like battery acid" },
+        { "id": "b", "text": "Toner could pass through the vacuum's filter into the air" },
+        { "id": "c", "text": "Toner has to be loosened with compressed air first" },
+        { "id": "d", "text": "Toner is a wet ink that would ruin the vacuum's motor" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.5", "4.5.b"],
+      "units": ["22.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.4",
+        "title": "Environmental Impacts",
+        "quote": "",
+        "find": "enough to contain toner particles"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1746" }
+    },
+    {
+      "id": "c2-u22-q056",
+      "stem": "A technician who has to clean the inside of 30 dusty PCs finds a household vacuum in the school's closet. Why should the technician leave it there?",
+      "choices": [
+        { "id": "a", "text": "It could leave water on the parts" },
+        { "id": "b", "text": "It could build up static electricity" },
+        { "id": "c", "text": "It could blow toner into the air" },
+        { "id": "d", "text": "It could blow the PCs' fuses" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.5", "4.5.b"],
+      "units": ["22.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.4",
+        "title": "Environmental Impacts",
+        "quote": "",
+        "find": "produce high levels of static electricity"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1716" }
+    },
+    {
+      "id": "c2-u22-q057",
+      "stem": "A PC in a cool museum office keeps overheating, although its fans and heat sink are free of dust. Which of the following should a technician look at NEXT?",
+      "choices": [
+        { "id": "a", "text": "How humid the office is" },
+        { "id": "b", "text": "How old its surge suppressor is" },
+        { "id": "c", "text": "How well its outlet is grounded" },
+        { "id": "d", "text": "How much space is around its case" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.5", "4.5.b"],
+      "units": ["22.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.4",
+        "title": "Environmental Impacts",
+        "quote": "",
+        "find": "air to flow around the case"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1753" }
+    },
+    {
+      "id": "c2-u22-q058",
+      "stem": "Since Friday, the humidity in a server room has climbed from 50 percent to 85 percent. Which of the following is MOST likely to harm the servers now?",
+      "choices": [
+        { "id": "a", "text": "Condensation" },
+        { "id": "b", "text": "Dust buildup" },
+        { "id": "c", "text": "Static discharge" },
+        { "id": "d", "text": "Voltage dips" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.5", "4.5.b"],
+      "units": ["22.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.4",
+        "title": "Environmental Impacts",
+        "quote": "",
+        "find": "can cause condensation to form"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 22.0 Q15" }
+    },
+    {
+      "id": "c2-u22-q059",
+      "stem": "Based on the exhibit of the humidity in a school's repair lab, on which day was a static discharge MOST likely?",
+      "exhibit": { "type": "text", "text": "DAY  HUMIDITY\nMon  50%\nTue  15%\nWed  85%\nThu  45%" },
+      "choices": [
+        { "id": "a", "text": "Monday" },
+        { "id": "b", "text": "Tuesday" },
+        { "id": "c", "text": "Wednesday" },
+        { "id": "d", "text": "Thursday" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.5", "4.5.b"],
+      "units": ["22.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.4",
+        "title": "Environmental Impacts",
+        "quote": "",
+        "find": "low humidity allows static charges to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1717" }
+    },
+    {
+      "id": "c2-u22-q060",
+      "stem": "New switches reach a school in an unheated truck on a freezing morning, and the principal wants them running within the hour. Which of the following should a technician tell the principal?",
+      "choices": [
+        { "id": "a", "text": "\"They need an hour on an ESD mat.\"" },
+        { "id": "b", "text": "\"They need to run for an hour to warm up.\"" },
+        { "id": "c", "text": "\"They need a few hours in their closed boxes.\"" },
+        { "id": "d", "text": "\"They need to be wiped dry before they start.\"" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.5", "4.5.b"],
+      "units": ["22.2.4"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.4",
+        "title": "Environmental Impacts",
+        "quote": "",
+        "find": "to leave it in its packaging"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1752" }
+    },
+    {
+      "id": "c2-u22-q061",
+      "stem": "A community college buys gear for a new repair bench. Which of the following are there to protect a PC's parts rather than the technician?",
+      "choices": [
+        { "id": "a", "text": "A pair of gloves with insulation" },
+        { "id": "b", "text": "A wrist strap with a clip on its cord" },
+        { "id": "c", "text": "A mask with an air filter" },
+        { "id": "d", "text": "A bench mat with a snap on one edge" },
+        { "id": "e", "text": "A pair of goggles with clear lenses" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["4.4", "4.4.a"],
+      "units": ["22.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.5",
+        "title": "Electrostatic Discharge Mitigation",
+        "quote": "",
+        "find": "protect electronic components against ESD"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1713" }
+    },
+    {
+      "id": "c2-u22-q062",
+      "stem": "A technician's electrostatic discharge (ESD) strap fits snugly over a shirt cuff, and its clip is on the painted side of a PC's case. Which of the following changes should the technician make?",
+      "choices": [
+        { "id": "a", "text": "Loosen the band a little" },
+        { "id": "b", "text": "Put the band directly on the skin" },
+        { "id": "c", "text": "Clip the strap to unpainted metal" },
+        { "id": "d", "text": "Clip the strap to the plastic front" },
+        { "id": "e", "text": "Slide a cloth under the band" }
+      ],
+      "answer": ["b", "c"],
+      "objectives": ["4.4", "4.4.a"],
+      "units": ["22.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.5",
+        "title": "Electrostatic Discharge Mitigation",
+        "quote": "",
+        "find": "Do not wear it over clothing"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1709" }
+    },
+    {
+      "id": "c2-u22-q063",
+      "stem": "A technician takes two memory modules out of a server: one goes back in after a short test, and the other goes on a shelf as a spare. Which of the following will BEST protect both from electrostatic discharge (ESD)?",
+      "choices": [
+        { "id": "a", "text": "An ESD mat for the first, an antistatic bag for the spare" },
+        { "id": "b", "text": "An antistatic bag for the first, an ESD mat for the spare" },
+        { "id": "c", "text": "An ESD mat for the first, bubble wrap for the spare" },
+        { "id": "d", "text": "Bubble wrap for the first, an ESD mat for the spare" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.4", "4.4.b"],
+      "units": ["22.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.5",
+        "title": "Electrostatic Discharge Mitigation",
+        "quote": "",
+        "find": "a place to organize sensitive components"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1712" }
+    },
+    {
+      "id": "c2-u22-q064",
+      "stem": "On a dry day, a technician picks up a new memory module by its chips and installs it, and the module passes every test. Which of the following could still happen?",
+      "choices": [
+        { "id": "a", "text": "The module could give the PC's user a shock" },
+        { "id": "b", "text": "The module could draw static into the PC's case" },
+        { "id": "c", "text": "The module could start to fail months from now" },
+        { "id": "d", "text": "The module could wear out the PC's power supply" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.4", "4.4.d"],
+      "units": ["22.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.5",
+        "title": "Electrostatic Discharge Mitigation",
+        "quote": "",
+        "find": "can be hidden for many months"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1706" }
+    },
+    {
+      "id": "c2-u22-q065",
+      "stem": "Four technicians without wrist straps are each about to pick up a loose processor. Which of the technicians in the exhibit is MOST likely to damage it with a static discharge?",
+      "exhibit": { "type": "text", "text": "TECH FLOOR  SHIRT\n1    carpet polyester\n2    tile   cotton\n3    carpet cotton\n4    tile   polyester" },
+      "choices": [
+        { "id": "a", "text": "Technician 1" },
+        { "id": "b", "text": "Technician 2" },
+        { "id": "c", "text": "Technician 3" },
+        { "id": "d", "text": "Technician 4" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.4", "4.4.d"],
+      "units": ["22.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.5",
+        "title": "Electrostatic Discharge Mitigation",
+        "quote": "",
+        "find": "especially when walking over carpet"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 22.0 Q11" }
+    },
+    {
+      "id": "c2-u22-q066",
+      "stem": "At a customer's house, a technician finds that the wrist strap for the job is still at the shop. Which of the following would lower the risk of static damage to the new graphics card?",
+      "choices": [
+        { "id": "a", "text": "Touching the painted side of the PC's case" },
+        { "id": "b", "text": "Touching the bare metal of the PC's case" },
+        { "id": "c", "text": "Leaving the card in its bag until it is needed" },
+        { "id": "d", "text": "Kneeling on the carpet during the work" },
+        { "id": "e", "text": "Drying out the air with a heater" }
+      ],
+      "answer": ["b", "c"],
+      "objectives": ["4.4", "4.4.d"],
+      "units": ["22.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.5",
+        "title": "Electrostatic Discharge Mitigation",
+        "quote": "",
+        "find": "Touch an unpainted part of a"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1723" }
+    },
+    {
+      "id": "c2-u22-q067",
+      "stem": "In one box, a supplier packs a processor in a sealed antistatic bag and four metal brackets in light pink packaging. Which of the following BEST explains the pink packaging?",
+      "choices": [
+        { "id": "a", "text": "It protects the brackets from static damage" },
+        { "id": "b", "text": "It lowers the static around the processor" },
+        { "id": "c", "text": "It protects the brackets from damp air" },
+        { "id": "d", "text": "It warns that the processor is fragile" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.4", "4.4.d"],
+      "units": ["22.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.5",
+        "title": "Electrostatic Discharge Mitigation",
+        "quote": "",
+        "find": "reduces the buildup of static in"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1725" }
+    },
+    {
+      "id": "c2-u22-q068",
+      "stem": "A technician without an electrostatic discharge (ESD) strap touches bare metal on a PC's case and then installs one memory module. Which of the following is the reason to touch the metal again before the next module?",
+      "choices": [
+        { "id": "a", "text": "The case can lose its charge" },
+        { "id": "b", "text": "The first module can send static to the second" },
+        { "id": "c", "text": "A new charge can build up on the body" },
+        { "id": "d", "text": "The antistatic bag can charge the next module" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.4", "4.4.d"],
+      "units": ["22.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.5",
+        "title": "Electrostatic Discharge Mitigation",
+        "quote": "",
+        "find": "and a static charge could"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C25" }
+    },
+    {
+      "id": "c2-u22-q069",
+      "stem": "A technician takes a graphics card out of its antistatic bag. Which of the following is the safest way to hold the card?",
+      "choices": [
+        { "id": "a", "text": "By its cooling fan" },
+        { "id": "b", "text": "By its chips" },
+        { "id": "c", "text": "By its metal contacts" },
+        { "id": "d", "text": "By its edges" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.4", "4.4.d"],
+      "units": ["22.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.5",
+        "title": "Electrostatic Discharge Mitigation",
+        "quote": "",
+        "find": "holding the edges of the plastic"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 22.0 Harder Q73" }
+    },
+    {
+      "id": "c2-u22-q070",
+      "stem": "A technician clears a school's workbench for the summer and puts five things into storage. Which of them should go into antistatic bags?",
+      "choices": [
+        { "id": "a", "text": "A power cord" },
+        { "id": "b", "text": "A sound card" },
+        { "id": "c", "text": "A set of case screws" },
+        { "id": "d", "text": "A solid-state drive" },
+        { "id": "e", "text": "A metal side panel" }
+      ],
+      "answer": ["b", "d"],
+      "objectives": ["4.4", "4.4.f"],
+      "units": ["22.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.5",
+        "title": "Electrostatic Discharge Mitigation",
+        "quote": "",
+        "find": "are shipped and stored in antistatic"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1718" }
+    },
+    {
+      "id": "c2-u22-q071",
+      "stem": "Four spare graphics cards lie in a closet, each packed in its own way. Which of the following gives a card the BEST protection from static electricity?",
+      "choices": [
+        { "id": "a", "text": "A shiny gray bag that is left open" },
+        { "id": "b", "text": "A light pink bag that is taped shut" },
+        { "id": "c", "text": "A shiny gray bag that is taped shut" },
+        { "id": "d", "text": "A light pink bag that is left open" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.4", "4.4.f"],
+      "units": ["22.2.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.5",
+        "title": "Electrostatic Discharge Mitigation",
+        "quote": "",
+        "find": "should seal it or at least"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1726" }
+    },
+    {
+      "id": "c2-u22-q072",
+      "stem": "A meter on an office's power line records the voltage every minute, as shown, and 120 volts is normal there. Which of the following happened at 9:02?",
+      "exhibit": { "type": "text", "text": "TIME  VOLTS\n9:00  120\n9:01  121\n9:02  88\n9:03  119" },
+      "choices": [
+        { "id": "a", "text": "A blackout" },
+        { "id": "b", "text": "A surge" },
+        { "id": "c", "text": "A static discharge" },
+        { "id": "d", "text": "A brownout" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.5", "4.5.c"],
+      "units": ["22.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.6",
+        "title": "Building Power Issues and Mitigations",
+        "quote": "",
+        "find": "building supply voltage to dip briefly"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1760" }
+    },
+    {
+      "id": "c2-u22-q073",
+      "stem": "A barbershop's PC is plugged into a surge suppressor, its only power protection. From which of the following events is the PC protected?",
+      "choices": [
+        { "id": "a", "text": "A digger cuts the street's power cable" },
+        { "id": "b", "text": "Lightning strikes a nearby power line" },
+        { "id": "c", "text": "A circuit breaker trips in the building" },
+        { "id": "d", "text": "A large motor starts and dims the lights" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.5", "4.5.c"],
+      "units": ["22.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.6",
+        "title": "Building Power Issues and Mitigations",
+        "quote": "",
+        "find": "filter out the effects of surges"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 22.0 Q16" }
+    },
+    {
+      "id": "c2-u22-q074",
+      "stem": "An accountant's PC turned off as soon as the power failed, although it is plugged into a new surge suppressor. Which of the following explains why the PC lost power?",
+      "choices": [
+        { "id": "a", "text": "The suppressor has no battery" },
+        { "id": "b", "text": "The suppressor's joules rating is too low" },
+        { "id": "c", "text": "The suppressor's clamping voltage is too high" },
+        { "id": "d", "text": "The suppressor was worn out by the outage" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.5", "4.5.c"],
+      "units": ["22.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.6",
+        "title": "Building Power Issues and Mitigations",
+        "quote": "",
+        "find": "Passive protection devices can be used"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1768" }
+    },
+    {
+      "id": "c2-u22-q075",
+      "stem": "A construction crew cuts a library's power cable while the library's server is saving records. Which of the following is the MOST likely result?",
+      "choices": [
+        { "id": "a", "text": "A chip in the server burns out" },
+        { "id": "b", "text": "The server's power cord overheats" },
+        { "id": "c", "text": "A file on the server is corrupted" },
+        { "id": "d", "text": "The server's case loses its ground" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.5", "4.5.c"],
+      "units": ["22.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.6",
+        "title": "Building Power Issues and Mitigations",
+        "quote": "",
+        "find": "is likely to cause file corruption"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1767" }
+    },
+    {
+      "id": "c2-u22-q076",
+      "stem": "Each time a restaurant's walk-in freezer starts, the lights dim and the cash register turns off. Which of the following would keep the register on?",
+      "choices": [
+        { "id": "a", "text": "A surge suppressor with a high joules rating" },
+        { "id": "b", "text": "A fuse with a higher rating" },
+        { "id": "c", "text": "A power cord with a ground prong" },
+        { "id": "d", "text": "An uninterruptible power supply (UPS)" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.5", "4.5.c"],
+      "units": ["22.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.6",
+        "title": "Building Power Issues and Mitigations",
+        "quote": "",
+        "find": "power failure, system operation can be"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 22.0 Q19" }
+    },
+    {
+      "id": "c2-u22-q077",
+      "stem": "The power is out at a tax office that has no generator, and its server is running on an uninterruptible power supply (UPS). Which of the following is the BEST use of the time that the UPS gives?",
+      "choices": [
+        { "id": "a", "text": "Leaving the server on until the power returns" },
+        { "id": "b", "text": "Saving the open files and shutting down the server" },
+        { "id": "c", "text": "Moving the office's PCs to the UPS as well" },
+        { "id": "d", "text": "Restarting the server so that it uses less power" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.5", "4.5.c"],
+      "units": ["22.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.6",
+        "title": "Building Power Issues and Mitigations",
+        "quote": "",
+        "find": "save files and shut down the"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1761" }
+    },
+    {
+      "id": "c2-u22-q078",
+      "stem": "A technician wants to plug two more servers into an uninterruptible power supply (UPS) that is already in use. Which of its ratings shows whether it can carry them?",
+      "choices": [
+        { "id": "a", "text": "Its battery runtime" },
+        { "id": "b", "text": "Its joules rating" },
+        { "id": "c", "text": "Its volt-amperes rating" },
+        { "id": "d", "text": "Its clamping voltage" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.5", "4.5.c"],
+      "units": ["22.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.6",
+        "title": "Building Power Issues and Mitigations",
+        "quote": "",
+        "find": "the maximum load the UPS can"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1766" }
+    },
+    {
+      "id": "c2-u22-q079",
+      "stem": "The exhibit lists four surge suppressors. Which of them protects a PC the BEST?",
+      "exhibit": { "type": "text", "text": "MODEL CLAMPS AT JOULES\nA     500 V       600\nB     330 V     2,000\nC     330 V       600\nD     500 V     2,000" },
+      "choices": [
+        { "id": "a", "text": "Model A" },
+        { "id": "b", "text": "Model B" },
+        { "id": "c", "text": "Model C" },
+        { "id": "d", "text": "Model D" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.5", "4.5.c"],
+      "units": ["22.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.6",
+        "title": "Building Power Issues and Mitigations",
+        "quote": "",
+        "find": "level at which the protection circuitry"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 22.0 Harder Q108" }
+    },
+    {
+      "id": "c2-u22-q080",
+      "stem": "A clinic can afford only one uninterruptible power supply (UPS). Which of the following devices needs it the MOST?",
+      "choices": [
+        { "id": "a", "text": "A laser printer at the front desk" },
+        { "id": "b", "text": "A server that saves records all day" },
+        { "id": "c", "text": "A second monitor on a doctor's desk" },
+        { "id": "d", "text": "A laptop whose battery lasts eight hours" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.5", "4.5.c"],
+      "units": ["22.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.6",
+        "title": "Building Power Issues and Mitigations",
+        "quote": "",
+        "find": "event of complete power loss"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A76" }
+    },
+    {
+      "id": "c2-u22-q081",
+      "stem": "In a power outage, a PC that is plugged into an uninterruptible power supply (UPS) stays on, but its screen goes dark. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "A monitor cannot run on battery power" },
+        { "id": "b", "text": "A UPS runs only devices that have a hard drive" },
+        { "id": "c", "text": "The outage erased the monitor's settings" },
+        { "id": "d", "text": "The monitor gets its power from the wall" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.5", "4.5.c"],
+      "units": ["22.2.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.6",
+        "title": "Building Power Issues and Mitigations",
+        "quote": "",
+        "find": "devices that will be attached to"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C13" }
+    },
+    {
+      "id": "c2-u22-q082",
+      "stem": "A camera store finds a cleaning fluid on its shelf that has no material safety data sheet (MSDS). Which of the following has to provide the sheet?",
+      "choices": [
+        { "id": "a", "text": "The company that supplies the product" },
+        { "id": "b", "text": "The technician who first uses the fluid" },
+        { "id": "c", "text": "The facility that takes the store's waste" },
+        { "id": "d", "text": "The agency that writes safety rules" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.5", "4.5.a"],
+      "units": ["22.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.7",
+        "title": "Materials Handling and Responsible Disposal",
+        "quote": "",
+        "find": "but the supplier must also provide"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1738" }
+    },
+    {
+      "id": "c2-u22-q083",
+      "stem": "The page in the exhibit hangs beside a repair shop's can of adhesive remover. Which of the following is the page from?",
+      "exhibit": { "type": "text", "text": "Contains: ethanol\nEyes: rinse with water\nBreathing: get fresh\n  air\nSpill: soak it up, no\n  flames nearby\nWaste: never pour into\n  a drain" },
+      "choices": [
+        { "id": "a", "text": "A standard operating procedure (SOP)" },
+        { "id": "b", "text": "A material safety data sheet (MSDS)" },
+        { "id": "c", "text": "An incident report" },
+        { "id": "d", "text": "A warranty and support contract" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.5", "4.5.a"],
+      "units": ["22.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.7",
+        "title": "Materials Handling and Responsible Disposal",
+        "quote": "",
+        "find": "information about ingredients, health hazards, precautions"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1735" }
+    },
+    {
+      "id": "c2-u22-q084",
+      "stem": "A technician takes the old batteries out of four phones and notes the condition of each, as shown. Which battery has to be handled with the MOST care?",
+      "exhibit": { "type": "text", "text": "1 Six years old, still\n  works\n2 Lasts only one hour\n3 Bulges on one side\n4 Does not charge" },
+      "choices": [
+        { "id": "a", "text": "Battery 1" },
+        { "id": "b", "text": "Battery 2" },
+        { "id": "c", "text": "Battery 3" },
+        { "id": "d", "text": "Battery 4" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.5", "4.5.a"],
+      "units": ["22.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.7",
+        "title": "Materials Handling and Responsible Disposal",
+        "quote": "",
+        "find": "must be handled very carefully and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1745" }
+    },
+    {
+      "id": "c2-u22-q085",
+      "stem": "A technician has sorted a hospital's old laptop batteries into a damaged pile and an undamaged pile. Which of the following instructions should a supervisor give?",
+      "choices": [
+        { "id": "a", "text": "Recycle the damaged pile, throw out the rest" },
+        { "id": "b", "text": "Take both piles to the city's landfill" },
+        { "id": "c", "text": "Recycle the undamaged pile, throw out the rest" },
+        { "id": "d", "text": "Take both piles to a recycling facility" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.5", "4.5.a"],
+      "units": ["22.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.7",
+        "title": "Materials Handling and Responsible Disposal",
+        "quote": "",
+        "find": "disposed of through an approved waste"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 22.0 Q14" }
+    },
+    {
+      "id": "c2-u22-q086",
+      "stem": "An office has four old items to get rid of. For which of them does the vendor MOST likely have a recycling program?",
+      "choices": [
+        { "id": "a", "text": "A leaking laptop battery" },
+        { "id": "b", "text": "A used toner cartridge" },
+        { "id": "c", "text": "A container of loose toner" },
+        { "id": "d", "text": "An empty can of compressed air" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.5", "4.5.a"],
+      "units": ["22.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.7",
+        "title": "Materials Handling and Responsible Disposal",
+        "quote": "",
+        "find": "vendors have recycling schemes for used"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1750" }
+    },
+    {
+      "id": "c2-u22-q087",
+      "stem": "After a toner cartridge bursts, a technician picks up the loose toner with a toner vacuum and seals it in a strong plastic container. Which of the following should the technician do NEXT?",
+      "choices": [
+        { "id": "a", "text": "Put the container out with the trash" },
+        { "id": "b", "text": "Pour the toner into an empty cartridge" },
+        { "id": "c", "text": "Ask the toner's maker how to dispose of it" },
+        { "id": "d", "text": "Rinse the toner down a drain" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.5", "4.5.a"],
+      "units": ["22.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.7",
+        "title": "Materials Handling and Responsible Disposal",
+        "quote": "",
+        "find": "Get the manufacturer's advice about disposing"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1747" }
+    },
+    {
+      "id": "c2-u22-q088",
+      "stem": "A landfill turns away a company's broken phones and monitors, although none of them holds any data. Which of the following does the landfill MOST likely want to keep out?",
+      "choices": [
+        { "id": "a", "text": "Heavy metals that can poison people" },
+        { "id": "b", "text": "Fine powders that can irritate the lungs" },
+        { "id": "c", "text": "Capacitors that can still hold a charge" },
+        { "id": "d", "text": "Plastics that can build up static" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.5", "4.5.a"],
+      "units": ["22.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.7",
+        "title": "Materials Handling and Responsible Disposal",
+        "quote": "",
+        "find": "such as lead, mercury, and arsenic"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1749" }
+    },
+    {
+      "id": "c2-u22-q089",
+      "stem": "A print shop gets four deliveries on the same day. Which of them should come with a material safety data sheet (MSDS)?",
+      "choices": [
+        { "id": "a", "text": "A printer stand" },
+        { "id": "b", "text": "Boxes of paper" },
+        { "id": "c", "text": "Toner cartridges" },
+        { "id": "d", "text": "Network cables" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.5", "4.5.a"],
+      "units": ["22.2.7"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.2.7",
+        "title": "Materials Handling and Responsible Disposal",
+        "quote": "",
+        "find": "laser-printer toner, and cleaning products"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer C83" }
+    },
+    {
+      "id": "c2-u22-q090",
+      "stem": "A technician is planning four small scripts and wants to use the right type for each job. Which of the following jobs should get a script with the .sh extension?",
+      "choices": [
+        { "id": "a", "text": "Unlocking user accounts in Active Directory" },
+        { "id": "b", "text": "Making photos on a web page grow when clicked" },
+        { "id": "c", "text": "Clearing old files from a Linux server" },
+        { "id": "d", "text": "Mapping a network drive on Windows PCs" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["22.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.3.1",
+        "title": "Shell Scripts",
+        "quote": "",
+        "find": "Linux shell script uses the sh"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 22.0 Q21" }
+    },
+    {
+      "id": "c2-u22-q091",
+      "stem": "A technician renames a script from clean.sh to clean.bat and starts it at the command prompt of a Windows PC, but almost every line gives an error. Which of the following is the MOST likely reason?",
+      "choices": [
+        { "id": "a", "text": "Its first line has to be a shebang line" },
+        { "id": "b", "text": "Its lines are still commands for a Linux shell" },
+        { "id": "c", "text": "Its new extension makes wscript.exe run it" },
+        { "id": "d", "text": "Its execute permission was lost with the old name" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["22.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.3.1",
+        "title": "Shell Scripts",
+        "quote": "",
+        "find": "uses commands that are specific to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1887" }
+    },
+    {
+      "id": "c2-u22-q092",
+      "stem": "On a Linux server that has both Bash and Ksh, a technician changes only the first line of a script, from #!/bin/bash to #!/bin/ksh. Which of the following will happen the next time that someone starts it with ./count.sh?",
+      "choices": [
+        { "id": "a", "text": "It will run from a different folder" },
+        { "id": "b", "text": "It will run with Bash, as before" },
+        { "id": "c", "text": "It will run as a different user" },
+        { "id": "d", "text": "It will run with a different interpreter" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["22.3.1"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.3.1",
+        "title": "Shell Scripts",
+        "quote": "",
+        "find": "line that designates which interpreter to"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1886" }
+    },
+    {
+      "id": "c2-u22-q093",
+      "stem": "A library still manages its 60 PCs with old batch files, and a technician wants to use PowerShell instead. Which of the following is the BEST reason to do this?",
+      "choices": [
+        { "id": "a", "text": "Its scripts keep running in the CMD interpreter" },
+        { "id": "b", "text": "Its scripts can be started from any web page" },
+        { "id": "c", "text": "Its commands can change most parts of Windows" },
+        { "id": "d", "text": "Its commands use the simple Visual Basic language" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["22.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.3.5",
+        "title": "Windows Scripts",
+        "quote": "",
+        "find": "change most components and features of"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 22.0 Q28" }
+    },
+    {
+      "id": "c2-u22-q094",
+      "stem": "In the notes of a school's computer lab, a trainee finds the lines shown and wants to save them as a script for the lab's Windows PCs. Which of the following is the BEST name for the file?",
+      "exhibit": { "type": "text", "text": "Get-NetAdapter\nWrite-Host \"Goodbye\"\nRestart-Computer" },
+      "choices": [
+        { "id": "a", "text": "adapter.bat" },
+        { "id": "b", "text": "adapter.ps1" },
+        { "id": "c", "text": "adapter.sh" },
+        { "id": "d", "text": "adapter.vbs" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["22.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.3.5",
+        "title": "Windows Scripts",
+        "quote": "",
+        "find": "PowerShell script files are identified by"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1874" }
+    },
+    {
+      "id": "c2-u22-q095",
+      "stem": "A technician who has to approve a new PowerShell script looks for any line that would change something on a PC. Which of the following lines would do so?",
+      "choices": [
+        { "id": "a", "text": "Get-NetAdapter" },
+        { "id": "b", "text": "Read-Host \"Delete files?\"" },
+        { "id": "c", "text": "Write-Host \"Drive erased\"" },
+        { "id": "d", "text": "Remove-PSDrive S" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["22.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.3.5",
+        "title": "Windows Scripts",
+        "quote": "",
+        "find": "Verb-Noun naming convention"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1880" }
+    },
+    {
+      "id": "c2-u22-q096",
+      "stem": "A trainee asks why the training at a repair shop covers the .vbs file type. Which of the following is the BEST answer?",
+      "choices": [
+        { "id": "a", "text": "It is the usual type for new Windows scripts" },
+        { "id": "b", "text": "It is an older type that may still need support" },
+        { "id": "c", "text": "It is the type that makes web pages interactive" },
+        { "id": "d", "text": "It is the type that runs on any operating system" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["22.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.3.5",
+        "title": "Windows Scripts",
+        "quote": "",
+        "find": "You might need to support legacy"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1882" }
+    },
+    {
+      "id": "c2-u22-q097",
+      "stem": "A print shop depends on a script named labels.vbs, and it has stopped working. Which of the following people could MOST likely repair its code?",
+      "choices": [
+        { "id": "a", "text": "A web designer who knows JavaScript" },
+        { "id": "b", "text": "A Linux administrator who knows Bash" },
+        { "id": "c", "text": "A Windows administrator who knows PowerShell" },
+        { "id": "d", "text": "A programmer who knows Visual Basic" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["22.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.3.5",
+        "title": "Windows Scripts",
+        "quote": "",
+        "find": "is a scripting language based on"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1884" }
+    },
+    {
+      "id": "c2-u22-q098",
+      "stem": "A .vbs script tests 50 printers and shows each result in a small window, which a technician has to close before the next test starts. Which of the following would show the results at a command prompt instead?",
+      "choices": [
+        { "id": "a", "text": "Running the script with cscript.exe" },
+        { "id": "b", "text": "Running the script with wscript.exe" },
+        { "id": "c", "text": "Giving the script the .bat extension" },
+        { "id": "d", "text": "Giving the script the execute permission" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["22.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.3.5",
+        "title": "Windows Scripts",
+        "quote": "",
+        "find": "run with cscript.exe to show output"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1883" }
+    },
+    {
+      "id": "c2-u22-q099",
+      "stem": "A bank's PCs have only the programs that come with Windows, and they block both PowerShell and the Windows Script Host (wscript.exe and cscript.exe). Which of the following scripts can still run on them?",
+      "choices": [
+        { "id": "a", "text": "printers.bat" },
+        { "id": "b", "text": "printers.ps1" },
+        { "id": "c", "text": "printers.py" },
+        { "id": "d", "text": "printers.vbs" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["22.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.3.5",
+        "title": "Windows Scripts",
+        "quote": "",
+        "find": "written for the basic Windows CMD"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1871" }
+    },
+    {
+      "id": "c2-u22-q100",
+      "stem": "The exhibit shows the first command of four scripts. Which of them is MOST likely a batch file?",
+      "exhibit": { "type": "text", "text": "1 rmdir /s D:\\Old\n2 Write-Host \"Hi\"\n3 cp a.txt /home/ana\n4 mount /dev/sdb1" },
+      "choices": [
+        { "id": "a", "text": "Script 1" },
+        { "id": "b", "text": "Script 2" },
+        { "id": "c", "text": "Script 3" },
+        { "id": "d", "text": "Script 4" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["22.3.5"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.3.5",
+        "title": "Windows Scripts",
+        "quote": "",
+        "find": "written for the basic Windows CMD"
+      },
+      "origin": { "kind": "messer-variation", "basedOn": "Messer A63" }
+    },
+    {
+      "id": "c2-u22-q101",
+      "stem": "On a zoo's website, clicking an animal on the map used to open its photo, but now nothing happens, although the rest of the page loads. Which of the following files MOST likely holds the code that has stopped working?",
+      "choices": [
+        { "id": "a", "text": "map.bat" },
+        { "id": "b", "text": "map.js" },
+        { "id": "c", "text": "map.ps1" },
+        { "id": "d", "text": "map.sh" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["22.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.3.6",
+        "title": "JavaScript and Python",
+        "quote": "",
+        "find": "designed to implement interactive web-based content"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1891" }
+    },
+    {
+      "id": "c2-u22-q102",
+      "stem": "Students play a math game on a web page from Windows PCs, Macs, and phones, and none of them has to install anything first. Which of the following BEST explains why the game runs on all of these devices?",
+      "choices": [
+        { "id": "a", "text": "Their browsers can run Python" },
+        { "id": "b", "text": "Their operating systems come with Bash" },
+        { "id": "c", "text": "Their browsers can run JavaScript" },
+        { "id": "d", "text": "Their operating systems come with Python" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["22.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.3.6",
+        "title": "JavaScript and Python",
+        "quote": "",
+        "find": "browsers are configured with a JavaScript"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 22.0 Q24" }
+    },
+    {
+      "id": "c2-u22-q103",
+      "stem": "A shipping company has the same cleanup job in a batch file for its Windows PCs and in a shell script for its Linux servers, so each change must be made twice. Which of the following would let one script do the job on both?",
+      "choices": [
+        { "id": "a", "text": "Giving the batch file the .sh extension" },
+        { "id": "b", "text": "Keeping the batch file in a shared folder" },
+        { "id": "c", "text": "Rewriting the job in Python" },
+        { "id": "d", "text": "Rewriting the job in VBScript" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.8", "4.8.a"],
+      "units": ["22.3.6"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.3.6",
+        "title": "JavaScript and Python",
+        "quote": "",
+        "find": "other platform-independent scripting and programming"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1893" }
+    },
+    {
+      "id": "c2-u22-q104",
+      "stem": "A technician has more work than time this week and wants scripts to take over some of it. Which of the following jobs are BEST suited to a script?",
+      "choices": [
+        { "id": "a", "text": "Copying new orders to another server every night" },
+        { "id": "b", "text": "Deciding whether an update is worth its risk" },
+        { "id": "c", "text": "Installing one update on 80 PCs" },
+        { "id": "d", "text": "Mapping the same network drive on every lab PC" },
+        { "id": "e", "text": "Replacing a failed drive in a file server" }
+      ],
+      "answer": ["a", "c", "d"],
+      "objectives": ["4.8", "4.8.b"],
+      "units": ["22.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.3.8",
+        "title": "Use Cases for Scripting",
+        "quote": "",
+        "find": "tasks that are supported by an"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 22.0 Q26" }
+    },
+    {
+      "id": "c2-u22-q105",
+      "stem": "A technician has to make the same six changes on each of 25 PCs in a warehouse. Which of the following would be basic automation of this work?",
+      "choices": [
+        { "id": "a", "text": "Following a checklist of the six changes" },
+        { "id": "b", "text": "Making the changes over Remote Desktop" },
+        { "id": "c", "text": "Typing the same PowerShell commands on each PC" },
+        { "id": "d", "text": "Starting a batch file that makes the changes" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.8", "4.8.b"],
+      "units": ["22.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.3.8",
+        "title": "Use Cases for Scripting",
+        "quote": "",
+        "find": "via a script rather than manually"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1899" }
+    },
+    {
+      "id": "c2-u22-q106",
+      "stem": "Every Sunday night, a Bash script tidies up a school's Linux server, and its last line is shutdown -r. Which of the following happens when the script reaches that line?",
+      "choices": [
+        { "id": "a", "text": "The server turns off and stays off" },
+        { "id": "b", "text": "The server turns off and starts again" },
+        { "id": "c", "text": "The script ends and leaves the server on" },
+        { "id": "d", "text": "The script starts again from its first line" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.8", "4.8.b"],
+      "units": ["22.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.3.8",
+        "title": "Use Cases for Scripting",
+        "quote": "",
+        "find": "restart the host in Bash is"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1900" }
+    },
+    {
+      "id": "c2-u22-q107",
+      "stem": "A PowerShell script that runs on each salesperson's PC uses the New-PSDrive cmdlet with the name S and the path \\\\FS2\\Sales. Which of the following is the script's job?",
+      "choices": [
+        { "id": "a", "text": "To give a shared folder a drive letter" },
+        { "id": "b", "text": "To copy the PC's files to a second drive" },
+        { "id": "c", "text": "To turn free disk space into a new drive" },
+        { "id": "d", "text": "To install the driver for a new drive" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.8", "4.8.b"],
+      "units": ["22.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.3.8",
+        "title": "Use Cases for Scripting",
+        "quote": "",
+        "find": "with PowerShell using the New-PSDrive cmdlet"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1901" }
+    },
+    {
+      "id": "c2-u22-q108",
+      "stem": "The batch file shown sets up a drawing app, but each user still has to click Next four times. Which of the following should a technician add to the second line?",
+      "exhibit": { "type": "text", "text": "echo Adding Sketch\nS:\\Apps\\sketch.exe\necho Done" },
+      "choices": [
+        { "id": "a", "text": "The -Force parameter of PowerShell" },
+        { "id": "b", "text": "The -y option of apt" },
+        { "id": "c", "text": "The installer's switch for silent mode" },
+        { "id": "d", "text": "The msiexec command" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.8", "4.8.b"],
+      "units": ["22.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.3.8",
+        "title": "Use Cases for Scripting",
+        "quote": "",
+        "find": "be executed in silent mode by"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1897" }
+    },
+    {
+      "id": "c2-u22-q109",
+      "stem": "A travel agency wants a script to back up a folder on a Windows PC at 11:00 every night, when nobody is there. Which of the following pairs of tools fits this job?",
+      "choices": [
+        { "id": "a", "text": "net use and cron" },
+        { "id": "b", "text": "net use and Task Scheduler" },
+        { "id": "c", "text": "robocopy and cron" },
+        { "id": "d", "text": "robocopy and Task Scheduler" }
+      ],
+      "answer": ["d"],
+      "objectives": ["4.8", "4.8.b"],
+      "units": ["22.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.3.8",
+        "title": "Use Cases for Scripting",
+        "quote": "",
+        "find": "to run automatically by using Windows"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1905" }
+    },
+    {
+      "id": "c2-u22-q110",
+      "stem": "A manager wants to know four things about each of a company's 300 Windows PCs. Which of the following could a technician gather with a PowerShell script that runs on the PCs?",
+      "choices": [
+        { "id": "a", "text": "The date that its warranty ends" },
+        { "id": "b", "text": "The network adapter that it uses" },
+        { "id": "c", "text": "The price that was paid for it" },
+        { "id": "d", "text": "The room that it is used in" }
+      ],
+      "answer": ["b"],
+      "objectives": ["4.8", "4.8.b"],
+      "units": ["22.3.8"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.3.8",
+        "title": "Use Cases for Scripting",
+        "quote": "",
+        "find": "cmdlets that will return configuration and"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "CertMaster 22.0 Q25" }
+    },
+    {
+      "id": "c2-u22-q111",
+      "stem": "Before a new script goes onto a clinic's PCs, a technician lists what it needs and what it does. Which of the following items is MOST likely to give malware a new way in?",
+      "choices": [
+        { "id": "a", "text": "It needs an interpreter that is off by default" },
+        { "id": "b", "text": "It repeats one step until a server answers" },
+        { "id": "c", "text": "It restarts each PC when it is finished" },
+        { "id": "d", "text": "It writes a long log file every hour" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.8", "4.8.c"],
+      "units": ["22.3.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.3.9",
+        "title": "Scripting Best Practices and Considerations",
+        "quote": "",
+        "find": "enabling it expands the attack surface"
+      },
+      "origin": { "kind": "certmaster-variation", "basedOn": "XLS row 1907" }
+    },
+    {
+      "id": "c2-u22-q112",
+      "stem": "After a script adds a printer to 40 PCs, technicians can no longer connect to any of the PCs from their own desks. A line in the script turned out to block the connections, so which risk of scripts does this show?",
+      "choices": [
+        { "id": "a", "text": "Changing system settings by accident" },
+        { "id": "b", "text": "Using up the disk space" },
+        { "id": "c", "text": "Bringing in malware" },
+        { "id": "d", "text": "Letting in a user's bad input" }
+      ],
+      "answer": ["a"],
+      "objectives": ["4.8", "4.8.c"],
+      "units": ["22.3.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.3.9",
+        "title": "Scripting Best Practices and Considerations",
+        "quote": "",
+        "find": "locks out remote access, perhaps by"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 22.0 Harder Q162" }
+    },
+    {
+      "id": "c2-u22-q113",
+      "stem": "A script pings a printer again and again until the printer answers, but the printer was thrown out last week. Which of the following will MOST likely happen?",
+      "choices": [
+        { "id": "a", "text": "The script will stop after the first ping fails" },
+        { "id": "b", "text": "The script will delete the printer from the PC" },
+        { "id": "c", "text": "The script will keep running and never finish" },
+        { "id": "d", "text": "The script will restart the PC and then end" }
+      ],
+      "answer": ["c"],
+      "objectives": ["4.8", "4.8.c"],
+      "units": ["22.3.9"],
+      "reference": {
+        "source": "certmaster",
+        "section": "22.3.9",
+        "title": "Scripting Best Practices and Considerations",
+        "quote": "",
+        "find": "loop code construct that does not"
+      },
+      "origin": { "kind": "teacher", "basedOn": "Blooket 22.0 Harder Q163" }
+    }
+  ]
+}
